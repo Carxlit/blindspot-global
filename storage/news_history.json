@@ -247,9 +247,35 @@
     "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN2hsd1NTTmRyejRTUXUtVFRYMGNVRWZqUmhySGJudktEc1hJUWhnMnJaNFVPSFAtUjVKb1NQaU0zZnluMGpIMG8tdF9aM05yY0VVajZKZjhWNHNvbnBOTkhsREl1VE1mWWhjaW9sMmRQdTExUktmM2tZWW1xVjJ5LXUtYlVqNk1PbDRkQy15NERIY2Z1N2tuLTFPaG4?oc=5",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc0tMUjVQQTVCSk9wTXN0Y0Jxc01GcXkxRXQ2R3h5a1NTbTR2NE9qWEFWNFZoYnVib25tSUpiSkY5QmNaaE5yem9LTmNkVUM1b0JTTUlyaHF0Y0dKUFV4b0JRakxIclFBSlV5N2ZnLTVTbzdCQVV6YTJvLUM0RFdfU1hBRVJ1dldzOWc1c1VxV3BXM3dZOGhFenN6V05FNmd0ZEpITUZRNkN3ZDZ4d0lNUG0xVUdyblhKX3c?oc=5",
-    "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUhoaFdkUkNnYk9wZHlFSGtuU1pyVFFULU1LdEJpNXRJbTZveWdTWWtzSWdfVlVtZlBWLXlYYkQ3LXlDLTBHN3JtbHNVcnFRem1LT25YQm9vRHJDTG9yQXhXWlBTRVpIb0VWN1ZQd0pwSXJITUtNQnpiTks5eVpYek43Z0UwUGRLeDduWlp3TXZvR1ZWVll2UnlROE9Na1M1YTFHendLaFdnTjYzVDlHVGE5MU5UMWM?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "RUSSIA CLAIMS DOWNING OF 1,246 UKRAINIAN DRONES OVERNIGHT",
+      "normalizedTokens": [
+        "russia",
+        "claims",
+        "downing",
+        "246",
+        "ukrainian",
+        "drones",
+        "overnight"
+      ],
+      "date": "2026-11-28T23:04:00.938Z"
+    },
+    {
+      "title": "Russia says it downed 1,246 Ukrainian drones overnight",
+      "normalizedTokens": [
+        "russia",
+        "downed",
+        "246",
+        "ukrainian",
+        "drones",
+        "overnight"
+      ],
+      "date": "2026-11-28T23:04:00.937Z"
+    },
     {
       "title": "SUPREME COURT TO DECIDE FATE OF TRUMP ASYLUM BAN",
       "normalizedTokens": [
@@ -7161,32 +7187,6 @@
         "ukraine"
       ],
       "date": "2026-11-08T18:46:49.584Z"
-    },
-    {
-      "title": "EGYPTIAN TRAIN COLLISION EXPOSES CHRONIC INFRASTRUCTURE FAILURE",
-      "normalizedTokens": [
-        "egyptian",
-        "train",
-        "collision",
-        "exposes",
-        "chronic",
-        "infrastructure",
-        "failure"
-      ],
-      "date": "2026-11-08T17:57:11.327Z"
-    },
-    {
-      "title": "Collision of two trains in Egypt kills at least seven",
-      "normalizedTokens": [
-        "collision",
-        "two",
-        "trains",
-        "egypt",
-        "kills",
-        "least",
-        "seven"
-      ],
-      "date": "2026-11-08T17:57:11.327Z"
     }
   ]
 }

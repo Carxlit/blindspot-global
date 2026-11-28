@@ -1468,5 +1468,15 @@
     "relevant": true,
     "reason": "The image shows the aftermath of a strike in Gaza where emergency responders are working on a destroyed vehicle, directly illustrating the context of casualties from an Israeli str",
     "at": "2026-11-28T06:02:12.514Z"
+  },
+  "f6aa33630f5a9266:g2ggt0rwu": {
+    "relevant": false,
+    "reason": "The image shows a commercial Turkish Airlines passenger plane, which does not represent the military drones or defense systems described in the headline.",
+    "at": "2026-11-28T23:03:48.640Z"
+  },
+  "ffbafb5195910791:g2ggt0rwu": {
+    "relevant": false,
+    "reason": "The chart shows monthly data spanning into 2026 with much lower numbers rather than illustrating the claim of 1,246 drones downed in a single night.",
+    "at": "2026-11-28T23:03:59.241Z"
   }
 }
