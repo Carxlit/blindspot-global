@@ -1478,5 +1478,10 @@
     "relevant": false,
     "reason": "The chart shows monthly data spanning into 2026 with much lower numbers rather than illustrating the claim of 1,246 drones downed in a single night.",
     "at": "2026-11-28T23:03:59.241Z"
+  },
+  "0e2045001e8e5f67:slor8zwl9": {
+    "relevant": true,
+    "reason": "The image clearly displays large stacks of Iranian rial banknotes, directly illustrating the currency mentioned in the headline about the rial's historic drop.",
+    "at": "2026-11-28T23:56:53.034Z"
   }
 }

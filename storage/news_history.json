@@ -248,9 +248,42 @@
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxNN2hsd1NTTmRyejRTUXUtVFRYMGNVRWZqUmhySGJudktEc1hJUWhnMnJaNFVPSFAtUjVKb1NQaU0zZnluMGpIMG8tdF9aM05yY0VVajZKZjhWNHNvbnBOTkhsREl1VE1mWWhjaW9sMmRQdTExUktmM2tZWW1xVjJ5LXUtYlVqNk1PbDRkQy15NERIY2Z1N2tuLTFPaG4?oc=5",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc0tMUjVQQTVCSk9wTXN0Y0Jxc01GcXkxRXQ2R3h5a1NTbTR2NE9qWEFWNFZoYnVib25tSUpiSkY5QmNaaE5yem9LTmNkVUM1b0JTTUlyaHF0Y0dKUFV4b0JRakxIclFBSlV5N2ZnLTVTbzdCQVV6YTJvLUM0RFdfU1hBRVJ1dldzOWc1c1VxV3BXM3dZOGhFenN6V05FNmd0ZEpITUZRNkN3ZDZ4d0lNUG0xVUdyblhKX3c?oc=5",
     "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUhoaFdkUkNnYk9wZHlFSGtuU1pyVFFULU1LdEJpNXRJbTZveWdTWWtzSWdfVlVtZlBWLXlYYkQ3LXlDLTBHN3JtbHNVcnFRem1LT25YQm9vRHJDTG9yQXhXWlBTRVpIb0VWN1ZQd0pwSXJITUtNQnpiTks5eVpYek43Z0UwUGRLeDduWlp3TXZvR1ZWVll2UnlROE9Na1M1YTFHendLaFdnTjYzVDlHVGE5MU5UMWM?oc=5"
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUhoaFdkUkNnYk9wZHlFSGtuU1pyVFFULU1LdEJpNXRJbTZveWdTWWtzSWdfVlVtZlBWLXlYYkQ3LXlDLTBHN3JtbHNVcnFRem1LT25YQm9vRHJDTG9yQXhXWlBTRVpIb0VWN1ZQd0pwSXJITUtNQnpiTks5eVpYek43Z0UwUGRLeDduWlp3TXZvR1ZWVll2UnlROE9Na1M1YTFHendLaFdnTjYzVDlHVGE5MU5UMWM?oc=5",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "IRANIAN RIAL PLUNGES TO RECORD LOW NEAR THREE MILLION",
+      "normalizedTokens": [
+        "iranian",
+        "rial",
+        "plunges",
+        "record",
+        "low",
+        "near",
+        "three",
+        "million"
+      ],
+      "date": "2026-11-28T23:56:57.393Z"
+    },
+    {
+      "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
+      "normalizedTokens": [
+        "iran",
+        "rial",
+        "hits",
+        "record",
+        "low",
+        "near",
+        "million",
+        "per",
+        "dollar",
+        "inflation",
+        "sanctions",
+        "bite"
+      ],
+      "date": "2026-11-28T23:56:57.391Z"
+    },
     {
       "title": "RUSSIA CLAIMS DOWNING OF 1,246 UKRAINIAN DRONES OVERNIGHT",
       "normalizedTokens": [
@@ -7157,36 +7190,6 @@
         "objections"
       ],
       "date": "2026-11-08T19:50:43.585Z"
-    },
-    {
-      "title": "RUSSIAN DOUBLE-TAP STRIKES TARGET UKRAINIAN EMERGENCY CREWS IN SOUTH",
-      "normalizedTokens": [
-        "russian",
-        "double",
-        "tap",
-        "strikes",
-        "target",
-        "ukrainian",
-        "emergency",
-        "crews",
-        "south"
-      ],
-      "date": "2026-11-08T18:46:49.584Z"
-    },
-    {
-      "title": "Russia targets emergency crews at the site of a deadly strike in southern Ukraine",
-      "normalizedTokens": [
-        "russia",
-        "targets",
-        "emergency",
-        "crews",
-        "site",
-        "deadly",
-        "strike",
-        "southern",
-        "ukraine"
-      ],
-      "date": "2026-11-08T18:46:49.584Z"
     }
   ]
 }
