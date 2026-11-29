@@ -256,9 +256,39 @@
     "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
     "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civilian-bravery-award/a-80088957?maca=en-rss-en-all-1573-rdf",
-    "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
+    "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"
   ],
   "processedSignatures": [
+    {
+      "title": "UK GOVERNMENT WARNS OF CONTINUED CYBER ATTACKS FOLLOWING DWP DISRUPTION",
+      "normalizedTokens": [
+        "government",
+        "warns",
+        "continued",
+        "cyber",
+        "attacks",
+        "following",
+        "dwp",
+        "disruption"
+      ],
+      "date": "2026-11-29T12:32:57.329Z"
+    },
+    {
+      "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+      "normalizedTokens": [
+        "senior",
+        "minister",
+        "warns",
+        "risk",
+        "cyber",
+        "attacks",
+        "dwp",
+        "hack",
+        "fallout"
+      ],
+      "date": "2026-11-29T12:32:57.328Z"
+    },
     {
       "title": "UK PENSIONS DEPARTMENT TAKEN OFFLINE IN MAJOR CYBERATTACK",
       "normalizedTokens": [
@@ -7167,34 +7197,6 @@
         "bill"
       ],
       "date": "2026-11-09T12:09:50.062Z"
-    },
-    {
-      "title": "UAE URGES BALANCE BETWEEN DETERRENCE AND DIPLOMACY IN IRAN WAR",
-      "normalizedTokens": [
-        "uae",
-        "urges",
-        "balance",
-        "deterrence",
-        "diplomacy",
-        "iran",
-        "war"
-      ],
-      "date": "2026-11-09T11:33:32.292Z"
-    },
-    {
-      "title": "Middle East latest: 'We need both': No choice between deterrence and diplomacy, says Dr Gargash",
-      "normalizedTokens": [
-        "middle",
-        "east",
-        "latest",
-        "need",
-        "both",
-        "choice",
-        "deterrence",
-        "diplomacy",
-        "gargash"
-      ],
-      "date": "2026-11-09T11:33:32.292Z"
     }
   ]
 }
