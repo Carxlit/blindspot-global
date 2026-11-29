@@ -260,6 +260,31 @@
   ],
   "processedSignatures": [
     {
+      "title": "UK PENSIONS DEPARTMENT TAKEN OFFLINE IN MAJOR CYBERATTACK",
+      "normalizedTokens": [
+        "pensions",
+        "department",
+        "taken",
+        "offline",
+        "major",
+        "cyberattack"
+      ],
+      "date": "2026-11-29T11:09:18.900Z"
+    },
+    {
+      "title": "UK pensions department says cyberattack hit services, payments unaffected",
+      "normalizedTokens": [
+        "pensions",
+        "department",
+        "cyberattack",
+        "hit",
+        "services",
+        "payments",
+        "unaffected"
+      ],
+      "date": "2026-11-29T11:09:18.898Z"
+    },
+    {
       "title": "MINNEAPOLIS UBER DRIVER DIES FOLLOWING FATAL CARJACKING ATTACK",
       "normalizedTokens": [
         "minneapolis",
@@ -7170,35 +7195,6 @@
         "gargash"
       ],
       "date": "2026-11-09T11:33:32.292Z"
-    },
-    {
-      "title": "CHINA PRODUCER PRICES SURGE AS DOMESTIC CONSUMPTION FALTERS",
-      "normalizedTokens": [
-        "china",
-        "producer",
-        "prices",
-        "surge",
-        "domestic",
-        "consumption",
-        "falters"
-      ],
-      "date": "2026-11-09T11:21:54.979Z"
-    },
-    {
-      "title": "China wholesale inflation hits highest in more than four years as consumer measure slows",
-      "normalizedTokens": [
-        "china",
-        "wholesale",
-        "inflation",
-        "hits",
-        "highest",
-        "four",
-        "years",
-        "consumer",
-        "measure",
-        "slows"
-      ],
-      "date": "2026-11-09T11:21:54.978Z"
     }
   ]
 }
