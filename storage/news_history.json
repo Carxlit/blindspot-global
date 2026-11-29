@@ -250,9 +250,35 @@
     "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUhoaFdkUkNnYk9wZHlFSGtuU1pyVFFULU1LdEJpNXRJbTZveWdTWWtzSWdfVlVtZlBWLXlYYkQ3LXlDLTBHN3JtbHNVcnFRem1LT25YQm9vRHJDTG9yQXhXWlBTRVpIb0VWN1ZQd0pwSXJITUtNQnpiTks5eVpYek43Z0UwUGRLeDduWlp3TXZvR1ZWVll2UnlROE9Na1M1YTFHendLaFdnTjYzVDlHVGE5MU5UMWM?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NVzhuaDNfcTFkS0lCSEU1Y0tnYXJNa3dZWGJOa3JSMDJHS2tXVDM5cFdzZkRhYnlTRmdId2U4WWxaUklOV1pZQWQyRVdyWUc1bDJ2NFNWb2V2RC1WaDVtQjVDczhTQkU2TWhyc0hidUNIUUVibkdvRnlhWQ?oc=5"
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NVzhuaDNfcTFkS0lCSEU1Y0tnYXJNa3dZWGJOa3JSMDJHS2tXVDM5cFdzZkRhYnlTRmdId2U4WWxaUklOV1pZQWQyRVdyWUc1bDJ2NFNWb2V2RC1WaDVtQjVDczhTQkU2TWhyc0hidUNIUUVibkdvRnlhWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "UK PENSIONS DEPARTMENT TAKEN OFFLINE IN MAJOR CYBERATTACK",
+      "normalizedTokens": [
+        "pensions",
+        "department",
+        "taken",
+        "offline",
+        "major",
+        "cyberattack"
+      ],
+      "date": "2026-11-29T02:03:48.846Z"
+    },
+    {
+      "title": "UK pensions department says cyberattack hit services, payments unaffected",
+      "normalizedTokens": [
+        "pensions",
+        "department",
+        "cyberattack",
+        "hit",
+        "services",
+        "payments",
+        "unaffected"
+      ],
+      "date": "2026-11-29T02:03:48.845Z"
+    },
     {
       "title": "GLOBAL OUTLOOK OUTAGE EXPOSES ENTERPRISE DEPENDENCE ON MICROSOFT INFRASTRUCTURE",
       "normalizedTokens": [
@@ -7163,33 +7189,6 @@
         "colleague"
       ],
       "date": "2026-11-09T05:01:11.891Z"
-    },
-    {
-      "title": "TRUMP SIGNALS UNLIKELIHOOD OF NEW IRAN STRIKES AMID TALKS",
-      "normalizedTokens": [
-        "trump",
-        "signals",
-        "unlikelihood",
-        "iran",
-        "strikes",
-        "talks"
-      ],
-      "date": "2026-11-08T20:56:58.561Z"
-    },
-    {
-      "title": "Trump says he is unlikely to order Iran attack if talks progress, CNN reports",
-      "normalizedTokens": [
-        "trump",
-        "unlikely",
-        "order",
-        "iran",
-        "attack",
-        "talks",
-        "progress",
-        "cnn",
-        "reports"
-      ],
-      "date": "2026-11-08T20:56:58.558Z"
     }
   ]
 }

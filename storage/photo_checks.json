@@ -1488,5 +1488,10 @@
     "relevant": true,
     "reason": "The image displays a Microsoft Outlook error screen, perfectly illustrating a software outage and technical failure mentioned in the headline.",
     "at": "2026-11-29T01:01:07.368Z"
+  },
+  "d19317d3b97bc1d7:ajld4e16p": {
+    "relevant": true,
+    "reason": "The image depicts green computer code and text typical of a cyberattack, which directly illustrates the news story about a major cyberattack taking the pensions department offline.",
+    "at": "2026-11-29T02:03:45.222Z"
   }
 }
