@@ -251,9 +251,40 @@
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUhoaFdkUkNnYk9wZHlFSGtuU1pyVFFULU1LdEJpNXRJbTZveWdTWWtzSWdfVlVtZlBWLXlYYkQ3LXlDLTBHN3JtbHNVcnFRem1LT25YQm9vRHJDTG9yQXhXWlBTRVpIb0VWN1ZQd0pwSXJITUtNQnpiTks5eVpYek43Z0UwUGRLeDduWlp3TXZvR1ZWVll2UnlROE9Na1M1YTFHendLaFdnTjYzVDlHVGE5MU5UMWM?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NVzhuaDNfcTFkS0lCSEU1Y0tnYXJNa3dZWGJOa3JSMDJHS2tXVDM5cFdzZkRhYnlTRmdId2U4WWxaUklOV1pZQWQyRVdyWUc1bDJ2NFNWb2V2RC1WaDVtQjVDczhTQkU2TWhyc0hidUNIUUVibkdvRnlhWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5"
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5",
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "TAIWANS OPPOSITION KEEPS TAIPEI CONTROL IN ELECTIONS WATCHED BY CHINA",
+      "normalizedTokens": [
+        "taiwans",
+        "opposition",
+        "keeps",
+        "taipei",
+        "control",
+        "elections",
+        "watched",
+        "china"
+      ],
+      "date": "2026-11-29T03:13:17.841Z"
+    },
+    {
+      "title": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China",
+      "normalizedTokens": [
+        "taiwan",
+        "opposition",
+        "keeps",
+        "control",
+        "taipei",
+        "local",
+        "elections",
+        "closely",
+        "watched",
+        "china"
+      ],
+      "date": "2026-11-29T03:13:17.832Z"
+    },
     {
       "title": "UK PENSIONS DEPARTMENT TAKEN OFFLINE IN MAJOR CYBERATTACK",
       "normalizedTokens": [
@@ -7159,36 +7190,6 @@
         "reopens"
       ],
       "date": "2026-11-09T05:16:47.669Z"
-    },
-    {
-      "title": "SURGEONS INTERVENE IN KRAKOW MASS SHOOTING AMID TERROR PROBE",
-      "normalizedTokens": [
-        "surgeons",
-        "intervene",
-        "krakow",
-        "mass",
-        "shooting",
-        "terror",
-        "probe"
-      ],
-      "date": "2026-11-09T05:01:11.891Z"
-    },
-    {
-      "title": "Surgeon having lunch near Krakow shooting undoubtedly saved officer's life, colleague says",
-      "normalizedTokens": [
-        "surgeon",
-        "having",
-        "lunch",
-        "near",
-        "krakow",
-        "shooting",
-        "undoubtedly",
-        "saved",
-        "officer",
-        "life",
-        "colleague"
-      ],
-      "date": "2026-11-09T05:01:11.891Z"
     }
   ]
 }
