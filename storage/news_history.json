@@ -252,9 +252,36 @@
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NVzhuaDNfcTFkS0lCSEU1Y0tnYXJNa3dZWGJOa3JSMDJHS2tXVDM5cFdzZkRhYnlTRmdId2U4WWxaUklOV1pZQWQyRVdyWUc1bDJ2NFNWb2V2RC1WaDVtQjVDczhTQkU2TWhyc0hidUNIUUVibkdvRnlhWQ?oc=5",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5",
-    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5"
+    "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5",
+    "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "EXPLOSION NEAR AFGHAN SCHOOL KILLS 10 AND INJURES 110",
+      "normalizedTokens": [
+        "explosion",
+        "near",
+        "afghan",
+        "school",
+        "kills",
+        "injures",
+        "110"
+      ],
+      "date": "2026-11-29T05:02:38.472Z"
+    },
+    {
+      "title": "Afghanistan: Several killed in blast near middle school",
+      "normalizedTokens": [
+        "afghanistan",
+        "several",
+        "killed",
+        "blast",
+        "near",
+        "middle",
+        "school"
+      ],
+      "date": "2026-11-29T05:02:38.470Z"
+    },
     {
       "title": "TAIWANS OPPOSITION KEEPS TAIPEI CONTROL IN ELECTIONS WATCHED BY CHINA",
       "normalizedTokens": [
@@ -7164,32 +7191,6 @@
         "senegal"
       ],
       "date": "2026-11-09T05:31:36.422Z"
-    },
-    {
-      "title": "UPDATE: KRAKÓW REOPENS AMID CONTINUED SECURITY CONCERNS",
-      "normalizedTokens": [
-        "update",
-        "krakow",
-        "reopens",
-        "continued",
-        "security",
-        "concerns"
-      ],
-      "date": "2026-11-09T05:16:47.670Z"
-    },
-    {
-      "title": "Poland: Kraków mourns six victims as shooting site reopens",
-      "normalizedTokens": [
-        "poland",
-        "krakow",
-        "mourns",
-        "six",
-        "victims",
-        "shooting",
-        "site",
-        "reopens"
-      ],
-      "date": "2026-11-09T05:16:47.669Z"
     }
   ]
 }
