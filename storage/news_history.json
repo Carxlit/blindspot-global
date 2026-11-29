@@ -257,9 +257,38 @@
     "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civilian-bravery-award/a-80088957?maca=en-rss-en-all-1573-rdf",
     "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
-    "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"
+    "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "YEMEN HOUTHIS TARGET SAUDI ARABIA JEDDAH PORT",
+      "normalizedTokens": [
+        "yemen",
+        "houthis",
+        "target",
+        "saudi",
+        "arabia",
+        "jeddah",
+        "port"
+      ],
+      "date": "2026-11-29T23:07:07.024Z"
+    },
+    {
+      "title": "Yemen's Houthis say they attacked Saudi Arabia's Jeddah port",
+      "normalizedTokens": [
+        "yemen",
+        "houthis",
+        "say",
+        "they",
+        "attacked",
+        "saudi",
+        "arabia",
+        "jeddah",
+        "port"
+      ],
+      "date": "2026-11-29T23:07:07.022Z"
+    },
     {
       "title": "UK GOVERNMENT WARNS OF CONTINUED CYBER ATTACKS FOLLOWING DWP DISRUPTION",
       "normalizedTokens": [
@@ -7171,32 +7200,6 @@
         "underground"
       ],
       "date": "2026-11-09T13:12:18.587Z"
-    },
-    {
-      "title": "DEMOCRATS WIN CONGRESS BUT FACE STALEMATE ON GROCERY PRICES",
-      "normalizedTokens": [
-        "democrats",
-        "win",
-        "congress",
-        "face",
-        "stalemate",
-        "grocery",
-        "prices"
-      ],
-      "date": "2026-11-09T12:09:50.063Z"
-    },
-    {
-      "title": "Democrats won big. Can they lower your grocery bill?",
-      "normalizedTokens": [
-        "democrats",
-        "won",
-        "big",
-        "they",
-        "lower",
-        "grocery",
-        "bill"
-      ],
-      "date": "2026-11-09T12:09:50.062Z"
     }
   ]
 }

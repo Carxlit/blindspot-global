@@ -1523,5 +1523,15 @@
     "relevant": true,
     "reason": "The image shows Mohamed Yusuf, the Uber driver who died following the carjacking attack.",
     "at": "2026-11-29T07:47:15.252Z"
+  },
+  "2a108a44e53e8c16:c7e9oe1xe": {
+    "relevant": false,
+    "reason": "The image shows a Saudi military vehicle (MLRS) at a parade or display, not the Jeddah port or an active Houthi attack on it.",
+    "at": "2026-11-29T23:06:55.288Z"
+  },
+  "25da1a4f5d43661b:c7e9oe1xe": {
+    "relevant": true,
+    "reason": "The image shows a massive fire and smoke at an oil storage facility in Jeddah, directly illustrating a Houthi attack on Saudi infrastructure.",
+    "at": "2026-11-29T23:07:04.506Z"
   }
 }
