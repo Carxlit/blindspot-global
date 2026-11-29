@@ -255,9 +255,38 @@
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5",
     "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
     "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
-    "https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civilian-bravery-award/a-80088957?maca=en-rss-en-all-1573-rdf"
+    "https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civilian-bravery-award/a-80088957?maca=en-rss-en-all-1573-rdf",
+    "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "MINNEAPOLIS UBER DRIVER DIES FOLLOWING FATAL CARJACKING ATTACK",
+      "normalizedTokens": [
+        "minneapolis",
+        "uber",
+        "driver",
+        "dies",
+        "following",
+        "fatal",
+        "carjacking",
+        "attack"
+      ],
+      "date": "2026-11-29T07:47:19.541Z"
+    },
+    {
+      "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
+      "normalizedTokens": [
+        "somali",
+        "american",
+        "uber",
+        "driver",
+        "attacked",
+        "minneapolis",
+        "dies",
+        "injuries"
+      ],
+      "date": "2026-11-29T07:47:19.539Z"
+    },
     {
       "title": "SYRIAN IMMIGRANT HONORED FOR THARAWAY ATTACK DISARMAMENT",
       "normalizedTokens": [
@@ -7170,34 +7199,6 @@
         "slows"
       ],
       "date": "2026-11-09T11:21:54.978Z"
-    },
-    {
-      "title": "NVIDIA INVESTIGATES CEO JENSEN HUANG OVER CHINESE ESPIONAGE ALLEGATIONS",
-      "normalizedTokens": [
-        "nvidia",
-        "investigates",
-        "ceo",
-        "jensen",
-        "huang",
-        "chinese",
-        "espionage",
-        "allegations"
-      ],
-      "date": "2026-11-09T11:01:59.481Z"
-    },
-    {
-      "title": "Nvidia is investigating Jensen Huang’s relationship with an alleged Chinese spy",
-      "normalizedTokens": [
-        "nvidia",
-        "investigating",
-        "jensen",
-        "huang",
-        "relationship",
-        "alleged",
-        "chinese",
-        "spy"
-      ],
-      "date": "2026-11-09T11:01:59.481Z"
     }
   ]
 }

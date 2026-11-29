@@ -1,5 +1,109 @@
 [
   {
+    "slug": "fatal-assault-minneapolis-rideshare-driver-exposes-l76r",
+    "path": "news/fatal-assault-minneapolis-rideshare-driver-exposes-l76r/",
+    "title": "Fatal Assault of Minneapolis Rideshare Driver Exposes Security Void in Gig Work",
+    "headline": "MINNEAPOLIS UBER DRIVER DIES FOLLOWING FATAL CARJACKING ATTACK",
+    "dek": "The death of Mohamed Yusuf following a brutal attack near Minneapolis has triggered calls for murder charges. The incident reveals critical security gaps for immigrant workers within platform economics.",
+    "category": "POWER & SOCIETY",
+    "sourceName": "Al Jazeera",
+    "image": "img/fatal-assault-minneapolis-rideshare-driver-exposes-l76r.jpg",
+    "photo": "img/fatal-assault-minneapolis-rideshare-driver-exposes-l76r-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "FKXQldAuhcA",
+      "title": "Minnesota Uber driver dies after attack by passenger",
+      "channel": "FOX 9 Minneapolis-St. Paul"
+    },
+    "publishedAt": "2026-11-29T07:47:19.436Z",
+    "article": {
+      "slug": "fatal-assault-minneapolis-rideshare-driver-exposes-l76r",
+      "title": "Fatal Assault of Minneapolis Rideshare Driver Exposes Security Void in Gig Work",
+      "dek": "The death of Mohamed Yusuf following a brutal attack near Minneapolis has triggered calls for murder charges. The incident reveals critical security gaps for immigrant workers within platform economics.",
+      "keyFacts": [
+        "Mohamed Yusuf, 51, died at Hennepin County Medical Center after being attacked on November 14 in Hopkins, Minnesota.",
+        "Suspect Samit Apurva Patel faces upgraded charges of second-degree intentional murder, according to Hennepin County Attorney Mary Moriarty.",
+        "Court documents state the assailant expressed hostility over Yusuf's name before strangling him with a seatbelt and running him over.",
+        "The Council on American-Islamic Relations (CAIR) confirmed Yusuf's passing and called for accountability."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Mohamed Yusuf, a 51-year-old Somali American rideshare driver, died on Saturday at Hennepin County Medical Center following severe injuries sustained in a November 14 attack in Hopkins, Minnesota, according to the Council on American-Islamic Relations.",
+            "Court filings reveal that Yusuf was on a phone call with his brother, who is also a rideshare driver, when he picked up a passenger. The brother heard the passenger state that he did not like the name Mohamed, followed by Yusuf screaming in Somali as he was strangled with a seatbelt and subsequently run over by his own vehicle.",
+            "Following Yusuf's death, Hennepin County Attorney Mary Moriarty announced on social media that charges against suspect Samit Apurva Patel would be upgraded to second-degree intentional murder, expanding on initial charges of attempted murder and carjacking."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The fatal attack occurs amidst heightened scrutiny of public safety and civil rights protections for Somali American communities in Minnesota. Rights advocates and local leaders, including Minnesota Governor Peggy Flanagan, have highlighted the dangerous impact of hostile political rhetoric directed at immigrant populations.",
+            "Concurrently, rideshare platforms like Uber face renewed pressure over worker safety standards. Drivers operating in urban centers routinely navigate late-night shifts with minimal protective infrastructure, leaving them vulnerable to passenger assaults."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While mainstream coverage focuses heavily on individual criminal proceedings, the broader systemic failure lies in the architectural design of gig platforms and statutory constraints surrounding hate crime prosecutions. Platform applications mandate that driver names and profiles be fully visible to passengers prior to pickup, creating unmitigated exposure to identity-based bias and hostility.",
+            "Furthermore, Hennepin County prosecutors previously indicated the legal complexity of proving hate crime charges under existing state statutes. This evidentiary threshold highlights a legal disconnect where apparent anti-immigrant animus does not automatically meet statutory requirements for enhanced hate crime sentencing, leaving targeted workers without dedicated legal protections."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Immigrant gig workers bear the immediate physical and economic risks, operating without employee status, benefits, or direct security protocols. Their families and local community organizations carry the burden of seeking institutional recourse.",
+            "Platform companies avoid direct legal liability under current independent contractor frameworks, shifting security burdens entirely onto individual operators while benefiting from decentralized labor models."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Formal court proceedings in Hennepin County will determine how prosecutors structure the upgraded indictment against Samit Apurva Patel as the case proceeds to trial.",
+            "Advocacy groups including CAIR-Minnesota are expected to press state lawmakers and platform operators for structural safety reforms, including anonymous driver profiles and enhanced emergency dispatch integration."
+          ]
+        }
+      ],
+      "tags": [
+        "Minnesota",
+        "Gig Economy",
+        "Civil Rights",
+        "Hennepin County",
+        "Public Safety",
+        "Labor Risk"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
+          "url": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss"
+        },
+        {
+          "name": "MPR News",
+          "title": "Somali American Uber driver attacked in Hopkins dies",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMjFWTXBCelRLdld6SWRya0lCd19kZ0g3a0dtWW1Kc1RCdlMwOVV4U25LTHpaYWJ6dWxQNzI1aVVSSWRCdVc4TXdIUzVBT09Wd0dTTVNtMW5zQ05OTmNpbVlLYzFGMFRMMVZGRGFBUFBfWDA2RFZRRFRHVWtHekxLZjdieHNOWjVxQldiRVAwTktVSDJTaFEw?oc=5"
+        },
+        {
+          "name": "Breaking News, Latest News and Videos",
+          "title": "Uber driver allegedly attacked by passenger in Minnesota dies in hospital: Officials - ABC News",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcDVFN2Q2MDRJNUUwOFVFbGxpdUJpQmI4VmM4THpxVGdGWFAyRlRZX1NOUlFHWmc2NnA4VkxnTXdjVmc4Z1hhSS1fZTdmSS1EVFhfVC1PdTN4MnNIbE85RGRpM0RodHZaanNIYzhEOFQ5ektrTzlMcmZCejJqQzZwLV9YNFJmQVlPUlB6UUpiWGdRM0dqWExHT3RDSC1VclVsajZR0gGoAUFVX3lxTE5ENFNwZHJ2RnNORHFZU0dITlZhWE5rb3hXX3pacEFSV0NtclZZOE1hc1FpTlY1WXQwaFZaSUoxNExYZ0V2WHRFang0V2Y2TlN5WXpZSHRVZUxrb25EUGZsVTVRdWJXV01iSFVzT3VkYmxDWXJ6NThLM19fZHIxUno4V2lUSlJhVllSOWtyQjhiUjU4RTRHeGhUTmJwaXllMVJsTmZNZzZhTA?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Somali American Uber driver attacked in alleged hate crime has died, says Cair",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVjRmeTI0WkNsaTVaQzBLbDhqQjhWZFFxemROSDcwM193aVpzRzFpVXF2ajVYd3EzRExqbktiVGJKZWE2TGowdWJfaTV0cDl4WGdsUTJBd2QyTV9iNkd4N3F0RmI3VWY3VUxiVm9yYUpjYl9odE5MTENBUFZCT0t0cmlfUjVrbDdMLVd2YThCbC0?oc=5"
+        },
+        {
+          "name": "Los Angeles Times",
+          "title": "Somali American Uber driver attacked near Minneapolis has died",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNblJKRXFtQmR1TkNoMEVaT0pPNEJNaVctVkRhWFc0akhvYVZwRHRUTDl4Wk1fcGNaVXlNckV6MXdoQVVXTmRQcFJsb0ZNdjI1bWw1NEk3MkRoRURxRUV4X3Zsd01xaUZkcWtDb1NQQkFrb1Zsc1QwZ1dXdi1JalpEMENUMHN0OFlLOWNBZHU0QTNpSkxXQmU1TzNGRmlWQUdaampnVlJlckdfZzB5a3RQMUE3NjQxeE0?oc=5"
+        }
+      ],
+      "wordCount": 438
+    },
+    "blindSpot": "Beyond the immediate criminal proceedings against suspect Samit Apurva Patel, the fatal assault exposes critical security gaps in platform gig work where driver identity features expose workers to targeted violence. The legal hurdle in classifying anti-immigrant violence as hate crimes highlights systemic statutory blind spots in protecting vulnerable minority labor forces."
+  },
+  {
     "slug": "beyond-hero-narrative-how-bondi-beach-04va",
     "path": "news/beyond-hero-narrative-how-bondi-beach-04va/",
     "title": "Beyond the hero narrative: how the Bondi Beach attack reshaped Australian security policy",
