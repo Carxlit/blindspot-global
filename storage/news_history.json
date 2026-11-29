@@ -249,9 +249,38 @@
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxOc0tMUjVQQTVCSk9wTXN0Y0Jxc01GcXkxRXQ2R3h5a1NTbTR2NE9qWEFWNFZoYnVib25tSUpiSkY5QmNaaE5yem9LTmNkVUM1b0JTTUlyaHF0Y0dKUFV4b0JRakxIclFBSlV5N2ZnLTVTbzdCQVV6YTJvLUM0RFdfU1hBRVJ1dldzOWc1c1VxV3BXM3dZOGhFenN6V05FNmd0ZEpITUZRNkN3ZDZ4d0lNUG0xVUdyblhKX3c?oc=5",
     "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff?traffic_source=rss",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVUhoaFdkUkNnYk9wZHlFSGtuU1pyVFFULU1LdEJpNXRJbTZveWdTWWtzSWdfVlVtZlBWLXlYYkQ3LXlDLTBHN3JtbHNVcnFRem1LT25YQm9vRHJDTG9yQXhXWlBTRVpIb0VWN1ZQd0pwSXJITUtNQnpiTks5eVpYek43Z0UwUGRLeDduWlp3TXZvR1ZWVll2UnlROE9Na1M1YTFHendLaFdnTjYzVDlHVGE5MU5UMWM?oc=5",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5"
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NVzhuaDNfcTFkS0lCSEU1Y0tnYXJNa3dZWGJOa3JSMDJHS2tXVDM5cFdzZkRhYnlTRmdId2U4WWxaUklOV1pZQWQyRVdyWUc1bDJ2NFNWb2V2RC1WaDVtQjVDczhTQkU2TWhyc0hidUNIUUVibkdvRnlhWQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "GLOBAL OUTLOOK OUTAGE EXPOSES ENTERPRISE DEPENDENCE ON MICROSOFT INFRASTRUCTURE",
+      "normalizedTokens": [
+        "global",
+        "outlook",
+        "outage",
+        "exposes",
+        "enterprise",
+        "dependence",
+        "microsoft",
+        "infrastructure"
+      ],
+      "date": "2026-11-29T01:01:11.168Z"
+    },
+    {
+      "title": "The Day The Email Died: How An Outlook Outage Helped Us Feel Connected",
+      "normalizedTokens": [
+        "day",
+        "email",
+        "died",
+        "outlook",
+        "outage",
+        "helped",
+        "feel",
+        "connected"
+      ],
+      "date": "2026-11-29T01:01:11.166Z"
+    },
     {
       "title": "IRANIAN RIAL PLUNGES TO RECORD LOW NEAR THREE MILLION",
       "normalizedTokens": [
@@ -7161,35 +7190,6 @@
         "reports"
       ],
       "date": "2026-11-08T20:56:58.558Z"
-    },
-    {
-      "title": "EUROPE FORCES WAY INTO ABU DHABI UKRAINE TALKS",
-      "normalizedTokens": [
-        "europe",
-        "forces",
-        "way",
-        "abu",
-        "dhabi",
-        "ukraine",
-        "talks"
-      ],
-      "date": "2026-11-08T19:50:43.587Z"
-    },
-    {
-      "title": "Europe to join U.S.-brokered Ukraine talks in Abu Dhabi, defying Kremlin objections",
-      "normalizedTokens": [
-        "europe",
-        "join",
-        "brokered",
-        "ukraine",
-        "talks",
-        "abu",
-        "dhabi",
-        "defying",
-        "kremlin",
-        "objections"
-      ],
-      "date": "2026-11-08T19:50:43.585Z"
     }
   ]
 }

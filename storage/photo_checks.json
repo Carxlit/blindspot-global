@@ -1483,5 +1483,10 @@
     "relevant": true,
     "reason": "The image clearly displays large stacks of Iranian rial banknotes, directly illustrating the currency mentioned in the headline about the rial's historic drop.",
     "at": "2026-11-28T23:56:53.034Z"
+  },
+  "27a7ee9c1a59cf80:ge70xy2pn": {
+    "relevant": true,
+    "reason": "The image displays a Microsoft Outlook error screen, perfectly illustrating a software outage and technical failure mentioned in the headline.",
+    "at": "2026-11-29T01:01:07.368Z"
   }
 }
