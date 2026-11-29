@@ -254,9 +254,37 @@
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5",
     "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5",
     "https://www.dw.com/en/afghanistan-several-killed-in-blast-near-middle-school/a-80084227?maca=en-rss-en-all-1573-rdf",
-    "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+    "https://www.dw.com/en/bondi-beach-attack-hero-receives-australia-s-civilian-bravery-award/a-80088957?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "SYRIAN IMMIGRANT HONORED FOR THARAWAY ATTACK DISARMAMENT",
+      "normalizedTokens": [
+        "syrian",
+        "immigrant",
+        "honored",
+        "tharaway",
+        "attack",
+        "disarmament"
+      ],
+      "date": "2026-11-29T05:47:12.003Z"
+    },
+    {
+      "title": "Bondi beach attack hero receives Australia's civilian bravery award",
+      "normalizedTokens": [
+        "bondi",
+        "beach",
+        "attack",
+        "hero",
+        "receives",
+        "australia",
+        "civilian",
+        "bravery",
+        "award"
+      ],
+      "date": "2026-11-29T05:47:12.001Z"
+    },
     {
       "title": "ICC TRIAL OF FORMER PHILIPPINES PRESIDENT DUTERTE OPENS AT HAGUE",
       "normalizedTokens": [
@@ -7170,33 +7198,6 @@
         "spy"
       ],
       "date": "2026-11-09T11:01:59.481Z"
-    },
-    {
-      "title": "EGYPTIAN TRAIN CRASH LEAVES SEVEN DEAD NEAR CAIRO",
-      "normalizedTokens": [
-        "egyptian",
-        "train",
-        "crash",
-        "leaves",
-        "seven",
-        "dead",
-        "near",
-        "cairo"
-      ],
-      "date": "2026-11-09T06:01:41.162Z"
-    },
-    {
-      "title": "Siete muertos y 112 heridos en accidente de trenes en Egipto",
-      "normalizedTokens": [
-        "siete",
-        "muertos",
-        "112",
-        "heridos",
-        "accidente",
-        "trenes",
-        "egipto"
-      ],
-      "date": "2026-11-09T06:01:41.161Z"
     }
   ]
 }
