@@ -1503,5 +1503,15 @@
     "relevant": true,
     "reason": "The image shows people and emergency responders gathered outside a medical facility in Afghanistan, illustrating the response to the incident.",
     "at": "2026-11-29T05:02:34.930Z"
+  },
+  "0449044df5a83e6f:k1r23e1jd": {
+    "relevant": false,
+    "reason": "The image shows people praying in a church in the Philippines rather than former President Duterte, the ICC, or the courtroom in The Hague as described in the main headline.",
+    "at": "2026-11-29T05:17:31.807Z"
+  },
+  "9ce7ca0ca89cb9c0:k1r23e1jd": {
+    "relevant": true,
+    "reason": "The image depicts protesters holding signs demanding justice for extrajudicial killings during the drug war in the Philippines, which is the core subject of the International Crimi",
+    "at": "2026-11-29T05:18:07.577Z"
   }
 }
