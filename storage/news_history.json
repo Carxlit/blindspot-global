@@ -268,9 +268,42 @@
     "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
     "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
     "https://www.wired.com/story/best-cyber-monday-phone-deals-11-30-26/",
-    "https://www.france24.com/en/video/20261130-spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false"
+    "https://www.france24.com/en/video/20261130-spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEZxdlk2UmNwX0FqTjQwaGt6R3p2bU04MmlhNE01UEVGVkl6ZHhMRkdJUDRjNEphdU8tejh6TXppWVJGSjQ2UUsxNEZ6OHZaWFVBVjJXYmJ4YS03Y2VoMExLV0FsZzAwZV9BbEd0WFRKRV9NZWd2WGpMMXlkZndROGpXejlmZDFoTTA4dkhaWkFHV3pRdVpDVFoya3IzQTQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "FIRED GEORGIA TECH COACH TAKES TITLE IX TO SUPREME COURT",
+      "normalizedTokens": [
+        "fired",
+        "georgia",
+        "tech",
+        "coach",
+        "takes",
+        "title",
+        "supreme",
+        "court"
+      ],
+      "date": "2026-11-30T13:38:17.844Z"
+    },
+    {
+      "title": "Women's basketball coach fired by Georgia Tech takes Title IX employment case to the Supreme Court",
+      "normalizedTokens": [
+        "women",
+        "basketball",
+        "coach",
+        "fired",
+        "georgia",
+        "tech",
+        "takes",
+        "title",
+        "employment",
+        "case",
+        "supreme",
+        "court"
+      ],
+      "date": "2026-11-30T13:38:17.842Z"
+    },
     {
       "title": "SPACEX DENIES IRANIAN FORCES USED STARLINK IN ATTACKS",
       "normalizedTokens": [
@@ -7182,33 +7215,6 @@
         "gobierno"
       ],
       "date": "2026-11-10T05:46:53.683Z"
-    },
-    {
-      "title": "SAUDI ARABIA INTERCEPTS MISSILES AMID REGIONAL ESCALATION",
-      "normalizedTokens": [
-        "saudi",
-        "arabia",
-        "intercepts",
-        "missiles",
-        "regional",
-        "escalation"
-      ],
-      "date": "2026-11-10T05:31:14.403Z"
-    },
-    {
-      "title": "Saudi Arabia downs missiles fired at Riyadh after Houthi attack on pipeline",
-      "normalizedTokens": [
-        "saudi",
-        "arabia",
-        "downs",
-        "missiles",
-        "fired",
-        "riyadh",
-        "houthi",
-        "attack",
-        "pipeline"
-      ],
-      "date": "2026-11-10T05:31:14.384Z"
     }
   ]
 }

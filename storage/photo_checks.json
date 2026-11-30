@@ -1583,5 +1583,10 @@
     "relevant": true,
     "reason": "The image clearly displays a Starlink box, representing the satellite internet service at the center of the headline.",
     "at": "2026-11-30T12:27:30.730Z"
+  },
+  "48b8dd2988c938b2:0zk5v9nxu": {
+    "relevant": true,
+    "reason": "The image shows the U.S. Supreme Court, which directly illustrates a legal case being taken to that nation's highest court as stated in the headline.",
+    "at": "2026-11-30T13:38:14.267Z"
   }
 }
