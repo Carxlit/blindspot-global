@@ -265,9 +265,42 @@
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcW1wcHA0dHlYby1pM0J3d3Nyd0gtTWtoMks0VURBY2FhSWQ0eW85bHpzYzA4NGUzdTdpMWZtVndweHRidVpab0VkVjBFTkgwdVl5cEtlV3cxejJXWV9GRFNqZEs4dzhKbTJ0Z0FiT01ocjdrelc4bmFQUVU3ZkJMWVkwajZsZnhDbmUtZWFES3FqN2Eyb2E2Q3BaZ3c?oc=5",
     "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0xUSUVxZC1FLUlYYTJJS3A1OExXS0dJMGF0aDFzTDY4eVRIUTg5OUltZVJoUm1KM0hXRW9vV3p6ZkFYSU4zTVl1UE5uUUhDQS1CR3NYU3F5cWpQZHB5M0NDQldqRzg3c0hPS1RqdjN6NktncWlzaU0wN0M4endEcFdjeExIVmhwWGU4anpBWU1fenE3ZDAySQ?oc=5",
-    "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state"
+    "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
+    "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html"
   ],
   "processedSignatures": [
+    {
+      "title": "TRUMP PRAISES MODI AS INDIAN ECONOMY DEFIES GLOOM",
+      "normalizedTokens": [
+        "trump",
+        "praises",
+        "modi",
+        "indian",
+        "economy",
+        "defies",
+        "gloom"
+      ],
+      "date": "2026-11-30T06:02:23.442Z"
+    },
+    {
+      "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
+      "normalizedTokens": [
+        "big",
+        "modi",
+        "fan",
+        "trump",
+        "praises",
+        "indian",
+        "prime",
+        "minister",
+        "economy",
+        "calling",
+        "dead",
+        "last",
+        "year"
+      ],
+      "date": "2026-11-30T06:02:23.440Z"
+    },
     {
       "title": "COVERT UAE US DRONE STRIKES KILLED CIVILIANS IN SOMALIA",
       "normalizedTokens": [
@@ -7169,41 +7202,6 @@
         "province"
       ],
       "date": "2026-11-10T05:03:55.811Z"
-    },
-    {
-      "title": "US STOCK MARKET RALLY SPRAWS BEYOND BIG TECH AHEAD OF CPI DATA",
-      "normalizedTokens": [
-        "stock",
-        "market",
-        "rally",
-        "spraws",
-        "beyond",
-        "big",
-        "tech",
-        "ahead",
-        "cpi",
-        "data"
-      ],
-      "date": "2026-11-09T20:51:01.452Z"
-    },
-    {
-      "title": "The stock-market rally keeps spreading beyond Big Tech. October inflation data could put it to the test.",
-      "normalizedTokens": [
-        "stock",
-        "market",
-        "rally",
-        "keeps",
-        "spreading",
-        "beyond",
-        "big",
-        "tech",
-        "october",
-        "inflation",
-        "data",
-        "put",
-        "test"
-      ],
-      "date": "2026-11-09T20:51:01.451Z"
     }
   ]
 }
