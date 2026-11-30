@@ -270,9 +270,35 @@
     "https://www.wired.com/story/best-cyber-monday-phone-deals-11-30-26/",
     "https://www.france24.com/en/video/20261130-spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEZxdlk2UmNwX0FqTjQwaGt6R3p2bU04MmlhNE01UEVGVkl6ZHhMRkdJUDRjNEphdU8tejh6TXppWVJGSjQ2UUsxNEZ6OHZaWFVBVjJXYmJ4YS03Y2VoMExLV0FsZzAwZV9BbEd0WFRKRV9NZWd2WGpMMXlkZndROGpXejlmZDFoTTA4dkhaWkFHV3pRdVpDVFoya3IzQTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQnZxRmFKbUZ3MzlQbkVBelZtN05pdlBHVjcxUXpBVTM5eEhGenkxbms4OGc0Q2l6ZGVnazRreU9idlRXWlVUVFRydDVLQXlGZnVOQlJJbTlBcXBrbTFoMXotaUQ2N2xPem9TenNPeG1uMV9YTElyd1VyRDltWUk3VGtoV0VJVFpQSDZ4eV9lRU55LURsLXQtOEZOSF9jTTR1enpnbV9idGF0ZWI5bFE?oc=5"
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQnZxRmFKbUZ3MzlQbkVBelZtN05pdlBHVjcxUXpBVTM5eEhGenkxbms4OGc0Q2l6ZGVnazRreU9idlRXWlVUVFRydDVLQXlGZnVOQlJJbTlBcXBrbTFoMXotaUQ2N2xPem9TenNPeG1uMV9YTElyd1VyRDltWUk3VGtoV0VJVFpQSDZ4eV9lRU55LURsLXQtOEZOSF9jTTR1enpnbV9idGF0ZWI5bFE?oc=5",
+    "https://www.thehindu.com/news/international/trump-administration-issues-new-warning-to-us-companies-about-risks-in-china/article71762744.ece"
   ],
   "processedSignatures": [
+    {
+      "title": "US WARNS AMERICAN COMPANIES OF MOUNTING RISKS IN CHINA",
+      "normalizedTokens": [
+        "warns",
+        "american",
+        "companies",
+        "mounting",
+        "risks",
+        "china"
+      ],
+      "date": "2026-11-30T23:05:05.866Z"
+    },
+    {
+      "title": "Trump administration issues new warning to U.S. companies about risks in China",
+      "normalizedTokens": [
+        "trump",
+        "administration",
+        "issues",
+        "warning",
+        "companies",
+        "risks",
+        "china"
+      ],
+      "date": "2026-11-30T23:05:05.864Z"
+    },
     {
       "title": "UK DEFENCE FIRMS WAIT AS WAR READINESS CLOCK TICKS",
       "normalizedTokens": [
@@ -7182,34 +7208,6 @@
         "gaza"
       ],
       "date": "2026-11-10T11:32:50.546Z"
-    },
-    {
-      "title": "TRUMP DECLARES IRAN CONFLICT EFFECTIVELY OVER FOLLOWING QATAR TALKS",
-      "normalizedTokens": [
-        "trump",
-        "declares",
-        "iran",
-        "conflict",
-        "effectively",
-        "following",
-        "qatar",
-        "talks"
-      ],
-      "date": "2026-11-10T11:18:40.956Z"
-    },
-    {
-      "title": "Trump after meeting with Qatari PM says he believes war with Iran is militarily 'effectively over'",
-      "normalizedTokens": [
-        "trump",
-        "meeting",
-        "qatari",
-        "believes",
-        "war",
-        "iran",
-        "militarily",
-        "effectively"
-      ],
-      "date": "2026-11-10T11:18:40.955Z"
     }
   ]
 }

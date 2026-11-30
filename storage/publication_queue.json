@@ -24344,5 +24344,143 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-11-30T15:54:38.534Z"
+  },
+  {
+    "id": "queue-1796079905843-kbmjy",
+    "news": {
+      "id": "f0saq1kyn",
+      "originalUrl": "https://www.thehindu.com/news/international/trump-administration-issues-new-warning-to-us-companies-about-risks-in-china/article71762744.ece",
+      "originalTitle": "Trump administration issues new warning to U.S. companies about risks in China",
+      "sourceName": "The Hindu",
+      "category": "GEOPOLITICS",
+      "urgencyScore": 84,
+      "headline": "US WARNS AMERICAN COMPANIES OF MOUNTING RISKS IN CHINA",
+      "subHeadline": "The U.S. departments of State and Homeland Security alongside the USTR issued a joint warning advising American firms of worsening business conditions in China. The advisory highlights risks stemming from six new Chinese decrees that jeopardize intellectual property and executive safety.",
+      "blindSpotAngle": "While Washington frames the warning as a routine advisory against six recent Chinese decrees, the timing coincides directly with congressional scrutiny over Nvidia and chip diversion. The Trump administration is attempting to project a hardline tech posture ahead of the mid-December G20 summit in Doral while simultaneously shielding key AI executives from federal supply chain probes.",
+      "facebookPost": "On November 30, 2026, the State Department, Department of Homeland Security, and the U.S. Trade Representative issued a joint advisory warning American companies of escalating operational dangers in China. Federal officials pointed to six new decrees issued by Beijing that increase the threat of proprietary information confiscation, punishment for adhering to American export laws, and executive travel disruptions.\n\nBehind the official warning lies an escalating compliance trap. With Nvidia CEO Jensen Huang facing congressional inquiry over advanced chip diversions to China and President Trump preparing to host Xi Jinping at Doral for the G20 summit, Washington is projecting external hawkishness while attempting to preserve domestic technology leadership.\n\nCan American technology firms maintain operational footprints in China without becoming collateral damage in an accelerating regulatory standoff?\n\nSource: The Hindu\n\n#Geopolitics #SupplyChain #Blindspot",
+      "telegramPost": "<b>US ISSUES STARK WARNING TO AMERICAN BUSINESSES IN CHINA</b>\n\n• <b>What happened:</b> The U.S. government issued a joint advisory warning American firms that six new Chinese decrees create severe risks of intellectual property seizure and executive travel disruptions.\n• <b>Why it matters:</b> The warning exposes the expanding compliance trap for tech firms as Washington tightens remote server access while Nvidia faces congressional probes over chip diversions.\n• <b>What is next:</b> Lawmakers examine Nvidia leadership while President Trump prepares to host Chinese leader Xi Jinping at the G20 summit in Miami.",
+      "linkedInPost": "The joint advisory issued by the U.S. State Department, Department of Homeland Security, and USTR marks a critical escalation in sovereign risk management for Western enterprises in China. Pointing to six new regulatory decrees in Beijing, federal authorities warned of physical and intellectual property confiscation, travel disruptions, and severe penalties for foreign firms attempting to comply with U.S. export law.\n\nThis dual-track squeeze—where compliance with Washington constitutes a violation in Beijing—undermines corporate due diligence and supply chain integrity. As the Trump administration balances upcoming G20 bilateral talks with Xi Jinping against ongoing congressional investigations into semiconductor diversions, corporate boards must urgently recalculate their exposure to cross-border technology operations.\n\nSource: The Hindu\n\n#SupplyChain #Geopolitics #Blindspot",
+      "blueskyPost": "Washington warns U.S. firms over 6 new Chinese decrees, even as the White House shields top AI executives under scrutiny for chip diversions before the Doral summit. #Blindspot #Geopolitics",
+      "copies": {
+        "facebook": "On November 30, 2026, the State Department, Department of Homeland Security, and the U.S. Trade Representative issued a joint advisory warning American companies of escalating operational dangers in China. Federal officials pointed to six new decrees issued by Beijing that increase the threat of proprietary information confiscation, punishment for adhering to American export laws, and executive travel disruptions.\n\nBehind the official warning lies an escalating compliance trap. With Nvidia CEO Jensen Huang facing congressional inquiry over advanced chip diversions to China and President Trump preparing to host Xi Jinping at Doral for the G20 summit, Washington is projecting external hawkishness while attempting to preserve domestic technology leadership.\n\nCan American technology firms maintain operational footprints in China without becoming collateral damage in an accelerating regulatory standoff? #Geopolitics #SupplyChain #Blindspot",
+        "telegram": "<b>US ISSUES STARK WARNING TO AMERICAN BUSINESSES IN CHINA</b>\n\n• <b>What happened:</b> The U.S. government issued a joint advisory warning American firms that six new Chinese decrees create severe risks of intellectual property seizure and executive travel disruptions.\n• <b>Why it matters:</b> The warning exposes the expanding compliance trap for tech firms as Washington tightens remote server access while Nvidia faces congressional probes over chip diversions.\n• <b>What is next:</b> Lawmakers examine Nvidia leadership while President Trump prepares to host Chinese leader Xi Jinping at the G20 summit in Miami.",
+        "bluesky": "Washington warns U.S. firms over 6 new Chinese decrees, even as the White House shields top AI executives under scrutiny for chip diversions before the Doral summit. #Blindspot #Geopolitics",
+        "linkedIn": "The joint advisory issued by the U.S. State Department, Department of Homeland Security, and USTR marks a critical escalation in sovereign risk management for Western enterprises in China. Pointing to six new regulatory decrees in Beijing, federal authorities warned of physical and intellectual property confiscation, travel disruptions, and severe penalties for foreign firms attempting to comply with U.S. export law.\n\nThis dual-track squeeze—where compliance with Washington constitutes a violation in Beijing—undermines corporate due diligence and supply chain integrity. As the Trump administration balances upcoming G20 bilateral talks with Xi Jinping against ongoing congressional investigations into semiconductor diversions, corporate boards must urgently recalculate their exposure to cross-border technology operations. #SupplyChain #Geopolitics #Blindspot"
+      },
+      "article": {
+        "slug": "washington-issues-severe-advisory-american-corporations-88va",
+        "title": "Washington Issues Severe Advisory to American Corporations Operating Across China",
+        "dek": "Federal agencies warn U.S. firms that six new Chinese decrees create extreme operational and legal hazards. The advisory highlights escalating cross-border supply chain risks ahead of a planned summit with Xi Jinping.",
+        "keyFacts": [
+          "The State Department, Department of Homeland Security, and USTR issued a joint advisory on November 30, 2026.",
+          "The warning cites six new decrees by Beijing that threaten foreign ownership of intellectual and physical property.",
+          "Nvidia CEO Jensen Huang faces congressional testimony regarding alleged advanced computing chip diversions through Singapore-based Megaspeed.",
+          "President Trump is scheduled to host Chinese leader Xi Jinping at his Doral resort for the G20 leadership summit in mid-December 2026."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "According to official statements from the U.S. government, the State Department, the Department of Homeland Security, and the Office of the U.S. Trade Representative issued a joint advisory on November 30, 2026, warning American corporations of deteriorating operational conditions in China. The document explicitly cautioned that foreign businesses face elevated threats, including the confiscation of proprietary information and products, legal punishment for adhering to U.S. export laws, and travel disruptions for executives.",
+              "Federal officials stated that recent legal shifts by Beijing have created an environment where routine corporate due diligence and supply chain verification now carry severe legal risks under Chinese jurisdiction."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The federal notice follows a sequence of regulatory tightenings by both superpowers. A senior State Department official confirmed that the advisory was developed after a systematic review of six new decrees enacted by Chinese authorities. Concurrently, the U.S. Commerce Department introduced measures aimed at restricting remote access to advanced American computing chips and cloud servers, curbing China's ability to train frontier artificial intelligence models.",
+              "The advisory also coincides with intense domestic political focus on the technology sector. Nvidia CEO Jensen Huang was scheduled to testify before Congress regarding allegations that advanced semiconductor hardware was diverted to Chinese entities in violation of federal export restrictions. Investigations by the Justice Department have focused on Megaspeed, a Singapore-based firm linked to potential control violations."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While public attention remains fixed on official warnings against Chinese regulatory overreach, the broader strategic contradiction lies in Washington's internal balancing act. President Trump has publicly defended Huang and advocated for his leadership position at Nvidia, framing domestic artificial intelligence supremacy as a critical counterweight to Beijing.",
+              "By issuing sweeping corporate warnings while preparing to host Chinese leader Xi Jinping at the G20 summit in Doral in mid-December 2026, the administration is deploying high-profile diplomatic deterrence while simultaneously shielding essential domestic technology supply chains from destructive regulatory fallout."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "The immediate losers are Western multinational corporations operating inside China, which are now trapped between conflicting legal requirements. Compliance with American export control laws increasingly constitutes a violation of Chinese administrative decrees.",
+              "The strategic winners are state-sanctioned domestic technology producers in both markets, as the legal frictions accelerate mandatory decoupling and drive capital toward localized supply networks."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Key indicators include Jensen Huang's upcoming congressional testimony regarding export compliance and the specific bilateral agenda established for the mid-December G20 leaders' summit at Doral. Observers will monitor whether Beijing enacts retaliatory enforcement actions against U.S. corporate assets present in China."
+            ]
+          }
+        ],
+        "tags": [
+          "Geopolitics",
+          "China Risk",
+          "Supply Chains",
+          "Semiconductors",
+          "US Trade Policy"
+        ],
+        "sources": [
+          {
+            "name": "The Hindu",
+            "title": "Trump administration issues new warning to U.S. companies about risks in China",
+            "url": "https://www.thehindu.com/news/international/trump-administration-issues-new-warning-to-us-companies-about-risks-in-china/article71762744.ece"
+          },
+          {
+            "name": "AP News",
+            "title": "Trump administration issues new warning to US companies about risks in China",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcHdKRmdlVEVKMWxZN1dZLUxobW03VVFlb1dsaUI2a2M3eDlOWm9KTlBEdmF4c3ZzM0hFeGVoYU5HMW05N0RYV3ZsNUdCUTlORnNOOGh5bHFTQUtTaXM2OHNsZmtpdGZVeXpvUjIyc1dvR0RNM2FNUFY2WWt5QlpiSzVUTGRVOUV1?oc=5"
+          },
+          {
+            "name": "WHEC.com",
+            "title": "The Latest: Trump administration issues new warning to US companies about risks in China",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMFl2YmFLam43TXRJSEdGbHBRZHpxaVpVclhsWENGRGtqaXNPTnJJNjQ1dGo4ZG9SMXVvcHlnN1RwWklVZ3Y3b29Ma0loaVVhMXFEd3o0cmkyUmxSUTJ3aDEtNzZwcGlScDhDaWxSTmRyNWJ5WjdXNmU5RWFVMEF1Q2tFYmRHSFQyOUhqc01lVDk0OWl2Q05aM0UtTXdFSlJ0QTg1SDUyREx6TkdVeU5nN2wxWktiZWE1b1JheUlR?oc=5"
+          },
+          {
+            "name": "Clinton Herald",
+            "title": "The Latest: Trump administration issues new warning to US companies about risks in China",
+            "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxORVFoeEJ6WE5jcERuR1d2RHQyRm5YNm0zbi1HZVAzc0VRNjF6X0NqVHo1U05NLW9JMEdNQ2dkclNuYWF2a2FPc1h3Nm9SWUR5UFJYaERVcmp1SENNM3F4UUljSmhoemhMZVpYVmM1c2NtS1BaTXc0cmVnc2pfLVVXQzhzR1FJN051TmJZRXY3V3V5c2pUNl9TRmRQM0pZeFdxSU9SNnpRVG9vak5RbnJLQUk1REFya1JkdUFnU0FvcGRtVE1JU2JWMTNlM3Btb3Fkdi1SVVFBRTJnVWdQUThValBIOXoxYTVOeklRRG8xLXR3dW9ReDE3Xzh5aWNONUJjWXhGdW5mV2d4ZFRHSUVXUTlEa2U?oc=5"
+          },
+          {
+            "name": "Bloomberg.com",
+            "title": "US Warns on Rising Risks As China Rules Target Supply Chains",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb1RWX1VFX2t2UXZKNWVWZWpOeTNCR1BmdEJpRldxVW1NSkpoWGo4ZHlDZ1dlc0VRZGZRV1p5a29KTHpHbmRreVpMVUlRVHJGaml3Qm1tb0RTU0RiNkRyc3djLWROSFZSeFpxMzlDbVlUWElCTkFTb0tYZmRpekluNVBIbUVhSHRhNUU4TnVoQkR5NHpUQVR2Y2RPcWxJR3JSZnJIMkNiZ1kza3hLWnVZOTBybVkxdw?oc=5"
+          }
+        ],
+        "wordCount": 441
+      },
+      "videoScript": {
+        "hook": "Washington just warned American companies that doing business in China is getting dangerous.",
+        "beats": [
+          "Federal agencies cited 6 new Chinese decrees that threaten foreign intellectual property and executive safety.",
+          "The advisory comes as Nvidia faces scrutiny over advanced chip diversions through a Singapore firm.",
+          "Behind the warning, Washington is balancing hardline tech posture with an upcoming G20 summit at Doral."
+        ],
+        "close": "Read our full analysis of the diplomatic fracture at the link in bio."
+      },
+      "rawImageUrl": "https://th-i.thgim.com/public/incoming/54c5ml/article71762746.ece/alternates/LANDSCAPE_1200/2026-11-19T020342Z_203548149_RC2PQOA65J3I_RTRMADP_3_APEC-SUMMIT.JPG",
+      "status": "pending",
+      "createdAt": "2026-11-30T23:05:03.598Z",
+      "cardImageUrl": "/news-cards/news-f0saq1kyn-1796079903598.jpg",
+      "reelCoverUrl": "/news-cards/news-f0saq1kyn-1796079904191-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-f0saq1kyn-1796079904705-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/washington-issues-severe-advisory-american-corporations-88va/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-01T00:54:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-11-30T23:05:05.843Z"
   }
 ]
