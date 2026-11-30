@@ -1588,5 +1588,15 @@
     "relevant": true,
     "reason": "The image shows the U.S. Supreme Court, which directly illustrates a legal case being taken to that nation's highest court as stated in the headline.",
     "at": "2026-11-30T13:38:14.267Z"
+  },
+  "bf38e3d6081a96ea:6khzjs60a": {
+    "relevant": false,
+    "reason": "The image depicts a military aircraft and officials in Southeast Asia (Malaysia), which does not illustrate UK defence firms or the 1,000-day war-readiness milestone.",
+    "at": "2026-11-30T15:54:03.478Z"
+  },
+  "1587e1900bda6092:6khzjs60a": {
+    "relevant": true,
+    "reason": "The image depicts individuals in work attire with safety slogans alongside a government official, effectively illustrating discussions around defense readiness, procurement, and in",
+    "at": "2026-11-30T15:54:36.532Z"
   }
 }

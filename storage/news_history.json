@@ -269,9 +269,38 @@
     "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
     "https://www.wired.com/story/best-cyber-monday-phone-deals-11-30-26/",
     "https://www.france24.com/en/video/20261130-spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEZxdlk2UmNwX0FqTjQwaGt6R3p2bU04MmlhNE01UEVGVkl6ZHhMRkdJUDRjNEphdU8tejh6TXppWVJGSjQ2UUsxNEZ6OHZaWFVBVjJXYmJ4YS03Y2VoMExLV0FsZzAwZV9BbEd0WFRKRV9NZWd2WGpMMXlkZndROGpXejlmZDFoTTA4dkhaWkFHV3pRdVpDVFoya3IzQTQ?oc=5"
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEZxdlk2UmNwX0FqTjQwaGt6R3p2bU04MmlhNE01UEVGVkl6ZHhMRkdJUDRjNEphdU8tejh6TXppWVJGSjQ2UUsxNEZ6OHZaWFVBVjJXYmJ4YS03Y2VoMExLV0FsZzAwZV9BbEd0WFRKRV9NZWd2WGpMMXlkZndROGpXejlmZDFoTTA4dkhaWkFHV3pRdVpDVFoya3IzQTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQnZxRmFKbUZ3MzlQbkVBelZtN05pdlBHVjcxUXpBVTM5eEhGenkxbms4OGc0Q2l6ZGVnazRreU9idlRXWlVUVFRydDVLQXlGZnVOQlJJbTlBcXBrbTFoMXotaUQ2N2xPem9TenNPeG1uMV9YTElyd1VyRDltWUk3VGtoV0VJVFpQSDZ4eV9lRU55LURsLXQtOEZOSF9jTTR1enpnbV9idGF0ZWI5bFE?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "UK DEFENCE FIRMS WAIT AS WAR READINESS CLOCK TICKS",
+      "normalizedTokens": [
+        "defence",
+        "firms",
+        "wait",
+        "war",
+        "readiness",
+        "clock",
+        "ticks"
+      ],
+      "date": "2026-11-30T15:54:38.554Z"
+    },
+    {
+      "title": "UK defence firms wait as 1,000-day war-readiness clock ticks",
+      "normalizedTokens": [
+        "defence",
+        "firms",
+        "wait",
+        "000",
+        "day",
+        "war",
+        "readiness",
+        "clock",
+        "ticks"
+      ],
+      "date": "2026-11-30T15:54:38.548Z"
+    },
     {
       "title": "SPACEX DENIES IRANIAN FORCES USED STARLINK IN ATTACKS",
       "normalizedTokens": [
@@ -7181,39 +7210,6 @@
         "effectively"
       ],
       "date": "2026-11-10T11:18:40.955Z"
-    },
-    {
-      "title": "RUSSIA TRANSFORMS ATTACK HELICOPTERS INTO LONG-RANGE CRUISE MISSILE PLATFORMS",
-      "normalizedTokens": [
-        "russia",
-        "transforms",
-        "attack",
-        "helicopters",
-        "long",
-        "range",
-        "cruise",
-        "missile",
-        "platforms"
-      ],
-      "date": "2026-11-10T11:02:09.392Z"
-    },
-    {
-      "title": "Rusia ha encontrado cómo atacar Ucrania desde 500 km sin utilizar sus cazas: convertir sus helicópteros en lo más parecido a una película de Rambo",
-      "normalizedTokens": [
-        "rusia",
-        "encontrado",
-        "atacar",
-        "ucrania",
-        "500",
-        "utilizar",
-        "cazas",
-        "convertir",
-        "helicopteros",
-        "parecido",
-        "pelicula",
-        "rambo"
-      ],
-      "date": "2026-11-10T11:02:09.391Z"
     }
   ]
 }
