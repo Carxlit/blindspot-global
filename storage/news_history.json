@@ -266,9 +266,40 @@
     "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0xUSUVxZC1FLUlYYTJJS3A1OExXS0dJMGF0aDFzTDY4eVRIUTg5OUltZVJoUm1KM0hXRW9vV3p6ZkFYSU4zTVl1UE5uUUhDQS1CR3NYU3F5cWpQZHB5M0NDQldqRzg3c0hPS1RqdjN6NktncWlzaU0wN0M4endEcFdjeExIVmhwWGU4anpBWU1fenE3ZDAySQ?oc=5",
     "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
-    "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html"
+    "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
+    "https://www.wired.com/story/best-cyber-monday-phone-deals-11-30-26/"
   ],
   "processedSignatures": [
+    {
+      "title": "CYBER MONDAY SMARTPHONE DISCOUNTS MASK STRATEGIC INVENTORY CLEARANCE",
+      "normalizedTokens": [
+        "cyber",
+        "monday",
+        "smartphone",
+        "discounts",
+        "mask",
+        "strategic",
+        "inventory",
+        "clearance"
+      ],
+      "date": "2026-11-30T11:29:00.452Z"
+    },
+    {
+      "title": "I Found the Best Cyber Monday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off",
+      "normalizedTokens": [
+        "found",
+        "best",
+        "cyber",
+        "monday",
+        "deals",
+        "phones",
+        "2026",
+        "iphone",
+        "pixel",
+        "moto"
+      ],
+      "date": "2026-11-30T11:29:00.449Z"
+    },
     {
       "title": "TRUMP PRAISES MODI AS INDIAN ECONOMY DEFIES GLOOM",
       "normalizedTokens": [
@@ -7175,33 +7206,6 @@
         "humareda"
       ],
       "date": "2026-11-10T05:20:16.710Z"
-    },
-    {
-      "title": "TURKISH STEEL PLANT BLAST EXPOSES INDUSTRIAL SAFETY CRACKS",
-      "normalizedTokens": [
-        "turkish",
-        "steel",
-        "plant",
-        "blast",
-        "exposes",
-        "industrial",
-        "safety",
-        "cracks"
-      ],
-      "date": "2026-11-10T05:03:55.812Z"
-    },
-    {
-      "title": "Turkey: Steel plant explosion kills 17 in Izmir province",
-      "normalizedTokens": [
-        "turkey",
-        "steel",
-        "plant",
-        "explosion",
-        "kills",
-        "izmir",
-        "province"
-      ],
-      "date": "2026-11-10T05:03:55.811Z"
     }
   ]
 }
