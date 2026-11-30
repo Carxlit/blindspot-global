@@ -1,5 +1,111 @@
 [
   {
+    "id": "kw85fmn9d",
+    "originalUrl": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
+    "originalTitle": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+    "sourceName": "The Guardian Tech",
+    "category": "TECHNOLOGY & AI",
+    "urgencyScore": 84,
+    "headline": "UK GOVERNMENT WARNS OF CONTINUED CYBER ATTACKS FOLLOWING DWP DISRUPTION",
+    "subHeadline": "The Department for Work and Pensions took online pension and benefit portals offline following a targeted attack detected on Thursday night. While ministers claim daily disbursements remain unaffected, millions of citizens remain locked out of primary digital services.",
+    "blindSpotAngle": "While Whitehall framing focuses on administrative resilience and incoming cybersecurity legislation, the blackout exposes acute vulnerabilities in centralized state digital infrastructure. Severing public welfare portals to contain breaches creates systemic operational bottlenecks, forcing civil servants into manual workarounds across public sector operations.",
+    "facebookPost": "A targeted cyber-attack on the UK Department for Work and Pensions forced the shutdown of major public service portals on Thursday night. Millions of citizens are currently unable to access online universal credit, state pension, or disability benefit accounts while officials attempt to contain the breach.\n\nWhitehall maintains that 2.5 million daily payments will proceed without interruption, framing the event as a test of institutional resilience ahead of new cybersecurity legislation. However, the blind spot lies in the operational fallout: shutting down digital entry points avoids data exfiltration but creates massive administrative backlogs and leaves vulnerable populations offline indefinitely.\n\nDoes isolating state systems to prevent data theft justify the severe operational paralysis of essential public services?\n\nSource: The Guardian Tech\n\n#CyberSecurity #DigitalSovereignty #Blindspot",
+    "telegramPost": "<b>UK CYBER DISRUPTION EXPOSES WELFARE INFRASTRUCTURE VULNERABILITIES</b>\n\n• <b>What happened:</b> The UK Department for Work and Pensions took state pension and Universal Credit portals offline following a targeted cyber-attack detected on Thursday night.\n• <b>Why it matters:</b> Although ministers state 2.5 million daily payments continue, shutting down public portals to contain intrusions exposes structural vulnerabilities in centralizing essential state services online.\n• <b>What is next:</b> Whitehall faces an accumulating backlog of manual welfare claims while fast-tracking its pending Cybersecurity and Resilience Bill.",
+    "linkedInPost": "The cyber intrusion targeting the UK Department for Work and Pensions highlights critical vulnerabilities in public sector digital transformation. While official communications emphasize that 2.5 million daily payments remain unaffected, disabling primary citizen portals demonstrates the systemic operational trade-offs required to contain modern cyber threats. Organizations relying on central government infrastructure face compounding delays in verification and processing, revealing how centralized service models multiply counterparty risk during incident response. As cyber resilience legislation advances through Parliament, enterprise leaders and risk managers must evaluate the resilience of sovereign digital pipelines under sustained cyber friction.\n\nSource: The Guardian Tech\n\n#CyberRisk #PublicSector #Blindspot",
+    "blueskyPost": "UK ministers claim 2.5 million daily benefit payments continue after a DWP cyber attack. But taking pension portals offline exposes the deep risks of centralized state digital infrastructure. #CyberSecurity #Blindspot",
+    "copies": {
+      "facebook": "A targeted cyber-attack on the UK Department for Work and Pensions forced the shutdown of major public service portals on Thursday night. Millions of citizens are currently unable to access online universal credit, state pension, or disability benefit accounts while officials attempt to contain the breach.\n\nWhitehall maintains that 2.5 million daily payments will proceed without interruption, framing the event as a test of institutional resilience ahead of new cybersecurity legislation. However, the blind spot lies in the operational fallout: shutting down digital entry points avoids data exfiltration but creates massive administrative backlogs and leaves vulnerable populations offline indefinitely.\n\nDoes isolating state systems to prevent data theft justify the severe operational paralysis of essential public services?\n\n#CyberSecurity #DigitalSovereignty #Blindspot",
+      "telegram": "<b>UK CYBER DISRUPTION EXPOSES WELFARE INFRASTRUCTURE VULNERABILITIES</b>\n\n• <b>What happened:</b> The UK Department for Work and Pensions took state pension and Universal Credit portals offline following a targeted cyber-attack detected on Thursday night.\n• <b>Why it matters:</b> Although ministers state 2.5 million daily payments continue, shutting down public portals to contain intrusions exposes structural vulnerabilities in centralizing essential state services online.\n• <b>What is next:</b> Whitehall faces an accumulating backlog of manual welfare claims while fast-tracking its pending Cybersecurity and Resilience Bill.",
+      "bluesky": "UK ministers claim 2.5 million daily benefit payments continue after a DWP cyber attack. But taking pension portals offline exposes the deep risks of centralized state digital infrastructure. #CyberSecurity #Blindspot",
+      "linkedIn": "The cyber intrusion targeting the UK Department for Work and Pensions highlights critical vulnerabilities in public sector digital transformation. While official communications emphasize that 2.5 million daily payments remain unaffected, disabling primary citizen portals demonstrates the systemic operational trade-offs required to contain modern cyber threats. Organizations relying on central government infrastructure face compounding delays in verification and processing, revealing how centralized service models multiply counterparty risk during incident response. As cyber resilience legislation advances through Parliament, enterprise leaders and risk managers must evaluate the resilience of sovereign digital pipelines under sustained cyber friction.\n\n#CyberRisk #PublicSector #Blindspot"
+    },
+    "article": {
+      "slug": "dwp-cyber-attack-disables-uk-welfare-vq10",
+      "title": "DWP Cyber Attack Disables UK Welfare Portals Amid Rising Infrastructure Threats",
+      "dek": "A cyber breach at the Department for Work and Pensions has taken critical public portals offline, affecting millions. While ministers claim daily payments continue, the shutdown reveals systemic flaws in digital state infrastructure.",
+      "keyFacts": [
+        "The Department for Work and Pensions took state pension, Universal Credit, and Personal Independence Payment portals offline after detecting a cyber-attack on Thursday night.",
+        "The DWP processes approximately 2.5 million benefit payments each working day.",
+        "Education Secretary Lucy Powell warned that cyber-attacks on UK government departments could become more frequent.",
+        "The UK government is preparing to enact its Cybersecurity and Resilience Bill in the coming weeks."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "The United Kingdom’s Department for Work and Pensions (DWP) suffered a major digital disruption after taking its online portals offline following a cyber-attack detected on Thursday night. Key public services, including portals for state pensions, Universal Credit, and Personal Independence Payments, became inaccessible to millions of citizens.",
+            "Education Secretary Lucy Powell confirmed that officials detected an attempt to gain unauthorized access to government systems. While DWP representatives stated there is currently no evidence of personal data compromise, online operations remain frozen while security teams assess the scope of the intrusion."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The DWP is the UK’s largest public service delivery department, executing approximately 2.5 million payments every working day. The disruption has left individuals unable to submit new benefit claims, modify existing accounts, or complete mandatory job search updates ahead of scheduled December disbursements.",
+            "Appearing on Sky News, Powell declined to attribute the attack to foreign state actors, including Russia, while acknowledging that cyber disruptions targeting state infrastructure are likely to increase in frequency. The government pointed to its upcoming Cybersecurity and Resilience Bill and newly established cyber center of excellence as central pillars of its national defensive strategy."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Official narrative emphasizes operational continuity, maintaining that automated benefit disbursements scheduled for standard delivery remain on track. However, the blind spot of this strategy lies in the severe friction created by defensive isolation. Severing public-facing portals to stop lateral network movement mitigates immediate exfiltration risk, but it transfers significant operational strain onto manual backlogs.",
+            "By cutting off digital interaction points, the government has created an administrative bottleneck involving tens of thousands of delayed claims. The incident underscores a fundamental vulnerability in centralized digital government: while server networks can be severed to contain breaches, the human infrastructure relying on those services cannot easily absorb sudden digital blackouts."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Cyber adversaries and non-state threat actors gain strategic leverage by demonstrating that basic public functions can be paralyzed without requiring sophisticated, high-cost penetration. The disruption demonstrates how minimal tactical effort can induce widespread administrative paralysis across sovereign institutions.",
+            "The primary burden falls on welfare recipients and system administrators. Vulnerable claimants face financial uncertainty during system lockouts, while civil servants face a mounting backlog of manual processing tasks once access is partially restored."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Attention turns to whether Monday payment processing cycles experience delays as manual verification workarounds are tested. Observers will also monitor whether legislative debate over the pending Cybersecurity and Resilience Bill introduces stricter mandatory reporting and baseline standards for public sector contractors.",
+            "Additionally, forensic investigations by the National Cyber Security Centre will reveal whether the breach resulted from credential harvesting, third-party software supply chain compromise, or unpatched legacy system vulnerabilities."
+          ]
+        }
+      ],
+      "tags": [
+        "Cybersecurity",
+        "United Kingdom",
+        "DWP",
+        "Digital Governance",
+        "Public Sector"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian Tech",
+          "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
+          "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"
+        }
+      ],
+      "wordCount": 468
+    },
+    "videoScript": {
+      "hook": "A cyber attack just knocked the UK pension portal offline.",
+      "beats": [
+        "The government says 2.5 million payments each working day are still moving.",
+        "Here is the catch: taking portals offline to stop hackers leaves millions of citizens locked out.",
+        "What nobody is talking about is how easily state infrastructure can be paralyzed by defensive shutdowns."
+      ],
+      "close": "Read our full analysis on state cyber resilience at the link in bio."
+    },
+    "sourceVideo": {
+      "provider": "youtube",
+      "id": "B5wxt4ExBeg",
+      "title": "DWP Systems Taken Down After Cyber Attack",
+      "channel": "Disability Talk With Steve Podcast "
+    },
+    "status": "published",
+    "createdAt": "2026-11-29T12:32:54.036Z",
+    "cardImageUrl": "/news-cards/news-kw85fmn9d-1795955574036.jpg",
+    "reelCoverUrl": "/news-cards/news-kw85fmn9d-1795955576250-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-kw85fmn9d-1795955576724-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/dwp-cyber-attack-disables-uk-welfare-vq10/",
+    "publishedAt": "2026-11-30T00:15:38.642Z"
+  },
+  {
     "id": "rr4u7ux1b",
     "originalUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSEJHN0tUWVBOd3BrNkpaTm1EaHlTeXp1aDZBZnJ1aUdEbkNVUUJJTXdJbFNXVHhLUWJwNUpRV3lUdEZTUl9Kbi1LWkhlWjBmRUdVRlNQQTVOb3JhWW5sb0pVUklXNXlndFJ2VXRNZnF1WENxMXJjTGN3RHJ4d0FreGRZdzN0ZWQ4WVE?oc=5",
     "originalTitle": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China",
@@ -24132,127 +24238,5 @@
     "instagramCardUrl": "/news-cards/news-alwl3bkfh-1794341849742-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/rising-us-yields-inflation-pressure-force-34rw/",
     "publishedAt": "2026-11-10T22:19:46.347Z"
-  },
-  {
-    "id": "vqqdud86p",
-    "originalUrl": "https://www.theguardian.com/technology/2026/nov/10/flying-cars-china-next-summer-xpeng",
-    "originalTitle": "‘Flying cars’ could launch in China next summer, maker of two-seat model says",
-    "sourceName": "The Guardian Tech",
-    "category": "TECHNOLOGY & AI",
-    "urgencyScore": 72,
-    "headline": "XPENG PREPARES LOW-ALTITUDE VEHICLE LAUNCH FOR CHINESE MARKET",
-    "subHeadline": "The manufacturer plans a 2027 rollout of a $300,000 two-seat flying device approved for rural and emergency use. This marks a critical milestone in Beijing’s strategy to develop a national low-altitude economy.",
-    "blindSpotAngle": "While marketed as a consumer vehicle, the platform’s utility is currently tethered to strictly regulated rural parks and specialized emergency services. The focus on 'three-dimensional' transport masks the reality that these devices are essentially high-end, battery-constrained drones rather than viable urban transit alternatives.",
-    "facebookPost": "XPeng has announced plans to launch its two-seat flying device in China by the second half of 2027. Priced at $300,000, the vehicle is being framed as the future of personal transit, initially targeting rural recreational use and emergency response services.\n\nDespite the futuristic branding, the device remains a battery-powered, helicopter-style drone with a current range of just 30 kilometers. Its operation is restricted to designated park areas, highlighting the gap between promotional narratives of 'three-dimensional' travel and current technical reality.\n\nIs the 'low-altitude economy' a genuine shift in human logistics, or simply the next frontier for high-end niche recreation?\n\nSource: The Guardian Tech\n\n#Blindspot #Tech #China",
-    "telegramPost": "<b>XPENG PREPARES LOW-ALTITUDE VEHICLE LAUNCH FOR CHINESE MARKET</b>\n\n• <b>What happened:</b> XPeng announced its $300,000 two-seat flying vehicle will launch in China in the second half of 2027, primarily for rural and emergency use.\n• <b>Why it matters:</b> The push represents Beijing’s broader strategy to dominate the 'low-altitude economy,' moving from cargo drones to human-rated transport.\n• <b>What is next:</b> The company is seeking expansion into the UAE, Southeast Asia, and eventually Europe, while racing to improve battery energy density to extend the current 30km range.",
-    "linkedInPost": "XPeng’s move to commercialize its low-altitude vehicle underscores a broader strategic pivot within the Chinese industrial sector: the rapid development of the 'low-altitude economy.' By securing regulatory approval for rural and emergency deployment, the firm is establishing a testing ground for infrastructure that will eventually span urban environments.\n\nFrom a market perspective, the $300,000 price point and the reliance on specialized transport vans indicate that this is currently a high-barrier niche asset rather than a mass-market solution. Investors should monitor how these regulatory frameworks evolve, as they will determine which nations set the technical standards for the next generation of autonomous aerial systems.\n\nSource: The Guardian Tech\n\n#Blindspot #Technology #Geopolitics",
-    "blueskyPost": "XPeng’s 'flying car' is coming to China in 2027. Despite the buzz, it’s a 30km-range drone restricted to rural parks. A real mobility shift or just a high-end toy for the wealthy? #Blindspot #Technology",
-    "copies": {
-      "facebook": "XPeng has announced plans to launch its two-seat flying device in China by the second half of 2027. Priced at $300,000, the vehicle is being framed as the future of personal transit, initially targeting rural recreational use and emergency response services.\n\nDespite the futuristic branding, the device remains a battery-powered, helicopter-style drone with a current range of just 30 kilometers. Its operation is restricted to designated park areas, highlighting the gap between promotional narratives of 'three-dimensional' travel and current technical reality.\n\nIs the 'low-altitude economy' a genuine shift in human logistics, or simply the next frontier for high-end niche recreation? #Blindspot #Tech #China",
-      "telegram": "<b>XPENG PREPARES LOW-ALTITUDE VEHICLE LAUNCH FOR CHINESE MARKET</b>\n\n• <b>What happened:</b> XPeng announced its $300,000 two-seat flying vehicle will launch in China in the second half of 2027, primarily for rural and emergency use.\n• <b>Why it matters:</b> The push represents Beijing’s broader strategy to dominate the 'low-altitude economy,' moving from cargo drones to human-rated transport.\n• <b>What is next:</b> The company is seeking expansion into the UAE, Southeast Asia, and eventually Europe, while racing to improve battery energy density to extend the current 30km range.",
-      "bluesky": "XPeng’s 'flying car' is coming to China in 2027. Despite the buzz, it’s a 30km-range drone restricted to rural parks. A real mobility shift or just a high-end toy for the wealthy? #Blindspot #Technology",
-      "linkedIn": "XPeng’s move to commercialize its low-altitude vehicle underscores a broader strategic pivot within the Chinese industrial sector: the rapid development of the 'low-altitude economy.' By securing regulatory approval for rural and emergency deployment, the firm is establishing a testing ground for infrastructure that will eventually span urban environments.\n\nFrom a market perspective, the $300,000 price point and the reliance on specialized transport vans indicate that this is currently a high-barrier niche asset rather than a mass-market solution. Investors should monitor how these regulatory frameworks evolve, as they will determine which nations set the technical standards for the next generation of autonomous aerial systems. #Blindspot #Technology #Geopolitics"
-    },
-    "article": {
-      "slug": "reality-behind-promise-china-s-low-altitude-aczm",
-      "title": "The reality behind the promise of China’s low-altitude transport sector",
-      "dek": "XPeng’s upcoming launch of a $300,000 flying vehicle marks a significant step for China’s low-altitude economy. Yet, technical limitations and restrictive regulations suggest a narrow path to mass adoption.",
-      "keyFacts": [
-        "XPeng’s flying device is priced at $300,000 and is slated for release in the second half of 2027.",
-        "The vehicle features a current flight range of 30km, which the company aims to double through increased battery energy density.",
-        "Operations are currently restricted to specific park areas in China and emergency services.",
-        "The device is steered by a joystick or autonomous programming and is lifted by six battery-powered propellers."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "XPeng, a Chinese manufacturer, has announced that its two-seat, helicopter-style drone will be ready for recreational and emergency use by the second half of 2027. The vehicle, which is transported in a six-wheel van, has received limited approval from Chinese civil aviation authorities.",
-            "During the Web Summit in Lisbon, XPeng CEO Zhao Deli presented the device as a leap toward a three-dimensional transportation era. The vehicle, while marketed as a flying car, lacks wheels and operates primarily through six battery-powered propellers."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "The project is a component of Beijing’s wider initiative to cultivate a 'low-altitude economy.' This policy framework prioritizes the development of drone technology, starting with cargo transport and gradually transitioning to human-rated transit.",
-            "XPeng is not acting in isolation; the company is one of roughly 20 firms in China currently developing similar aerial vehicles. The sector is characterized by intense international competition, with companies like XPeng positioning their technology against rivals in the United States."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "While the headlines focus on the futuristic nature of the vehicle, the operational reality is significantly more constrained. The device is currently limited to approved rural park zones, and its 30km flight range poses a significant barrier to practical urban utility.",
-            "The promotional comparison to 'flying cars' often overlooks the fact that these devices are highly specialized, energy-intensive drones. The company's roadmap relies heavily on future advancements in battery energy density, aiming to reach 400 kilowatts per kilogram to make the technology more viable for broader use."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "The primary beneficiaries are early-stage industrial players in the Chinese drone sector who are securing government support and regulatory approval. By establishing these frameworks early, China aims to set global standards for the low-altitude economy, potentially securing an export advantage.",
-            "Traditional automotive and aviation firms may face pressure to adapt as the line between ground-based and aerial transport begins to blur, though the current high cost and limited utility suggest that consumers and mainstream infrastructure remain on the periphery of this shift."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "The company has indicated intentions to enter the European market and has signed development agreements with countries in the UAE and Southeast Asia. The success of these international expansions will depend on navigating complex and disparate aviation regulations.",
-            "Furthermore, the company's ability to scale its battery technology will be the primary metric of progress. If the range cannot be effectively doubled, the technology may remain confined to niche recreational markets rather than evolving into a systemic shift in transportation."
-          ]
-        }
-      ],
-      "tags": [
-        "Technology",
-        "China",
-        "Aviation",
-        "Innovation",
-        "Regulation",
-        "Transportation"
-      ],
-      "sources": [
-        {
-          "name": "The Guardian Tech",
-          "title": "‘Flying cars’ could launch in China next summer, maker of two-seat model says",
-          "url": "https://www.theguardian.com/technology/2026/nov/10/flying-cars-china-next-summer-xpeng"
-        },
-        {
-          "name": "The Guardian",
-          "title": "‘Flying cars’ could launch in China next summer, maker of two-seat model says",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWUQ2cjNrZUZDZ2lDci1wS1NhLTVRYVVLR2pKRGNHQ01KQWJjcGdwSWU2VUJoUUxyM2lISFNFTFNZVE1way1yaUlPaVI4T2pIbUZNcHZTTW54QzhVYVQtS2VvSGVoOWpQanAxc0QzbmF6eFB5b3ZPcm5qc0NFaFNaalNXV0Q4eTQwRm9vX1FfOA?oc=5"
-        },
-        {
-          "name": "BigGo Finance",
-          "title": "XPeng AeroHT's Flying Car Takes the Stage at Europe's Largest Tech Summit as Zhao Deli Predicts Low-Altitude Travel Will Enter a Three-Dimensional Era Within a Decade",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56TXdMcjdaVVU3d3ZGVjNKeTJQSk8zTmZvMTNsaFlWaTl2bktCVTlmTGh2aFoyVkVwVmdObVBHWG5XSDdEeFNNa2l0MVBfN0E2MGxBazJfUVdscnZYTy1qYWVCeFZObmpINUpfQ0ptalQtWmFEeVE?oc=5"
-        },
-        {
-          "name": "KeepTrack",
-          "title": "Starfish Space Loses Contact With Otter",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96SmxpNmpneTJzR0N4RGhidEd5Z0daSThZOU5xbEtTS1hLb1lsaVBCRlREbU9hVXU4THJGdDZ3S1NBWEZEbXRMRS04TWlCRVIycWdZeG5PNGJHMVpjMk0wamlTTm1nNTRLb3c?oc=5"
-        },
-        {
-          "name": "24/7 Wall St.",
-          "title": "Archer Aviation Advances 5% Ahead of Earnings; Joby Climbs 4%, EHang Gains 3%",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2VSTmNLWU53a2VHUzdCcU9IWjlkVnFtdGctR2lBYkltaGxsOWRZdGNLX05WRWtGZFVfN0E4OTNUNWFQTW1SSkpkVXNRckNkQzZ6VjdmOHlGMGlKWFVlVEZmak1JaGx3S2N0dzFBcXBIMFpObjBUaWNEMHdMemFkbmJnNnJibnBGSUJhaHZXaHBXcnpHVVRQa3ZhcEwzRGhvOFBuYS1FU2NKd0g1eGNEUFhQTFJBcXM?oc=5"
-        }
-      ],
-      "wordCount": 433
-    },
-    "videoScript": {
-      "hook": "Can you actually fly a car in China by next summer?",
-      "beats": [
-        "XPeng is launching a $300,000 two-seat flying device that uses six propellers to take off.",
-        "The vehicle is currently restricted to rural parks and emergency services with a limited range of 30km.",
-        "This is not a mass-market car but a high-end drone designed to test the limits of low-altitude regulation."
-      ],
-      "close": "Read the full analysis at the link in our bio."
-    },
-    "rawImageUrl": "https://i.guim.co.uk/img/media/8df726b5a5310c3a6db89297bbc9ba32d8cfa244/279_0_3938_3150/master/3938.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=23a0bce39a22c8002c2e02062d80136c",
-    "status": "published",
-    "createdAt": "2026-11-10T19:00:39.638Z",
-    "cardImageUrl": "/news-cards/news-vqqdud86p-1794337239638.jpg",
-    "reelCoverUrl": "/news-cards/news-vqqdud86p-1794337241494-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-vqqdud86p-1794337242007-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/reality-behind-promise-china-s-low-altitude-aczm/",
-    "publishedAt": "2026-11-10T21:16:37.013Z"
   }
 ]
