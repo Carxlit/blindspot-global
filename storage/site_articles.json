@@ -1,5 +1,85 @@
 [
   {
+    "slug": "covert-uae-us-drone-operations-somalia-5zwx",
+    "path": "news/covert-uae-us-drone-operations-somalia-5zwx/",
+    "title": "Covert UAE and US Drone Operations in Somalia Leave Civilian Toll Unacknowledged",
+    "headline": "COVERT UAE US DRONE STRIKES KILLED CIVILIANS IN SOMALIA",
+    "dek": "A media investigation reveals unacknowledged airstrikes launched from a joint airbase in northern Somalia have resulted in civilian casualties. The arrangement highlights a growing trend of proxy air power operating outside traditional oversight.",
+    "category": "SECURITY & DEFENSE",
+    "sourceName": "The Guardian",
+    "image": "img/covert-uae-us-drone-operations-somalia-5zwx.jpg",
+    "photo": "img/covert-uae-us-drone-operations-somalia-5zwx-foto.jpg",
+    "publishedAt": "2026-11-30T05:33:23.838Z",
+    "article": {
+      "slug": "covert-uae-us-drone-operations-somalia-5zwx",
+      "title": "Covert UAE and US Drone Operations in Somalia Leave Civilian Toll Unacknowledged",
+      "dek": "A media investigation reveals unacknowledged airstrikes launched from a joint airbase in northern Somalia have resulted in civilian casualties. The arrangement highlights a growing trend of proxy air power operating outside traditional oversight.",
+      "keyFacts": [
+        "A Guardian investigation revealed undeclared UAE airstrikes in northern Somalia.",
+        "Strikes targeting Islamic State militants were conducted from an airbase shared with US Africa Command.",
+        "Neither the US nor the UAE has publicly disclosed details or taken responsibility for civilian deaths resulting from the strikes."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to an investigation published by The Guardian, undeclared airstrikes conducted by the United Arab Emirates from an airbase shared with US forces in northern Somalia have resulted in civilian casualties. The covert operations specifically targeted elements of the Islamic State operating in the region.",
+            "Despite the shared use of military infrastructure between US Africa Command and Emirati forces, neither government has provided public accounting or official details regarding the specific sorties or the resulting civilian fatalities."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The Horn of Africa has long served as a key battleground for international counter-terrorism initiatives, with US Africa Command maintaining a persistent military presence to combat extremist groups such as Al-Shabaab and Islamic State affiliates. In recent years, the United Arab Emirates has aggressively expanded its security footprint across East Africa, establishing ports, bases, and strategic alliances.",
+            "While US air operations in foreign theaters are subject to internal reporting mechanisms and public casualty declarations, coalition partners operate under different legal frameworks. Co-locating operations at remote airfields allows foreign militaries to conduct strikes within shared operational zones with minimal public visibility."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "The critical fracture in this arrangement lies in the strategic utility of deliberate ambiguity. By hosting or co-operating with Gulf partners in kinetic environments, Western military commands effectively create a buffer of plausible deniability. When strikes result in civilian casualties, the lack of clear attribution prevents traditional oversight bodies, legal challenges, and human rights monitors from establishing direct liability.",
+            "This mechanism transforms joint installations into zones of opaque security governance, where intelligence sharing and logistics are integrated, but legal responsibility for kinetic outcomes remains completely fragmented."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "For military planners in Washington and Abu Dhabi, the arrangement offers tactical flexibility and political protection, allowing aggressive containment of insurgent groups without risking political fallout from civilian collateral damage.",
+            "The clear losers are local Somali populations and regional governance structures. Civilians caught in strike zones are denied transparency or reparations, while the Somali federal state sees its territorial sovereignty further fragmented by uncoordinated foreign military operations."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Key indicators moving forward include whether US legislative committees will demand full disclosures regarding shared facility agreements and casualty tracking in East Africa. Additionally, monitoring potential responses from the Somali federal government regarding foreign air operations will reveal whether local authorities attempt to assert control over sovereign airspace."
+          ]
+        }
+      ],
+      "tags": [
+        "Somalia",
+        "UAE",
+        "Africom",
+        "Drone Strikes",
+        "Military Oversight",
+        "Horn of Africa"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+          "url": "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state"
+        },
+        {
+          "name": "eia.media",
+          "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeF9qR202U2d3Ukw2UnZSV1lnb1ZvaUVHOHVwcWtJekFxWTFtdDZaR1F4TUpOWTNQOXRadGxzRE9ZcDRIeDZ2V1hKckNOOUhvT3pZZ2xyYlZyZWoyWDhFSndYLUlxZXhWVXdaYWJJS0NjbWZ3VFB4bnJpZDhTb09PWU5rWEFieEpXcW1GQmVSc2hnVjRDaVB0MGpVUXdFRzllZ010T0xLT2NTNDZIXzJr?oc=5"
+        }
+      ],
+      "wordCount": 411
+    },
+    "blindSpot": "While Washington maintains public oversight standards for its own counter-terrorism drone operations, outsourcing kinetic missions to Gulf allies allows military commands to project power without official accountability. Co-locating forces at shared installations effectively creates a buffer of plausible deniability that bypasses international humanitarian law."
+  },
+  {
     "slug": "congo-ebola-outbreak-surpasses-6-000-av4i",
     "path": "news/congo-ebola-outbreak-surpasses-6-000-av4i/",
     "title": "Congo Ebola outbreak surpasses 6,000 deaths as armed conflict hides true scale",
