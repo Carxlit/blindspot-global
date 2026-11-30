@@ -1578,5 +1578,10 @@
     "relevant": true,
     "reason": "The image clearly shows modern foldable smartphones, which directly illustrates the hardware inventory and flagship devices mentioned in the headline and context.",
     "at": "2026-11-30T11:28:57.663Z"
+  },
+  "cb8f8b5b72a2c64f:ppm3qdaj6": {
+    "relevant": true,
+    "reason": "The image clearly displays a Starlink box, representing the satellite internet service at the center of the headline.",
+    "at": "2026-11-30T12:27:30.730Z"
   }
 }

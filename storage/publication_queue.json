@@ -24339,5 +24339,151 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-11-30T11:29:00.436Z"
+  },
+  {
+    "id": "queue-1796041654457-rednz",
+    "news": {
+      "id": "ppm3qdaj6",
+      "originalUrl": "https://www.france24.com/en/video/20261130-spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false",
+      "originalTitle": "SpaceX says report Iran used Starlink to attack US forces is 'patently false'",
+      "sourceName": "France 24",
+      "category": "GEOPOLITICS",
+      "urgencyScore": 84,
+      "headline": "SPACEX DENIES IRANIAN FORCES USED STARLINK IN ATTACKS",
+      "subHeadline": "SpaceX rejected a Washington Post report alleging Iranian forces utilized Starlink satellite internet services during operations against U.S. personnel, calling the story patently false and demanding a retraction.",
+      "blindSpotAngle": "The controversy exposes the critical friction of relying on privately controlled dual-use orbital infrastructure in active war zones. Beyond corporate denials, the lack of independent military auditing over commercial satellite telemetry leaves state actors dangerously exposed to gray-market terminal activations and signal manipulation.",
+      "facebookPost": "Following joint strikes by the United States and Israel against targets in Iran, a Washington Post report claimed that Iranian forces leveraged Elon Musk's Starlink satellite network to target U.S. personnel. SpaceX swiftly issued a denial on Sunday, labeling the allegations patently false and demanding a full retraction.\n\nThe incident underscores a critical vulnerability in modern combat environments: the reliance on dual-use commercial satellite terminals. While tech firms maintain absolute administrative authority over network access, verifying illicit terminal activations in contested signal environments creates severe intelligence blind spots for military command structures.\n\nCan sovereign states afford to delegate critical battlefield communications infrastructure to private corporations without operational oversight?\n\nSource: France 24\n\n#Geopolitics #DefenseTech #Blindspot",
+      "telegramPost": "<b>SPACEX DENIES IRANIAN FORCES USED STARLINK IN ATTACKS</b>\n\n• <b>What happened:</b> SpaceX rejected a Washington Post report claiming Iran used Starlink satellite internet to target U.S. forces following joint U.S.-Israeli strikes.\n• <b>Why it matters:</b> The dispute highlights the operational vulnerabilities created when commercial satellite constellations become essential yet ungoverned assets in high-stakes regional warfare.\n• <b>What is next:</b> Expect heightened congressional scrutiny and military demands for real-time audit control over commercial satellite access in conflict zones.",
+      "linkedInPost": "The dispute between media reporting and corporate denials regarding Starlink's presence in Iranian military operations highlights a structural risk in modern defense logistics. As national armed forces increasingly rely on low-Earth orbit commercial constellations for redundant communications, private technology firms are effectively integrated into national security architectures.\n\nThis dynamic creates dual challenges: sovereign governments risk operational exposure if commercial networks are accessed illicitly, while commercial providers face immense geopolitical liabilities when operating in active conflict zones without clear international legal frameworks.\n\nExecutive leadership in defense procurement and aerospace must reassess dual-use infrastructure dependency to mitigate strategic and supply chain risks.\n\nSource: France 24\n\n#DefenseIndustry #Geopolitics #Blindspot",
+      "blueskyPost": "SpaceX calls claims that Iran used Starlink to target U.S. troops patently false. The friction exposes the dangerous fog of war surrounding private satellite networks. #Geopolitics #Blindspot",
+      "copies": {
+        "facebook": "Following joint strikes by the United States and Israel against targets in Iran, a Washington Post report claimed that Iranian forces leveraged Elon Musk's Starlink satellite network to target U.S. personnel. SpaceX swiftly issued a denial on Sunday, labeling the allegations patently false and demanding a full retraction.\n\nThe incident underscores a critical vulnerability in modern combat environments: the reliance on dual-use commercial satellite terminals. While tech firms maintain absolute administrative authority over network access, verifying illicit terminal activations in contested signal environments creates severe intelligence blind spots for military command structures.\n\nCan sovereign states afford to delegate critical battlefield communications infrastructure to private corporations without operational oversight? #Geopolitics #DefenseTech #Blindspot",
+        "telegram": "<b>SPACEX DENIES IRANIAN FORCES USED STARLINK IN ATTACKS</b>\n\n• <b>What happened:</b> SpaceX rejected a Washington Post report claiming Iran used Starlink satellite internet to target U.S. forces following joint U.S.-Israeli strikes.\n• <b>Why it matters:</b> The dispute highlights the operational vulnerabilities created when commercial satellite constellations become essential yet ungoverned assets in high-stakes regional warfare.\n• <b>What is next:</b> Expect heightened congressional scrutiny and military demands for real-time audit control over commercial satellite access in conflict zones.",
+        "bluesky": "SpaceX calls claims that Iran used Starlink to target U.S. troops patently false. The friction exposes the dangerous fog of war surrounding private satellite networks. #Geopolitics #Blindspot",
+        "linkedIn": "The dispute between media reporting and corporate denials regarding Starlink's presence in Iranian military operations highlights a structural risk in modern defense logistics. As national armed forces increasingly rely on low-Earth orbit commercial constellations for redundant communications, private technology firms are effectively integrated into national security architectures.\n\nThis dynamic creates dual challenges: sovereign governments risk operational exposure if commercial networks are accessed illicitly, while commercial providers face immense geopolitical liabilities when operating in active conflict zones without clear international legal frameworks.\n\nExecutive leadership in defense procurement and aerospace must reassess dual-use infrastructure dependency to mitigate strategic and supply chain risks. #DefenseIndustry #Geopolitics #Blindspot"
+      },
+      "article": {
+        "slug": "spacex-denies-report-alleging-iran-used-itvc",
+        "title": "SpaceX Denies Report Alleging Iran Used Starlink to Target U.S. Forces",
+        "dek": "SpaceX has forcefully rejected allegations that Iranian forces leveraged Starlink satellite terminals during operations against U.S. personnel. The controversy exposes the strategic friction surrounding commercial satellite constellations in combat zones.",
+        "keyFacts": [
+          "The Washington Post reported that SpaceX leadership identified two unauthorized Starlink uses linked to Iranian operations against U.S. forces.",
+          "SpaceX publicly rejected the reporting on Sunday, characterizing the claims as patently false.",
+          "The reported incidents followed joint strikes launched by the United States and Israel against targets inside Iran.",
+          "SpaceX formally demanded a retraction of the story published by The Washington Post."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "According to reporting from France 24 and DW.com, SpaceX issued a comprehensive denial on Sunday regarding claims that Iranian military forces utilized Starlink satellite internet services. The corporate response directly refuted a report published by The Washington Post on Saturday.",
+              "The Washington Post had cited two individuals familiar with internal company discussions, asserting that SpaceX Chief Executive Elon Musk became enraged after internal teams identified two unauthorized uses of Starlink services allegedly tied to Iranian efforts targeting U.S. military personnel."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The reports surfaced following a sharp escalation in regional hostilities, marked by coordinated strikes conducted by the United States and Israel against targets inside Iran. In the aftermath of these military actions, questions regarding retaliatory capabilities and communications infrastructure surged across international media and intelligence circles.",
+              "As reported by Al Jazeera and CNBC, Starlink's low-Earth orbit constellation has transformed battlefield connectivity worldwide. However, the illicit distribution and unauthorized activation of terminals in sanctioned or restricted jurisdictions has consistently created friction between commercial operators, sovereign states, and intelligence agencies."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "What mainstream coverage overlooks is the structural vulnerability of auditing commercial satellite traffic in active war zones. While defense departments rely on private low-Earth orbit constellations for tactical redundancies, private corporate entities retain sole administrative rights over signal termination and terminal authorization.",
+              "This concentration of operational control creates an unaddressed security paradox. When unauthorized actors acquire gray-market hardware, verifying signal origins requires internal corporate telemetry that military command structures cannot independently audit in real time."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Defense contractors and military command structures face mounting uncertainty as commercial tech vendors maintain absolute kill-switch authority over battlefield network access. Reliance on non-state orbital infrastructure exposes state actors to unmitigated operational liabilities.",
+              "Conversely, commercial satellite operators bear acute reputational and regulatory exposure, trapped between intense public scrutiny, export control compliance, and volatile geopolitical conflict zones."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Moving forward, legislative bodies in Washington and allied capitals will likely push for stricter oversight frameworks governing dual-use satellite technologies. Intelligence analysts should monitor upcoming legislative hearings for regulatory initiatives demanding mandatory government backdoors or real-time telemetry sharing for commercial constellations operating near designated conflict zones."
+            ]
+          }
+        ],
+        "tags": [
+          "Geopolitics",
+          "Starlink",
+          "SpaceX",
+          "Defense Technology",
+          "Iran",
+          "Satellite Communications"
+        ],
+        "sources": [
+          {
+            "name": "France 24",
+            "title": "SpaceX says report Iran used Starlink to attack US forces is 'patently false'",
+            "url": "https://www.france24.com/en/video/20261130-spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false"
+          },
+          {
+            "name": "DW.com",
+            "title": "Musk's SpaceX denies report Iran used Starlink against US forces",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaTgwOVpWX2RXRXZpRlFUcUo3OTBDMXRSc1F5UmlEbkZ0Zk9vYlROSFAtdUlmU21JMkFyZm95R01EY0l4TzdPcHFnbldXb1FsaFp4bGFhakNtRGhwUW5iYnBUbm1DamlDRVBsVGh6SV8wV0FPTFpLSUtRZ2NuaW1UeVY1S3dzUDRDS2JXeVo4MzA3NmxtNDM5REhHU3bSAZwBQVVfeXFMTVNHN1cwNk13RVJFSnlQUUJpLWhBeTRFYnVybklHYjBEenQtZjE4Y1FzRGdCcm9DNEFheVhrOFJZV19kU3VWMUhNWW5tcXZsVURaLUN5bmtiNkY0d0tON0MtS3NaU1dzbGozT055Skd4N0lTSmpiZkZiWVlyUExlQlV0Q3pHTThmbXhJX1o3VUpmTy1hSkFxNXNiYXhH?oc=5"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Did Iran use Musk’s Starlink in attacks against US forces?",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUWhYVDFRMDUtN1Z1eTJNZzRReHJhdjFwa3BRbE02dkNxM2RMZ0tmNEhmMDFQamJUaS02S2NBRFhHSGY2bmNtaFBaMHRUbzFoT0N5TEF4ODB3NGpEdmt2VGlEQTNsajBHaTVObE9BMWVjTTZIRHd3THdsX1JrdmpNNmdseWtxcjlRZ1NTM010Zmd2REFJOFFLeEFiOUpvN3fSAaQBQVVfeXFMTTh2dmp2UXFHbHNHejlwU3hmME9LcXVlb3V5ZGlkLU0teVEwSnRld1F5OTdoeHFiOXNtWU04LWRWaHhSbkZGN0lmaHhuRXR3b2otTjNtMXdHSnFHWm9ISTJ2eUZEbGFsRDdzRk4yalR1ekwtMlN6OVd0ajR2N1ZtZjJkWkVBY0I4aEZUQmViZDNPQUFWZ1p4OGRhcTUzak5obWduUUQ?oc=5"
+          },
+          {
+            "name": "CNBC",
+            "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTmpIZnY3NFY2RkpXREY0VnYyYVhNck1DVmxGTmNnekpHOXFzNWt2dkRPT0ZiM2xYUGtwVWRkMEY5eWpMQlI5bUEtVGY3ZGttdXNfYVJBcFVTLXRMSVJnOUFuYXJGREZ4SkhWdFJ4WFF2Y0Rtd1ZxcjQxVkoyc1Bic2ttck85d9IBiwFBVV95cUxPa1pVLWstN1RkWG5Md0Q1UGlnblhHc2NLZmlpXzd4cWYtakVjV2gwSWVSTEMtQ1hSaXdHaW40WmZIN2RSMEdxR2FrQWl6QnJ5UFdmRC1RYTFsMTlkVDhWb0dzZWpFTDNQYUxmU2dVLXktS3VlaEtYbFFrTjJjcjVPdUI5Uno5REE5OFdr?oc=5"
+          },
+          {
+            "name": "The Hill",
+            "title": "SpaceX labels report of Iran using Starlink to attack US ‘patently false’",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR3pHMVc5WVFRaF9qRlB5V0FucWxBS1JDWVRCb0dzeUlZWjZBZlFWUndQay0tNnFfcFJtdlA0YVMwRkdCZ01mS3Z5SEdFVW9KNGhLcDd3Mzd1NFBwemRKNF9vR3pUS0lKWDVZMHNoN0RxZGRxaWxHYnVIUDRKaXJ1R3Jad3RTOWh3NVNnUmZ6UFV3MF9CSFlhQnBGdzAwdGVEcTNwRnpoaHBPN0RJNS0zcWFGZ09GTEU1elHSAb8BQVVfeXFMT2o0X3pvLU9Ua2c5dHV6amtyallSQm85c2VRVTNLekVSejdkd19TNFRDTzBJVFRnUHRId0xYcmdRMU5tclF4bnFoaFpHRVVNb1F4LUR4NktkMmJCeFF6X1VHZjVyRmNfbmM5LVFjbGdjVDhVSERSSXU0NGJTbm00VlRFSUxkelNDczhTSkpXY0ZNYzJuLW5uUU5jOXVnMEtZM3NZYWhrTG1aNHZBMnBQWFBwX3lxXzVPc21jeVBsbWM?oc=5"
+          }
+        ],
+        "wordCount": 375
+      },
+      "videoScript": {
+        "hook": "Did Iranian forces really use Starlink terminals to target U.S. military positions?",
+        "beats": [
+          "The Washington Post claimed internal teams flagged 2 unauthorized uses linked to Iranian operations.",
+          "SpaceX fired back calling the entire report patently false and demanding a retraction.",
+          "The real catch is how military forces depend on private orbital networks they cannot directly audit."
+        ],
+        "close": "Read our full geopolitical breakdown at the link in bio."
+      },
+      "rawImageUrl": "https://s.france24.com/media/display/329ba2ce-ecae-11f1-8d42-2196f73d5710/w:1024/p:16x9/EN-20261130-104318-104500-CS.jpg",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "5z_QBFoHKJg",
+        "title": "SpaceX Denies Iran Used Starlink to Attack US",
+        "channel": "Daily News Explained",
+        "license": "cc-by"
+      },
+      "status": "pending",
+      "createdAt": "2026-11-30T12:27:30.732Z",
+      "cardImageUrl": "/news-cards/news-ppm3qdaj6-1796041650732.jpg",
+      "reelCoverUrl": "/news-cards/news-ppm3qdaj6-1796041652704-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-ppm3qdaj6-1796041653284-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/spacex-denies-report-alleging-iran-used-itvc/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-11-30T14:26:15.409Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-11-30T12:27:34.457Z"
   }
 ]

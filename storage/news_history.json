@@ -267,9 +267,38 @@
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0xUSUVxZC1FLUlYYTJJS3A1OExXS0dJMGF0aDFzTDY4eVRIUTg5OUltZVJoUm1KM0hXRW9vV3p6ZkFYSU4zTVl1UE5uUUhDQS1CR3NYU3F5cWpQZHB5M0NDQldqRzg3c0hPS1RqdjN6NktncWlzaU0wN0M4endEcFdjeExIVmhwWGU4anpBWU1fenE3ZDAySQ?oc=5",
     "https://www.theguardian.com/global-development/2026/nov/30/somalia-ghost-drone-secret-airstrikes-civilians-killed-us-uae-islamic-state",
     "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
-    "https://www.wired.com/story/best-cyber-monday-phone-deals-11-30-26/"
+    "https://www.wired.com/story/best-cyber-monday-phone-deals-11-30-26/",
+    "https://www.france24.com/en/video/20261130-spacex-says-report-iran-used-starlink-to-attack-us-forces-is-patently-false"
   ],
   "processedSignatures": [
+    {
+      "title": "SPACEX DENIES IRANIAN FORCES USED STARLINK IN ATTACKS",
+      "normalizedTokens": [
+        "spacex",
+        "denies",
+        "iranian",
+        "forces",
+        "used",
+        "starlink",
+        "attacks"
+      ],
+      "date": "2026-11-30T12:27:34.475Z"
+    },
+    {
+      "title": "SpaceX says report Iran used Starlink to attack US forces is 'patently false'",
+      "normalizedTokens": [
+        "spacex",
+        "report",
+        "iran",
+        "used",
+        "starlink",
+        "attack",
+        "forces",
+        "patently",
+        "false"
+      ],
+      "date": "2026-11-30T12:27:34.472Z"
+    },
     {
       "title": "CYBER MONDAY SMARTPHONE DISCOUNTS MASK STRATEGIC INVENTORY CLEARANCE",
       "normalizedTokens": [
@@ -7180,32 +7209,6 @@
         "pipeline"
       ],
       "date": "2026-11-10T05:31:14.384Z"
-    },
-    {
-      "title": "INDUSTRIAL DISASTER IN IZMIR KILLS SIXTEEN WORKERS",
-      "normalizedTokens": [
-        "industrial",
-        "disaster",
-        "izmir",
-        "kills",
-        "sixteen",
-        "workers"
-      ],
-      "date": "2026-11-10T05:20:16.710Z"
-    },
-    {
-      "title": "Explosión en complejo industrial de Esmirna provoca incendio y densa humareda",
-      "normalizedTokens": [
-        "explosion",
-        "complejo",
-        "industrial",
-        "esmirna",
-        "provoca",
-        "incendio",
-        "densa",
-        "humareda"
-      ],
-      "date": "2026-11-10T05:20:16.710Z"
     }
   ]
 }
