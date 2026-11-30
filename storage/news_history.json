@@ -259,9 +259,34 @@
     "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss",
     "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYjB2NnM1cS05Um9QSnV2YVNmUDFVRVRmb3c0S2FvN3VpRjcyWmh4Zk5XLTI4c1JzY1JhS1d0TnVreHhYUnNWc3RDVlllZEVMeGl0MFk4US1vRElVS0pRZ0I0TGIxVmVZSldnRVBVQnI3VURaSnU0TzVSd2I2Z2lWYTFPZC0?oc=5"
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYjB2NnM1cS05Um9QSnV2YVNmUDFVRVRmb3c0S2FvN3VpRjcyWmh4Zk5XLTI4c1JzY1JhS1d0TnVreHhYUnNWc3RDVlllZEVMeGl0MFk4US1vRElVS0pRZ0I0TGIxVmVZSldnRVBVQnI3VURaSnU0TzVSd2I2Z2lWYTFPZC0?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQWRyM0NQRDdFNTJsMVZKTzVoMEd3UXpzOWZQYjZSejZXc29xbVA3emVPcC1XV0lSMnRXWWhObmJ6cDJrMTdzV005ZVJlT3Z2UGJLWTBNeDE1T0hsOUtXNkp4T3VtV0VJeE83SkFUTjZlTkxRYUI5NTNPdTVsek5RNWdaSXM0Q3FCM1JRM2x1UlhaSzk0bWxkWFdHdw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "RIGHT-WING BLOC OUSTS SANCHEZ IN SPANISH ELECTION",
+      "normalizedTokens": [
+        "right",
+        "wing",
+        "bloc",
+        "ousts",
+        "sanchez",
+        "spanish",
+        "election"
+      ],
+      "date": "2026-11-30T01:14:13.078Z"
+    },
+    {
+      "title": "Spain election: what the main parties are proposing",
+      "normalizedTokens": [
+        "spain",
+        "election",
+        "main",
+        "parties",
+        "proposing"
+      ],
+      "date": "2026-11-30T01:14:13.076Z"
+    },
     {
       "title": "ISRAEL UNITY GOVERNMENT TALKS COLLAPSE AS GAPS REMAIN",
       "normalizedTokens": [
@@ -7177,34 +7202,6 @@
         "assault"
       ],
       "date": "2026-11-09T15:00:38.717Z"
-    },
-    {
-      "title": "GOLD RALLIES AS FALLING OIL PRICES EASE INFLATION CONCERNS",
-      "normalizedTokens": [
-        "gold",
-        "rallies",
-        "falling",
-        "oil",
-        "prices",
-        "ease",
-        "inflation",
-        "concerns"
-      ],
-      "date": "2026-11-09T14:05:43.227Z"
-    },
-    {
-      "title": "Gold gains as lower oil prices ease inflation fears",
-      "normalizedTokens": [
-        "gold",
-        "gains",
-        "lower",
-        "oil",
-        "prices",
-        "ease",
-        "inflation",
-        "fears"
-      ],
-      "date": "2026-11-09T14:05:43.226Z"
     }
   ]
 }
