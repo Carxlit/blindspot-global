@@ -1,5 +1,120 @@
 [
   {
+    "id": "k8bw22f0n",
+    "originalUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcW1wcHA0dHlYby1pM0J3d3Nyd0gtTWtoMks0VURBY2FhSWQ0eW85bHpzYzA4NGUzdTdpMWZtVndweHRidVpab0VkVjBFTkgwdVl5cEtlV3cxejJXWV9GRFNqZEs4dzhKbTJ0Z0FiT01ocjdrelc4bmFQUVU3ZkJMWVkwajZsZnhDbmUtZWFES3FqN2Eyb2E2Q3BaZ3c?oc=5",
+    "originalTitle": "Spectrum outage affects technology at the Norfolk City Jail",
+    "sourceName": "WAVY.com",
+    "category": "TECHNOLOGY & AI",
+    "urgencyScore": 74,
+    "headline": "SPECTRUM TELECOM OUTAGE DISABLES NORFOLK CITY JAIL SYSTEMS",
+    "subHeadline": "A regional connectivity blackout by Spectrum temporarily disrupted operational technology and communications at the Norfolk City Jail before service was fully restored.",
+    "blindSpotAngle": "While municipal outages are routinely framed as routine technical glitches, reliance on single-provider commercial ISPs for correctional facilities exposes single points of failure in municipal critical infrastructure. Disrupted surveillance, processing, and emergency communications highlight how privatization and lack of redundant networks create unaccountable public safety vulnerabilities.",
+    "facebookPost": "A Spectrum network outage recently knocked out critical technology and communications systems at the Norfolk City Jail before telecommunications engineers restored service. Official communications treated the event as a minor technical hiccup, emphasizing that normal operations quickly resumed.\n\nThe underlying issue lies deeper than temporary connectivity loss. Correctional facilities increasingly depend on digitized surveillance, inmate management databases, and cloud-connected security protocols. Relying on commercial Internet service providers without mandated high-availability redundancy creates quiet vulnerabilities where public safety meets private infrastructure.\n\nShould vital municipal security systems be allowed to operate on single-provider commercial broadband networks without strict state-enforced redundancy standards?\n\nSource: WAVY.com\n\n#Infrastructure #TechSecurity #Blindspot",
+    "telegramPost": "<b>SPECTRUM TELECOM OUTAGE DISABLES NORFOLK CITY JAIL SYSTEMS</b>\n\n• <b>What happened:</b> A Spectrum network outage temporarily disrupted essential technology and communication systems at the Norfolk City Jail before service was restored.\n• <b>Why it matters:</b> Modern correctional facilities rely heavily on digital access control and internal monitoring systems, making third-party commercial ISP failures a direct threat to operational continuity.\n• <b>What is next:</b> Municipalities face growing pressure to mandate redundant failover networks for critical penal and law enforcement infrastructure to prevent single-point disruptions.",
+    "linkedInPost": "The recent connectivity blackout at the Norfolk City Jail caused by a Spectrum broadband failure underscores an accelerating risk profile in municipal infrastructure management. As public sector entities digitize administrative, surveillance, and access control workflows, reliance on commercial telecommunications providers creates hidden single-point dependencies.\n\nWithout mandated carrier-neutral redundancy, software-defined failover protocols, and strict service-level agreements for correctional and public safety facilities, routine commercial outages translate directly into operational exposure. Risk managers and municipal planners must reassess third-party network vulnerabilities within public safety architecture.\n\nSource: WAVY.com\n\n#Infrastructure #RiskManagement #Blindspot",
+    "blueskyPost": "A Spectrum outage disabled Norfolk City Jail systems, exposing how critical security infrastructure relies on single-provider commercial broadband without redundant backups. #Infrastructure #Blindspot",
+    "copies": {
+      "facebook": "A Spectrum network outage recently knocked out critical technology and communications systems at the Norfolk City Jail before telecommunications engineers restored service. Official communications treated the event as a minor technical hiccup, emphasizing that normal operations quickly resumed.\n\nThe underlying issue lies deeper than temporary connectivity loss. Correctional facilities increasingly depend on digitized surveillance, inmate management databases, and cloud-connected security protocols. Relying on commercial Internet service providers without mandated high-availability redundancy creates quiet vulnerabilities where public safety meets private infrastructure.\n\nShould vital municipal security systems be allowed to operate on single-provider commercial broadband networks without strict state-enforced redundancy standards?\n\n#Infrastructure #TechSecurity #Blindspot",
+      "telegram": "<b>SPECTRUM TELECOM OUTAGE DISABLES NORFOLK CITY JAIL SYSTEMS</b>\n\n• <b>What happened:</b> A Spectrum network outage temporarily disrupted essential technology and communication systems at the Norfolk City Jail before service was restored.\n• <b>Why it matters:</b> Modern correctional facilities rely heavily on digital access control and internal monitoring systems, making third-party commercial ISP failures a direct threat to operational continuity.\n• <b>What is next:</b> Municipalities face growing pressure to mandate redundant failover networks for critical penal and law enforcement infrastructure to prevent single-point disruptions.",
+      "bluesky": "A Spectrum outage disabled Norfolk City Jail systems, exposing how critical security infrastructure relies on single-provider commercial broadband without redundant backups. #Infrastructure #Blindspot",
+      "linkedIn": "The recent connectivity blackout at the Norfolk City Jail caused by a Spectrum broadband failure underscores an accelerating risk profile in municipal infrastructure management. As public sector entities digitize administrative, surveillance, and access control workflows, reliance on commercial telecommunications providers creates hidden single-point dependencies.\n\nWithout mandated carrier-neutral redundancy, software-defined failover protocols, and strict service-level agreements for correctional and public safety facilities, routine commercial outages translate directly into operational exposure. Risk managers and municipal planners must reassess third-party network vulnerabilities within public safety architecture.\n\n#Infrastructure #RiskManagement #Blindspot"
+    },
+    "article": {
+      "slug": "spectrum-outage-norfolk-city-jail-reveals-hnbd",
+      "title": "Spectrum outage at Norfolk City Jail reveals vulnerabilities in municipal tech reliance",
+      "dek": "A telecommunications failure temporarily disrupted operations at a Virginia correctional facility. The outage underscores the hidden risks of housing critical public safety systems on commercial broadband networks.",
+      "keyFacts": [
+        "A Spectrum telecommunications outage affected internal technology and communications systems at the Norfolk City Jail in Virginia.",
+        "Local reporting from WAVY.com and 13newsnow.com confirmed that Spectrum services were subsequently restored to the facility.",
+        "The incident temporarily impacted digital operations inside the correctional facility before normal service was re-established."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to reports by WAVY.com and 13newsnow.com, a network outage by telecommunications provider Spectrum disrupted operational technology at the Norfolk City Jail in Norfolk, Virginia. The blackout compromised key communication channels and technical systems within the facility before service was fully restored.",
+            "Local authorities and technical support teams worked to isolate the issue, while Spectrum engineers brought the network back online. Reporting confirmed that normal technological capabilities were re-established shortly after the disruption."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Penal institutions across the United States have undergone extensive digital modernization over the last decade. Administrative functions, inmate processing, electronic monitoring, video visitation, and internal surveillance have increasingly migrated from isolated legacy systems to cloud-based and IP-driven architectures.",
+            "This shift promises operational efficiency and reduced personnel overhead. However, it also creates a structural dependency on commercial Internet service providers whose networks operate outside direct municipal control."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While public coverage focused on the prompt restoration of broadband services, the event highlights a systemic blind spot: the reliance of sensitive law enforcement facilities on single-provider commercial telecommunications infrastructure without mandatory carrier-neutral redundancies.",
+            "Unlike high-frequency trading firms or defense facilities, municipal correctional systems frequently lease standard commercial fiber links. When commercial providers experience routine routing errors or cable cuts, critical public safety infrastructure loses connectivity, exposing facilities to operational dead zones."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Commercial telecommunications vendors benefit from lucrative municipal contracts without facing rigorous regulatory penalties for routine service interruptions. Public sector clients absorb the entire operational risk when networks fail.",
+            "Conversely, local law enforcement agencies and municipal taxpayers bear the consequences of system vulnerability, risking administrative delays, compromised security protocols, and potential liability whenever essential digital networks collapse unexpectedly."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Future oversight will likely center on whether local governments begin instituting mandatory failover requirements for high-risk public facilities. As correctional and emergency infrastructure grows more integrated with digital cloud services, the pressure on municipal councils to audit vendor redundancy will intensify."
+          ]
+        }
+      ],
+      "tags": [
+        "Infrastructure",
+        "Telecommunications",
+        "Public Safety",
+        "Cybersecurity",
+        "Virginia",
+        "Blindspot"
+      ],
+      "sources": [
+        {
+          "name": "WAVY.com",
+          "title": "Spectrum outage affects technology at the Norfolk City Jail",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcW1wcHA0dHlYby1pM0J3d3Nyd0gtTWtoMks0VURBY2FhSWQ0eW85bHpzYzA4NGUzdTdpMWZtVndweHRidVpab0VkVjBFTkgwdVl5cEtlV3cxejJXWV9GRFNqZEs4dzhKbTJ0Z0FiT01ocjdrelc4bmFQUVU3ZkJMWVkwajZsZnhDbmUtZWFES3FqN2Eyb2E2Q3BaZ3c?oc=5"
+        },
+        {
+          "name": "13newsnow.com",
+          "title": "Spectrum service restored at Norfolk jail",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdnFpZ2hJVmJDckd5ZUxrLWVhUzFjdWRiSkZtVV9aYWlwRzFvVnRIUERsVFgwQVl6VTVNLUlUbGt3TE5BakZ6RHdQZUM3dkJCOWR6N25Tajk0SlZzZXdSX0lpN3dzakhWWXBWbEVHX20wclFndkRWeEs2ZlBEZEhFRTVtREM0d2xpQWNSbUZEU0VCZ0tTckF1dE9sMkczeXVOTkptVEd0aThJcWNlX3ZLMlB4akoycVZGZko5aFFZQklSaW9TR0tRRVUzcXItOW96NC1MeQ?oc=5"
+        },
+        {
+          "name": "London School of Business and Research (LSBR)",
+          "title": "Spectrum outage affects technology at the Norfolk City Jail",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdkFNaDBfb1FNTldKNG1jYl9iRGdJRWpxM2QtTnpaTlgyb0ZXV3RwRDBXdW54VTR3Z1h2dVJTbUpWNFBMOGVqMjF6eFgwMk9MV1pMbWlhaGUwQWZMbFFlbWFDVWUwdENNRmpyeHJpTXlBelRtbEdrazZ0MHVyWW1GN3k5V2JFNkc1cFlUbF82cw?oc=5"
+        },
+        {
+          "name": "Yahoo",
+          "title": "Spectrum services restored after outage at the Norfolk City Jail",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTVQ5SU9ScG5DUHpFNTFoN3F4cnprSW52N1NQaDdkUklnU1ZWblNmdEpndHZfNzNKbWxkeTRsbFUxdndXN3JYak9TT0NoS1BiREdfVUMxbjZwbHpzRmh2bWpmNUNPYndDcF9jTE16amozYmM3eUVfaGkwM0hUSlBhRDktV3FMM2IzN0ZNR2N5SVdXclhMWVpycUw4VVpyd20yT0wxbUJPelpZQQ?oc=5"
+        }
+      ],
+      "wordCount": 336
+    },
+    "videoScript": {
+      "hook": "What happens when a key jail loses its internet connection entirely?",
+      "beats": [
+        "A Spectrum outage recently knocked out technology systems inside the Norfolk City Jail.",
+        "Modern prisons rely heavily on digital systems for access control and surveillance.",
+        "What nobody is talking about is how commercial broadband failures leave public safety facilities exposed to single points of failure."
+      ],
+      "close": "Read our full analysis on critical infrastructure risk at the link in bio."
+    },
+    "rawImageUrl": "https://s.yimg.com/lo/mysterio/api/c08f230ba7be28da7ff792187c7b31ecfaea48b9bd7e64c690b44498e3d52813/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwavy_articles_285%2Fb9c1454fa125e96a05eeb1b06318e818.jpg_up.jpg",
+    "status": "published",
+    "createdAt": "2026-11-30T03:20:00.270Z",
+    "cardImageUrl": "/news-cards/news-k8bw22f0n-1796008800270.jpg",
+    "reelCoverUrl": "/news-cards/news-k8bw22f0n-1796008800784-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-k8bw22f0n-1796008801260-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/spectrum-outage-norfolk-city-jail-reveals-hnbd/",
+    "publishedAt": "2026-11-30T12:24:40.193Z"
+  },
+  {
     "id": "z5rqhwqxe",
     "originalUrl": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
     "originalTitle": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
@@ -24113,134 +24228,5 @@
     "instagramCardUrl": "/news-cards/news-885bqoycc-1794399609003-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/nvidia-stock-hits-15-year-relative-low-2y54/",
     "publishedAt": "2026-11-11T17:06:38.779Z"
-  },
-  {
-    "id": "o83qa4hox",
-    "originalUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM05VZzZyNlNlZUNTWllYRTl1M0pnaFYzQXZaYjVYQjFrUXFLMzR5YS1Hc0NLNGI1UGd3SzQyVjFwZGdsY3lnVkg1SDdhcVVUbjk3OW8wcnZmSDVrS3JUZXoybDJYb2JUZl9UdzNfd3ZWMGNvTG1vYzAtZkRwQUpteWlPWF8wb2t4RGtzSDRneWZuU0RKZVozWHdXeUJRN3h1Y3FjZkhVZ1RleWk0M1N5Qg?oc=5",
-    "originalTitle": "Rep. Jim Jordan of Ohio elected to lead House Republicans in the minority",
-    "sourceName": "AP News",
-    "category": "POWER & SOCIETY",
-    "urgencyScore": 78,
-    "headline": "JIM JORDAN ELECTED HOUSE REPUBLICAN MINORITY LEADER",
-    "subHeadline": "House Republicans selected Representative Jim Jordan of Ohio to serve as minority leader for the upcoming legislative term following recent congressional election losses.",
-    "blindSpotAngle": "While mainstream headlines frame Jordan's elevation as a standard leadership shift after an election defeat, his selection marks a structural transition from traditional legislative bargaining toward aggressive oversight and institutional confrontation. By placing a key combative figure at the helm of the minority caucus, the GOP is signaling that its primary strategy in opposition will rely on subpoenas, committee investigations, and procedural paralysis rather than cross-aisle policy negotiation.",
-    "facebookPost": "Following recent election losses that relegated the party to the minority, House Republicans have selected Representative Jim Jordan of Ohio as their next leader. Official accounts present the vote as a routine realignment following a challenging electoral cycle.\n\nHowever, elevated leadership roles for aggressive oversight figures reveal a deeper tactical pivot. Rather than restructuring their legislative agenda to win back suburban voters, House Republicans are doubling down on confrontation. With Jordan at the helm, the minority caucus intends to leverage committee investigations, subpoena powers, and parliamentary maneuvers to disrupt the majority's policy agenda.\n\nDoes choosing an aggressive oversight champion over a policy architect signal that party caucuses now prioritize political warfare over legislative compromise?\n\nSource: AP News\n\n#PowerAndSociety #USPolitics #Blindspot",
-    "telegramPost": "<b>JIM JORDAN ELECTED HOUSE REPUBLICAN MINORITY LEADER</b>\n\n• <b>What happened:</b> Representative Jim Jordan of Ohio was elected by House Republicans to lead their caucus as Minority Leader following election losses.\n• <b>Why it matters:</b> The choice reflects a shift toward aggressive oversight and parliamentary obstruction over traditional legislative negotiation, cementing the influence of the party's populist flank.\n• <b>What is next:</b> Expect escalated committee battles, expanded investigative inquiries into federal agencies, and heightened friction surrounding upcoming statutory spending deadlines.",
-    "linkedInPost": "The election of Representative Jim Jordan as House Minority Leader underscores a critical strategic pivot within the Republican congressional caucus following recent election losses. From a macro-governance perspective, leadership selection dictates whether a minority party operates as a negotiating bloc or an operational counterweight.\n\nJordan’s rise signals that the House minority will prioritize investigative oversight, regulatory friction, and strict fiscal pushback over bipartisan policy alignment. For corporate stakeholders, sovereign rating agencies, and defense planners, this shift indicates heightened political risk around routine fiscal mechanisms, including budget appropriations and statutory debt ceilings.\n\nAs regulatory scrutiny and legislative gridlock intensify, market actors must prepare for reduced predictability in federal policy execution and capital allocation.\n\nSource: AP News\n\n#USCongress #Governance #Blindspot",
-    "blueskyPost": "House Republicans chose Rep. Jim Jordan as minority leader after election losses, signaling a shift toward aggressive oversight over policy compromise. #Blindspot #PowerAndSociety",
-    "copies": {
-      "facebook": "Following recent election losses that relegated the party to the minority, House Republicans have selected Representative Jim Jordan of Ohio as their next leader. Official accounts present the vote as a routine realignment following a challenging electoral cycle.\n\nHowever, elevated leadership roles for aggressive oversight figures reveal a deeper tactical pivot. Rather than restructuring their legislative agenda to win back suburban voters, House Republicans are doubling down on confrontation. With Jordan at the helm, the minority caucus intends to leverage committee investigations, subpoena powers, and parliamentary maneuvers to disrupt the majority's policy agenda.\n\nDoes choosing an aggressive oversight champion over a policy architect signal that party caucuses now prioritize political warfare over legislative compromise? #PowerAndSociety #USPolitics #Blindspot",
-      "telegram": "<b>JIM JORDAN ELECTED HOUSE REPUBLICAN MINORITY LEADER</b>\n\n• <b>What happened:</b> Representative Jim Jordan of Ohio was elected by House Republicans to lead their caucus as Minority Leader following election losses.\n• <b>Why it matters:</b> The choice reflects a shift toward aggressive oversight and parliamentary obstruction over traditional legislative negotiation, cementing the influence of the party's populist flank.\n• <b>What is next:</b> Expect escalated committee battles, expanded investigative inquiries into federal agencies, and heightened friction surrounding upcoming statutory spending deadlines.",
-      "bluesky": "House Republicans chose Rep. Jim Jordan as minority leader after election losses, signaling a shift toward aggressive oversight over policy compromise. #Blindspot #PowerAndSociety",
-      "linkedIn": "The election of Representative Jim Jordan as House Minority Leader underscores a critical strategic pivot within the Republican congressional caucus following recent election losses. From a macro-governance perspective, leadership selection dictates whether a minority party operates as a negotiating bloc or an operational counterweight.\n\nJordan’s rise signals that the House minority will prioritize investigative oversight, regulatory friction, and strict fiscal pushback over bipartisan policy alignment. For corporate stakeholders, sovereign rating agencies, and defense planners, this shift indicates heightened political risk around routine fiscal mechanisms, including budget appropriations and statutory debt ceilings.\n\nAs regulatory scrutiny and legislative gridlock intensify, market actors must prepare for reduced predictability in federal policy execution and capital allocation. #USCongress #Governance #Blindspot"
-    },
-    "article": {
-      "slug": "house-republicans-select-jim-jordan-command-0utm",
-      "title": "House Republicans Select Jim Jordan to Command Minority Caucus After Election Losses",
-      "dek": "Representative Jim Jordan of Ohio secures the top Republican leadership post in the House of Representatives. The decision signals a strategic retreat into high-intensity oversight and institutional confrontation.",
-      "keyFacts": [
-        "Representative Jim Jordan of Ohio was elected House Republican Minority Leader following recent election losses.",
-        "The leadership vote occurred during closed-door organizational meetings following the congressional midterm results.",
-        "House Republicans will transition into the minority in the upcoming term after losing key competitive districts.",
-        "Jordan previously chaired the House Judiciary Committee, focusing heavily on federal agency oversight and investigations."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "House Republicans selected Representative Jim Jordan of Ohio to lead their caucus in the minority for the upcoming Congress, as reported by AP News and corroborated by PBS, NBC News, and The Washington Post. The election followed internal party deliberations after recent congressional election losses stripped Republicans of their House majority.",
-            "Jordan, a founding member of the House Freedom Caucus who gained prominence through his confrontational style on congressional committees, secured the leadership role during closed-door organizational meetings in Washington. His elevation puts a vocal proponent of aggressive government oversight at the head of the minority conference."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "The leadership vote comes in the direct aftermath of electoral setbacks that flipped control of the House of Representatives. When parties lose majorities, internal leadership battles typically expose fundamental ideological fractures between pragmatists advocating for policy recalibration and hardliners seeking ideological purity.",
-            "According to reporting from NBC News and The Washington Post, Jordan prevailed by organizing a unified conservative coalition within the conference. His election reflects the ongoing structural transformation of the House Republican caucus over the past decade, wherein traditional legislative dealmakers have systematically yielded influence to combatative oversight figures."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "Mainstream political coverage frames Jordan's leadership victory as a standard party organizational shift following an election defeat. What remains unaddressed in standard commentary is the operational consequence of this leadership selection on the function of the U.S. House of Representatives.",
-            "By elevating Jordan to minority leader, House Republicans have effectively signaled that their primary instrument of power will not be legislative compromise, but institutional friction. Minority caucuses possess significant procedural mechanisms to delay legislation, force recorded votes on divisive amendments, and leverage committee positions to conduct aggressive inquiries into executive branch functions. Jordan's tenure will likely transform the minority leadership office into an operational hub for procedural warfare."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "The primary beneficiaries of this election are the populist and oversight-focused factions within the Republican conference, who now hold the top leadership apparatus and direct control over committee ranking member assignments. Conservative advocacy groups and media networks gain a reliable legislative ally positioned to challenge majority initiatives.",
-            "Conversely, moderate and suburban Republicans face elevated political headwinds. Rebuilding a majority in swing districts historically requires demonstrated legislative output and fiscal pragmatism, both of which may be sidelined in favor of high-profile oversight battles. Bipartisan coalition builders within both parties lose a potential negotiating partner for large-scale structural legislation."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "In the coming months, attention will focus on how Jordan organizes the minority apparatus ahead of mandatory statutory deadlines, including federal funding bills and debt limit renegotiations. His approach to committee ranking member assignments will also indicate the party's priority investigative targets.",
-            "Furthermore, observers will monitor whether Jordan can maintain discipline across a diverse minority conference that includes both hardline conservatives and swing-district caucus members facing tough re-election prospects in the next cycle."
-          ]
-        }
-      ],
-      "tags": [
-        "Jim Jordan",
-        "House Republicans",
-        "US Congress",
-        "Minority Leader",
-        "Congressional Oversight",
-        "Power shifts"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "title": "Rep. Jim Jordan of Ohio elected to lead House Republicans in the minority",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOM05VZzZyNlNlZUNTWllYRTl1M0pnaFYzQXZaYjVYQjFrUXFLMzR5YS1Hc0NLNGI1UGd3SzQyVjFwZGdsY3lnVkg1SDdhcVVUbjk3OW8wcnZmSDVrS3JUZXoybDJYb2JUZl9UdzNfd3ZWMGNvTG1vYzAtZkRwQUpteWlPWF8wb2t4RGtzSDRneWZuU0RKZVozWHdXeUJRN3h1Y3FjZkhVZ1RleWk0M1N5Qg?oc=5"
-        },
-        {
-          "name": "PBS",
-          "title": "House Republicans pick Ohio Rep. Jim Jordan to lead them in the minority",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX1czRVdhZEJ0bmprd2NvTXQzTDJGYzV0S21CekpZOHZfd2hLUTQ2MlNQUjdadmRUYmduVlFpU1pjMFdaUjhHNjFmbThsWVZONUwtMWZiUEtQWTlHeHVOVDBTMEpkWko2UUpNRkVBdXRFaTdhSjZCWFlBZjFjSXVjUEl3TDRUUjZySzFhWnlwNkxJVGdRN1pEWjlWMjdHZDFpSEttMjRIa3BycWo0VnfSAbMBQVVfeXFMTkZNWUFRdkkwT1gwRzlJangxcndDZk1NR0Jkd0d3VVZ4cUhMdlpTSUVuWWlkdkYtNzlsbWNOWG5sZ3lFQ25mam5pVGJ4NVdSZEZEOHJwb3Z2X0tZOUUtTUphQWVFUURKTDZqU013dC1xLTRleTM4RTNLZ1RObHJ5NDJIQzhMSkkwUm15NjlRQ1N3aDVKcHNlSmRFU0ZPY2oxX3QtUFBrY0t1cUVHQzVreVFEYkk?oc=5"
-        },
-        {
-          "name": "NBC News",
-          "title": "House Republicans elect Rep. Jim Jordan as their next leader following election losses",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSFBKelhaVVFlZVBNM3p1ZGgzVDBEQnlHRWxDTG9EV2xKdTRfbFNsUXN3RmpqUk1NY2tKNlE1V1JsZVhuQk9xY3BEODNxT21nZnpFTDhhV3N4dHlxdnBMSjFJUUZwMzl3UUJpRDMxWTdnN0xhQWt6c1Z2VVF4ZHZpWXRoSWpQOTh2S3kzOEpKVWZ3eEFrY19yenV6dlVLS1JJNFdmNjVSTFZVU2VC?oc=5"
-        },
-        {
-          "name": "The Washington Post",
-          "title": "House Republicans elect Jim Jordan to serve as minority leader next year",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaXRIeEYxWHlYVkJUdVFOZzc3aFdDNzZkWmMyOGhBTnFKamdyYW9xSWp3TkZ0NF94ZVdFeENyb3FWN2VXRzVycTA0cGZLVmxCSHQtaTg0VXhPVlYxeW9SbXppVzhNWkFDdkp6OE5BSG1yRnIyd0VVOXY0UnczcDU1dEt4T09kY3NRNzVMcmlpcmt4YTZtZlU5cG5IdHprZzZLc1gzYWJucmpYV3VyRnlYQlhXMjBkNUdYU2c?oc=5"
-        },
-        {
-          "name": "MPR News",
-          "title": "Rep. Jim Jordan of Ohio elected to lead House Republicans in the the minority",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUjlwUnZiQ2FKeXhjMHdFa1ZhaGw5ZHpiYk0zZlZra1I4M003ZXlwYW9nVVJWVzZUVDV5MTZpVTFHekE5ZzNUdzVPTjIyWDM5XzNvR055TkZVb0QyaEFXa3ZzaG9KZlcxU09lcTZfRENpM2VNd1FOTy1Ia182VGJHN0FBWWJEZ1R5UXJjQkN4alRVaXdPMjhmZkdCYnBKN0JWMkFubHpiYjV5dmwzeVNRMTBnaUNmbnVY?oc=5"
-        }
-      ],
-      "wordCount": 494
-    },
-    "videoScript": {
-      "hook": "House Republicans just picked Jim Jordan to lead them in the minority.",
-      "beats": [
-        "After election losses cost them the House majority, Republicans elected Ohio Representative Jim Jordan as minority leader.",
-        "Jordan previously made his mark leading high-profile congressional investigations against federal agencies.",
-        "Here is the catch: choosing an oversight fighter over a dealmaker signals a shift toward procedural warfare over policy compromise."
-      ],
-      "close": "Read our full analysis on the strategic shift at the link in bio."
-    },
-    "rawImageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-11/261108-republican-leadership-scalise-thune-jordan-mn-1525-99ff41.jpg",
-    "sourceVideo": {
-      "provider": "youtube",
-      "id": "9-rOpUNuNpw",
-      "title": "House Republicans Just Picked Jim Jordan as Minority Leader. Here's What That Decision Tells You.",
-      "channel": "Lisa Remillard",
-      "license": "cc-by"
-    },
-    "status": "published",
-    "createdAt": "2026-11-11T11:32:10.068Z",
-    "cardImageUrl": "/news-cards/news-o83qa4hox-1794396730069.jpg",
-    "reelCoverUrl": "/news-cards/news-o83qa4hox-1794396730639-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-o83qa4hox-1794396731179-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/house-republicans-select-jim-jordan-command-0utm/",
-    "publishedAt": "2026-11-11T13:26:54.499Z"
   }
 ]
