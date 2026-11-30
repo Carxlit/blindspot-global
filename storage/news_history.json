@@ -262,9 +262,39 @@
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYjB2NnM1cS05Um9QSnV2YVNmUDFVRVRmb3c0S2FvN3VpRjcyWmh4Zk5XLTI4c1JzY1JhS1d0TnVreHhYUnNWc3RDVlllZEVMeGl0MFk4US1vRElVS0pRZ0I0TGIxVmVZSldnRVBVQnI3VURaSnU0TzVSd2I2Z2lWYTFPZC0?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQWRyM0NQRDdFNTJsMVZKTzVoMEd3UXpzOWZQYjZSejZXc29xbVA3emVPcC1XV0lSMnRXWWhObmJ6cDJrMTdzV005ZVJlT3Z2UGJLWTBNeDE1T0hsOUtXNkp4T3VtV0VJeE83SkFUTjZlTkxRYUI5NTNPdTVsek5RNWdaSXM0Q3FCM1JRM2x1UlhaSzk0bWxkWFdHdw?oc=5",
     "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcW1wcHA0dHlYby1pM0J3d3Nyd0gtTWtoMks0VURBY2FhSWQ0eW85bHpzYzA4NGUzdTdpMWZtVndweHRidVpab0VkVjBFTkgwdVl5cEtlV3cxejJXWV9GRFNqZEs4dzhKbTJ0Z0FiT01ocjdrelc4bmFQUVU3ZkJMWVkwajZsZnhDbmUtZWFES3FqN2Eyb2E2Q3BaZ3c?oc=5"
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcW1wcHA0dHlYby1pM0J3d3Nyd0gtTWtoMks0VURBY2FhSWQ0eW85bHpzYzA4NGUzdTdpMWZtVndweHRidVpab0VkVjBFTkgwdVl5cEtlV3cxejJXWV9GRFNqZEs4dzhKbTJ0Z0FiT01ocjdrelc4bmFQUVU3ZkJMWVkwajZsZnhDbmUtZWFES3FqN2Eyb2E2Q3BaZ3c?oc=5",
+    "https://www.france24.com/en/africa/20261130-ebola-death-toll-tops-6-000-dr-congo-worst-outbreak"
   ],
   "processedSignatures": [
+    {
+      "title": "CONGO EBOLA OUTBREAK SURPASSES 6,000 DEATHS AMID ONGOING CONFLICT",
+      "normalizedTokens": [
+        "congo",
+        "ebola",
+        "outbreak",
+        "surpasses",
+        "000",
+        "deaths",
+        "ongoing",
+        "conflict"
+      ],
+      "date": "2026-11-30T05:01:59.866Z"
+    },
+    {
+      "title": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
+      "normalizedTokens": [
+        "ebola",
+        "death",
+        "toll",
+        "tops",
+        "000",
+        "congo",
+        "worst",
+        "outbreak",
+        "record"
+      ],
+      "date": "2026-11-30T05:01:59.864Z"
+    },
     {
       "title": "SPECTRUM TELECOM OUTAGE DISABLES NORFOLK CITY JAIL SYSTEMS",
       "normalizedTokens": [
@@ -7171,30 +7201,6 @@
         "sexuales"
       ],
       "date": "2026-11-09T18:36:41.065Z"
-    },
-    {
-      "title": "FRANCE ACCUSES IRAN OF CYBERATTACK ON SUPERMARKET FRIDGES",
-      "normalizedTokens": [
-        "france",
-        "accuses",
-        "iran",
-        "cyberattack",
-        "supermarket",
-        "fridges"
-      ],
-      "date": "2026-11-09T17:27:50.134Z"
-    },
-    {
-      "title": "France accuses Iran of cyberattack on supermarket fridges",
-      "normalizedTokens": [
-        "france",
-        "accuses",
-        "iran",
-        "cyberattack",
-        "supermarket",
-        "fridges"
-      ],
-      "date": "2026-11-09T17:27:50.134Z"
     }
   ]
 }
