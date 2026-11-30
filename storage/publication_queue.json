@@ -24335,5 +24335,138 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-11-30T02:09:06.927Z"
+  },
+  {
+    "id": "queue-1796008802265-zmiyo",
+    "news": {
+      "id": "k8bw22f0n",
+      "originalUrl": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcW1wcHA0dHlYby1pM0J3d3Nyd0gtTWtoMks0VURBY2FhSWQ0eW85bHpzYzA4NGUzdTdpMWZtVndweHRidVpab0VkVjBFTkgwdVl5cEtlV3cxejJXWV9GRFNqZEs4dzhKbTJ0Z0FiT01ocjdrelc4bmFQUVU3ZkJMWVkwajZsZnhDbmUtZWFES3FqN2Eyb2E2Q3BaZ3c?oc=5",
+      "originalTitle": "Spectrum outage affects technology at the Norfolk City Jail",
+      "sourceName": "WAVY.com",
+      "category": "TECHNOLOGY & AI",
+      "urgencyScore": 74,
+      "headline": "SPECTRUM TELECOM OUTAGE DISABLES NORFOLK CITY JAIL SYSTEMS",
+      "subHeadline": "A regional connectivity blackout by Spectrum temporarily disrupted operational technology and communications at the Norfolk City Jail before service was fully restored.",
+      "blindSpotAngle": "While municipal outages are routinely framed as routine technical glitches, reliance on single-provider commercial ISPs for correctional facilities exposes single points of failure in municipal critical infrastructure. Disrupted surveillance, processing, and emergency communications highlight how privatization and lack of redundant networks create unaccountable public safety vulnerabilities.",
+      "facebookPost": "A Spectrum network outage recently knocked out critical technology and communications systems at the Norfolk City Jail before telecommunications engineers restored service. Official communications treated the event as a minor technical hiccup, emphasizing that normal operations quickly resumed.\n\nThe underlying issue lies deeper than temporary connectivity loss. Correctional facilities increasingly depend on digitized surveillance, inmate management databases, and cloud-connected security protocols. Relying on commercial Internet service providers without mandated high-availability redundancy creates quiet vulnerabilities where public safety meets private infrastructure.\n\nShould vital municipal security systems be allowed to operate on single-provider commercial broadband networks without strict state-enforced redundancy standards?\n\nSource: WAVY.com\n\n#Infrastructure #TechSecurity #Blindspot",
+      "telegramPost": "<b>SPECTRUM TELECOM OUTAGE DISABLES NORFOLK CITY JAIL SYSTEMS</b>\n\n• <b>What happened:</b> A Spectrum network outage temporarily disrupted essential technology and communication systems at the Norfolk City Jail before service was restored.\n• <b>Why it matters:</b> Modern correctional facilities rely heavily on digital access control and internal monitoring systems, making third-party commercial ISP failures a direct threat to operational continuity.\n• <b>What is next:</b> Municipalities face growing pressure to mandate redundant failover networks for critical penal and law enforcement infrastructure to prevent single-point disruptions.",
+      "linkedInPost": "The recent connectivity blackout at the Norfolk City Jail caused by a Spectrum broadband failure underscores an accelerating risk profile in municipal infrastructure management. As public sector entities digitize administrative, surveillance, and access control workflows, reliance on commercial telecommunications providers creates hidden single-point dependencies.\n\nWithout mandated carrier-neutral redundancy, software-defined failover protocols, and strict service-level agreements for correctional and public safety facilities, routine commercial outages translate directly into operational exposure. Risk managers and municipal planners must reassess third-party network vulnerabilities within public safety architecture.\n\nSource: WAVY.com\n\n#Infrastructure #RiskManagement #Blindspot",
+      "blueskyPost": "A Spectrum outage disabled Norfolk City Jail systems, exposing how critical security infrastructure relies on single-provider commercial broadband without redundant backups. #Infrastructure #Blindspot",
+      "copies": {
+        "facebook": "A Spectrum network outage recently knocked out critical technology and communications systems at the Norfolk City Jail before telecommunications engineers restored service. Official communications treated the event as a minor technical hiccup, emphasizing that normal operations quickly resumed.\n\nThe underlying issue lies deeper than temporary connectivity loss. Correctional facilities increasingly depend on digitized surveillance, inmate management databases, and cloud-connected security protocols. Relying on commercial Internet service providers without mandated high-availability redundancy creates quiet vulnerabilities where public safety meets private infrastructure.\n\nShould vital municipal security systems be allowed to operate on single-provider commercial broadband networks without strict state-enforced redundancy standards?\n\n#Infrastructure #TechSecurity #Blindspot",
+        "telegram": "<b>SPECTRUM TELECOM OUTAGE DISABLES NORFOLK CITY JAIL SYSTEMS</b>\n\n• <b>What happened:</b> A Spectrum network outage temporarily disrupted essential technology and communication systems at the Norfolk City Jail before service was restored.\n• <b>Why it matters:</b> Modern correctional facilities rely heavily on digital access control and internal monitoring systems, making third-party commercial ISP failures a direct threat to operational continuity.\n• <b>What is next:</b> Municipalities face growing pressure to mandate redundant failover networks for critical penal and law enforcement infrastructure to prevent single-point disruptions.",
+        "bluesky": "A Spectrum outage disabled Norfolk City Jail systems, exposing how critical security infrastructure relies on single-provider commercial broadband without redundant backups. #Infrastructure #Blindspot",
+        "linkedIn": "The recent connectivity blackout at the Norfolk City Jail caused by a Spectrum broadband failure underscores an accelerating risk profile in municipal infrastructure management. As public sector entities digitize administrative, surveillance, and access control workflows, reliance on commercial telecommunications providers creates hidden single-point dependencies.\n\nWithout mandated carrier-neutral redundancy, software-defined failover protocols, and strict service-level agreements for correctional and public safety facilities, routine commercial outages translate directly into operational exposure. Risk managers and municipal planners must reassess third-party network vulnerabilities within public safety architecture.\n\n#Infrastructure #RiskManagement #Blindspot"
+      },
+      "article": {
+        "slug": "spectrum-outage-norfolk-city-jail-reveals-hnbd",
+        "title": "Spectrum outage at Norfolk City Jail reveals vulnerabilities in municipal tech reliance",
+        "dek": "A telecommunications failure temporarily disrupted operations at a Virginia correctional facility. The outage underscores the hidden risks of housing critical public safety systems on commercial broadband networks.",
+        "keyFacts": [
+          "A Spectrum telecommunications outage affected internal technology and communications systems at the Norfolk City Jail in Virginia.",
+          "Local reporting from WAVY.com and 13newsnow.com confirmed that Spectrum services were subsequently restored to the facility.",
+          "The incident temporarily impacted digital operations inside the correctional facility before normal service was re-established."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "According to reports by WAVY.com and 13newsnow.com, a network outage by telecommunications provider Spectrum disrupted operational technology at the Norfolk City Jail in Norfolk, Virginia. The blackout compromised key communication channels and technical systems within the facility before service was fully restored.",
+              "Local authorities and technical support teams worked to isolate the issue, while Spectrum engineers brought the network back online. Reporting confirmed that normal technological capabilities were re-established shortly after the disruption."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "Penal institutions across the United States have undergone extensive digital modernization over the last decade. Administrative functions, inmate processing, electronic monitoring, video visitation, and internal surveillance have increasingly migrated from isolated legacy systems to cloud-based and IP-driven architectures.",
+              "This shift promises operational efficiency and reduced personnel overhead. However, it also creates a structural dependency on commercial Internet service providers whose networks operate outside direct municipal control."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While public coverage focused on the prompt restoration of broadband services, the event highlights a systemic blind spot: the reliance of sensitive law enforcement facilities on single-provider commercial telecommunications infrastructure without mandatory carrier-neutral redundancies.",
+              "Unlike high-frequency trading firms or defense facilities, municipal correctional systems frequently lease standard commercial fiber links. When commercial providers experience routine routing errors or cable cuts, critical public safety infrastructure loses connectivity, exposing facilities to operational dead zones."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Commercial telecommunications vendors benefit from lucrative municipal contracts without facing rigorous regulatory penalties for routine service interruptions. Public sector clients absorb the entire operational risk when networks fail.",
+              "Conversely, local law enforcement agencies and municipal taxpayers bear the consequences of system vulnerability, risking administrative delays, compromised security protocols, and potential liability whenever essential digital networks collapse unexpectedly."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Future oversight will likely center on whether local governments begin instituting mandatory failover requirements for high-risk public facilities. As correctional and emergency infrastructure grows more integrated with digital cloud services, the pressure on municipal councils to audit vendor redundancy will intensify."
+            ]
+          }
+        ],
+        "tags": [
+          "Infrastructure",
+          "Telecommunications",
+          "Public Safety",
+          "Cybersecurity",
+          "Virginia",
+          "Blindspot"
+        ],
+        "sources": [
+          {
+            "name": "WAVY.com",
+            "title": "Spectrum outage affects technology at the Norfolk City Jail",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcW1wcHA0dHlYby1pM0J3d3Nyd0gtTWtoMks0VURBY2FhSWQ0eW85bHpzYzA4NGUzdTdpMWZtVndweHRidVpab0VkVjBFTkgwdVl5cEtlV3cxejJXWV9GRFNqZEs4dzhKbTJ0Z0FiT01ocjdrelc4bmFQUVU3ZkJMWVkwajZsZnhDbmUtZWFES3FqN2Eyb2E2Q3BaZ3c?oc=5"
+          },
+          {
+            "name": "13newsnow.com",
+            "title": "Spectrum service restored at Norfolk jail",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNdnFpZ2hJVmJDckd5ZUxrLWVhUzFjdWRiSkZtVV9aYWlwRzFvVnRIUERsVFgwQVl6VTVNLUlUbGt3TE5BakZ6RHdQZUM3dkJCOWR6N25Tajk0SlZzZXdSX0lpN3dzakhWWXBWbEVHX20wclFndkRWeEs2ZlBEZEhFRTVtREM0d2xpQWNSbUZEU0VCZ0tTckF1dE9sMkczeXVOTkptVEd0aThJcWNlX3ZLMlB4akoycVZGZko5aFFZQklSaW9TR0tRRVUzcXItOW96NC1MeQ?oc=5"
+          },
+          {
+            "name": "London School of Business and Research (LSBR)",
+            "title": "Spectrum outage affects technology at the Norfolk City Jail",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdkFNaDBfb1FNTldKNG1jYl9iRGdJRWpxM2QtTnpaTlgyb0ZXV3RwRDBXdW54VTR3Z1h2dVJTbUpWNFBMOGVqMjF6eFgwMk9MV1pMbWlhaGUwQWZMbFFlbWFDVWUwdENNRmpyeHJpTXlBelRtbEdrazZ0MHVyWW1GN3k5V2JFNkc1cFlUbF82cw?oc=5"
+          },
+          {
+            "name": "Yahoo",
+            "title": "Spectrum services restored after outage at the Norfolk City Jail",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTVQ5SU9ScG5DUHpFNTFoN3F4cnprSW52N1NQaDdkUklnU1ZWblNmdEpndHZfNzNKbWxkeTRsbFUxdndXN3JYak9TT0NoS1BiREdfVUMxbjZwbHpzRmh2bWpmNUNPYndDcF9jTE16amozYmM3eUVfaGkwM0hUSlBhRDktV3FMM2IzN0ZNR2N5SVdXclhMWVpycUw4VVpyd20yT0wxbUJPelpZQQ?oc=5"
+          }
+        ],
+        "wordCount": 336
+      },
+      "videoScript": {
+        "hook": "What happens when a key jail loses its internet connection entirely?",
+        "beats": [
+          "A Spectrum outage recently knocked out technology systems inside the Norfolk City Jail.",
+          "Modern prisons rely heavily on digital systems for access control and surveillance.",
+          "What nobody is talking about is how commercial broadband failures leave public safety facilities exposed to single points of failure."
+        ],
+        "close": "Read our full analysis on critical infrastructure risk at the link in bio."
+      },
+      "rawImageUrl": "https://s.yimg.com/lo/mysterio/api/c08f230ba7be28da7ff792187c7b31ecfaea48b9bd7e64c690b44498e3d52813/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwavy_articles_285%2Fb9c1454fa125e96a05eeb1b06318e818.jpg_up.jpg",
+      "status": "pending",
+      "createdAt": "2026-11-30T03:20:00.270Z",
+      "cardImageUrl": "/news-cards/news-k8bw22f0n-1796008800270.jpg",
+      "reelCoverUrl": "/news-cards/news-k8bw22f0n-1796008800784-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-k8bw22f0n-1796008801260-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/spectrum-outage-norfolk-city-jail-reveals-hnbd/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-11-30T12:15:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-11-30T03:20:02.265Z"
   }
 ]

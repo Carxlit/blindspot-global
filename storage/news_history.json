@@ -261,9 +261,37 @@
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYjB2NnM1cS05Um9QSnV2YVNmUDFVRVRmb3c0S2FvN3VpRjcyWmh4Zk5XLTI4c1JzY1JhS1d0TnVreHhYUnNWc3RDVlllZEVMeGl0MFk4US1vRElVS0pRZ0I0TGIxVmVZSldnRVBVQnI3VURaSnU0TzVSd2I2Z2lWYTFPZC0?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQWRyM0NQRDdFNTJsMVZKTzVoMEd3UXpzOWZQYjZSejZXc29xbVA3emVPcC1XV0lSMnRXWWhObmJ6cDJrMTdzV005ZVJlT3Z2UGJLWTBNeDE1T0hsOUtXNkp4T3VtV0VJeE83SkFUTjZlTkxRYUI5NTNPdTVsek5RNWdaSXM0Q3FCM1JRM2x1UlhaSzk0bWxkWFdHdw?oc=5",
-    "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168"
+    "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcW1wcHA0dHlYby1pM0J3d3Nyd0gtTWtoMks0VURBY2FhSWQ0eW85bHpzYzA4NGUzdTdpMWZtVndweHRidVpab0VkVjBFTkgwdVl5cEtlV3cxejJXWV9GRFNqZEs4dzhKbTJ0Z0FiT01ocjdrelc4bmFQUVU3ZkJMWVkwajZsZnhDbmUtZWFES3FqN2Eyb2E2Q3BaZ3c?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "SPECTRUM TELECOM OUTAGE DISABLES NORFOLK CITY JAIL SYSTEMS",
+      "normalizedTokens": [
+        "spectrum",
+        "telecom",
+        "outage",
+        "disables",
+        "norfolk",
+        "city",
+        "jail",
+        "systems"
+      ],
+      "date": "2026-11-30T03:20:02.280Z"
+    },
+    {
+      "title": "Spectrum outage affects technology at the Norfolk City Jail",
+      "normalizedTokens": [
+        "spectrum",
+        "outage",
+        "affects",
+        "technology",
+        "norfolk",
+        "city",
+        "jail"
+      ],
+      "date": "2026-11-30T03:20:02.278Z"
+    },
     {
       "title": "SEISMIC SWARM STRIKES LOS ANGELES BASIN OFFSHORE FAULTS",
       "normalizedTokens": [
@@ -7167,37 +7195,6 @@
         "fridges"
       ],
       "date": "2026-11-09T17:27:50.134Z"
-    },
-    {
-      "title": "TRUMP MEETS QATAR PREMIER AS IRAN WAR TALKS STALL",
-      "normalizedTokens": [
-        "trump",
-        "meets",
-        "qatar",
-        "premier",
-        "iran",
-        "war",
-        "talks",
-        "stall"
-      ],
-      "date": "2026-11-09T16:10:04.074Z"
-    },
-    {
-      "title": "Trump to meet Iran war mediator Qatar, no imminent deal seen to end the war",
-      "normalizedTokens": [
-        "trump",
-        "meet",
-        "iran",
-        "war",
-        "mediator",
-        "qatar",
-        "imminent",
-        "deal",
-        "seen",
-        "end",
-        "war"
-      ],
-      "date": "2026-11-09T16:10:04.073Z"
     }
   ]
 }
