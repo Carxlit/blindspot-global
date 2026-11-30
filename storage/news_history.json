@@ -273,6 +273,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "SPACEX DENIES IRANIAN FORCES USED STARLINK IN ATTACKS",
+      "normalizedTokens": [
+        "spacex",
+        "denies",
+        "iranian",
+        "forces",
+        "used",
+        "starlink",
+        "attacks"
+      ],
+      "date": "2026-11-30T14:26:38.520Z"
+    },
+    {
+      "title": "SpaceX says report Iran used Starlink to attack US forces is 'patently false'",
+      "normalizedTokens": [
+        "spacex",
+        "report",
+        "iran",
+        "used",
+        "starlink",
+        "attack",
+        "forces",
+        "patently",
+        "false"
+      ],
+      "date": "2026-11-30T14:26:38.518Z"
+    },
+    {
       "title": "FIRED GEORGIA TECH COACH TAKES TITLE IX TO SUPREME COURT",
       "normalizedTokens": [
         "fired",
@@ -7186,35 +7214,6 @@
         "rambo"
       ],
       "date": "2026-11-10T11:02:09.391Z"
-    },
-    {
-      "title": "THREE MONTHS AFTER COLOMBIA EARTHQUAKE, CITIZENS REPLACE STATE",
-      "normalizedTokens": [
-        "three",
-        "months",
-        "colombia",
-        "earthquake",
-        "citizens",
-        "replace",
-        "state"
-      ],
-      "date": "2026-11-10T05:46:53.684Z"
-    },
-    {
-      "title": "“La ayuda empieza a mermar”: tres meses del terremoto en Colombia, la solidaridad desplaza al gobierno",
-      "normalizedTokens": [
-        "ayuda",
-        "empieza",
-        "mermar",
-        "tres",
-        "meses",
-        "terremoto",
-        "colombia",
-        "solidaridad",
-        "desplaza",
-        "gobierno"
-      ],
-      "date": "2026-11-10T05:46:53.683Z"
     }
   ]
 }
