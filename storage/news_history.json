@@ -260,9 +260,32 @@
     "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTlZHa0o4YTdXZkgwYlJwQ2lmQ3ZvQ3FGOHZxcVZ5T281WGl5YUI1RE83NExhSmxEOVM2UEpjakoxWDhhMkdFY205VjNycnZuSGVKTlhJcjFsTXpvblVWRnJVVmF0ankyQXFQY0NiNU13aVU1cks5WFZNS2x4clpxZ1VzRmVuWVhUSElHT1JqZV94MjMwcGpwaF9QamRXRWtKRE41T19yQnVRZzVsR292NUZTbFl0NjNsMzItS0N0QWlVQUoxc3dJeFJRSQ?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYjB2NnM1cS05Um9QSnV2YVNmUDFVRVRmb3c0S2FvN3VpRjcyWmh4Zk5XLTI4c1JzY1JhS1d0TnVreHhYUnNWc3RDVlllZEVMeGl0MFk4US1vRElVS0pRZ0I0TGIxVmVZSldnRVBVQnI3VURaSnU0TzVSd2I2Z2lWYTFPZC0?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQWRyM0NQRDdFNTJsMVZKTzVoMEd3UXpzOWZQYjZSejZXc29xbVA3emVPcC1XV0lSMnRXWWhObmJ6cDJrMTdzV005ZVJlT3Z2UGJLWTBNeDE1T0hsOUtXNkp4T3VtV0VJeE83SkFUTjZlTkxRYUI5NTNPdTVsek5RNWdaSXM0Q3FCM1JRM2x1UlhaSzk0bWxkWFdHdw?oc=5"
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQWRyM0NQRDdFNTJsMVZKTzVoMEd3UXpzOWZQYjZSejZXc29xbVA3emVPcC1XV0lSMnRXWWhObmJ6cDJrMTdzV005ZVJlT3Z2UGJLWTBNeDE1T0hsOUtXNkp4T3VtV0VJeE83SkFUTjZlTkxRYUI5NTNPdTVsek5RNWdaSXM0Q3FCM1JRM2x1UlhaSzk0bWxkWFdHdw?oc=5",
+    "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582168"
   ],
   "processedSignatures": [
+    {
+      "title": "SEISMIC SWARM STRIKES LOS ANGELES BASIN OFFSHORE FAULTS",
+      "normalizedTokens": [
+        "seismic",
+        "swarm",
+        "strikes",
+        "angeles",
+        "basin",
+        "offshore",
+        "faults"
+      ],
+      "date": "2026-11-30T02:09:06.944Z"
+    },
+    {
+      "title": "M 4.0 - 5 km WSW of Hermosa Beach, CA",
+      "normalizedTokens": [
+        "wsw",
+        "hermosa",
+        "beach"
+      ],
+      "date": "2026-11-30T02:09:06.942Z"
+    },
     {
       "title": "RIGHT-WING BLOC OUSTS SANCHEZ IN SPANISH ELECTION",
       "normalizedTokens": [
@@ -7175,33 +7198,6 @@
         "war"
       ],
       "date": "2026-11-09T16:10:04.073Z"
-    },
-    {
-      "title": "BRITISH COMEDIAN RUSSELL BRAND SENTENCED TO PRISON",
-      "normalizedTokens": [
-        "british",
-        "comedian",
-        "russell",
-        "brand",
-        "sentenced",
-        "prison"
-      ],
-      "date": "2026-11-09T15:00:38.718Z"
-    },
-    {
-      "title": "British comedian Russell Brand sentenced to over 10 years for rape and sexual assault",
-      "normalizedTokens": [
-        "british",
-        "comedian",
-        "russell",
-        "brand",
-        "sentenced",
-        "years",
-        "rape",
-        "sexual",
-        "assault"
-      ],
-      "date": "2026-11-09T15:00:38.717Z"
     }
   ]
 }
