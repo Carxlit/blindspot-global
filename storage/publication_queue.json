@@ -1,163 +1,5 @@
 [
   {
-    "id": "queue-1794971125882-z684d",
-    "news": {
-      "id": "z8eip6l40",
-      "originalUrl": "https://www.marketwatch.com/story/coreweaves-stock-pops-even-as-nvidia-talks-up-a-disciplined-approach-to-financing-e7f00876?mod=mw_rss_topstories",
-      "originalTitle": "CoreWeave’s stock pops — even as Nvidia talks up a ‘disciplined’ approach to financing",
-      "sourceName": "MarketWatch",
-      "category": "GLOBAL ECONOMY",
-      "urgencyScore": 82,
-      "headline": "COREWAVE GAINS DESPITE NVIDIA FINANCING CAUTION",
-      "subHeadline": "CoreWeave's stock pops while Nvidia interim CEO Colette Kress signals a disciplined approach to customer financing.",
-      "blindSpotAngle": "While public markets celebrate immediate neocloud valuations, the underlying vendor-financing loop exposes structural credit risks. Neocloud expansion relies heavily on debt-backed infrastructure purchases tied directly to the hardware provider's balance sheet.",
-      "facebookPost": "CoreWeave shares have posted gains even as Nvidia leadership publicly emphasizes a highly disciplined approach toward customer financing and neocloud support. Public markets continue to price in uninterrupted growth for specialized cloud providers dependent on high-end hardware.\n\nYet beneath the market enthusiasm lies a tight feedback loop of vendor-backed expansion and leverage. When the hardware supplier acts as both architect and financial enabler, traditional risk metrics become obscured.\n\nHow sustainable is a capital expenditure cycle where infrastructure growth is funded by the ecosystem's primary beneficiary?\n\nSource: MarketWatch\n\n#GlobalEconomy #TechMarkets #Blindspot",
-      "telegramPost": "<b>COREWAVE GAINS DESPITE NVIDIA FINANCING CAUTION</b>\n\n• <b>What happened:</b> CoreWeave's stock rose despite Nvidia interim CEO Colette Kress stating the company will take a very strong look at customer financing.\n• <b>Why it matters:</b> It highlights the delicate financial architecture binding top-tier silicon suppliers to leveraged neocloud operators.\n• <b>What is next:</b> Markets will closely monitor whether hardware vendor scrutiny tightens liquidity for secondary infrastructure players.",
-      "linkedInPost": "The valuation resilience of specialized neoclouds amid tighter scrutiny on vendor financing warrants a closer look at tech sector capital flows. While Nvidia acknowledges the growing importance of neoclouds, management's stated discipline regarding financing exposure underscores latent counterparty risk. Investors should examine how hardware debt obligations circulate within the broader artificial intelligence infrastructure buildout.\n\nSource: MarketWatch\n\n#GlobalEconomy #VentureCapital #Blindspot",
-      "blueskyPost": "CoreWeave's stock pops even as Nvidia signals strict discipline in customer financing, masking underlying leverage risks in the neocloud boom. #GlobalEconomy #Blindspot",
-      "copies": {
-        "facebook": "CoreWeave shares have posted gains even as Nvidia leadership publicly emphasizes a highly disciplined approach toward customer financing and neocloud support. Public markets continue to price in uninterrupted growth for specialized cloud providers dependent on high-end hardware.\n\nYet beneath the market enthusiasm lies a tight feedback loop of vendor-backed expansion and leverage. When the hardware supplier acts as both architect and financial enabler, traditional risk metrics become obscured.\n\nHow sustainable is a capital expenditure cycle where infrastructure growth is funded by the ecosystem's primary beneficiary? #GlobalEconomy #TechMarkets #Blindspot",
-        "telegram": "<b>COREWAVE GAINS DESPITE NVIDIA FINANCING CAUTION</b>\n\n• <b>What happened:</b> CoreWeave's stock rose despite Nvidia interim CEO Colette Kress stating the company will take a very strong look at customer financing.\n• <b>Why it matters:</b> It highlights the delicate financial architecture binding top-tier silicon suppliers to leveraged neocloud operators.\n• <b>What is next:</b> Markets will closely monitor whether hardware vendor scrutiny tightens liquidity for secondary infrastructure players.",
-        "bluesky": "CoreWeave's stock pops even as Nvidia signals strict discipline in customer financing, masking underlying leverage risks in the neocloud boom. #GlobalEconomy #Blindspot",
-        "linkedIn": "The valuation resilience of specialized neoclouds amid tighter scrutiny on vendor financing warrants a closer look at tech sector capital flows. While Nvidia acknowledges the growing importance of neoclouds, management's stated discipline regarding financing exposure underscores latent counterparty risk. Investors should examine how hardware debt obligations circulate within the broader artificial intelligence infrastructure buildout. #GlobalEconomy #VentureCapital #Blindspot"
-      },
-      "article": {
-        "slug": "coreweave-stock-rises-nvidia-signals-tighter-brjn",
-        "title": "CoreWeave stock rises as Nvidia signals tighter scrutiny on infrastructure financing",
-        "dek": "CoreWeave shares advanced despite Nvidia leadership emphasizing a disciplined stance on customer financing. The dynamic highlights the complex financial dependencies powering the current artificial intelligence infrastructure wave.",
-        "keyFacts": [
-          "CoreWeave's stock popped according to MarketWatch reports.",
-          "Nvidia interim CEO Colette Kress stated neoclouds are increasingly important.",
-          "Nvidia announced it will take a very strong look at the customers it helps with financing."
-        ],
-        "sections": [
-          {
-            "heading": "What Happened",
-            "paragraphs": [
-              "CoreWeave's stock recently experienced an upward movement in public markets, according to MarketWatch coverage. The market reaction occurred concurrently with strategic remarks from Nvidia regarding its approach to capital deployment and customer backing.",
-              "During recent commentary, Nvidia interim CEO Colette Kress acknowledged that neocloud providers are increasingly important to the broader ecosystem. However, Kress simultaneously underscored that the chipmaker intends to take a very strong look at the specific customers it assists with financing."
-            ]
-          },
-          {
-            "heading": "The Context",
-            "paragraphs": [
-              "The relationship between hardware designers and specialized cloud providers has become a central pillar of the technology sector's recent expansion. Neoclouds require massive capital outlays to acquire advanced graphics processing units, often relying on complex financial arrangements, debt, or vendor-adjacent backing to fund data center buildouts.",
-              "As broader market observers and analytical outlets such as Derek Thompson and TradingView have debated, the sustainability of the artificial intelligence boom is intimately tied to how these capital expenditures are absorbed and serviced over multi-year horizons."
-            ]
-          },
-          {
-            "heading": "The Blind Spot",
-            "paragraphs": [
-              "Mainstream financial commentary frequently treats neocloud stock movements as straightforward gauges of demand for artificial intelligence compute. However, the blind spot lies in the circular nature of vendor-supported growth.",
-              "When hardware manufacturers provide financing or favorable terms to secure their own deployment pipelines, standard market signals can become distorted. Evaluating a neocloud provider purely on equity appreciation misses the structural leverage embedded in hardware-backed balance sheets."
-            ]
-          },
-          {
-            "heading": "Winners and Losers",
-            "paragraphs": [
-              "Dominant semiconductor suppliers retain ultimate pricing power and strategic optionality, allowing them to dictate terms to secondary operators. Meanwhile, neoclouds capture near-term market enthusiasm but shoulder substantial long-term infrastructure liabilities.",
-              "As financing standards tighten, smaller infrastructure contenders lacking direct balance-sheet support or elite tier backing may struggle to maintain parity with established players."
-            ]
-          },
-          {
-            "heading": "What to Watch",
-            "paragraphs": [
-              "Observers should monitor shifts in corporate debt structures among specialized cloud providers and any alterations in Nvidia's financing criteria. Future quarterly disclosures will reveal whether hardware scrutiny translates into restricted liquidity for high-growth compute providers."
-            ]
-          }
-        ],
-        "tags": [
-          "CoreWeave",
-          "Nvidia",
-          "Neoclouds",
-          "Global Economy",
-          "Tech Sector"
-        ],
-        "sources": [
-          {
-            "name": "MarketWatch",
-            "title": "CoreWeave’s stock pops — even as Nvidia talks up a ‘disciplined’ approach to financing",
-            "url": "https://www.marketwatch.com/story/coreweaves-stock-pops-even-as-nvidia-talks-up-a-disciplined-approach-to-financing-e7f00876?mod=mw_rss_topstories"
-          },
-          {
-            "name": "https://www.derekthompson.org/",
-            "title": "Did Jensen Huang Just Pop the AI Bubble?",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53NWo0bkgxSDhzQmJKMUJhRDdfSFh0aEstOVVOeFczTzNUQ09TeVpRZDVwa3F5Nm1SYnRBT3hrZmFPMlNKQk9vRTFBOHV4d3hOSk1ncTRxQzJOb0kyaDByTGZ2UmpkdlNBS3U4d0daQkFFQQ?oc=5"
-          },
-          {
-            "name": "TradingView",
-            "title": "Nvidia, AI, and the Tech Sector's Earnings Outlook",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaFY0VjJxcUdDbFVCVmJ2ZjBXLXJTQ3BhbUNDTllyV2xQV1EyVU1acjFmU0pTT2tFSFdBcDRjaFlBeVFQbDcxVzluRjZvODZOaVdvc3BfZEZ5LUdvOTlNZ21QZkdIamtCNEdad0RMcEpmbmc2WWpUTXNIOVVqUW9ib0VhUU5hS21GWkpEOTV5ajFEdDNtMXpmQ2diSXZzakY5dmx4S3prRQ?oc=5"
-          }
-        ],
-        "wordCount": 338
-      },
-      "videoScript": {
-        "hook": "CoreWeave stock is rising while Nvidia signals caution on financing.",
-        "beats": [
-          "Nvidia interim CEO Colette Kress noted that neoclouds are increasingly important to the market.",
-          "At the same time, the company announced a very strong look at customer financing.",
-          "The real question is how long leveraged infrastructure expansion can rely on vendor-backed support."
-        ],
-        "close": "Read the full analysis at the link in our bio."
-      },
-      "rawImageUrl": "https://images.mktw.net/im-40820095",
-      "sourceVideo": {
-        "provider": "youtube",
-        "id": "qGmghNwZqcc",
-        "title": "CoreWeave sparks AI cloud stock rally, lifts Nvidia",
-        "channel": "Reuters"
-      },
-      "status": "published",
-      "createdAt": "2026-11-18T03:05:23.267Z",
-      "cardImageUrl": "/news-cards/news-z8eip6l40-1794971123267.jpg",
-      "reelCoverUrl": "/news-cards/news-z8eip6l40-1794971123969-cover.jpg",
-      "instagramCardUrl": "/news-cards/news-z8eip6l40-1794971124630-ig.jpg",
-      "articleUrl": "https://blindspotglobal.pages.dev/news/coreweave-stock-rises-nvidia-signals-tighter-brjn/",
-      "publishedAt": "2026-11-18T12:21:22.570Z"
-    },
-    "channels": {
-      "facebook": true,
-      "telegram": false,
-      "bluesky": false,
-      "linkedIn": false,
-      "instagram": true,
-      "facebookReel": true,
-      "mastodon": false,
-      "threads": false,
-      "youtube": true
-    },
-    "scheduledFor": "2026-11-18T12:21:00.000Z",
-    "status": "published",
-    "attempts": 1,
-    "maxAttempts": 3,
-    "createdAt": "2026-11-18T03:05:25.882Z",
-    "lastAttemptAt": "2026-11-18T12:21:15.371Z",
-    "results": {
-      "facebook": {
-        "success": true,
-        "postId": "122110574295539825",
-        "simulated": false
-      },
-      "instagram": {
-        "success": false,
-        "skipped": true,
-        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
-      },
-      "facebookReel": {
-        "success": false,
-        "skipped": true,
-        "error": "Noticia sin video libre: solo post con imagen"
-      },
-      "youtube": {
-        "success": false,
-        "skipped": true,
-        "error": "YouTube: tope diario de 3 Shorts alcanzado"
-      }
-    },
-    "publishedAt": "2026-11-18T12:21:22.570Z"
-  },
-  {
     "id": "queue-1794978088856-8emc6",
     "news": {
       "id": "t4y1ibx3u",
@@ -23682,12 +23524,13 @@
         "title": "Nvidia's Huang Faces New Reckoning Before Congress",
         "channel": "Bloomberg Television"
       },
-      "status": "pending",
+      "status": "published",
       "createdAt": "2026-12-01T03:12:12.275Z",
       "cardImageUrl": "/news-cards/news-kg1zh9ek7-1796094732275.jpg",
       "reelCoverUrl": "/news-cards/news-kg1zh9ek7-1796094733959-cover.jpg",
       "instagramCardUrl": "/news-cards/news-kg1zh9ek7-1796094734607-ig.jpg",
-      "articleUrl": "https://blindspotglobal.pages.dev/news/nvidia-chief-executive-faces-congressional-scrutiny-81ud/"
+      "articleUrl": "https://blindspotglobal.pages.dev/news/nvidia-chief-executive-faces-congressional-scrutiny-81ud/",
+      "publishedAt": "2026-12-01T12:21:26.465Z"
     },
     "channels": {
       "facebook": true,
@@ -23701,10 +23544,34 @@
       "youtube": true
     },
     "scheduledFor": "2026-12-01T12:21:00.000Z",
-    "status": "queued",
-    "attempts": 0,
+    "status": "published",
+    "attempts": 1,
     "maxAttempts": 3,
-    "createdAt": "2026-12-01T03:12:16.061Z"
+    "createdAt": "2026-12-01T03:12:16.061Z",
+    "lastAttemptAt": "2026-12-01T12:21:15.432Z",
+    "results": {
+      "facebook": {
+        "success": true,
+        "postId": "122115714393539825",
+        "simulated": false
+      },
+      "instagram": {
+        "success": false,
+        "skipped": true,
+        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: solo post con imagen"
+      },
+      "youtube": {
+        "success": false,
+        "skipped": true,
+        "error": "YouTube: tope diario de 3 Shorts alcanzado"
+      }
+    },
+    "publishedAt": "2026-12-01T12:21:26.465Z"
   },
   {
     "id": "queue-1796101308354-clp92",
@@ -24493,6 +24360,148 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-01T11:16:21.390Z",
+    "igDeferred": true
+  },
+  {
+    "id": "queue-1796127686394-mqvhz",
+    "news": {
+      "id": "kg1zh9ek7",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "originalTitle": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "sourceName": "BBC Business",
+      "category": "GLOBAL ECONOMY",
+      "urgencyScore": 88,
+      "headline": "NVIDIA CEO FACES CONGRESS OVER ALLEGED CHINESE CHIP LEAKS",
+      "subHeadline": "Jensen Huang appears before a closed-door Congressional hearing following his reinstatement as CEO just 11 days after resigning over personal conduct. Lawmakers are investigating whether Singapore-based Megaspeed served as a conduit for illicit microchip exports to China.",
+      "blindSpotAngle": "While public scrutiny centers on executive personal conduct, the core conflict revolves around structural enforcement vulnerabilities in American technology containment strategies. Corporate incentive structures in semiconductor giant Nvidia inherently clash with unilateral export control policies enacted since 2022, creating shadow distribution channels through intermediary hubs like Singapore.",
+      "facebookPost": "Nvidia CEO Jensen Huang is appearing before US lawmakers in a closed-door congressional hearing following revelations of an extramarital affair with an executive linked to Singapore-based Megaspeed. While official narratives portray the inquiry as a matter of personal executive oversight and corporate governance, the national security implications run far deeper.\n\nThe core issue for Washington is whether Megaspeed, Nvidia's primary buyer in Southeast Asia, functioned as a backdoor channel to bypass export restrictions on advanced AI semiconductors enacted in 2022. As US tech controls attempt to restrict Beijing's military AI capabilities, the economic pressure on semiconductor firms to maintain lucrative Asian market access creates persistent geopolitical friction.\n\nCan unilateral export bans effectively constrain global semiconductor supply chains when commercial incentives actively favor grey-market compliance?\n\nSource: BBC Business\n\n📖 Full analysis & sources in the first comment 👇\n\n#Nvidia #GlobalEconomy #Blindspot",
+      "telegramPost": "<b>NVIDIA CEO FACES CONGRESS OVER ALLEGED CHINESE CHIP LEAKS</b>\n\n• <b>What happened:</b> Jensen Huang testified before US lawmakers behind closed doors following his reinstatement as Nvidia CEO just 11 days after resigning over a scandal involving an alleged Chinese intelligence operative.\n• <b>Why it matters:</b> Investigators are examining whether Singapore customer Megaspeed was used to bypass 2022 export controls and illicitly transfer high-powered AI microchips to Beijing.\n• <b>What is next:</b> Congress will evaluate tighter supply chain tracking mandates and enforcement mechanisms that could restrict semiconductor trade across Southeast Asia.",
+      "linkedInPost": "The congressional hearing surrounding Nvidia chief executive Jensen Huang highlights the growing fragility of global semiconductor supply chain governance. While media attention has focused on executive conduct, institutional risk analysts must look at the structural trade vectors. The investigation probes whether Singapore-based distributor Megaspeed facilitated grey-market transfers of restricted AI processors to China, circumventing controls instituted in 2022.\n\nFor multinational technology firms, managing sovereign risk is no longer limited to legal compliance; it requires real-time forensic oversight of second-tier distribution networks. As Washington prepares potential regulatory expansions, semiconductor manufacturers face compounding compliance costs and potential revenue contraction in Asian markets.\n\nSource: BBC Business\n\nFull analysis: https://blindspotglobal.pages.dev/news/nvidia-chief-executive-faces-congressional-scrutiny-81ud/\n\n#Semiconductors #GlobalEconomy #Blindspot",
+      "blueskyPost": "Jensen Huang's congressional inquiry reveals the failure of tech export controls: commercial incentives continue to drive AI chip leakages into restricted markets via regional proxies. #GlobalEconomy #Blindspot",
+      "copies": {
+        "facebook": "Nvidia CEO Jensen Huang is appearing before US lawmakers in a closed-door congressional hearing following revelations of an extramarital affair with an executive linked to Singapore-based Megaspeed. While official narratives portray the inquiry as a matter of personal executive oversight and corporate governance, the national security implications run far deeper.\n\nThe core issue for Washington is whether Megaspeed, Nvidia's primary buyer in Southeast Asia, functioned as a backdoor channel to bypass export restrictions on advanced AI semiconductors enacted in 2022. As US tech controls attempt to restrict Beijing's military AI capabilities, the economic pressure on semiconductor firms to maintain lucrative Asian market access creates persistent geopolitical friction.\n\nCan unilateral export bans effectively constrain global semiconductor supply chains when commercial incentives actively favor grey-market compliance?\n\n#Nvidia #GlobalEconomy #Blindspot",
+        "telegram": "<b>NVIDIA CEO FACES CONGRESS OVER ALLEGED CHINESE CHIP LEAKS</b>\n\n• <b>What happened:</b> Jensen Huang testified before US lawmakers behind closed doors following his reinstatement as Nvidia CEO just 11 days after resigning over a scandal involving an alleged Chinese intelligence operative.\n• <b>Why it matters:</b> Investigators are examining whether Singapore customer Megaspeed was used to bypass 2022 export controls and illicitly transfer high-powered AI microchips to Beijing.\n• <b>What is next:</b> Congress will evaluate tighter supply chain tracking mandates and enforcement mechanisms that could restrict semiconductor trade across Southeast Asia.",
+        "bluesky": "Jensen Huang's congressional inquiry reveals the failure of tech export controls: commercial incentives continue to drive AI chip leakages into restricted markets via regional proxies. #GlobalEconomy #Blindspot",
+        "linkedIn": "The congressional hearing surrounding Nvidia chief executive Jensen Huang highlights the growing fragility of global semiconductor supply chain governance. While media attention has focused on executive conduct, institutional risk analysts must look at the structural trade vectors. The investigation probes whether Singapore-based distributor Megaspeed facilitated grey-market transfers of restricted AI processors to China, circumventing controls instituted in 2022.\n\nFor multinational technology firms, managing sovereign risk is no longer limited to legal compliance; it requires real-time forensic oversight of second-tier distribution networks. As Washington prepares potential regulatory expansions, semiconductor manufacturers face compounding compliance costs and potential revenue contraction in Asian markets.\n\n#Semiconductors #GlobalEconomy #Blindspot"
+      },
+      "article": {
+        "slug": "nvidia-chief-executive-faces-congressional-scrutiny-81ud",
+        "title": "Nvidia Chief Executive Faces Congressional Scrutiny Over Alleged Asian Supply Chain Leakage",
+        "dek": "Jensen Huang appeared before a closed-door US congressional panel following his swift reinstatement as chief executive. The inquiry focuses on potential illicit exports of advanced semiconductors to China through regional buyers.",
+        "keyFacts": [
+          "Jensen Huang was reinstated as Nvidia CEO 11 days after his initial resignation.",
+          "The US government instituted strict export controls on advanced microchips to China in 2022.",
+          "Singapore-based Megaspeed is Nvidia's largest buyer of AI microchips in Southeast Asia.",
+          "Beijing officially denied all allegations of espionage associated with the inquiry."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "Nvidia chief executive officer Jensen Huang appeared before a closed-door US congressional hearing on Tuesday to answer questions regarding potential national security compromises. The testimony follows Huang's unexpected reinstatement as head of the semiconductor firm just 11 days after resigning over personal conduct allegations. According to BBC Business reporting, lawmakers questioned Huang regarding his relationship with Alice Huang, the former head of Singapore-based firm Megaspeed. Despite Beijing's official denials of espionage, US officials are probing whether the personal connection facilitated unauthorized access to restricted technology."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "Since 2022, the US government has enforced strict unilateral export restrictions on advanced microchips to limit China's technological and military modernization. Megaspeed has operated as Nvidia's primary corporate client for advanced artificial intelligence hardware in Southeast Asia. The congressional inquiry seeks to determine if Megaspeed served as an intermediary buyer designed to channel high-performance graphics processing units past federal regulatory barriers into mainland Chinese enterprises."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "Mainstream coverage has largely framed the scandal through the lens of executive governance and corporate intrigue. However, the critical vulnerability lies in the economic design of contemporary semiconductor supply chains. The astronomical commercial margins on high-end AI microchips create enormous financial incentives for third-party distributors to establish illicit secondary markets. Federal export control frameworks rely heavily on self-reporting and downstream compliance, leaving significant structural blind spots in intermediary transit hubs like Singapore."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Washington hawk factions and federal intelligence agencies gain leverage to push for stricter regulatory oversight and mandatory end-user tracking protocols across global supply chains. Conversely, Nvidia and major semiconductor manufacturers face severe operational headwinds, including heightened compliance overhead and potential structural loss of access to lucrative Asian markets, where demand for cutting-edge computing infrastructure remains exceptionally high."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "The immediate indicator of regulatory escalation will be whether Congress mandates real-time hardware telemetry tracking on exported chips, as recently discussed by industry executives. Additionally, any formal sanctions directed at intermediate distribution firms in Southeast Asia will signal a broader policy shift toward aggressive secondary enforcement against neutral trade hubs."
+            ]
+          }
+        ],
+        "tags": [
+          "Nvidia",
+          "Semiconductors",
+          "Supply Chains",
+          "US Politics",
+          "Global Trade",
+          "Blindspot"
+        ],
+        "sources": [
+          {
+            "name": "BBC Business",
+            "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+            "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMzh1cTRMLTh0ckpNcklyRGROazhZR2dQU2JDSFpqUU1mLU9KZVBLVVhlZEVhMWFtVmpKd28zeFBWOWR2MmdfLXN5M29QTjFZX1JlMUtvem9MV3VJUW9oeW1YQmprQ2lPZ2hmTmN6cFBzQWpHT2duYWMycUgwRkZfcDJSb0ItU1ppaWxV?oc=5"
+          },
+          {
+            "name": "The Times",
+            "title": "Nvidia vows to track chips as Jensen Huang prepares to face Congress",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOamtsTFR3WnNpYkQzVmFHLVBlOGFQRnRZMjFyZWdTNHM3UVJ2MWhNcTBPb2xNbzUzOGpKM01Vc1ljWndFektRdEhvYUFRWEFzZ1h1QXRVNGl6YkhILU1vV1hjZGg5dkpSd3o3TGpTc2txb21ES1BFSFBYbmdnWEZjYl84ZlVHOFJSR29TSDFITndxdUtkWVJ0NGRvcjlKVHloejdv?oc=5"
+          },
+          {
+            "name": "BBC",
+            "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10UDhORG9uNDNSWWhkblplTnY3R3QwNGNZdWw5UXB5cGYyVC1XUUJtVXFnTXZBM05OaVJuRGxXMk5mUTJsY2ZvN2RLdjdUbWlSMnYxSElSVWZJNjBGRkE?oc=5"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "Nvidia’s Jensen Huang to face US Congress: Three big questions",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNay1qbFJLb0owOVl1Nk5ReDNLeU1QUGdmcGF6eHJkWnJUNHRUVmpTamIwV3A1Z1RCbWhudDl5REY0cklHeVhneEI1Nm9CV1VsU1h3ZkNBWDFESmxCN1RlczFEdW5EeG1xSGlpeEhaQ21OaEVvT3lmWmpXSnFmWldSTmFWdFRseFRJVTY3V0tFSlQ0Y0tfODk0U1dBODRHdHlmNlpOSjZoeVhXQVZ3cVE?oc=5"
+          }
+        ],
+        "wordCount": 360
+      },
+      "videoScript": {
+        "hook": "Why is Nvidia's chief executive testifying before Congress behind closed doors?",
+        "beats": [
+          "Jensen Huang returned as chief executive just 11 days after resigning over personal conduct allegations.",
+          "Lawmakers suspect his relationship with a distributor enabled grey-market chip exports to China, bypassing controls set in 2022.",
+          "The hidden story is how corporate profit incentives routinely breach federal technology export restrictions."
+        ],
+        "close": "Read our full geopolitical analysis at the link in bio."
+      },
+      "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/faf2/live/3afcf8f0-ed2b-11f1-9d8e-95de2b0bfcb5.jpg",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "oLfHwzNB1qg",
+        "title": "Nvidia's Huang Faces New Reckoning Before Congress",
+        "channel": "Bloomberg Television"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-01T03:12:12.275Z",
+      "cardImageUrl": "/news-cards/news-kg1zh9ek7-1796094732275.jpg",
+      "reelCoverUrl": "/news-cards/news-kg1zh9ek7-1796094733959-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-kg1zh9ek7-1796094734607-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/nvidia-chief-executive-faces-congressional-scrutiny-81ud/"
+    },
+    "channels": {
+      "facebook": false,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": false,
+      "mastodon": false,
+      "threads": false,
+      "youtube": false
+    },
+    "scheduledFor": "2026-12-01T23:00:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-01T12:21:26.394Z",
     "igDeferred": true
   }
 ]
