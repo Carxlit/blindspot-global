@@ -278,9 +278,38 @@
     "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmNWMXAyMG5ORTEtSmNuRDF5bXY0dXdldlktSzhLdUhmUDZhcWE0bUd5UDBTVHVVV05xVWxFN3VPMldfU3Jqc0hRYkg1Wjh0TExKOEtmcng3OFpDRE1PUEtKWXpJakRVTG00bWswYmhUcjdNSkM1dThlOExxZll5Y3oxSkxsdHFKTGxMX0NFWkVkSlpNYW02UzN3QlY?oc=5",
     "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
-    "https://www.europapress.es/internacional/noticia-menos-seis-supuestos-narcoterroristas-muertos-nuevo-bombardeo-eeuu-contra-embarcacion-mar-caribe-20261201033124.html"
+    "https://www.europapress.es/internacional/noticia-menos-seis-supuestos-narcoterroristas-muertos-nuevo-bombardeo-eeuu-contra-embarcacion-mar-caribe-20261201033124.html",
+    "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies"
   ],
   "processedSignatures": [
+    {
+      "title": "FORMER NFL STAR HALOTI NGATA DIES AT AGE FORTY TWO",
+      "normalizedTokens": [
+        "former",
+        "nfl",
+        "star",
+        "haloti",
+        "ngata",
+        "dies",
+        "age",
+        "forty",
+        "two"
+      ],
+      "date": "2026-12-01T06:31:44.071Z"
+    },
+    {
+      "title": "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
+      "normalizedTokens": [
+        "haloti",
+        "ngata",
+        "super",
+        "bowl",
+        "champion",
+        "ravens",
+        "dies"
+      ],
+      "date": "2026-12-01T06:31:44.069Z"
+    },
     {
       "title": "US STRIKE IN CARIBBEAN PUSHES CAMPAIGN DEATH TO 250",
       "normalizedTokens": [
@@ -7177,36 +7206,6 @@
         "hike"
       ],
       "date": "2026-11-10T20:17:30.812Z"
-    },
-    {
-      "title": "XPENG PREPARES LOW-ALTITUDE VEHICLE LAUNCH FOR CHINESE MARKET",
-      "normalizedTokens": [
-        "xpeng",
-        "prepares",
-        "low",
-        "altitude",
-        "vehicle",
-        "launch",
-        "chinese",
-        "market"
-      ],
-      "date": "2026-11-10T19:00:43.045Z"
-    },
-    {
-      "title": "‘Flying cars’ could launch in China next summer, maker of two-seat model says",
-      "normalizedTokens": [
-        "flying",
-        "cars",
-        "launch",
-        "china",
-        "next",
-        "summer",
-        "maker",
-        "two",
-        "seat",
-        "model"
-      ],
-      "date": "2026-11-10T19:00:43.045Z"
     }
   ]
 }
