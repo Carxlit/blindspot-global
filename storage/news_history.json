@@ -275,9 +275,36 @@
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWZoVlBJUld0YzhmdFpUX09oelRfdXRDcnRTZFFpTW9JQ0NfRG1ac1NyOVN2Q3hMaHdhSXlUNHpJdnJ5Z0ZfUFl3bTZhMDZpaDRYNGNOSGZNeE1hWXBYZFo5THZ5LWFESG1nWDNES1BaX0U1VW5WZklWQXh3SU4zN0JiUG1jQWxRQTQ2cmc0dmJMQ081azJ6c09iY01tWjlNVXk1Vm5fbDdWZ1ZncWZuX2h0NDY?oc=5",
     "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmNWMXAyMG5ORTEtSmNuRDF5bXY0dXdldlktSzhLdUhmUDZhcWE0bUd5UDBTVHVVV05xVWxFN3VPMldfU3Jqc0hRYkg1Wjh0TExKOEtmcng3OFpDRE1PUEtKWXpJakRVTG00bWswYmhUcjdNSkM1dThlOExxZll5Y3oxSkxsdHFKTGxMX0NFWkVkSlpNYW02UzN3QlY?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "US MILITARY KILLS SIX IN CARIBBEAN DRUG STRIKE",
+      "normalizedTokens": [
+        "military",
+        "kills",
+        "six",
+        "caribbean",
+        "drug",
+        "strike"
+      ],
+      "date": "2026-12-01T05:01:48.365Z"
+    },
+    {
+      "title": "US military kills 6 in strike on alleged drug boat in Caribbean Sea",
+      "normalizedTokens": [
+        "military",
+        "kills",
+        "strike",
+        "alleged",
+        "drug",
+        "boat",
+        "caribbean",
+        "sea"
+      ],
+      "date": "2026-12-01T05:01:48.364Z"
+    },
     {
       "title": "NVIDIA CEO FACES CONGRESS OVER ALLEGED CHINESE CHIP LEAKS",
       "normalizedTokens": [
@@ -7178,28 +7205,6 @@
         "station"
       ],
       "date": "2026-11-10T16:48:44.284Z"
-    },
-    {
-      "title": "ANTHROPIC TARGETS 1.4 TRILLION DOLLAR VALUATION IN IPO",
-      "normalizedTokens": [
-        "anthropic",
-        "targets",
-        "trillion",
-        "dollar",
-        "valuation",
-        "ipo"
-      ],
-      "date": "2026-11-10T15:34:06.365Z"
-    },
-    {
-      "title": "Anthropic targets $1.4 trillion IPO",
-      "normalizedTokens": [
-        "anthropic",
-        "targets",
-        "trillion",
-        "ipo"
-      ],
-      "date": "2026-11-10T15:34:06.364Z"
     }
   ]
 }

@@ -1623,5 +1623,10 @@
     "relevant": true,
     "reason": "The image depicts Jensen Huang, the NVIDIA CEO central to the news story.",
     "at": "2026-12-01T03:12:10.734Z"
+  },
+  "b1dc39215dfc9f31:06iay28c2": {
+    "relevant": true,
+    "reason": "The image depicts US military personnel, matching the subject of the news headline about a US military operation.",
+    "at": "2026-12-01T05:01:45.701Z"
   }
 }

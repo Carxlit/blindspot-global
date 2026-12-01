@@ -1,5 +1,86 @@
 [
   {
+    "slug": "us-military-interdiction-kills-six-alleged-wiwx",
+    "path": "news/us-military-interdiction-kills-six-alleged-wiwx/",
+    "title": "US Military Interdiction Kills Six on Alleged Drug Craft in Caribbean",
+    "headline": "US MILITARY KILLS SIX IN CARIBBEAN DRUG STRIKE",
+    "dek": "A lethal maritime strike against a suspected drug boat marks a sharp shift in counter-narcotics tactics. The move expands military rules of engagement within international transit corridors.",
+    "category": "POWER & SOCIETY",
+    "sourceName": "AP News",
+    "image": "img/us-military-interdiction-kills-six-alleged-wiwx.jpg",
+    "photo": "img/us-military-interdiction-kills-six-alleged-wiwx-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "vlHIPaJuLL0",
+      "title": "US Strikes Another 'Narco Boat' in the Caribbean — 6 Killed as Death Toll Nears 250",
+      "channel": "Newsroom Minute"
+    },
+    "publishedAt": "2026-12-01T05:01:48.256Z",
+    "article": {
+      "slug": "us-military-interdiction-kills-six-alleged-wiwx",
+      "title": "US Military Interdiction Kills Six on Alleged Drug Craft in Caribbean",
+      "dek": "A lethal maritime strike against a suspected drug boat marks a sharp shift in counter-narcotics tactics. The move expands military rules of engagement within international transit corridors.",
+      "keyFacts": [
+        "A U.S. military strike in the Caribbean Sea killed 6 individuals onboard an alleged drug boat.",
+        "The incident was reported by AP News following defense sector operational updates.",
+        "The operation occurred in international maritime transit zones used for regional smuggling."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to AP News, U.S. military forces conducted a strike against a vessel suspected of drug trafficking in the Caribbean Sea, resulting in six deaths. Defense officials identified the target as an illicit craft navigating international waters.",
+            "The engagement represents a direct kinetic attack against a maritime asset suspected of moving narcotics toward North American markets. No casualties among U.S. personnel were reported during the encounter."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Maritime counter-narcotics operations in the Caribbean historically relied on law enforcement agencies, such as the U.S. Coast Guard, conducting boardings, seizures, and arrests in cooperation with international partners.",
+            "Over recent years, intelligence integration between defense and civilian agencies has led to heavier military involvement. However, lethal strikes against civilian-type craft remain exceptional interventions compared to standard interdiction and prosecution protocols."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Mainstream reporting frames this event as a routine victory in the war on drugs. What goes unsaid is the fundamental shift in legal doctrine when armed forces utilize direct lethal strike capability against criminal suspects in international waters.",
+            "By destroying vessels rather than intercepting them, judicial processes, evidentiary gathering, and intelligence extraction are completely bypassed. This operational shift normalizes military destruction as a substitute for international legal extraditions."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Defense agencies gain expanded operational latitude and justify heavier military force deployment in civilian transit zones. The approach signals uncompromising kinetic deterrence to transnational smuggling syndicates.",
+            "Conversely, international legal norms and regional civilian authorities lose leverage. The practice sets a precedent where suspect craft can be neutralized without public evidentiary review or judicial oversight."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Monitor reactions from Caribbean sovereign states regarding military action within shared maritime approaches. Key indicators include potential changes to joint interdiction treaties and naval patrol rules.",
+            "Watch for subsequent defense releases to determine whether direct kinetic strikes become standard operating procedure for maritime drug interdictions going forward."
+          ]
+        }
+      ],
+      "tags": [
+        "Caribbean",
+        "Military",
+        "CounterNarcotics",
+        "Security",
+        "Maritime"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "title": "US military kills 6 in strike on alleged drug boat in Caribbean Sea",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmNWMXAyMG5ORTEtSmNuRDF5bXY0dXdldlktSzhLdUhmUDZhcWE0bUd5UDBTVHVVV05xVWxFN3VPMldfU3Jqc0hRYkg1Wjh0TExKOEtmcng3OFpDRE1PUEtKWXpJakRVTG00bWswYmhUcjdNSkM1dThlOExxZll5Y3oxSkxsdHFKTGxMX0NFWkVkSlpNYW02UzN3QlY?oc=5"
+        }
+      ],
+      "wordCount": 322
+    },
+    "blindSpot": "While presented as routine maritime interdiction, the deployment of lethal military strikes against suspected civilian smuggling craft expands wartime rules of engagement into law enforcement domains. This escalation bypasses judicial extradition procedures and sets a precedent for direct military action against non-state criminal networks in international transit corridors."
+  },
+  {
     "slug": "nvidia-chief-executive-faces-congressional-scrutiny-81ud",
     "path": "news/nvidia-chief-executive-faces-congressional-scrutiny-81ud/",
     "title": "Nvidia Chief Executive Faces Congressional Scrutiny Over Alleged Asian Supply Chain Leakage",
