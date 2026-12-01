@@ -272,9 +272,34 @@
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEZxdlk2UmNwX0FqTjQwaGt6R3p2bU04MmlhNE01UEVGVkl6ZHhMRkdJUDRjNEphdU8tejh6TXppWVJGSjQ2UUsxNEZ6OHZaWFVBVjJXYmJ4YS03Y2VoMExLV0FsZzAwZV9BbEd0WFRKRV9NZWd2WGpMMXlkZndROGpXejlmZDFoTTA4dkhaWkFHV3pRdVpDVFoya3IzQTQ?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQnZxRmFKbUZ3MzlQbkVBelZtN05pdlBHVjcxUXpBVTM5eEhGenkxbms4OGc0Q2l6ZGVnazRreU9idlRXWlVUVFRydDVLQXlGZnVOQlJJbTlBcXBrbTFoMXotaUQ2N2xPem9TenNPeG1uMV9YTElyd1VyRDltWUk3VGtoV0VJVFpQSDZ4eV9lRU55LURsLXQtOEZOSF9jTTR1enpnbV9idGF0ZWI5bFE?oc=5",
     "https://www.thehindu.com/news/international/trump-administration-issues-new-warning-to-us-companies-about-risks-in-china/article71762744.ece",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5"
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWZoVlBJUld0YzhmdFpUX09oelRfdXRDcnRTZFFpTW9JQ0NfRG1ac1NyOVN2Q3hMaHdhSXlUNHpJdnJ5Z0ZfUFl3bTZhMDZpaDRYNGNOSGZNeE1hWXBYZFo5THZ5LWFESG1nWDNES1BaX0U1VW5WZklWQXh3SU4zN0JiUG1jQWxRQTQ2cmc0dmJMQ081azJ6c09iY01tWjlNVXk1Vm5fbDdWZ1ZncWZuX2h0NDY?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "INTERNATIONAL CRIMINAL COURT MEETS UNDER US SANCTIONS THREAT",
+      "normalizedTokens": [
+        "international",
+        "criminal",
+        "court",
+        "meets",
+        "sanctions",
+        "threat"
+      ],
+      "date": "2026-12-01T00:56:36.122Z"
+    },
+    {
+      "title": "International Criminal Court meets under cloud of US sanctions",
+      "normalizedTokens": [
+        "international",
+        "criminal",
+        "court",
+        "meets",
+        "cloud",
+        "sanctions"
+      ],
+      "date": "2026-12-01T00:56:36.119Z"
+    },
     {
       "title": "FEDERAL JUDGE TEMPORARILY STALLS FORT HOOD SHOOTER EXECUTION",
       "normalizedTokens": [
@@ -7177,35 +7202,6 @@
         "ukraine"
       ],
       "date": "2026-11-10T13:40:25.477Z"
-    },
-    {
-      "title": "CHINA TRADE SURPLUS SURPASSES ONE TRILLION DOLLARS ON AI EXPORTS",
-      "normalizedTokens": [
-        "china",
-        "trade",
-        "surplus",
-        "surpasses",
-        "one",
-        "trillion",
-        "dollars",
-        "exports"
-      ],
-      "date": "2026-11-10T12:39:13.498Z"
-    },
-    {
-      "title": "China's trade surplus soars past $1 trillion as AI boom powers exports",
-      "normalizedTokens": [
-        "china",
-        "trade",
-        "surplus",
-        "soars",
-        "past",
-        "trillion",
-        "boom",
-        "powers",
-        "exports"
-      ],
-      "date": "2026-11-10T12:39:13.497Z"
     }
   ]
 }
