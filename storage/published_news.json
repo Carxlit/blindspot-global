@@ -1,5 +1,127 @@
 [
   {
+    "id": "ew13wdmmv",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+    "originalTitle": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+    "sourceName": "BBC Business",
+    "category": "TECHNOLOGY & AI",
+    "urgencyScore": 88,
+    "headline": "NVIDIA AI DOMINANCE HITS TURBULENCE AMID GOVERNANCE AND GEOPOLITICAL SHOCKS",
+    "subHeadline": "After becoming the world's first $5tn company, Nvidia's market capitalization pulled back to $3.6tn following governance upheaval involving CEO Jensen Huang and intervention by US President Donald Trump.",
+    "blindSpotAngle": "While financial coverage focuses on personal drama and stock market volatility, the key blind spot is the total concentration of global AI hardware infrastructure within a single corporation. Political intervention to stabilize corporate leadership signals that national security apparatuses now view proprietary GPU architecture as vital state infrastructure rather than a standard commercial product.",
+    "facebookPost": "Nvidia's meteoric rise from a 1993 3D gaming chip designer to a sovereign-grade AI infrastructure provider reached an unprecedented peak of $5tn before settling around $3.6tn. Beyond the commercial metrics—climbing from a $9bn market capitalization in 2011 to powering global data centers for generative AI—the true inflection point lies in how corporate leadership has become entwined with state intelligence concerns.\n\nThe brief resignation and subsequent reinstatement of CEO Jensen Huang following executive controversy and direct intervention by US President Donald Trump reveals a stark reality. Nvidia's microchips are no longer just consumer tech hardware; they constitute the foundation of national computing power. When state executive power steps in to stabilize corporate management, the illusion of an independent commercial market dissolves.\n\nAs national security priorities dictate corporate survival, can private technology monopolies maintain public trust while operating under implicit state protection?\n\nSource: BBC Business\n\n#Blindspot #Technology #AI",
+    "telegramPost": "<b>NVIDIA AI DOMINANCE HITS TURBULENCE AMID GOVERNANCE AND GEOPOLITICAL SHOCKS</b>\n\n• <b>What happened:</b> Nvidia reached a historic market capitalization peak of $5tn before pulling back to $3.6tn following governance instability surrounding CEO Jensen Huang and his subsequent reinstatement following US presidential intervention.\n• <b>Why it matters:</b> The episode demonstrates that proprietary AI hardware has transitioned from high-growth tech equity to critical state infrastructure, prompting direct geopolitical intervention to secure leadership continuity.\n• <b>What is next:</b> Expect increased state oversight, defense-contract integration, and mandatory supply-chain diversification pressures on hardware architectures powering global data centers.",
+    "linkedInPost": "The valuation trajectory of Nvidia—rising from $9bn in 2011 to a peak of $5tn before adjusting to $3.6tn—serves as a case study in structural concentration risk. As data center expansion for generative AI drives global hardware demand, the reliance on a single supplier for high-performance GPUs creates profound macroeconomic and national security vulnerabilities.\n\nRecent governance disruptions and subsequent presidential intervention to preserve leadership highlight how deep tech infrastructure has crossed the threshold into national sovereignty. Executives and institutional investors must evaluate country risk, supply chain bottlenecks, and the regulatory consequences of state-backed hardware monopolies.\n\nSource: BBC Business\n\n#Blindspot #GlobalEconomy #TechStrategy",
+    "blueskyPost": "Nvidia reached $5tn before falling to $3.6tn after executive scandal triggered presidential intervention. AI hardware is no longer just private tech—it's vital state infrastructure. #Blindspot #TechAI",
+    "copies": {
+      "facebook": "Nvidia's meteoric rise from a 1993 3D gaming chip designer to a sovereign-grade AI infrastructure provider reached an unprecedented peak of $5tn before settling around $3.6tn. Beyond the commercial metrics—climbing from a $9bn market capitalization in 2011 to powering global data centers for generative AI—the true inflection point lies in how corporate leadership has become entwined with state intelligence concerns.\n\nThe brief resignation and subsequent reinstatement of CEO Jensen Huang following executive controversy and direct intervention by US President Donald Trump reveals a stark reality. Nvidia's microchips are no longer just consumer tech hardware; they constitute the foundation of national computing power. When state executive power steps in to stabilize corporate management, the illusion of an independent commercial market dissolves.\n\nAs national security priorities dictate corporate survival, can private technology monopolies maintain public trust while operating under implicit state protection?\n\n#Blindspot #Technology #AI",
+      "telegram": "<b>NVIDIA AI DOMINANCE HITS TURBULENCE AMID GOVERNANCE AND GEOPOLITICAL SHOCKS</b>\n\n• <b>What happened:</b> Nvidia reached a historic market capitalization peak of $5tn before pulling back to $3.6tn following governance instability surrounding CEO Jensen Huang and his subsequent reinstatement following US presidential intervention.\n• <b>Why it matters:</b> The episode demonstrates that proprietary AI hardware has transitioned from high-growth tech equity to critical state infrastructure, prompting direct geopolitical intervention to secure leadership continuity.\n• <b>What is next:</b> Expect increased state oversight, defense-contract integration, and mandatory supply-chain diversification pressures on hardware architectures powering global data centers.",
+      "bluesky": "Nvidia reached $5tn before falling to $3.6tn after executive scandal triggered presidential intervention. AI hardware is no longer just private tech—it's vital state infrastructure. #Blindspot #TechAI",
+      "linkedIn": "The valuation trajectory of Nvidia—rising from $9bn in 2011 to a peak of $5tn before adjusting to $3.6tn—serves as a case study in structural concentration risk. As data center expansion for generative AI drives global hardware demand, the reliance on a single supplier for high-performance GPUs creates profound macroeconomic and national security vulnerabilities.\n\nRecent governance disruptions and subsequent presidential intervention to preserve leadership highlight how deep tech infrastructure has crossed the threshold into national sovereignty. Executives and institutional investors must evaluate country risk, supply chain bottlenecks, and the regulatory consequences of state-backed hardware monopolies.\n\n#Blindspot #GlobalEconomy #TechStrategy"
+    },
+    "article": {
+      "slug": "inside-nvidia-s-trillion-dollar-ai-monopoly-dt8f",
+      "title": "Inside Nvidia's Trillion-Dollar AI Monopoly and Its Emerging Geopolitical Vulnerabilities",
+      "dek": "Nvidia's explosive growth from gaming graphics to powering the global AI boom has turned its chip architecture into critical national infrastructure. However, executive instability and political intervention expose the fragility of concentrated tech power.",
+      "keyFacts": [
+        "Founded in 1993 for 3D gaming graphics, Nvidia's market value rose from $9bn in 2011 to $100bn in 2018 and $800bn in 2021.",
+        "The 2022 launch of ChatGPT sparked massive demand for data centers powered by Nvidia GPUs, pushing valuation to a peak of $5tn in October.",
+        "Following personal controversies and resignation, CEO Jensen Huang was reinstated after direct intervention by US President Donald Trump.",
+        "Nvidia's market capitalization currently sits at approximately $3.6tn after recent share price declines."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Nvidia has established itself as the indispensable backbone of the generative artificial intelligence expansion, supplying the specialized hardware required to train and run massive computational models across global data centers.",
+            "However, according to BBC Business, the company experienced sharp volatility after founder and Chief Executive Officer Jensen Huang resigned amid revelations regarding personal conduct, only to be reinstated shortly thereafter following an intervention by US President Donald Trump. Nvidia's market capitalization, which briefly reached $5tn in October, subsequently retracted to approximately $3.6tn."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Established in 1993, Nvidia spent decades perfecting graphics processing units (GPUs) primarily tailored for 3D rendering in personal computers and video games. By late November 2011, the firm maintained a modest market capitalization of $9bn, expanding to $100bn in 2018 and $800bn by 2021 as its parallel processing architecture found early applications in scientific computing and autonomous systems.",
+            "The inflection point arrived in late 2022 with the public launch of OpenAI's ChatGPT. As tech conglomerates raced to deploy generative AI chatbots, demand for data center infrastructure outfitted with thousands of interconnected Nvidia chips skyrocketed, propelling the firm past Apple and Microsoft to become the world's most valuable enterprise."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Beyond standard market metrics and personal executive drama lies a significant structural vulnerability: the total centralization of global AI capabilities within a single commercial entity. Mainstream coverage framed Huang's temporary departure and rapid reinstatement through the lens of corporate intrigue, ignoring the profound geopolitical signaling behind presidential intervention.",
+            "The immediate executive involvement to protect company leadership indicates that Washington no longer treats Nvidia as a routine private corporation. Proprietary GPU architecture and software ecosystems have become strategic national assets, rendering their governance directly tied to US technological supremacy and defense intelligence posture."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The primary beneficiaries remain Nvidia's early strategic partners and data center operators who secured long-term allocations of silicon hardware during the initial compute rush. Conversely, foreign state competitors and rival hardware vendors face mounting barriers to entry, compounded by potential US export controls designed to safeguard advanced semiconductor technologies.",
+            "The cost of this concentration is borne by the broader technology ecosystem, which remains vulnerable to single-point-of-failure risks—whether derived from supply chain chokepoints in East Asia or governance disruptions inside Santa Clara headquarters."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Observer emphasis will shift toward regulatory scrutiny regarding Nvidia's market dominance and potential anti-competitive bundling practices in enterprise software. Furthermore, institutional investors are closely monitoring whether state oversight will formalize through export restrictions or national security directives governing next-generation chip designs.",
+            "As sovereign entities seek to construct localized computing clusters, tracking foreign efforts to develop alternative GPU architectures will determine whether Nvidia can sustain its multi-trillion-dollar monopoly through the decade."
+          ]
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Artificial Intelligence",
+        "Semiconductors",
+        "Jensen Huang",
+        "Geopolitics",
+        "Global Economy"
+      ],
+      "sources": [
+        {
+          "name": "BBC Business",
+          "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+          "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XNHhXZXU0SUE1cWgxNVdSRlA0MW1wa2F6SVBtN0I2QVVxallBeG1WaTNYR2RYcWpKWElqUExMREdxWGVLUnZWU25wbWl6LWxhNTIxSS1FZlpsN2pHOUE?oc=5"
+        },
+        {
+          "name": "The Tech Buzz",
+          "title": "Nvidia's Trillion-Dollar AI Pivot: From Gaming to Global Dominance",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQY0JfdVdGS2VULUlXQVB5clVfd296bTBJOGZrOWo3Q1Z0NGg3c1R0aEs2TjN5UEVRZnUxSDdRZm5NelRGcVM5VGQ2b0l6WFlIWWpGS1BRLUJZNURZSlpnNzdBNUE3V0tlTk8wZ2RhTmYwcXQxTTU4QjdhM2tHdVE5NlRtMTFJN2xYMFRPc1BibzA2UEhZTVhXSkx1M3ExVGM?oc=5"
+        },
+        {
+          "name": "BGNES",
+          "title": "How Nvidia became a trillion-dollar AI giant",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QZDlqUXVuQXUzbFpKZTBFeFEwbnVEQzJsZUFkdEJJZWY0OWtqTWQxNWE0WUstdnozdUZGcGdXWGRxZElJTklMemF2ZHNSMzNYN1BFRWs2dEZhdVdrRTZwNkNFck9nUVQ1c1Y0TGFqSHBTY2s0NjJ0UlpQN1dNdw?oc=5"
+        },
+        {
+          "name": "AOL.com",
+          "title": "Nvidia and others unveil plans for AI factory build-out in Israel",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB0eUR4M3RuZVdiWGhqMEtSQmx0dDhPcWl4ZDZjaWZRcm93MnRKUHdxdjN2NUxPRWFkYUt4QTBhZFJyamZhZGprQVByUVpHSnNmUzRsMFZxLUN0a0dsRjhDRzRZR3VJSXh5MmJvRzlMSnVhNkwxdGg1Ym1Ma1Atdw?oc=5"
+        }
+      ],
+      "wordCount": 468
+    },
+    "videoScript": {
+      "hook": "Nvidia became a $5tn giant, but its true power isn't just financial.",
+      "beats": [
+        "After powering the global AI boom, Nvidia reached a $5tn valuation before dropping to $3.6tn.",
+        "When CEO Jensen Huang briefly resigned, direct intervention by Donald Trump brought him back.",
+        "Here is the catch: Washington now treats chip architecture as vital state infrastructure."
+      ],
+      "close": "Read our full analysis on global AI dominance at the link in bio."
+    },
+    "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e5c2/live/d50bf7b0-ecf5-11f1-99a1-253766e7ad8b.png",
+    "status": "published",
+    "createdAt": "2026-12-01T02:04:24.994Z",
+    "cardImageUrl": "/news-cards/news-ew13wdmmv-1796090664994.jpg",
+    "reelCoverUrl": "/news-cards/news-ew13wdmmv-1796090665692-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-ew13wdmmv-1796090666397-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/inside-nvidia-s-trillion-dollar-ai-monopoly-dt8f/",
+    "publishedAt": "2026-12-01T11:16:21.448Z"
+  },
+  {
     "id": "5p25c8vfk",
     "originalUrl": "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies",
     "originalTitle": "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
@@ -24055,127 +24177,5 @@
     "instagramCardUrl": "/news-cards/news-uxfjtoooq-1794462395430-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/mexico-grants-diplomatic-asylum-lawyer-nadia-7g3w/",
     "publishedAt": "2026-11-12T05:49:26.898Z"
-  },
-  {
-    "id": "1qxqpimtm",
-    "originalUrl": "https://www.aljazeera.com/news/2026/11/12/amnesty-says-un-south-sudan-officials-failed-to-prevent-village-massacre?traffic_source=rss",
-    "originalTitle": "Amnesty says UN, South Sudan officials failed to prevent village massacre",
-    "sourceName": "Al Jazeera",
-    "category": "GEOPOLITICS",
-    "urgencyScore": 89,
-    "headline": "UN AND SOUTH SUDAN BLAMED FOR VILLAGE MASSACRE",
-    "subHeadline": "Amnesty International reports that authorities and UN peacekeepers failed to act on warnings before an armed attack killed more than 200 people in Abiemnom.",
-    "blindSpotAngle": "The massacre exposes the lethal consequences of the UN Security Council's decision to slash UNMISS troop levels from 17,000 to 12,000 amid budget constraints. While official reports focus on local ethnic tensions, the structural withdrawal of international security guarantees ahead of the December elections created the operational vacuum exploited by armed groups.",
-    "facebookPost": "Amnesty International has released a damning report revealing that both United Nations peacekeepers and South Sudanese authorities ignored clear intelligence warnings before a massive armed raid left over 200 people dead in the remote village of Abiemnom.\n\nWhile the UN mission pointed to severe budget constraints and a slashed mandate that forced peacekeepers to hunker down inside bases rather than project force, critics question why known escalation vectors from neighboring Mayom County were left unchecked.\n\nHow can international missions maintain legitimacy in fragile states when budget cuts directly compromise their core mandate of civilian protection?\n\nSource: Al Jazeera\n\n#Geopolitics #SouthSudan #Blindspot",
-    "telegramPost": "<b>UN AND SOUTH SUDAN BLAMED FOR VILLAGE MASSACRE</b>\n\n• <b>What happened:</b> Amnesty International reported that UN peacekeepers and South Sudanese authorities failed to act on advanced warnings before 1,000 to 1,500 armed men attacked the village of Abiemnom, killing more than 200 people.\n• <b>Why it matters:</b> The massacre underscores the dangerous operational fallout of the UN Security Council cutting the peacekeeping mission troop ceiling from 17,000 to 12,000, leaving remote areas entirely exposed ahead of contested elections.\n• <b>What is next:</b> With South Sudan scheduled to hold high-stakes elections on December 22, international monitors fear the breakdown of security will deal a final blow to the 2018 peace agreement.",
-    "linkedInPost": "The massacre in Abiemnom highlights a critical failure in international risk management and resource allocation. As the UN Security Council reduces troop ceilings for UNMISS from 17,000 to 12,000 under fiscal pressure, the ability to project stability in remote, volatile regions evaporates. For institutional investors and multinational actors monitoring sovereign risk in South Sudan, the upcoming December 22 elections represent a severe tipping point for a fragile state structure.\n\nSource: Al Jazeera\n\n#Geopolitics #GlobalEconomy #Blindspot",
-    "blueskyPost": "UN and South Sudan authorities ignored clear warnings before an armed raid killed over 200 people in Abiemnom, exposing the lethal cost of slashed peacekeeping mandates ahead of elections. #Blindspot #Geopolitics",
-    "copies": {
-      "facebook": "Amnesty International has released a damning report revealing that both United Nations peacekeepers and South Sudanese authorities ignored clear intelligence warnings before a massive armed raid left over 200 people dead in the remote village of Abiemnom.\n\nWhile the UN mission pointed to severe budget constraints and a slashed mandate that forced peacekeepers to hunker down inside bases rather than project force, critics question why known escalation vectors from neighboring Mayom County were left unchecked.\n\nHow can international missions maintain legitimacy in fragile states when budget cuts directly compromise their core mandate of civilian protection? #Geopolitics #SouthSudan #Blindspot",
-      "telegram": "<b>UN AND SOUTH SUDAN BLAMED FOR VILLAGE MASSACRE</b>\n\n• <b>What happened:</b> Amnesty International reported that UN peacekeepers and South Sudanese authorities failed to act on advanced warnings before 1,000 to 1,500 armed men attacked the village of Abiemnom, killing more than 200 people.\n• <b>Why it matters:</b> The massacre underscores the dangerous operational fallout of the UN Security Council cutting the peacekeeping mission troop ceiling from 17,000 to 12,000, leaving remote areas entirely exposed ahead of contested elections.\n• <b>What is next:</b> With South Sudan scheduled to hold high-stakes elections on December 22, international monitors fear the breakdown of security will deal a final blow to the 2018 peace agreement.",
-      "bluesky": "UN and South Sudan authorities ignored clear warnings before an armed raid killed over 200 people in Abiemnom, exposing the lethal cost of slashed peacekeeping mandates ahead of elections. #Blindspot #Geopolitics",
-      "linkedIn": "The massacre in Abiemnom highlights a critical failure in international risk management and resource allocation. As the UN Security Council reduces troop ceilings for UNMISS from 17,000 to 12,000 under fiscal pressure, the ability to project stability in remote, volatile regions evaporates. For institutional investors and multinational actors monitoring sovereign risk in South Sudan, the upcoming December 22 elections represent a severe tipping point for a fragile state structure. #Geopolitics #GlobalEconomy #Blindspot"
-    },
-    "article": {
-      "slug": "how-ignored-warnings-troop-cuts-enabled-xkhh",
-      "title": "How ignored warnings and troop cuts enabled a devastating massacre in South Sudan",
-      "dek": "Amnesty International reveals that UN peacekeepers and state authorities failed to prevent a mass killing in Abiemnom despite having advance intelligence. The tragedy exposes deep vulnerabilities as the country approaches tense national elections.",
-      "keyFacts": [
-        "More than 200 people were killed in the attack on Abiemnom, including 130 town residents, 76 security personnel, and seven foreign nationals.",
-        "Between 1,000 and 1,500 armed men from Mayom County carried out the assault.",
-        "Satellite images confirmed that more than 230 structures were burned during the violence.",
-        "The UN Security Council previously reduced the authorized troop ceiling for the UNMISS mission from 17,000 to 12,000.",
-        "South Sudan is scheduled to hold national elections on December 22."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "According to a report published by Amnesty International, United Nations peacekeepers and South Sudanese authorities failed to act on actionable intelligence before armed men launched a devastating assault on the remote village of Abiemnom earlier this year. The attack, which occurred near the Sudan border, resulted in the deaths of more than 200 individuals.",
-            "The assault involved between 1,000 and 1,500 armed men hailing from neighboring Mayom County. The attackers shot residents, burned homes, and looted portions of the local hospital. Satellite imagery analyzed in the report indicated that more than 230 structures were destroyed, with the majority of victims subsequently buried in two mass graves."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "The findings emerge as South Sudan prepares for national elections scheduled for December 22. Analysts and diplomats have repeatedly warned that rushing into elections could unravel the fragile 2018 peace agreement that formally ended five years of brutal civil war.",
-            "According to Amnesty International, the raid may have been provoked by tensions stemming from earlier killings of several young men from Mayom County. While UNMISS officials stated they were aware of rising tensions since mid-February and had sheltered approximately 2,500 people inside a protected area, they argued that resource limitations constrained their operational response."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "While public discourse centers on local ethnic flashpoints and regional revenge cycles, the structural catalyst for the massacre lies in international budget constraints. Earlier this year, the UN Security Council renewed the mandate for the United Nations Mission in South Sudan while cutting its authorized troop ceiling from 17,000 to 12,000.",
-            "Faced with these severe reductions, UNMISS leadership concentrated its available capacity on immediate civilian protection within pre-established bases, leaving outlying areas like Abiemnom effectively undefended. Despite repeated requests from peacekeepers for the national army to reinforce the area, neither state authorities nor international forces deployed adequate deterrence before the assault materialized."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "Armed factions and local militia leaders operating outside state control emerge as the primary beneficiaries of the security vacuum, demonstrating their ability to project lethal force with impunity. Conversely, civilian populations in remote border areas bear the ultimate cost, absorbing the violence unleashed by political instability.",
-            "The United Nations and the South Sudanese government share reputational damage. The government's silence—exemplified by its refusal to respond to Amnesty's inquiries—underscores institutional paralysis, while the UN faces renewed scrutiny over its operational efficacy under reduced funding frameworks."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "The immediate focal point is the approach to the December 22 elections. International envoys, including African Union representative Jakaya Kikwete, continue to press the UN Security Council to ensure the electoral process does not trigger broader national destabilization.",
-            "Observers will monitor whether international pressure forces an independent investigation into the Abiemnom killings and prompts a comprehensive review of UNMISS deployment tactics in remote sectors ahead of the vote."
-          ]
-        }
-      ],
-      "tags": [
-        "South Sudan",
-        "United Nations",
-        "Amnesty International",
-        "Geopolitics",
-        "Conflict"
-      ],
-      "sources": [
-        {
-          "name": "Al Jazeera",
-          "title": "Amnesty says UN, South Sudan officials failed to prevent village massacre",
-          "url": "https://www.aljazeera.com/news/2026/11/12/amnesty-says-un-south-sudan-officials-failed-to-prevent-village-massacre?traffic_source=rss"
-        },
-        {
-          "name": "Bozeman Daily Chronicle",
-          "title": "UN peacekeepers failed to protect civilians before South Sudan massacre, Amnesty says",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOTWctcVhac3R6UG5XR2d5R1NmWFN0RlJQTFpCN2U3V1ZZbTVNazY2N1ludmFPRmpNSElYSXAtUFdZYXA4amZDQnVVWnNYLVE2cUJkcWN0Q2d0NWZSOWd1QXMyRl93ckI1SUpUcVpDZ0lsQS1QR3ZSMnhxSlZHMFNwWDdKNWRZOFJ4ZDgzMlR6SFIzWkVXM1ZjZDJ4eWo3QTZiWTBDZFNMN2xIdUpCSnJRbjEyODI0SUtmV0U2cTlBWjZTRVNHOE9JSjhFUFdvT2xSQ1ZTTjJQbjN4c282NlNxMk5naERoMHIzTFFIYjdGZ3pvbEpYOWMtdzRjT3Q3RWxSUVVHVjlfZzFIclJSWUFnMGlJNFQ3VEk2TDRv?oc=5"
-        },
-        {
-          "name": "The Seattle Times",
-          "title": "UN peacekeepers failed to protect civilians before South Sudan massacre, Amnesty says",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHlGWDFIcF92dzNLcFR3YVZldEMyOXdoMWtBOHNlRUo3ZE9sMmRxczN5bS0wRndXYjZxY0NUakdVWHkwQjBYdUlIYU5QbVI0clhYZDJHNGpsQ1VVNS1NcGRnNUpxTnhxZ0daRG5HOG9USGttM2l6VF9wS1A5QXZpREc1ZW5HcTVvRU1sVG1Ea1REaFdEY18wamljczU1TWZLMUZKdUF6UXpDOV9kWU9xU3NYV3NvNkJEdkllWmZfWXdmQzY1amc?oc=5"
-        },
-        {
-          "name": "The Joplin Globe",
-          "title": "UN peacekeepers failed to protect civilians before South Sudan massacre, Amnesty says",
-          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZUl2d1VaZ2tuMzBHRnl1M2NSN1R4TTUwT3ViQ2R0VGJ1V2hJbUVVYlRSRkJvUU1pbzIyaWFrWVJfa24zTWhXSENBUElOSzdIT0ZwUTZxanRqWFZwQnZtOE43c0ctVzdjVWhvM2NlSGdJWmpEdTZyRFJfNi15aXFaY2hBUm8yV3pFR1ktZXg4cF8xMjJfM1Y2Q01wMmFlOFJPQ1FJWXltbEg0LVU5bFUxWFVaRnRZZ01oRmJwdnRfUEZzS0swQ1U3ZV9PdVVCVFFMUF9sV2lSR1BVRjlwQ1JNYW9jZGRxdGt5Tkk5OW52OUVzLWJrV05pbVhOdURQQQ?oc=5"
-        },
-        {
-          "name": "EWN",
-          "title": "South Sudan, UN failed to heed massacre warnings: Amnesty",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRlhwTW5nZDRtUVc2YV9pWG5uQU1mLTdPMlhNY1kyQWFFRDdiRW01bkV4d3JZR1dNR1J0aWhPN3kyR3RPLWo3cWEzdDhBdVZLRE5jeHZOYnF0LWFicTBaUDlNZTk4bGdEYzNRRnZEbHM2Mi16cm0zMzhwZjdSUktydnA3SGk?oc=5"
-        }
-      ],
-      "wordCount": 487
-    },
-    "videoScript": {
-      "hook": "Why did peacekeepers fail to stop a massacre?",
-      "beats": [
-        "Amnesty International reports that United Nations and South Sudan officials ignored clear warnings before an armed attack on the village of Abiemnom.",
-        "Between 1,000 and 1,500 armed men killed more than 200 people and burned over 230 structures.",
-        "The blind spot is that the UN Security Council had just cut the mission troop ceiling from 17,000 to 12,000 due to budget constraints."
-      ],
-      "close": "Read the full analysis at the link in our bio."
-    },
-    "rawImageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/08/ap_6a8c941bcc3a1-1787597851.jpg?resize=1920%2C1440",
-    "status": "published",
-    "createdAt": "2026-11-12T05:31:40.699Z",
-    "cardImageUrl": "/news-cards/news-1qxqpimtm-1794461500700.jpg",
-    "reelCoverUrl": "/news-cards/news-1qxqpimtm-1794461501436-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-1qxqpimtm-1794461502012-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/how-ignored-warnings-troop-cuts-enabled-xkhh/",
-    "publishedAt": "2026-11-12T05:36:43.302Z"
   }
 ]

@@ -283,6 +283,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "NVIDIA AI DOMINANCE HITS TURBULENCE AMID GOVERNANCE AND GEOPOLITICAL SHOCKS",
+      "normalizedTokens": [
+        "nvidia",
+        "dominance",
+        "hits",
+        "turbulence",
+        "governance",
+        "geopolitical",
+        "shocks"
+      ],
+      "date": "2026-12-01T11:16:21.408Z"
+    },
+    {
+      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
+      "normalizedTokens": [
+        "gaming",
+        "chip",
+        "maker",
+        "nvidia",
+        "became",
+        "giant",
+        "worth",
+        "trillions",
+        "charts"
+      ],
+      "date": "2026-12-01T11:16:21.406Z"
+    },
+    {
       "title": "FORMER NFL STAR HALOTI NGATA DIES AT AGE FORTY TWO",
       "normalizedTokens": [
         "former",
@@ -7176,36 +7204,6 @@
         "russia"
       ],
       "date": "2026-11-10T21:18:32.591Z"
-    },
-    {
-      "title": "US TREASURY YIELDS SPIKE AS INFLATION RATTLES MARKETS",
-      "normalizedTokens": [
-        "treasury",
-        "yields",
-        "spike",
-        "inflation",
-        "rattles",
-        "markets"
-      ],
-      "date": "2026-11-10T20:17:30.812Z"
-    },
-    {
-      "title": "US yields rise, stocks fall as inflation data boosts odds of larger December rate hike",
-      "normalizedTokens": [
-        "yields",
-        "rise",
-        "stocks",
-        "fall",
-        "inflation",
-        "data",
-        "boosts",
-        "odds",
-        "larger",
-        "december",
-        "rate",
-        "hike"
-      ],
-      "date": "2026-11-10T20:17:30.812Z"
     }
   ]
 }
