@@ -276,9 +276,37 @@
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWZoVlBJUld0YzhmdFpUX09oelRfdXRDcnRTZFFpTW9JQ0NfRG1ac1NyOVN2Q3hMaHdhSXlUNHpJdnJ5Z0ZfUFl3bTZhMDZpaDRYNGNOSGZNeE1hWXBYZFo5THZ5LWFESG1nWDNES1BaX0U1VW5WZklWQXh3SU4zN0JiUG1jQWxRQTQ2cmc0dmJMQ081azJ6c09iY01tWjlNVXk1Vm5fbDdWZ1ZncWZuX2h0NDY?oc=5",
     "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmNWMXAyMG5ORTEtSmNuRDF5bXY0dXdldlktSzhLdUhmUDZhcWE0bUd5UDBTVHVVV05xVWxFN3VPMldfU3Jqc0hRYkg1Wjh0TExKOEtmcng3OFpDRE1PUEtKWXpJakRVTG00bWswYmhUcjdNSkM1dThlOExxZll5Y3oxSkxsdHFKTGxMX0NFWkVkSlpNYW02UzN3QlY?oc=5"
+    "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmNWMXAyMG5ORTEtSmNuRDF5bXY0dXdldlktSzhLdUhmUDZhcWE0bUd5UDBTVHVVV05xVWxFN3VPMldfU3Jqc0hRYkg1Wjh0TExKOEtmcng3OFpDRE1PUEtKWXpJakRVTG00bWswYmhUcjdNSkM1dThlOExxZll5Y3oxSkxsdHFKTGxMX0NFWkVkSlpNYW02UzN3QlY?oc=5",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "FORMER SYRIAN GENERAL ARRESTED FOR 2013 CHEMICAL ATTACKS",
+      "normalizedTokens": [
+        "former",
+        "syrian",
+        "general",
+        "arrested",
+        "2013",
+        "chemical",
+        "attacks"
+      ],
+      "date": "2026-12-01T05:46:29.797Z"
+    },
+    {
+      "title": "Former Syrian general arrested for ties to 2013 chemical attack",
+      "normalizedTokens": [
+        "former",
+        "syrian",
+        "general",
+        "arrested",
+        "ties",
+        "2013",
+        "chemical",
+        "attack"
+      ],
+      "date": "2026-12-01T05:46:29.795Z"
+    },
     {
       "title": "US MILITARY KILLS SIX IN CARIBBEAN DRUG STRIKE",
       "normalizedTokens": [
@@ -7176,35 +7204,6 @@
         "fog"
       ],
       "date": "2026-11-10T17:57:13.661Z"
-    },
-    {
-      "title": "INFLATION RUNS HOTTER AS PRICE INCREASES SPREAD WIDELY",
-      "normalizedTokens": [
-        "inflation",
-        "runs",
-        "hotter",
-        "price",
-        "increases",
-        "spread",
-        "widely"
-      ],
-      "date": "2026-11-10T16:48:44.285Z"
-    },
-    {
-      "title": "Inflation runs hotter than expected as higher prices extend beyond the gas station",
-      "normalizedTokens": [
-        "inflation",
-        "runs",
-        "hotter",
-        "expected",
-        "higher",
-        "prices",
-        "extend",
-        "beyond",
-        "gas",
-        "station"
-      ],
-      "date": "2026-11-10T16:48:44.284Z"
     }
   ]
 }
