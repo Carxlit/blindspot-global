@@ -274,9 +274,38 @@
     "https://www.thehindu.com/news/international/trump-administration-issues-new-warning-to-us-companies-about-risks-in-china/article71762744.ece",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbS1tbGVBVjB4UFB4R01uVGs0WHRqSXpvdW53OHc3S0RFWlA0aThqN1VreFYwR21rdXNEYk1XN2VFdWowMWtVODhPSmtMaTRVeXowY3dhUXVMTEJOdE91cUJ3dzk5d1d5N1dkZ3hqY1RDUXktc1JPSnpocjZtUkN6ZGFpTC1xT3ptZHl3a3FyblZSMWVGb2ZDZE1nbTllU0hzcnBfbG1sMlNyRE0?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWZoVlBJUld0YzhmdFpUX09oelRfdXRDcnRTZFFpTW9JQ0NfRG1ac1NyOVN2Q3hMaHdhSXlUNHpJdnJ5Z0ZfUFl3bTZhMDZpaDRYNGNOSGZNeE1hWXBYZFo5THZ5LWFESG1nWDNES1BaX0U1VW5WZklWQXh3SU4zN0JiUG1jQWxRQTQ2cmc0dmJMQ081azJ6c09iY01tWjlNVXk1Vm5fbDdWZ1ZncWZuX2h0NDY?oc=5",
-    "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "NVIDIA CEO FACES CONGRESS OVER ALLEGED CHINESE CHIP LEAKS",
+      "normalizedTokens": [
+        "nvidia",
+        "ceo",
+        "faces",
+        "congress",
+        "alleged",
+        "chinese",
+        "chip",
+        "leaks"
+      ],
+      "date": "2026-12-01T03:12:16.074Z"
+    },
+    {
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "normalizedTokens": [
+        "three",
+        "questions",
+        "facing",
+        "nvidia",
+        "jensen",
+        "huang",
+        "appears",
+        "congress"
+      ],
+      "date": "2026-12-01T03:12:16.072Z"
+    },
     {
       "title": "NVIDIA AI DOMINANCE HITS TURBULENCE AMID GOVERNANCE AND GEOPOLITICAL SHOCKS",
       "normalizedTokens": [
@@ -7171,39 +7200,6 @@
         "ipo"
       ],
       "date": "2026-11-10T15:34:06.364Z"
-    },
-    {
-      "title": "UK LOW-GEAR LABOR MARKET TRAPS YOUNGER GENERATIONS",
-      "normalizedTokens": [
-        "low",
-        "gear",
-        "labor",
-        "market",
-        "traps",
-        "younger",
-        "generations"
-      ],
-      "date": "2026-11-10T14:35:22.409Z"
-    },
-    {
-      "title": "UK’s ‘low-hire, low-fire’ jobs market hurting young people; US inflation higher than expected – business live",
-      "normalizedTokens": [
-        "low",
-        "hire",
-        "low",
-        "fire",
-        "jobs",
-        "market",
-        "hurting",
-        "young",
-        "people",
-        "inflation",
-        "higher",
-        "expected",
-        "business",
-        "live"
-      ],
-      "date": "2026-11-10T14:35:22.408Z"
     }
   ]
 }

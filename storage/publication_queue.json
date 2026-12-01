@@ -24358,5 +24358,146 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-01T02:04:27.953Z"
+  },
+  {
+    "id": "queue-1796094736061-vmf66",
+    "news": {
+      "id": "kg1zh9ek7",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "originalTitle": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "sourceName": "BBC Business",
+      "category": "GLOBAL ECONOMY",
+      "urgencyScore": 88,
+      "headline": "NVIDIA CEO FACES CONGRESS OVER ALLEGED CHINESE CHIP LEAKS",
+      "subHeadline": "Jensen Huang appears before a closed-door Congressional hearing following his reinstatement as CEO just 11 days after resigning over personal conduct. Lawmakers are investigating whether Singapore-based Megaspeed served as a conduit for illicit microchip exports to China.",
+      "blindSpotAngle": "While public scrutiny centers on executive personal conduct, the core conflict revolves around structural enforcement vulnerabilities in American technology containment strategies. Corporate incentive structures in semiconductor giant Nvidia inherently clash with unilateral export control policies enacted since 2022, creating shadow distribution channels through intermediary hubs like Singapore.",
+      "facebookPost": "Nvidia CEO Jensen Huang is appearing before US lawmakers in a closed-door congressional hearing following revelations of an extramarital affair with an executive linked to Singapore-based Megaspeed. While official narratives portray the inquiry as a matter of personal executive oversight and corporate governance, the national security implications run far deeper.\n\nThe core issue for Washington is whether Megaspeed, Nvidia's primary buyer in Southeast Asia, functioned as a backdoor channel to bypass export restrictions on advanced AI semiconductors enacted in 2022. As US tech controls attempt to restrict Beijing's military AI capabilities, the economic pressure on semiconductor firms to maintain lucrative Asian market access creates persistent geopolitical friction.\n\nCan unilateral export bans effectively constrain global semiconductor supply chains when commercial incentives actively favor grey-market compliance?\n\nSource: BBC Business\n\n#Nvidia #GlobalEconomy #Blindspot",
+      "telegramPost": "<b>NVIDIA CEO FACES CONGRESS OVER ALLEGED CHINESE CHIP LEAKS</b>\n\n• <b>What happened:</b> Jensen Huang testified before US lawmakers behind closed doors following his reinstatement as Nvidia CEO just 11 days after resigning over a scandal involving an alleged Chinese intelligence operative.\n• <b>Why it matters:</b> Investigators are examining whether Singapore customer Megaspeed was used to bypass 2022 export controls and illicitly transfer high-powered AI microchips to Beijing.\n• <b>What is next:</b> Congress will evaluate tighter supply chain tracking mandates and enforcement mechanisms that could restrict semiconductor trade across Southeast Asia.",
+      "linkedInPost": "The congressional hearing surrounding Nvidia chief executive Jensen Huang highlights the growing fragility of global semiconductor supply chain governance. While media attention has focused on executive conduct, institutional risk analysts must look at the structural trade vectors. The investigation probes whether Singapore-based distributor Megaspeed facilitated grey-market transfers of restricted AI processors to China, circumventing controls instituted in 2022.\n\nFor multinational technology firms, managing sovereign risk is no longer limited to legal compliance; it requires real-time forensic oversight of second-tier distribution networks. As Washington prepares potential regulatory expansions, semiconductor manufacturers face compounding compliance costs and potential revenue contraction in Asian markets.\n\nSource: BBC Business\n\n#Semiconductors #GlobalEconomy #Blindspot",
+      "blueskyPost": "Jensen Huang's congressional inquiry reveals the failure of tech export controls: commercial incentives continue to drive AI chip leakages into restricted markets via regional proxies. #GlobalEconomy #Blindspot",
+      "copies": {
+        "facebook": "Nvidia CEO Jensen Huang is appearing before US lawmakers in a closed-door congressional hearing following revelations of an extramarital affair with an executive linked to Singapore-based Megaspeed. While official narratives portray the inquiry as a matter of personal executive oversight and corporate governance, the national security implications run far deeper.\n\nThe core issue for Washington is whether Megaspeed, Nvidia's primary buyer in Southeast Asia, functioned as a backdoor channel to bypass export restrictions on advanced AI semiconductors enacted in 2022. As US tech controls attempt to restrict Beijing's military AI capabilities, the economic pressure on semiconductor firms to maintain lucrative Asian market access creates persistent geopolitical friction.\n\nCan unilateral export bans effectively constrain global semiconductor supply chains when commercial incentives actively favor grey-market compliance?\n\n#Nvidia #GlobalEconomy #Blindspot",
+        "telegram": "<b>NVIDIA CEO FACES CONGRESS OVER ALLEGED CHINESE CHIP LEAKS</b>\n\n• <b>What happened:</b> Jensen Huang testified before US lawmakers behind closed doors following his reinstatement as Nvidia CEO just 11 days after resigning over a scandal involving an alleged Chinese intelligence operative.\n• <b>Why it matters:</b> Investigators are examining whether Singapore customer Megaspeed was used to bypass 2022 export controls and illicitly transfer high-powered AI microchips to Beijing.\n• <b>What is next:</b> Congress will evaluate tighter supply chain tracking mandates and enforcement mechanisms that could restrict semiconductor trade across Southeast Asia.",
+        "bluesky": "Jensen Huang's congressional inquiry reveals the failure of tech export controls: commercial incentives continue to drive AI chip leakages into restricted markets via regional proxies. #GlobalEconomy #Blindspot",
+        "linkedIn": "The congressional hearing surrounding Nvidia chief executive Jensen Huang highlights the growing fragility of global semiconductor supply chain governance. While media attention has focused on executive conduct, institutional risk analysts must look at the structural trade vectors. The investigation probes whether Singapore-based distributor Megaspeed facilitated grey-market transfers of restricted AI processors to China, circumventing controls instituted in 2022.\n\nFor multinational technology firms, managing sovereign risk is no longer limited to legal compliance; it requires real-time forensic oversight of second-tier distribution networks. As Washington prepares potential regulatory expansions, semiconductor manufacturers face compounding compliance costs and potential revenue contraction in Asian markets.\n\n#Semiconductors #GlobalEconomy #Blindspot"
+      },
+      "article": {
+        "slug": "nvidia-chief-executive-faces-congressional-scrutiny-81ud",
+        "title": "Nvidia Chief Executive Faces Congressional Scrutiny Over Alleged Asian Supply Chain Leakage",
+        "dek": "Jensen Huang appeared before a closed-door US congressional panel following his swift reinstatement as chief executive. The inquiry focuses on potential illicit exports of advanced semiconductors to China through regional buyers.",
+        "keyFacts": [
+          "Jensen Huang was reinstated as Nvidia CEO 11 days after his initial resignation.",
+          "The US government instituted strict export controls on advanced microchips to China in 2022.",
+          "Singapore-based Megaspeed is Nvidia's largest buyer of AI microchips in Southeast Asia.",
+          "Beijing officially denied all allegations of espionage associated with the inquiry."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "Nvidia chief executive officer Jensen Huang appeared before a closed-door US congressional hearing on Tuesday to answer questions regarding potential national security compromises. The testimony follows Huang's unexpected reinstatement as head of the semiconductor firm just 11 days after resigning over personal conduct allegations. According to BBC Business reporting, lawmakers questioned Huang regarding his relationship with Alice Huang, the former head of Singapore-based firm Megaspeed. Despite Beijing's official denials of espionage, US officials are probing whether the personal connection facilitated unauthorized access to restricted technology."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "Since 2022, the US government has enforced strict unilateral export restrictions on advanced microchips to limit China's technological and military modernization. Megaspeed has operated as Nvidia's primary corporate client for advanced artificial intelligence hardware in Southeast Asia. The congressional inquiry seeks to determine if Megaspeed served as an intermediary buyer designed to channel high-performance graphics processing units past federal regulatory barriers into mainland Chinese enterprises."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "Mainstream coverage has largely framed the scandal through the lens of executive governance and corporate intrigue. However, the critical vulnerability lies in the economic design of contemporary semiconductor supply chains. The astronomical commercial margins on high-end AI microchips create enormous financial incentives for third-party distributors to establish illicit secondary markets. Federal export control frameworks rely heavily on self-reporting and downstream compliance, leaving significant structural blind spots in intermediary transit hubs like Singapore."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Washington hawk factions and federal intelligence agencies gain leverage to push for stricter regulatory oversight and mandatory end-user tracking protocols across global supply chains. Conversely, Nvidia and major semiconductor manufacturers face severe operational headwinds, including heightened compliance overhead and potential structural loss of access to lucrative Asian markets, where demand for cutting-edge computing infrastructure remains exceptionally high."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "The immediate indicator of regulatory escalation will be whether Congress mandates real-time hardware telemetry tracking on exported chips, as recently discussed by industry executives. Additionally, any formal sanctions directed at intermediate distribution firms in Southeast Asia will signal a broader policy shift toward aggressive secondary enforcement against neutral trade hubs."
+            ]
+          }
+        ],
+        "tags": [
+          "Nvidia",
+          "Semiconductors",
+          "Supply Chains",
+          "US Politics",
+          "Global Trade",
+          "Blindspot"
+        ],
+        "sources": [
+          {
+            "name": "BBC Business",
+            "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+            "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Nvidia’s Jensen Huang to face House questioning after affair with alleged Chinese spy",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMzh1cTRMLTh0ckpNcklyRGROazhZR2dQU2JDSFpqUU1mLU9KZVBLVVhlZEVhMWFtVmpKd28zeFBWOWR2MmdfLXN5M29QTjFZX1JlMUtvem9MV3VJUW9oeW1YQmprQ2lPZ2hmTmN6cFBzQWpHT2duYWMycUgwRkZfcDJSb0ItU1ppaWxV?oc=5"
+          },
+          {
+            "name": "The Times",
+            "title": "Nvidia vows to track chips as Jensen Huang prepares to face Congress",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOamtsTFR3WnNpYkQzVmFHLVBlOGFQRnRZMjFyZWdTNHM3UVJ2MWhNcTBPb2xNbzUzOGpKM01Vc1ljWndFektRdEhvYUFRWEFzZ1h1QXRVNGl6YkhILU1vV1hjZGg5dkpSd3o3TGpTc2txb21ES1BFSFBYbmdnWEZjYl84ZlVHOFJSR29TSDFITndxdUtkWVJ0NGRvcjlKVHloejdv?oc=5"
+          },
+          {
+            "name": "BBC",
+            "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10UDhORG9uNDNSWWhkblplTnY3R3QwNGNZdWw5UXB5cGYyVC1XUUJtVXFnTXZBM05OaVJuRGxXMk5mUTJsY2ZvN2RLdjdUbWlSMnYxSElSVWZJNjBGRkE?oc=5"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "Nvidia’s Jensen Huang to face US Congress: Three big questions",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNay1qbFJLb0owOVl1Nk5ReDNLeU1QUGdmcGF6eHJkWnJUNHRUVmpTamIwV3A1Z1RCbWhudDl5REY0cklHeVhneEI1Nm9CV1VsU1h3ZkNBWDFESmxCN1RlczFEdW5EeG1xSGlpeEhaQ21OaEVvT3lmWmpXSnFmWldSTmFWdFRseFRJVTY3V0tFSlQ0Y0tfODk0U1dBODRHdHlmNlpOSjZoeVhXQVZ3cVE?oc=5"
+          }
+        ],
+        "wordCount": 360
+      },
+      "videoScript": {
+        "hook": "Why is Nvidia's chief executive testifying before Congress behind closed doors?",
+        "beats": [
+          "Jensen Huang returned as chief executive just 11 days after resigning over personal conduct allegations.",
+          "Lawmakers suspect his relationship with a distributor enabled grey-market chip exports to China, bypassing controls set in 2022.",
+          "The hidden story is how corporate profit incentives routinely breach federal technology export restrictions."
+        ],
+        "close": "Read our full geopolitical analysis at the link in bio."
+      },
+      "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/faf2/live/3afcf8f0-ed2b-11f1-9d8e-95de2b0bfcb5.jpg",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "oLfHwzNB1qg",
+        "title": "Nvidia's Huang Faces New Reckoning Before Congress",
+        "channel": "Bloomberg Television"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-01T03:12:12.275Z",
+      "cardImageUrl": "/news-cards/news-kg1zh9ek7-1796094732275.jpg",
+      "reelCoverUrl": "/news-cards/news-kg1zh9ek7-1796094733959-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-kg1zh9ek7-1796094734607-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/nvidia-chief-executive-faces-congressional-scrutiny-81ud/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-01T12:21:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-01T03:12:16.061Z"
   }
 ]
