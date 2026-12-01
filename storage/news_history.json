@@ -277,9 +277,39 @@
     "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmNWMXAyMG5ORTEtSmNuRDF5bXY0dXdldlktSzhLdUhmUDZhcWE0bUd5UDBTVHVVV05xVWxFN3VPMldfU3Jqc0hRYkg1Wjh0TExKOEtmcng3OFpDRE1PUEtKWXpJakRVTG00bWswYmhUcjdNSkM1dThlOExxZll5Y3oxSkxsdHFKTGxMX0NFWkVkSlpNYW02UzN3QlY?oc=5",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss"
+    "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
+    "https://www.europapress.es/internacional/noticia-menos-seis-supuestos-narcoterroristas-muertos-nuevo-bombardeo-eeuu-contra-embarcacion-mar-caribe-20261201033124.html"
   ],
   "processedSignatures": [
+    {
+      "title": "US STRIKE IN CARIBBEAN PUSHES CAMPAIGN DEATH TO 250",
+      "normalizedTokens": [
+        "strike",
+        "caribbean",
+        "pushes",
+        "campaign",
+        "death",
+        "250"
+      ],
+      "date": "2026-12-01T06:16:55.379Z"
+    },
+    {
+      "title": "Al menos seis supuestos \"narcoterroristas\" muertos en un nuevo bombardeo de EEUU contra una embarcación en el mar Caribe",
+      "normalizedTokens": [
+        "menos",
+        "seis",
+        "supuestos",
+        "narcoterroristas",
+        "muertos",
+        "nuevo",
+        "bombardeo",
+        "eeuu",
+        "embarcacion",
+        "mar",
+        "caribe"
+      ],
+      "date": "2026-12-01T06:16:55.377Z"
+    },
     {
       "title": "FORMER SYRIAN GENERAL ARRESTED FOR 2013 CHEMICAL ATTACKS",
       "normalizedTokens": [
@@ -7177,33 +7207,6 @@
         "model"
       ],
       "date": "2026-11-10T19:00:43.045Z"
-    },
-    {
-      "title": "TWELVE DEAD AFTER MULTI-VEHICLE PILE-UPS ON BULGARIAN MOTORWAY",
-      "normalizedTokens": [
-        "twelve",
-        "dead",
-        "multi",
-        "vehicle",
-        "pile",
-        "ups",
-        "bulgarian",
-        "motorway"
-      ],
-      "date": "2026-11-10T17:57:13.662Z"
-    },
-    {
-      "title": "Twelve dead after motorway pile-ups in Bulgaria fog",
-      "normalizedTokens": [
-        "twelve",
-        "dead",
-        "motorway",
-        "pile",
-        "ups",
-        "bulgaria",
-        "fog"
-      ],
-      "date": "2026-11-10T17:57:13.661Z"
     }
   ]
 }

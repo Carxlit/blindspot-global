@@ -1633,5 +1633,10 @@
     "relevant": true,
     "reason": "The image depicts Bassam al-Hassan, the former Syrian general mentioned in the headline and context summary.",
     "at": "2026-12-01T05:46:27.205Z"
+  },
+  "16973069fedaf3eb:nvni95o0y": {
+    "relevant": true,
+    "reason": "The image shows a military strike on a boat in the Caribbean, directly illustrating the kinetic strike mentioned in the news story.",
+    "at": "2026-12-01T06:16:52.529Z"
   }
 }
