@@ -1,170 +1,5 @@
 [
   {
-    "id": "queue-1795053984014-x7w6s",
-    "news": {
-      "id": "sudym9ssp",
-      "originalUrl": "https://arstechnica.com/gadgets/2026/11/ukraine-blew-up-putins-bridge-using-relay-drones-to-bypass-starlink-limits/",
-      "originalTitle": "Ukraine blew up Putin’s bridge using relay drones to bypass Starlink limits",
-      "sourceName": "Ars Technica",
-      "category": "TECHNOLOGY & AI",
-      "urgencyScore": 88,
-      "headline": "UKRAINE BYPASSES STARLINK LIMITS TO STRIKE KERCH BRIDGE",
-      "subHeadline": "Coordinated missile and drone strikes collapsed a steel arch of the Kerch Strait Bridge as Ukrainian forces adapted mesh radio networks to circumvent US-imposed speed restrictions on Starshield.",
-      "blindSpotAngle": "While mainstream coverage focuses on the geopolitical symbolism of hitting Putin's bridge, the real story is technological decoupling. Ukraine proved it can wage high-end asymmetric warfare without military-grade satellite links by reverse-engineering Russian mesh relay tactics, signaling that hardware restrictions imposed by foreign allies can be systematically routed around.",
-      "facebookPost": "Ukrainian forces successfully collapsed a crucial segment of the Kerch Strait Bridge during coordinated nighttime strikes on November 15 and 16, utilizing homegrown Flamingo cruise missiles and an airborne mesh communications network.\n\nWhile the official narrative centers on the symbolic blow to Vladimir Putin ahead of international summits, the critical fracture lies in how the operation was executed. Ukrainian units deliberately bypassed Starshield—the military version of Elon Musk's satellite network—due to US restrictions on high-speed payloads, adopting Russian relay drone techniques instead.\n\nHow sustainable is allied technological gatekeeping when belligerents can so rapidly invent decentralized workarounds on the battlefield?\n\nSource: Ars Technica\n\n#TechnologyAndAI #DefenseTech #Blindspot",
-      "telegramPost": "<b>UKRAINE BYPASSES STARLINK LIMITS TO STRIKE KERCH BRIDGE</b>\n\n• <b>What happened:</b> Coordinated waves of Ukrainian drones and missiles collapsed a steel arch of the Kerch Strait Bridge on November 15 and 16, using airborne mesh radios to guide munitions from over 250 kilometers away.\n• <b>Why it matters:</b> Ukrainian units deliberately avoided Starshield, the military version of Starlink, to bypass US restrictions capping vehicle speeds at 100 miles per hour, demonstrating operational independence from primary Western communications infrastructure.\n• <b>What is next:</b> Expect accelerated deployment of indigenous mesh-relay drone networks by Kyiv as military tech decouples from reliant satellite architectures.",
-      "linkedInPost": "The successful destruction of a Kerch Strait Bridge roadway section highlights a profound shift in military supply chains and technological sovereignty. Facing US-imposed speed restrictions on Starshield for payloads exceeding 100 miles per hour, Ukrainian forces adapted enemy battlefield innovations by deploying airborne mesh radios to maintain communication links over 250 kilometers.\n\nThis development signals a dangerous precedent for technology providers: strict end-user constraints do not halt tactical execution; they merely accelerate technological substitution and local adaptation. Institutional reliance on single-provider satellite architectures is proving increasingly fragile in contested environments.\n\nSource: Ars Technica\n\n#TechnologyAndAI #DefenseTech #SupplyChain #Blindspot",
-      "blueskyPost": "Ukraine bypassed Starlink speed limits during the Kerch bridge strike by adopting Russian mesh radio relay tactics, proving military tech can route around Western controls. #Blindspot #TechnologyAndAI",
-      "copies": {
-        "facebook": "Ukrainian forces successfully collapsed a crucial segment of the Kerch Strait Bridge during coordinated nighttime strikes on November 15 and 16, utilizing homegrown Flamingo cruise missiles and an airborne mesh communications network.\n\nWhile the official narrative centers on the symbolic blow to Vladimir Putin ahead of international summits, the critical fracture lies in how the operation was executed. Ukrainian units deliberately bypassed Starshield—the military version of Elon Musk's satellite network—due to US restrictions on high-speed payloads, adopting Russian relay drone techniques instead.\n\nHow sustainable is allied technological gatekeeping when belligerents can so rapidly invent decentralized workarounds on the battlefield?\n\n#TechnologyAndAI #DefenseTech #Blindspot",
-        "telegram": "<b>UKRAINE BYPASSES STARLINK LIMITS TO STRIKE KERCH BRIDGE</b>\n\n• <b>What happened:</b> Coordinated waves of Ukrainian drones and missiles collapsed a steel arch of the Kerch Strait Bridge on November 15 and 16, using airborne mesh radios to guide munitions from over 250 kilometers away.\n• <b>Why it matters:</b> Ukrainian units deliberately avoided Starshield, the military version of Starlink, to bypass US restrictions capping vehicle speeds at 100 miles per hour, demonstrating operational independence from primary Western communications infrastructure.\n• <b>What is next:</b> Expect accelerated deployment of indigenous mesh-relay drone networks by Kyiv as military tech decouples from reliant satellite architectures.",
-        "bluesky": "Ukraine bypassed Starlink speed limits during the Kerch bridge strike by adopting Russian mesh radio relay tactics, proving military tech can route around Western controls. #Blindspot #TechnologyAndAI",
-        "linkedIn": "The successful destruction of a Kerch Strait Bridge roadway section highlights a profound shift in military supply chains and technological sovereignty. Facing US-imposed speed restrictions on Starshield for payloads exceeding 100 miles per hour, Ukrainian forces adapted enemy battlefield innovations by deploying airborne mesh radios to maintain communication links over 250 kilometers.\n\nThis development signals a dangerous precedent for technology providers: strict end-user constraints do not halt tactical execution; they merely accelerate technological substitution and local adaptation. Institutional reliance on single-provider satellite architectures is proving increasingly fragile in contested environments.\n\n#TechnologyAndAI #DefenseTech #SupplyChain #Blindspot"
-      },
-      "article": {
-        "slug": "how-ukraine-bypassed-starshield-limits-strike-q6mk",
-        "title": "How Ukraine bypassed Starshield limits to strike the Kerch Strait Bridge",
-        "dek": "By adapting Russian mesh-radio relay tactics, Ukrainian forces executed a devastating strike on the Kerch Strait Bridge without relying on restricted Western satellite networks.",
-        "keyFacts": [
-          "The strikes occurred on the nights of November 15 and November 16.",
-          "Operations involved airborne mesh radios allowing operators over 250 kilometers (155 miles) away to guide missiles.",
-          "The US-imposed Starshield restrictions prevent use on objects traveling over 100 miles per hour (161 kilometers per hour).",
-          "The attack collapsed one of two steel arches supporting the bridge's automobile roadway."
-        ],
-        "sections": [
-          {
-            "heading": "What Happened",
-            "paragraphs": [
-              "According to an Institute for the Study of War update, coordinated waves of Ukrainian drones and missiles caused enough damage on the nights of November 15 and November 16 to collapse one of two steel arches supporting the Kerch bridge's automobile roadway. Russian sources reported that several hundred Ukrainian drones overwhelmed air defenses to clear a path for remote-controlled missile strikes, prominently featuring Ukraine’s homegrown Flamingo cruise missile.",
-              "The attack coincided with the largest Ukrainian overnight drone attack on Russia since the start of the full-scale war, according to Reuters. The operation was preceded by weeks of preparatory strikes that systematically destroyed or degraded Russian air defense weapons, radars, and electronic warfare equipment protecting the bridge."
-            ]
-          },
-          {
-            "heading": "The Context",
-            "paragraphs": [
-              "The most striking element of the operation was the communications architecture. The Financial Times reported that Ukrainian units involved in the operation deliberately avoided using Starshield, the military version of Elon Musk’s Starlink satellite network. This decision stemmed from recent US restrictions preventing Ukraine from using Starshield on drones or items traveling faster than 100 miles per hour (161 kilometers per hour).",
-              "President Volodymyr Zelenskyy noted that the restrictions had not yet been lifted, interfering with various drone interceptor technologies designed to defend against Russian attacks on Ukrainian cities. SpaceX has denied that the restrictions had returned, but the operational reality forced Kyiv to look elsewhere for guidance systems."
-            ]
-          },
-          {
-            "heading": "The Blind Spot",
-            "paragraphs": [
-              "While mainstream media frames the event primarily through the lens of diplomatic symbolism ahead of international meetings involving Donald Trump, Xi Jinping, and Vladimir Putin, the structural reality is technological decoupling. Ukraine successfully adopted a Russian battlefield innovation by using drones equipped with mesh radios to create an airborne communications network.",
-              "Each networked drone acts as a relay node, extending the communication link between human operators located more than 250 kilometers away and remote-guided missiles. By mimicking and refining a Russian electronic warfare tactic, Ukraine proved that Western hardware limitations can be bypassed through indigenous network engineering, undermining the control leverage that external tech providers hold over wartime strategies."
-            ]
-          },
-          {
-            "heading": "Winners and Losers",
-            "paragraphs": [
-              "The primary loser in this architectural shift is the monopoly power of centralized satellite communications providers. When end-user restrictions collide with existential military necessity, recipient nations will engineer decentralized workarounds rather than comply with foreign export limitations.",
-              "On the physical map, Russia absorbs a severe strategic blow. The destruction of the bridge roadway complicates logistics and military basing within the occupied Crimean peninsula, even though Russian news sources indicated that the railway section sustained only moderate damage and trains resumed running shortly after."
-            ]
-          },
-          {
-            "heading": "What to Watch",
-            "paragraphs": [
-              "Observers should monitor whether Ukrainian mesh-radio relay techniques proliferate across other branches of the armed forces, effectively reducing dependency on Starlink entirely. Furthermore, watch for how Western regulators respond to the revelation that export-controlled satellite architectures can be circumvented by battlefield adaptation.",
-              "As the Institute for the Study of War assesses, the compromised infrastructure will severely test Russia's ability to maintain its southern land bridge and occupation logistics, forcing Moscow to rely increasingly on alternative overland routes."
-            ]
-          }
-        ],
-        "tags": [
-          "Technology",
-          "Defense",
-          "Ukraine",
-          "Starlink",
-          "Drones",
-          "Geopolitics"
-        ],
-        "sources": [
-          {
-            "name": "Ars Technica",
-            "title": "Ukraine blew up Putin’s bridge using relay drones to bypass Starlink limits",
-            "url": "https://arstechnica.com/gadgets/2026/11/ukraine-blew-up-putins-bridge-using-relay-drones-to-bypass-starlink-limits/"
-          },
-          {
-            "name": "The Guardian",
-            "title": "How Ukraine landed a blow to Putin’s prized bridge - The Latest",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbWZVdmkxaHluTGIwYVJjN3RUb0g4MDZDU2l6MWR0ZGozZUZnQ1VSOVUxUHZzSUtscXcySXYzMDA5TEsyc2pjTGN4dC1WUnRRWEtLeURXcENnTGo2VGNMTmF2TmVRX0dCeTVBZnNELVZMcTRrUUpsTHU4TUhqNzFlWlpGZzFaRzB5NmVrS2pSQlRMTU9oZ0lRbHVLaV9xTXZMX2dQWTh1MzRwZmhPMFFj?oc=5"
-          },
-          {
-            "name": "NBC News",
-            "title": "Putin enjoys boost of historic Trump-Xi talks, but bridge attack deals a blow to his pride",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWmh4MWN6bkNoZDlOX19jdFU2TW9jT0tHY0JoU3ZhQUV4YnhhSnR6cElKbWZQVDUxa0N5ZjYxM2s4bHJ1MXVoUk13SWp3NjAtTnhSSk5fa2VOMjlKSm5yQjFpN3lDakNDcEV6TWVpU1lPeFk0enZFdDExclBPRUVYU2ZjQlc4NW4wQmhSeDhySHU5V3BvMEtyalFNaVpsOVAxSkh5VWlJZm01dWs?oc=5"
-          },
-          {
-            "name": "Reuters",
-            "title": "Ukraine cripples Crimean road bridge in blow to Putin before meeting with Xi and Trump",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaEg3anV0Q2ZiXzRhYjVfZkhyTlM2Q3RnX3ZFUExIQ0xQWjZqbkRmXy1mSVY5N1E2dXI0Q2s5WE5oQmNnLXZia24zNU5nUF9FNnZQMENHcFhYMUlhVklwT1RBczRnWFRiXzl3MHRoTWpPRlZJQUNlSjBHeGl5akprVmlNNnFYNmRiNEFqZUlzbUxnRU9FWGRxRGdUTU93QTQ3S3prbktDSUxQbHM2MjFsWWtpLXNOWWFC?oc=5"
-          },
-          {
-            "name": "CNN",
-            "title": "Ukraine strike collapses section of Putin’s prized bridge to occupied Crimea",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1mbTkyR1c3YVZUTjdmbFRmQWJtSXMtNEVNSGJSX1c0VG1CbGYzTWNYU0FJZUxiX1V0SkwtUHdwUno5eXhFQzZJRHZPRDVVb2g2WU55cVRkeFV1QlFGbTFUcWh4MUJCY185aDFfU2hJSGgwdDBpc3QtSG5sWGlqVWc?oc=5"
-          }
-        ],
-        "wordCount": 518
-      },
-      "videoScript": {
-        "hook": "How did Ukraine blow up the Kerch bridge without using Starlink?",
-        "beats": [
-          "Ukrainian forces used homegrown missiles and coordinated drone swarms to collapse a main roadway arch of the Kerch Strait Bridge.",
-          "Operators guided the munitions from over 250 kilometers away by deploying airborne mesh radios to bypass US speed restrictions on Starshield.",
-          "This marks a major shift as military technology rapidly decouples from reliant Western satellite architectures through battlefield innovation."
-        ],
-        "close": "Read the full analysis at the link in our bio."
-      },
-      "rawImageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Kerch-Strait-Bridge-smoke-generators-1152x648.jpg",
-      "status": "published",
-      "createdAt": "2026-11-19T02:06:21.422Z",
-      "cardImageUrl": "/news-cards/news-sudym9ssp-1795053981423.jpg",
-      "reelCoverUrl": "/news-cards/news-sudym9ssp-1795053982132-cover.jpg",
-      "instagramCardUrl": "/news-cards/news-sudym9ssp-1795053982784-ig.jpg",
-      "articleUrl": "https://blindspotglobal.pages.dev/news/how-ukraine-bypassed-starshield-limits-strike-q6mk/",
-      "publishedAt": "2026-11-19T11:02:23.269Z"
-    },
-    "channels": {
-      "facebook": true,
-      "telegram": false,
-      "bluesky": false,
-      "linkedIn": false,
-      "instagram": true,
-      "facebookReel": true,
-      "mastodon": false,
-      "threads": false,
-      "youtube": true
-    },
-    "scheduledFor": "2026-11-19T11:02:00.000Z",
-    "status": "published",
-    "attempts": 1,
-    "maxAttempts": 3,
-    "createdAt": "2026-11-19T02:06:24.014Z",
-    "lastAttemptAt": "2026-11-19T11:02:15.407Z",
-    "results": {
-      "facebook": {
-        "success": true,
-        "postId": "122111004105539825",
-        "simulated": false
-      },
-      "instagram": {
-        "success": false,
-        "skipped": true,
-        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
-      },
-      "facebookReel": {
-        "success": false,
-        "skipped": true,
-        "error": "Noticia sin video libre: solo post con imagen"
-      },
-      "youtube": {
-        "success": false,
-        "skipped": true,
-        "error": "YouTube: tope diario de 3 Shorts alcanzado"
-      }
-    },
-    "publishedAt": "2026-11-19T11:02:23.269Z"
-  },
-  {
     "id": "queue-1795057696648-d24kn",
     "news": {
       "id": "nk809mr0o",
@@ -23676,12 +23511,13 @@
         "close": "Read our full analysis on connected vehicle cybersecurity at the link in bio."
       },
       "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2953/live/f714a640-e3fe-11f1-99a1-253766e7ad8b.jpg",
-      "status": "pending",
+      "status": "published",
       "createdAt": "2026-12-02T02:14:35.057Z",
       "cardImageUrl": "/news-cards/news-twutwfdpc-1796177675057.jpg",
       "reelCoverUrl": "/news-cards/news-twutwfdpc-1796177675912-cover.jpg",
       "instagramCardUrl": "/news-cards/news-twutwfdpc-1796177676751-ig.jpg",
-      "articleUrl": "https://blindspotglobal.pages.dev/news/software-vulnerabilities-turning-connected-vehicles-into-310h/"
+      "articleUrl": "https://blindspotglobal.pages.dev/news/software-vulnerabilities-turning-connected-vehicles-into-310h/",
+      "publishedAt": "2026-12-02T11:11:25.298Z"
     },
     "channels": {
       "facebook": true,
@@ -23695,10 +23531,34 @@
       "youtube": true
     },
     "scheduledFor": "2026-12-02T11:11:00.000Z",
-    "status": "queued",
-    "attempts": 0,
+    "status": "published",
+    "attempts": 1,
     "maxAttempts": 3,
-    "createdAt": "2026-12-02T02:14:38.507Z"
+    "createdAt": "2026-12-02T02:14:38.507Z",
+    "lastAttemptAt": "2026-12-02T11:11:15.309Z",
+    "results": {
+      "facebook": {
+        "success": true,
+        "postId": "122116054461539825",
+        "simulated": false
+      },
+      "instagram": {
+        "success": false,
+        "skipped": true,
+        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: solo post con imagen"
+      },
+      "youtube": {
+        "success": false,
+        "skipped": true,
+        "error": "YouTube: tope diario de 3 Shorts alcanzado"
+      }
+    },
+    "publishedAt": "2026-12-02T11:11:25.298Z"
   },
   {
     "id": "queue-1796180860464-rbna6",
@@ -24506,5 +24366,145 @@
       }
     },
     "publishedAt": "2026-12-02T06:35:24.106Z"
+  },
+  {
+    "id": "queue-1796209885226-b83ja",
+    "news": {
+      "id": "twutwfdpc",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "originalTitle": "Could hackers take control of your car?",
+      "sourceName": "BBC Business",
+      "category": "TECHNOLOGY & AI",
+      "urgencyScore": 82,
+      "headline": "AUTOMOTIVE CYBERSECURITY WEAKNESSES THREATEN VEHICLE CONTROL INFRASTRUCTURE",
+      "subHeadline": "Modern vehicles running over 100 million lines of code face unprecedented operational risks as 83% of industry developers anticipate major vehicle cyberattacks within three years.",
+      "blindSpotAngle": "While vehicle manufacturers push software-defined architectures to enable remote updates and monetization, fragmented third-party supply chains leave critical vehicle systems vulnerable. Security research shows peripheral weaknesses in Bluetooth and infotainment modules can offer threat actors access to physical control mechanisms like steering and locks.",
+      "facebookPost": "Modern connected vehicles now operate on more than 100 million lines of code, transforming everyday cars into complex software ecosystems. However, security investigations by PCA Cyber Security reveal that basic vulnerabilities, such as PerfektBlue in Bluetooth components or physical access through headlight wiring, allow unauthorized code execution inside vehicle systems.\n\nThe critical fracture lies in the automotive supply chain. Carmakers integrate software from dozens of sub-tier suppliers without complete hardware-level isolation. With 83% of automotive software developers acknowledging that major cyberattacks on vehicles are likely within three years, the industry is racing against systemic operational exposure.\n\nShould vehicle manufacturers be held legally accountable for cybersecurity flaws originating from third-party software suppliers?\n\nSource: BBC Business\n\n📖 Full analysis & sources in the first comment 👇\n\n#Cybersecurity #AutomotiveTech #Blindspot",
+      "telegramPost": "<b>AUTOMOTIVE CYBERSECURITY WEAKNESSES THREATEN VEHICLE CONTROL INFRASTRUCTURE</b>\n\n• <b>What happened:</b> Security testing revealed widespread software vulnerabilities in connected vehicles, while 83% of surveyed automotive developers expect major vehicle cyberattacks within three years.\n• <b>Why it matters:</b> Modern vehicles contain over 100 million lines of code, and security researchers have demonstrated that entry points in infotainment units can lead to control over critical functions like steering.\n• <b>What is next:</b> Regulators will mandate strict software supply chain audits as automakers struggle to isolate infotainment systems from primary driving controls.",
+      "linkedInPost": "The strategic pivot toward software-defined vehicles is introducing unprecedented structural risk across the automotive ecosystem. Modern vehicles now incorporate more than 100 million lines of code, expanding the cyber attack surface across complex global supply chains.\n\nRecent vulnerability research from PCA Cyber Security highlights how entry points—ranging from Bluetooth protocols to exposed CAN bus wiring behind headlights—can compromise vehicle operations. Furthermore, 83% of surveyed automotive software developers anticipate major cyberattacks on vehicle fleets within three years.\n\nFor automotive OEMs, tier-one suppliers, and insurers, hardware-software integration points represent a critical operational vulnerability. Failure to establish rigorous component isolation and real-time threat monitoring risks severe financial liabilities, regulatory penalties, and widespread asset paralysis.\n\nSource: BBC Business\n\nFull analysis: https://blindspotglobal.pages.dev/news/software-vulnerabilities-turning-connected-vehicles-into-310h/\n\n#Automotive #Cybersecurity #Blindspot",
+      "blueskyPost": "Modern cars carry 100 million lines of code, but 83% of developers warn of major cyberattacks within 3 years. Weak infotainment links risk physical car control. #Blindspot #Technology",
+      "copies": {
+        "facebook": "Modern connected vehicles now operate on more than 100 million lines of code, transforming everyday cars into complex software ecosystems. However, security investigations by PCA Cyber Security reveal that basic vulnerabilities, such as PerfektBlue in Bluetooth components or physical access through headlight wiring, allow unauthorized code execution inside vehicle systems.\n\nThe critical fracture lies in the automotive supply chain. Carmakers integrate software from dozens of sub-tier suppliers without complete hardware-level isolation. With 83% of automotive software developers acknowledging that major cyberattacks on vehicles are likely within three years, the industry is racing against systemic operational exposure.\n\nShould vehicle manufacturers be held legally accountable for cybersecurity flaws originating from third-party software suppliers? #Cybersecurity #AutomotiveTech #Blindspot",
+        "telegram": "<b>AUTOMOTIVE CYBERSECURITY WEAKNESSES THREATEN VEHICLE CONTROL INFRASTRUCTURE</b>\n\n• <b>What happened:</b> Security testing revealed widespread software vulnerabilities in connected vehicles, while 83% of surveyed automotive developers expect major vehicle cyberattacks within three years.\n• <b>Why it matters:</b> Modern vehicles contain over 100 million lines of code, and security researchers have demonstrated that entry points in infotainment units can lead to control over critical functions like steering.\n• <b>What is next:</b> Regulators will mandate strict software supply chain audits as automakers struggle to isolate infotainment systems from primary driving controls.",
+        "bluesky": "Modern cars carry 100 million lines of code, but 83% of developers warn of major cyberattacks within 3 years. Weak infotainment links risk physical car control. #Blindspot #Technology",
+        "linkedIn": "The strategic pivot toward software-defined vehicles is introducing unprecedented structural risk across the automotive ecosystem. Modern vehicles now incorporate more than 100 million lines of code, expanding the cyber attack surface across complex global supply chains.\n\nRecent vulnerability research from PCA Cyber Security highlights how entry points—ranging from Bluetooth protocols to exposed CAN bus wiring behind headlights—can compromise vehicle operations. Furthermore, 83% of surveyed automotive software developers anticipate major cyberattacks on vehicle fleets within three years.\n\nFor automotive OEMs, tier-one suppliers, and insurers, hardware-software integration points represent a critical operational vulnerability. Failure to establish rigorous component isolation and real-time threat monitoring risks severe financial liabilities, regulatory penalties, and widespread asset paralysis.\n\n#Automotive #Cybersecurity #Blindspot"
+      },
+      "article": {
+        "slug": "software-vulnerabilities-turning-connected-vehicles-into-310h",
+        "title": "The Software Vulnerabilities Turning Connected Vehicles Into Networked Targets",
+        "dek": "Modern automobiles rely on over 100 million lines of code, creating systemic cybersecurity risks across critical vehicle functions. Industry developers warn that fleet-wide operational exploitation is becoming an urgent security reality.",
+        "keyFacts": [
+          "Modern vehicles operate using more than 100 million lines of code managing features from braking to infotainment.",
+          "An industry survey revealed 83% of automotive software developers expect major vehicle cyberattacks within three years.",
+          "Security researcher Ian Tabor had his vehicle stolen in 2023 via exploited electrical wiring behind the headlight assembly.",
+          "Russian car alarm provider Delta suffered a cyberattack in January that prevented owners from unlocking or starting vehicles.",
+          "PCA Cyber Security discovered PerfektBlue, a Bluetooth vulnerability affecting multiple global car manufacturers."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "According to BBC Business, the rapid digital transformation of the automotive industry has introduced over 100 million lines of code into modern vehicles. Computer networks now regulate everything from anti-lock braking systems to cabin climate controls, creating expansive digital entry points that expose vehicles to sophisticated cyber intrusions.",
+              "Industry warnings are escalating alongside technical exposure. In a survey of automotive software developers, 83% stated it was likely that modern vehicles would become primary targets for major cyberattacks within three years. Real-world breaches are already documenting this reality: in 2023, security researcher Ian Tabor's car was stolen after thieves tapped into internal wiring behind the headlight assembly, while a January cyberattack on Russian car alarm vendor Delta left vehicle owners unable to unlock or start their cars through its mobile application."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "Automakers have rapidly adopted consumer-facing digital technology, relying on vast networks of third-party hardware and software suppliers. Tamás Pentz, head of threat intelligence at PCA Cyber Security, emphasized that modern vehicles consist of an intricate chain of devices and software where every single link must remain secure to prevent malicious intrusion.",
+              "Independent researchers continue to uncover entry points across standard vehicle hardware. Researcher Eric McDonald identified a flaw named EvilValet, which allowed custom software installation on a Honda Civic's infotainment unit simply by inserting a USB drive. In separate testing, PCA Cyber Security discovered PerfektBlue, a flaw within Bluetooth software used across several major vehicle manufacturers that allowed attackers to run unauthorized software on in-vehicle infotainment systems."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "Mainstream discussions around car hacking often focus on localized physical vehicle theft or minor infotainment glitches. However, the critical blind spot lies in the structural integration between non-essential infotainment modules and primary vehicle control architecture.",
+              "According to PCA Cyber Security, controlled testing demonstrated that compromised in-vehicle infotainment units can, under specific conditions, allow threat actors to gain access to core driving systems, including steering. Gianfranco Vinucci, chief operating officer at PCA, noted that while pairing an external device often requires internal interaction, social engineering tactics can easily trick users into validating malicious connections. As artificial intelligence simplifies code exploitation, automakers face an architectural challenge where compromised peripheral hardware compromises overall vehicle safety."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Specialized automotive cybersecurity firms, threat intelligence vendors, and embedded software auditors stand to gain significant market share as regulatory mandates force carmakers to overhaul hardware isolation standards.",
+              "Conversely, traditional automotive OEMs and tier-one suppliers face severe financial exposure. Beyond immediate recall costs and software patching expenses, manufacturers incur expanding risk profiles from insurance underwriters and class-action liability claims whenever systemic security flaws are identified in deployed vehicle fleets."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Moving forward, analysts should monitor legislative initiatives in key markets aiming to mandate strict Software Bill of Materials standards for connected vehicles. The central indicator will be whether automakers can establish air-gapped isolation between secondary infotainment software and primary drive controls without disrupting vehicle functionality."
+            ]
+          }
+        ],
+        "tags": [
+          "Automotive",
+          "Cybersecurity",
+          "Software",
+          "SupplyChain",
+          "TechnologyRisk"
+        ],
+        "sources": [
+          {
+            "name": "BBC Business",
+            "title": "Could hackers take control of your car?",
+            "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "BBC",
+            "title": "What's the cyber security risk in modern cars?",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zTVpoUU4zT2F2VjdIY3IzYjY0bU43X3NkYk9KRzJYbDVPeUhXblloaVA3NFFjTUZfQ2JmVmFRWVRSaVdFWlhZNGxnbjNPQllLQjFBajdkX0ZDUlU?oc=5"
+          },
+          {
+            "name": "The Register",
+            "title": "Iran-linked crew takes aim at US waterworks, Britain's energy sector",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVG9aNm91UEhiOEpIYm1ReTFPMjdBWlVTWHVNeHJ0STFyY0F6V1FiNlZNRVNfcUdnb01DSHBxendWTkN4ZV8wRmJObHg2N0c1OFlHOWpzR1FXSWtfS2JiMVhkY21kTjZ4ZTJpandyNTk0akx4XzVKdmVBSzc3U1I5WE5EaVZGVm5VRFBDMFd2NVRVNE1EaUdiRW5qRmRNckc4YkpUTFNudnJ1anB5VkRra1B4Y0Y3ajUyaWpUcE54NTlSN1U?oc=5"
+          },
+          {
+            "name": "Axios",
+            "title": "AI's latest Linux discovery complicates the race to patch software",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CNmZBX2RQM0h0Y1FEWm5aeXVoNkJWR1ZaTFFXeWdkak1Kb2pNR3VFU25aU3FlM2Y0bGU3V2RPcHUtU3QtWHpGRnIwNHl0RzUtdXQyS0xZV25ISjZ3MUc4TTduS0hvdWlFSWQxZ2IwbkQtSXp2?oc=5"
+          },
+          {
+            "name": "Benzinga",
+            "title": "FBI Cyber Chief Warns Hackers Can Infiltrate Networks in Under 3 Hours, Launches 90-Day Cybersecurity Campaign",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZmkzR3JqdmgyeGJhYmxpZW1vWXVhX3NMR2xnNldCOGFfTzV1cjdXYnNGWFhQSUE2TDd2eVl6Nl9DaGhhSFhNdThXMWJQRS1wdzI3LXkyRzFVemJyb0R1QXdOYzMxTVRJbko3am9qanVoamhISUpYLS1meUU3YWIzUEkxUDg?oc=5"
+          }
+        ],
+        "wordCount": 503
+      },
+      "videoScript": {
+        "hook": "Your modern car relies on over 100 million lines of software code.",
+        "beats": [
+          "In a recent survey 83% of automotive developers expect major vehicle cyberattacks within three years.",
+          "Researchers proved that access to basic infotainment systems can lead to critical components like steering.",
+          "The blind spot is how unvetted software supply chains turn basic car electronics into physical entry points."
+        ],
+        "close": "Read our full analysis on connected vehicle cybersecurity at the link in bio."
+      },
+      "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2953/live/f714a640-e3fe-11f1-99a1-253766e7ad8b.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-02T02:14:35.057Z",
+      "cardImageUrl": "/news-cards/news-twutwfdpc-1796177675057.jpg",
+      "reelCoverUrl": "/news-cards/news-twutwfdpc-1796177675912-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-twutwfdpc-1796177676751-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/software-vulnerabilities-turning-connected-vehicles-into-310h/"
+    },
+    "channels": {
+      "facebook": false,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": false,
+      "mastodon": false,
+      "threads": false,
+      "youtube": false
+    },
+    "scheduledFor": "2026-12-02T23:00:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-02T11:11:25.226Z",
+    "igDeferred": true
   }
 ]
