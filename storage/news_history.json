@@ -288,9 +288,39 @@
     "https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people",
     "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
     "https://www.france24.com/en/americas/20261201-warren-buffett-legendary-investor-and-former-berkshire-hathaway-ceo-dies-at-96",
-    "https://www.dw.com/es/más-de-50-muertos-dejan-brutales-ataques-de-bandas-armadas-en-aldeas-de-la-zona-centro-de-nigeria/a-80112775?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/más-de-50-muertos-dejan-brutales-ataques-de-bandas-armadas-en-aldeas-de-la-zona-centro-de-nigeria/a-80112775?maca=spa-rss-sp-all-1122-rdf",
+    "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
   ],
   "processedSignatures": [
+    {
+      "title": "SECOND EPSTEIN TRANSPARENCY BILL HEADS TO TRUMP AFTER SENATE VOTE",
+      "normalizedTokens": [
+        "second",
+        "epstein",
+        "transparency",
+        "bill",
+        "heads",
+        "trump",
+        "senate",
+        "vote"
+      ],
+      "date": "2026-12-02T23:04:10.541Z"
+    },
+    {
+      "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
+      "normalizedTokens": [
+        "second",
+        "epstein",
+        "transparency",
+        "bill",
+        "heads",
+        "trump",
+        "unanimous",
+        "senate",
+        "vote"
+      ],
+      "date": "2026-12-02T23:04:10.538Z"
+    },
     {
       "title": "RISING YIELDS AND CRUDE PRICES MASK REIGNITED STAGFLATION RISKS",
       "normalizedTokens": [
@@ -7193,32 +7223,6 @@
         "arabia"
       ],
       "date": "2026-11-11T21:05:48.568Z"
-    },
-    {
-      "title": "TEHRAN THREATENS US BASES IN EUROPE OVER STRIKES",
-      "normalizedTokens": [
-        "tehran",
-        "threatens",
-        "bases",
-        "europe",
-        "strikes"
-      ],
-      "date": "2026-11-11T19:25:03.112Z"
-    },
-    {
-      "title": "Tehran will strike US bases in Europe if used to attack Iran, security chief says",
-      "normalizedTokens": [
-        "tehran",
-        "strike",
-        "bases",
-        "europe",
-        "used",
-        "attack",
-        "iran",
-        "security",
-        "chief"
-      ],
-      "date": "2026-11-11T19:25:03.107Z"
     }
   ]
 }
