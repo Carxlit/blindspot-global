@@ -1,160 +1,5 @@
 [
   {
-    "id": "queue-1795057696648-d24kn",
-    "news": {
-      "id": "nk809mr0o",
-      "originalUrl": "https://www.bbc.co.uk/news/articles/c6742m39xgzxo?at_medium=RSS&at_campaign=rss",
-      "originalTitle": "AI giant Anthropic valued at up to $1.5tn ahead of stock market debut",
-      "sourceName": "BBC News",
-      "category": "GLOBAL ECONOMY",
-      "urgencyScore": 91,
-      "headline": "ANTHROPIC TARGETS $1.5 TRILLION VALUATION IN HISTORIC IPO",
-      "subHeadline": "The artificial intelligence pioneer prices its Nasdaq debut at $83 per share, raising $94bn in total capital as the first pure-play AI firm to go public.",
-      "blindSpotAngle": "While markets fixate on the record-shattering $94bn capital haul and the creation of seven new multi-billionaires, the offering bypasses the deeper liquidity stress test facing foundational model developers. By pricing at $83 per share ahead of OpenAI's expected 2026 debut, Anthropic is locking in public retail capital to offset soaring compute liabilities before profitability is empirically proven.",
-      "facebookPost": "Anthropic is officially set to hit a staggering $1.5tn valuation when its shares begin trading on the Nasdaq, pricing at $83 each and securing a massive $94bn total capital haul.\n\nWhile mainstream coverage celebrates this as a definitive triumph for generative artificial intelligence, it masks a much starker reality. As the first pure-play AI firm to test public markets, Anthropic is effectively transferring the immense long-term risk of capital-intensive compute infrastructure onto public equity holders right before its primary rival, OpenAI, enters the fray.\n\nHow long can market enthusiasm sustain record-breaking valuations when the fundamental path to long-term profitability remains entirely unproven?\n\nSource: BBC News\n\n#GlobalEconomy #ArtificialIntelligence #Blindspot",
-      "telegramPost": "<b>ANTHROPIC TARGETS $1.5 TRILLION VALUATION IN HISTORIC IPO</b>\n\n• <b>What happened:</b> Anthropic has priced its initial public offering at $83 per share on the Nasdaq, aiming for a valuation of up to $1.5tn and raising $94bn in total capital.\n• <b>Why it matters:</b> It marks the first time a US firm focused exclusively on artificial intelligence goes public, creating seven new multi-billionaires and testing whether public markets can sustain multi-trillion-dollar tech valuations.\n• <b>What is next:</b> Trading begins on Thursday, establishing a crucial market benchmark ahead of OpenAI's anticipated public debut next year.",
-      "linkedInPost": "Anthropic's upcoming Nasdaq debut at an estimated $1.5tn valuation represents a major pivot in capital allocation for the artificial intelligence sector. By securing $68bn from its initial listing and an additional $26bn from private placements, the company is successfully tapping public liquidity to fund hyper-scale infrastructure.\n\nHowever, institutional investors must analyze the broader structural risk. Unlike diversified conglomerates such as Microsoft or Google, Anthropic's valuation rests entirely on pure-play AI adoption curves. With SpaceX's post-IPO correction serving as a recent cautionary precedent, this $94bn capital raise will test whether public equity markets can absorb the immense burn rates required to maintain foundational model supremacy.\n\nSource: BBC News\n\n#GlobalEconomy #VentureCapital #Blindspot",
-      "blueskyPost": "Anthropic's $1.5tn IPO masks a deeper structural test: transferring massive compute liabilities onto public equity before profitability is proven. #GlobalEconomy #Blindspot",
-      "copies": {
-        "facebook": "Anthropic is officially set to hit a staggering $1.5tn valuation when its shares begin trading on the Nasdaq, pricing at $83 each and securing a massive $94bn total capital haul.\n\nWhile mainstream coverage celebrates this as a definitive triumph for generative artificial intelligence, it masks a much starker reality. As the first pure-play AI firm to test public markets, Anthropic is effectively transferring the immense long-term risk of capital-intensive compute infrastructure onto public equity holders right before its primary rival, OpenAI, enters the fray.\n\nHow long can market enthusiasm sustain record-breaking valuations when the fundamental path to long-term profitability remains entirely unproven? #GlobalEconomy #ArtificialIntelligence #Blindspot",
-        "telegram": "<b>ANTHROPIC TARGETS $1.5 TRILLION VALUATION IN HISTORIC IPO</b>\n\n• <b>What happened:</b> Anthropic has priced its initial public offering at $83 per share on the Nasdaq, aiming for a valuation of up to $1.5tn and raising $94bn in total capital.\n• <b>Why it matters:</b> It marks the first time a US firm focused exclusively on artificial intelligence goes public, creating seven new multi-billionaires and testing whether public markets can sustain multi-trillion-dollar tech valuations.\n• <b>What is next:</b> Trading begins on Thursday, establishing a crucial market benchmark ahead of OpenAI's anticipated public debut next year.",
-        "bluesky": "Anthropic's $1.5tn IPO masks a deeper structural test: transferring massive compute liabilities onto public equity before profitability is proven. #GlobalEconomy #Blindspot",
-        "linkedIn": "Anthropic's upcoming Nasdaq debut at an estimated $1.5tn valuation represents a major pivot in capital allocation for the artificial intelligence sector. By securing $68bn from its initial listing and an additional $26bn from private placements, the company is successfully tapping public liquidity to fund hyper-scale infrastructure.\n\nHowever, institutional investors must analyze the broader structural risk. Unlike diversified conglomerates such as Microsoft or Google, Anthropic's valuation rests entirely on pure-play AI adoption curves. With SpaceX's post-IPO correction serving as a recent cautionary precedent, this $94bn capital raise will test whether public equity markets can absorb the immense burn rates required to maintain foundational model supremacy. #GlobalEconomy #VentureCapital #Blindspot"
-      },
-      "article": {
-        "slug": "anthropic-s-1-5-trillion-ipo-yjoe",
-        "title": "Anthropic's $1.5 trillion IPO tests public market appetite for pure-play artificial intelligence",
-        "dek": "The artificial intelligence pioneer is poised to raise $94bn in its Nasdaq debut, establishing a high-stakes valuation benchmark for the entire sector. Beneath the record-breaking capital haul lies an aggressive transfer of compute-related financial risk to public markets.",
-        "keyFacts": [
-          "Anthropic is valued at up to $1.5tn (£1.14tn) ahead of its stock market debut.",
-          "Shares are priced at $83 each for the Nasdaq listing.",
-          "The company will raise more than $68bn from its initial investors and expects another $26bn from private placements, totaling $94bn.",
-          "Anthropic is the first US firm focused exclusively on artificial intelligence to go public."
-        ],
-        "sections": [
-          {
-            "heading": "What Happened",
-            "paragraphs": [
-              "Artificial intelligence developer Anthropic is poised to hit a market valuation of up to $1.5tn when its shares begin trading on the Nasdaq stock exchange in New York. According to BBC News, the company priced its shares at $83 each, surpassing its earlier targeted range of $70 to $78.",
-              "The initial public offering will see the firm raise more than $68bn from initial investors, alongside another $26bn expected from private placements. This brings Anthropic's total expected capital raise to $94bn, eclipsing the initial public listing figures recorded by Elon Musk's SpaceX earlier in the year."
-            ]
-          },
-          {
-            "heading": "The Context",
-            "paragraphs": [
-              "Anthropic stands out as the first US enterprise focused exclusively on artificial intelligence to test public equity markets. Unlike diversified technology giants such as Microsoft and Alphabet's Google—which integrate AI into broader software and hardware ecosystems—Anthropic's corporate structure and valuation depend entirely on the commercial viability of its Claude chatbot and underlying models.",
-              "The offering arrives amid intense scrutiny over whether the staggering amounts of capital poured into generative artificial intelligence can generate sustainable returns. While SpaceX achieved a high valuation of $2.2tn during its June debut, its share price subsequently fell, highlighting the volatility awaiting high-growth market entrants."
-            ]
-          },
-          {
-            "heading": "The Blind Spot",
-            "paragraphs": [
-              "Mainstream financial coverage has largely concentrated on the creation of seven new multi-billionaires among Anthropic's founders and the sheer velocity of capital accumulation. However, the listing serves a more urgent financial objective: offloading the astronomical cost of foundational model infrastructure onto public shareholders.",
-              "By going public ahead of its primary competitor OpenAI—which is widely anticipated to list next year—Anthropic is locking in retail and institutional capital before the industry faces a potential reckoning over operational margins. The public market is effectively being asked to underwrite the next phase of capital expenditures without a guaranteed roadmap to profitability."
-            ]
-          },
-          {
-            "heading": "Winners and Losers",
-            "paragraphs": [
-              "The immediate winners are early private investors, institutional backers, and the seven founders securing multi-billion-dollar fortunes. Wall Street underwriters also capture substantial advisory fees from managing one of the largest technology debuts in recent history.",
-              "Conversely, retail investors bear the brunt of second-order exposure. If demand cools or regulatory pressures mount regarding data acquisition and energy consumption, public shareholders absorb the downside risk while early-stage private backers successfully liquidate their positions."
-            ]
-          },
-          {
-            "heading": "What to Watch",
-            "paragraphs": [
-              "Market watchers must monitor trading volumes immediately following Thursday's opening bell to determine whether the stock can sustain its ambitious valuation. Any post-debut correction similar to the trajectory experienced by SpaceX will signal diminishing institutional appetite for high-burn tech assets.",
-              "Additionally, the market's reaction to Anthropic will establish a crucial valuation ceiling and liquidity template for OpenAI as it prepares for its own public offering in the coming year."
-            ]
-          }
-        ],
-        "tags": [
-          "Global Economy",
-          "Artificial Intelligence",
-          "Nasdaq",
-          "Venture Capital",
-          "Blindspot"
-        ],
-        "sources": [
-          {
-            "name": "BBC News",
-            "title": "AI giant Anthropic valued at up to $1.5tn ahead of stock market debut",
-            "url": "https://www.bbc.co.uk/news/articles/c6742m39xgzxo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "name": "WWAYTV3",
-            "title": "Anthropic prices its IPO at $83 per share, valuing the AI giant at $1.5 trillion",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVnY3QUtxbG90MENxcUVVTHFmaGQ4LUNFZnhWeXFURkFlcHdZWTVCb2tjelVoZXBNTW9fR0xMRERtdUhOeXRCMjRWM2RfcWlDWHJRdGc4N3NXcmp5TmRaZHljeE83aDNZNmh5OU1uSHAtNTVjNFJZb1hhNXVLUy1hV18tZ05TdURiQy1zS3VSYm45WkVhWjVKNlloUkpDaXNCa1NDMw?oc=5"
-          }
-        ],
-        "wordCount": 469
-      },
-      "videoScript": {
-        "hook": "Anthropic is hitting the stock market with a staggering one point five trillion dollar valuation.",
-        "beats": [
-          "The artificial intelligence pioneer priced its shares at eighty-three dollars each for its Nasdaq debut.",
-          "The firm is raising a massive ninety-four billion dollars in total capital from public and private placements.",
-          "The real blind spot is that public shareholders are now underwriting massive compute risks before proven profitability."
-        ],
-        "close": "Read the full analysis at the link in our bio."
-      },
-      "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3a11/live/4dfcb420-e37d-11f1-b879-03485a55c082.jpg",
-      "sourceVideo": {
-        "provider": "youtube",
-        "id": "NYAc5xfi6hE",
-        "title": "Anthropic's $1.33 Trillion IPO — The Maths",
-        "channel": "Models And Money"
-      },
-      "status": "published",
-      "createdAt": "2026-11-19T03:08:14.150Z",
-      "cardImageUrl": "/news-cards/news-nk809mr0o-1795057694150.jpg",
-      "reelCoverUrl": "/news-cards/news-nk809mr0o-1795057694799-cover.jpg",
-      "instagramCardUrl": "/news-cards/news-nk809mr0o-1795057695381-ig.jpg",
-      "articleUrl": "https://blindspotglobal.pages.dev/news/anthropic-s-1-5-trillion-ipo-yjoe/",
-      "publishedAt": "2026-11-19T12:16:21.932Z"
-    },
-    "channels": {
-      "facebook": true,
-      "telegram": false,
-      "bluesky": false,
-      "linkedIn": false,
-      "instagram": true,
-      "facebookReel": true,
-      "mastodon": false,
-      "threads": false,
-      "youtube": true
-    },
-    "scheduledFor": "2026-11-19T12:16:00.000Z",
-    "status": "published",
-    "attempts": 1,
-    "maxAttempts": 3,
-    "createdAt": "2026-11-19T03:08:16.648Z",
-    "lastAttemptAt": "2026-11-19T12:16:15.319Z",
-    "results": {
-      "facebook": {
-        "success": true,
-        "postId": "122111063145539825",
-        "simulated": false
-      },
-      "instagram": {
-        "success": false,
-        "skipped": true,
-        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
-      },
-      "facebookReel": {
-        "success": false,
-        "skipped": true,
-        "error": "Noticia sin video libre: solo post con imagen"
-      },
-      "youtube": {
-        "success": false,
-        "skipped": true,
-        "error": "YouTube: tope diario de 3 Shorts alcanzado"
-      }
-    },
-    "publishedAt": "2026-11-19T12:16:21.932Z"
-  },
-  {
     "id": "queue-1795064510943-7tsqq",
     "news": {
       "id": "qz1c1hxe9",
@@ -23676,12 +23521,13 @@
         "close": "Read the full intelligence analysis at the link in our bio."
       },
       "rawImageUrl": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/01174120/cb-image-NeTW6DqF-800x450.jpg",
-      "status": "pending",
+      "status": "published",
       "createdAt": "2026-12-02T03:07:37.893Z",
       "cardImageUrl": "/news-cards/news-uk3k1neol-1796180857893.jpg",
       "reelCoverUrl": "/news-cards/news-uk3k1neol-1796180858567-cover.jpg",
       "instagramCardUrl": "/news-cards/news-uk3k1neol-1796180859183-ig.jpg",
-      "articleUrl": "https://blindspotglobal.pages.dev/news/dual-surge-sovereign-yields-oil-signals-d6t1/"
+      "articleUrl": "https://blindspotglobal.pages.dev/news/dual-surge-sovereign-yields-oil-signals-d6t1/",
+      "publishedAt": "2026-12-02T12:24:26.409Z"
     },
     "channels": {
       "facebook": true,
@@ -23695,10 +23541,34 @@
       "youtube": true
     },
     "scheduledFor": "2026-12-02T12:24:00.000Z",
-    "status": "queued",
-    "attempts": 0,
+    "status": "published",
+    "attempts": 1,
     "maxAttempts": 3,
-    "createdAt": "2026-12-02T03:07:40.464Z"
+    "createdAt": "2026-12-02T03:07:40.464Z",
+    "lastAttemptAt": "2026-12-02T12:24:15.361Z",
+    "results": {
+      "facebook": {
+        "success": true,
+        "postId": "122116072947539825",
+        "simulated": false
+      },
+      "instagram": {
+        "success": false,
+        "skipped": true,
+        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: solo post con imagen"
+      },
+      "youtube": {
+        "success": false,
+        "skipped": true,
+        "error": "YouTube: tope diario de 3 Shorts alcanzado"
+      }
+    },
+    "publishedAt": "2026-12-02T12:24:26.409Z"
   },
   {
     "id": "queue-1796188682293-qww5s",
@@ -24505,6 +24375,147 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-02T11:11:25.226Z",
+    "igDeferred": true
+  },
+  {
+    "id": "queue-1796214266210-91hez",
+    "news": {
+      "id": "uk3k1neol",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObW1SV2NsQnB4WmE5MjU1YUQ2c0UybEdyaU5vcnBSdTB4NTdmNE05M2FaRHdpU1drMTNLQm9OOWxELUpVR212YTMzSENXSVR1MU1zRG1SeXRxQkl1UlB0LU9nVWQ1S2VsekxMbjBYYjN5M2EzdDVYaW9ZZTV3OWxYOElMOTJEQ2V5aXlubnNZc0V5YU5TMGhSMXRMSnNiRVpJU1pPVjBkU3Z0cVhMZFJTZ19zOWlrMDBzTTJWOFZwbjQ0eUVBRUNoZ0hyRVBybXU4bmJ2a0F6OWw4MGFxYklvelM1Rmk?oc=5",
+      "originalTitle": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+      "sourceName": "MarketWatch",
+      "category": "GLOBAL ECONOMY",
+      "urgencyScore": 84,
+      "headline": "RISING YIELDS AND CRUDE PRICES MASK REIGNITED STAGFLATION RISKS",
+      "subHeadline": "Mainstream markets interpret the simultaneous surge in US Treasury yields and crude oil as evidence of robust economic resilience. However, underlying geopolitical stress and maritime tanker attacks indicate supply-side shocks rather than pure demand expansion.",
+      "blindSpotAngle": "Financial media is promoting a benign narrative that rising sovereign yields and crude reflect organic growth momentum. The blind spot lies in the geopolitical mechanics: escalating tanker targeted strikes in critical maritime bottlenecks and tightening credit conditions are pushing central banks toward prolonged restrictive policies, threatening energy-importing economies already burdened by elevated debt service.",
+      "facebookPost": "Wall Street and financial commentators are framing the simultaneous rise in US Treasury yields and crude oil prices as proof of economic health. According to this optimistic view, resilient corporate earnings and steady consumer demand are pushing energy prices up and keeping interest rates elevated without triggering a recession.\n\nBehind this optimistic consensus lies a far more volatile structural reality. The crude rally is heavily propelled by supply security risks, including renewed maritime friction and targeted tanker attacks along major trade passages, rather than expanding industrial activity alone. Concurrently, base metals like nickel are volatile while safe-haven assets like gold face liquidations, signalling that markets are repricing higher interest rate expectations and elevated capital costs.\n\nAre central banks and investors underestimating the systemic cost of elevated borrowing rates combined with energy supply disruptions? Share your analysis below.\n\nSource: MarketWatch\n\n📖 Full analysis & sources in the first comment 👇\n\n#GlobalEconomy #Markets #Blindspot",
+      "telegramPost": "<b>RISING YIELDS AND CRUDE PRICES MASK REIGNITED STAGFLATION RISKS</b>\n\n• <b>What happened:</b> US Treasury yields and crude oil prices surged simultaneously as market narrative framed the move around economic resilience, while base metals like nickel advanced and gold traded lower.\n• <b>Why it matters:</b> The surge in energy costs is driven substantially by geopolitical supply risks and tanker attacks, forcing central bank rate expectations upward and tightening global financial conditions under the guise of growth.\n• <b>What is next:</b> Fixed-income markets face volatile repricing as central banks maintain elevated rates to suppress energy-driven inflationary pressures, squeezing sovereign debt stability.",
+      "linkedInPost": "Financial commentary has seized upon the dual rise in US Treasury yields and crude oil prices as evidence of underlying macroeconomic strength. A deeper systemic inspection reveals structural vulnerabilities that corporate strategists and asset allocators must account for.\n\nFirst, the surge in energy prices is not purely demand-driven; rising maritime tension and tanker attacks along critical transit lanes are reinjecting geopolitical risk premiums into global supply chains. Second, the upward trajectory of sovereign yields increases sovereign and corporate refinancing costs globally. As industrial metals such as nickel fluctuate and interest rate expectations shift toward higher-for-longer stances, capital efficiency will dictate corporate survival.\n\nOrganizations operating in high-debt or energy-intensive sectors must prepare for persistent margin compression and prolonged elevated capital costs.\n\nSource: MarketWatch\n\nFull analysis: https://blindspotglobal.pages.dev/news/dual-surge-sovereign-yields-oil-signals-d6t1/\n\n#GlobalEconomy #Macroeconomics #Blindspot",
+      "blueskyPost": "Surging yields and crude oil are framed as growth, but rising tanker attacks signal supply stress and sustained rate hikes ahead. #Blindspot #GlobalEconomy",
+      "copies": {
+        "facebook": "Wall Street and financial commentators are framing the simultaneous rise in US Treasury yields and crude oil prices as proof of economic health. According to this optimistic view, resilient corporate earnings and steady consumer demand are pushing energy prices up and keeping interest rates elevated without triggering a recession.\n\nBehind this optimistic consensus lies a far more volatile structural reality. The crude rally is heavily propelled by supply security risks, including renewed maritime friction and targeted tanker attacks along major trade passages, rather than expanding industrial activity alone. Concurrently, base metals like nickel are volatile while safe-haven assets like gold face liquidations, signalling that markets are repricing higher interest rate expectations and elevated capital costs.\n\nAre central banks and investors underestimating the systemic cost of elevated borrowing rates combined with energy supply disruptions? Share your analysis below.\n\n#GlobalEconomy #Markets #Blindspot",
+        "telegram": "<b>RISING YIELDS AND CRUDE PRICES MASK REIGNITED STAGFLATION RISKS</b>\n\n• <b>What happened:</b> US Treasury yields and crude oil prices surged simultaneously as market narrative framed the move around economic resilience, while base metals like nickel advanced and gold traded lower.\n• <b>Why it matters:</b> The surge in energy costs is driven substantially by geopolitical supply risks and tanker attacks, forcing central bank rate expectations upward and tightening global financial conditions under the guise of growth.\n• <b>What is next:</b> Fixed-income markets face volatile repricing as central banks maintain elevated rates to suppress energy-driven inflationary pressures, squeezing sovereign debt stability.",
+        "bluesky": "Surging yields and crude oil are framed as growth, but rising tanker attacks signal supply stress and sustained rate hikes ahead. #Blindspot #GlobalEconomy",
+        "linkedIn": "Financial commentary has seized upon the dual rise in US Treasury yields and crude oil prices as evidence of underlying macroeconomic strength. A deeper systemic inspection reveals structural vulnerabilities that corporate strategists and asset allocators must account for.\n\nFirst, the surge in energy prices is not purely demand-driven; rising maritime tension and tanker attacks along critical transit lanes are reinjecting geopolitical risk premiums into global supply chains. Second, the upward trajectory of sovereign yields increases sovereign and corporate refinancing costs globally. As industrial metals such as nickel fluctuate and interest rate expectations shift toward higher-for-longer stances, capital efficiency will dictate corporate survival.\n\nOrganizations operating in high-debt or energy-intensive sectors must prepare for persistent margin compression and prolonged elevated capital costs.\n\n#GlobalEconomy #Macroeconomics #Blindspot"
+      },
+      "article": {
+        "slug": "dual-surge-sovereign-yields-oil-signals-d6t1",
+        "title": "Dual Surge in Sovereign Yields and Oil Signals Structural Pressure Over Growth",
+        "dek": "Financial markets interpret rising yields and crude as signs of macroeconomic strength. A closer look reveals geopolitical supply shocks and persistent monetary tightness.",
+        "keyFacts": [
+          "US Treasury yields and global crude oil benchmark prices experienced a simultaneous upward surge according to MarketWatch and corroborating financial desks.",
+          "Geopolitical risk in energy supply chains escalated due to reported attacks on maritime tankers.",
+          "Base metals like nickel led industrial gains while gold prices dropped amid rising interest rate expectations.",
+          "Equities on Wall Street extended recovery moves while Asia-Pacific indexes like the ASX traded flat to muted."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "According to reports from MarketWatch and international market trackers, US Treasury yields and crude oil prices surged in tandem, prompting mainstream equity analysts to declare an optimistic narrative of economic resilience. The uptick coincided with a broader recovery across Wall Street indexes, even as Asia-Pacific trading opened with more restrained momentum.",
+              "Concurrently, commodity markets saw divergent movements. Industrial metals led by nickel posted notable gains, while spot gold prices declined. Analysts across major trading desks attributed the shifts to rising market expectations that central banks will maintain elevated interest rates for longer than previously priced."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The conventional market thesis posits that rising bond yields reflect strong domestic consumption and expanding industrial output, which naturally drives up energy demand. Under this narrative, higher yields simply mirror expected nominal GDP growth rather than impending monetary tightening.",
+              "However, energy market data reveals that crude prices are being driven by physical supply vulnerabilities. Corroborating reports highlight an increase in maritime security incidents, including targeted attacks on oil tankers in major shipping corridors. These disruptions inject a risk premium directly into transport costs and raw material inputs."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "The blind spot of the current narrative lies in conflating supply-driven price inflation with robust economic health. When crude prices surge because of maritime threats rather than expanding factory output, the net effect on global consumption is restrictive rather than expansionary.",
+              "Furthermore, higher sovereign yields elevate borrowing costs for governments, corporations, and consumers worldwide. Rather than validating a soft landing, the combination of rising energy inputs and elevated debt-servicing costs creates a classic margin squeeze, threatening to reignite stagflationary pressures across import-dependent nations."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Net energy exporters, upstream oil producers, and specialized commodity traders gain immediate pricing leverage and expanded margins from rising crude benchmark prices. Financial institutions holding short-duration positions also benefit from high yield environments.",
+              "Conversely, energy-importing economies, heavy manufacturing industries, and highly leveraged sovereign borrowers bear the brunt of higher capital and operational expenses. Consumers face sustained inflation across transportation and utility sectors, dampening real wage growth."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Key indicators over the coming quarter include central bank policy statements regarding inflation targets, maritime security updates in major trade straits, and corporate earnings guidance on margin pressures.",
+              "If crude prices remain elevated while sovereign bond yields continue their upward trajectory, expect central banks to signal delayed rate cuts, triggering further adjustments in global asset allocations."
+            ]
+          }
+        ],
+        "tags": [
+          "Treasury Yields",
+          "Crude Oil",
+          "Stagflation",
+          "Commodities",
+          "Monetary Policy",
+          "Geopolitics"
+        ],
+        "sources": [
+          {
+            "name": "MarketWatch",
+            "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+            "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObW1SV2NsQnB4WmE5MjU1YUQ2c0UybEdyaU5vcnBSdTB4NTdmNE05M2FaRHdpU1drMTNLQm9OOWxELUpVR212YTMzSENXSVR1MU1zRG1SeXRxQkl1UlB0LU9nVWQ1S2VsekxMbjBYYjN5M2EzdDVYaW9ZZTV3OWxYOElMOTJEQ2V5aXlubnNZc0V5YU5TMGhSMXRMSnNiRVpJU1pPVjBkU3Z0cVhMZFJTZ19zOWlrMDBzTTJWOFZwbjQ0eUVBRUNoZ0hyRVBybXU4bmJ2a0F6OWw4MGFxYklvelM1Rmk?oc=5"
+          },
+          {
+            "name": "Moomoo",
+            "title": "Treasury Yields and Oil Prices Are Surging: Why This Time It Could Actually Signal Good News for the Economy",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMjl3cHdnNEowdkUzZktEYUhLZ0pMYVVXT2I0dTByRDVtay1JRUxsSVRuLXIyMnZ4SHYyWG51STNlRnZPUGtwUHRPWGZfa2dsUUFvem1OZXN1ZzJCMmJodUJrTlBtcDducGQta29Sc3c0T3Y2M1AyZzFDSTN1WjlVTm9BektYTlZUOVFYRUM3UDQyeGxINDlWOFp6ZDhxTnJfNGc?oc=5"
+          },
+          {
+            "name": "Crypto Briefing",
+            "title": "US Treasury yields, oil prices surge amid stronger economic outlook",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNTZnUzNZOEdIZTFwVUM1N0NVWFZuSXZxMzEzR0lpdXdSbWR0elpZbnI1WExqV3VZNjl3Ujk4RzFCOUZBcTBSeEhmTERzZ2FiS1U4RGRMcEVSLWhoQ2k2XzJ6ZnJ3Q0JzZGdkTlBhdUFpSHlON3o5aVdEZlV6bjYwdVExMlpNSm96XzFja2tCZ182NDRNaVdQTlpB?oc=5"
+          },
+          {
+            "name": "Proactive financial news",
+            "title": "The Morning Catch-Up: ASX set for muted start as oil surges and Wall Street extends recovery",
+            "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPakFMTGFHVTRhdFJZQmtxWVhtNEI4SVhZMm9reXNoTjRvcGV0Y3Z2LWRzaExDLWZkM1NIVU1SY0pycG9sMWZERTlfMTF4WVl6U0RwRldrZFFaQUphMnJ2dElOYjlhNW1KdS1RTzhldUM0RktWYkQ0VUhHR2JBcHlueDFwSlBFOURFcGVmakJldmR2akY0YVFJY0wzeUJwWWw3R016bGFLYm9VSjRRR2ZOUTBZa2ZESkJqbzc2S3RMYU4xOERaTkZ4U1o4VzRDTEZDdmN0dzluOTNjQWVWZGdEYXhYbUlZNkhnU19WZGNIN3FrdGNN?oc=5"
+          },
+          {
+            "name": "富途牛牛",
+            "title": "Commodities Overview: Oil prices surge amid rising tanker attacks; nickel leads gains, gold falls, and rate hike expectations rise.",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcEJTOHpZdU15LVA5Vk5LT1dPWklrS244dTNRQmxseUNYUHVYQWtiV25BdDFCQTlqcHNqT2cwX0l3Y2dSeFlMM1drSzlhaXU5V3VFWjl2OXpBb2hqNGZ1bFMtc0RNeF9GT0p0dHI4SmlCNXhjWGFjQzNSQVdFdmYzZkpkZk9udFNKd1FJOEFqLXA2cGZ5c0p2NGVDVUwzODloeHhsZzZKZnRVZkdmSlhZS21wb3E?oc=5"
+          }
+        ],
+        "wordCount": 410
+      },
+      "videoScript": {
+        "hook": "Why are Wall Street analysts celebrating rising oil prices and surging Treasury yields?",
+        "beats": [
+          "Mainstream news calls rising yields and crude proof of a resilient global economy.",
+          "Here is the catch, energy prices are spiking partly due to rising attacks on crude tankers.",
+          "What nobody talks about is how supply shocks and high yields signal cost pressures, not real growth."
+        ],
+        "close": "Read the full intelligence analysis at the link in our bio."
+      },
+      "rawImageUrl": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/01174120/cb-image-NeTW6DqF-800x450.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-02T03:07:37.893Z",
+      "cardImageUrl": "/news-cards/news-uk3k1neol-1796180857893.jpg",
+      "reelCoverUrl": "/news-cards/news-uk3k1neol-1796180858567-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-uk3k1neol-1796180859183-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/dual-surge-sovereign-yields-oil-signals-d6t1/"
+    },
+    "channels": {
+      "facebook": false,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": false,
+      "mastodon": false,
+      "threads": false,
+      "youtube": false
+    },
+    "scheduledFor": "2026-12-02T23:00:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-02T12:24:26.210Z",
     "igDeferred": true
   }
 ]

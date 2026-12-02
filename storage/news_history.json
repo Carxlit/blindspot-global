@@ -292,6 +292,37 @@
   ],
   "processedSignatures": [
     {
+      "title": "RISING YIELDS AND CRUDE PRICES MASK REIGNITED STAGFLATION RISKS",
+      "normalizedTokens": [
+        "rising",
+        "yields",
+        "crude",
+        "prices",
+        "mask",
+        "reignited",
+        "stagflation",
+        "risks"
+      ],
+      "date": "2026-12-02T12:24:26.375Z"
+    },
+    {
+      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+      "normalizedTokens": [
+        "treasury",
+        "yields",
+        "oil",
+        "prices",
+        "surging",
+        "time",
+        "actually",
+        "signal",
+        "good",
+        "news",
+        "economy"
+      ],
+      "date": "2026-12-02T12:24:26.373Z"
+    },
+    {
       "title": "AUTOMOTIVE CYBERSECURITY WEAKNESSES THREATEN VEHICLE CONTROL INFRASTRUCTURE",
       "normalizedTokens": [
         "automotive",
@@ -7188,35 +7219,6 @@
         "chief"
       ],
       "date": "2026-11-11T19:25:03.107Z"
-    },
-    {
-      "title": "US TREASURY SECRETARY RELOCATED TO MILITARY BASE AMID IRANIAN THREATS",
-      "normalizedTokens": [
-        "treasury",
-        "secretary",
-        "relocated",
-        "military",
-        "base",
-        "iranian",
-        "threats"
-      ],
-      "date": "2026-11-11T18:20:30.982Z"
-    },
-    {
-      "title": "US Treasury chief Bessent moved to military base after Iranian threats, sources say",
-      "normalizedTokens": [
-        "treasury",
-        "chief",
-        "bessent",
-        "moved",
-        "military",
-        "base",
-        "iranian",
-        "threats",
-        "sources",
-        "say"
-      ],
-      "date": "2026-11-11T18:20:30.981Z"
     }
   ]
 }
