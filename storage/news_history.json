@@ -283,9 +283,41 @@
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
     "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDVTWEpXWU04ZzBIb1B5YmNhZUY4YUxBaU52N1Y4VVB0Rm8xb1R3TG81SjRLM3JoNXVXX2JiSzAzWmpEcE5sSm1Wdko0cFdibTVpdEU5LTFjM1Rvbk5jZ3lfZTlYeF9zWG4tR1hfOFAtQ0FLd09JNHlvb29TTlVEREZVa1YyTE5rS2JSaGRTMHNmaDBONEExcVlMWEJQTGxheGlrXzVqT0FyWnZQbExjX3A1UldrdWROX3Vvb1FHcXcxUDMxTm9UMDFvaw?oc=5",
-    "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObW1SV2NsQnB4WmE5MjU1YUQ2c0UybEdyaU5vcnBSdTB4NTdmNE05M2FaRHdpU1drMTNLQm9OOWxELUpVR212YTMzSENXSVR1MU1zRG1SeXRxQkl1UlB0LU9nVWQ1S2VsekxMbjBYYjN5M2EzdDVYaW9ZZTV3OWxYOElMOTJEQ2V5aXlubnNZc0V5YU5TMGhSMXRMSnNiRVpJU1pPVjBkU3Z0cVhMZFJTZ19zOWlrMDBzTTJWOFZwbjQ0eUVBRUNoZ0hyRVBybXU4bmJ2a0F6OWw4MGFxYklvelM1Rmk?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "RISING YIELDS AND CRUDE PRICES MASK REIGNITED STAGFLATION RISKS",
+      "normalizedTokens": [
+        "rising",
+        "yields",
+        "crude",
+        "prices",
+        "mask",
+        "reignited",
+        "stagflation",
+        "risks"
+      ],
+      "date": "2026-12-02T03:07:40.491Z"
+    },
+    {
+      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
+      "normalizedTokens": [
+        "treasury",
+        "yields",
+        "oil",
+        "prices",
+        "surging",
+        "time",
+        "actually",
+        "signal",
+        "good",
+        "news",
+        "economy"
+      ],
+      "date": "2026-12-02T03:07:40.479Z"
+    },
     {
       "title": "AUTOMOTIVE CYBERSECURITY WEAKNESSES THREATEN VEHICLE CONTROL INFRASTRUCTURE",
       "normalizedTokens": [
@@ -7179,36 +7211,6 @@
         "concerns"
       ],
       "date": "2026-11-11T11:25:01.655Z"
-    },
-    {
-      "title": "CHINA SINGLES DAY TESTS AI SELLING POWER AMID SLUGGISH CONSUMER DEMAND",
-      "normalizedTokens": [
-        "china",
-        "singles",
-        "day",
-        "tests",
-        "selling",
-        "power",
-        "sluggish",
-        "consumer",
-        "demand"
-      ],
-      "date": "2026-11-11T11:02:06.158Z"
-    },
-    {
-      "title": "China's Singles Day shopping festival puts AI selling power to the test",
-      "normalizedTokens": [
-        "china",
-        "singles",
-        "day",
-        "shopping",
-        "festival",
-        "puts",
-        "selling",
-        "power",
-        "test"
-      ],
-      "date": "2026-11-11T11:02:06.157Z"
     }
   ]
 }
