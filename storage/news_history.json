@@ -285,9 +285,37 @@
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDVTWEpXWU04ZzBIb1B5YmNhZUY4YUxBaU52N1Y4VVB0Rm8xb1R3TG81SjRLM3JoNXVXX2JiSzAzWmpEcE5sSm1Wdko0cFdibTVpdEU5LTFjM1Rvbk5jZ3lfZTlYeF9zWG4tR1hfOFAtQ0FLd09JNHlvb29TTlVEREZVa1YyTE5rS2JSaGRTMHNmaDBONEExcVlMWEJQTGxheGlrXzVqT0FyWnZQbExjX3A1UldrdWROX3Vvb1FHcXcxUDMxTm9UMDFvaw?oc=5",
     "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObW1SV2NsQnB4WmE5MjU1YUQ2c0UybEdyaU5vcnBSdTB4NTdmNE05M2FaRHdpU1drMTNLQm9OOWxELUpVR212YTMzSENXSVR1MU1zRG1SeXRxQkl1UlB0LU9nVWQ1S2VsekxMbjBYYjN5M2EzdDVYaW9ZZTV3OWxYOElMOTJEQ2V5aXlubnNZc0V5YU5TMGhSMXRMSnNiRVpJU1pPVjBkU3Z0cVhMZFJTZ19zOWlrMDBzTTJWOFZwbjQ0eUVBRUNoZ0hyRVBybXU4bmJ2a0F6OWw4MGFxYklvelM1Rmk?oc=5",
-    "https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people"
+    "https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people",
+    "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies"
   ],
   "processedSignatures": [
+    {
+      "title": "WARREN BUFFETT PASSES AWAY AT NINETY-SIX YEARS OLD",
+      "normalizedTokens": [
+        "warren",
+        "buffett",
+        "passes",
+        "away",
+        "ninety",
+        "six",
+        "years",
+        "old"
+      ],
+      "date": "2026-12-02T06:02:07.379Z"
+    },
+    {
+      "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
+      "normalizedTokens": [
+        "warren",
+        "buffett",
+        "famed",
+        "investor",
+        "philanthropist",
+        "dies",
+        "aged"
+      ],
+      "date": "2026-12-02T06:02:07.378Z"
+    },
     {
       "title": "CONGO LAUNCHES NEW EBOLA VACCINE TRIAL IN WAR-TORN ITURI PROVINCE",
       "normalizedTokens": [
@@ -7189,34 +7217,6 @@
         "knife"
       ],
       "date": "2026-11-11T12:20:10.184Z"
-    },
-    {
-      "title": "JIM JORDAN ELECTED HOUSE REPUBLICAN MINORITY LEADER",
-      "normalizedTokens": [
-        "jim",
-        "jordan",
-        "elected",
-        "house",
-        "republican",
-        "minority",
-        "leader"
-      ],
-      "date": "2026-11-11T11:32:12.275Z"
-    },
-    {
-      "title": "Rep. Jim Jordan of Ohio elected to lead House Republicans in the minority",
-      "normalizedTokens": [
-        "rep",
-        "jim",
-        "jordan",
-        "ohio",
-        "elected",
-        "lead",
-        "house",
-        "republicans",
-        "minority"
-      ],
-      "date": "2026-11-11T11:32:12.271Z"
     }
   ]
 }
