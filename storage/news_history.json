@@ -281,9 +281,36 @@
     "https://www.europapress.es/internacional/noticia-menos-seis-supuestos-narcoterroristas-muertos-nuevo-bombardeo-eeuu-contra-embarcacion-mar-caribe-20261201033124.html",
     "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
-    "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+    "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDVTWEpXWU04ZzBIb1B5YmNhZUY4YUxBaU52N1Y4VVB0Rm8xb1R3TG81SjRLM3JoNXVXX2JiSzAzWmpEcE5sSm1Wdko0cFdibTVpdEU5LTFjM1Rvbk5jZ3lfZTlYeF9zWG4tR1hfOFAtQ0FLd09JNHlvb29TTlVEREZVa1YyTE5rS2JSaGRTMHNmaDBONEExcVlMWEJQTGxheGlrXzVqT0FyWnZQbExjX3A1UldrdWROX3Vvb1FHcXcxUDMxTm9UMDFvaw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "UN ACCUSES ISRAEL OF WAR CRIMES IN LEBANON",
+      "normalizedTokens": [
+        "accuses",
+        "israel",
+        "war",
+        "crimes",
+        "lebanon"
+      ],
+      "date": "2026-12-02T01:18:55.343Z"
+    },
+    {
+      "title": "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says",
+      "normalizedTokens": [
+        "israel",
+        "committed",
+        "war",
+        "crimes",
+        "murder",
+        "forcible",
+        "transfer",
+        "lebanon",
+        "investigation"
+      ],
+      "date": "2026-12-02T01:18:55.341Z"
+    },
     {
       "title": "GOOGLE SEPARATES SEARCH HISTORY FROM GENERATIVE AI MODEL TRAINING",
       "normalizedTokens": [
@@ -7186,32 +7213,6 @@
         "muertos"
       ],
       "date": "2026-11-11T07:46:52.235Z"
-    },
-    {
-      "title": "US INDICTS THREE ALLEGED IRANIAN OPERATIVES OVER UK AIRBASE PLOT",
-      "normalizedTokens": [
-        "indicts",
-        "three",
-        "alleged",
-        "iranian",
-        "operatives",
-        "airbase",
-        "plot"
-      ],
-      "date": "2026-11-11T07:16:34.114Z"
-    },
-    {
-      "title": "US charges three men for allegedly plotting attack on UK base",
-      "normalizedTokens": [
-        "charges",
-        "three",
-        "men",
-        "allegedly",
-        "plotting",
-        "attack",
-        "base"
-      ],
-      "date": "2026-11-11T07:16:34.114Z"
     }
   ]
 }
