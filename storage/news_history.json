@@ -284,9 +284,42 @@
     "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDVTWEpXWU04ZzBIb1B5YmNhZUY4YUxBaU52N1Y4VVB0Rm8xb1R3TG81SjRLM3JoNXVXX2JiSzAzWmpEcE5sSm1Wdko0cFdibTVpdEU5LTFjM1Rvbk5jZ3lfZTlYeF9zWG4tR1hfOFAtQ0FLd09JNHlvb29TTlVEREZVa1YyTE5rS2JSaGRTMHNmaDBONEExcVlMWEJQTGxheGlrXzVqT0FyWnZQbExjX3A1UldrdWROX3Vvb1FHcXcxUDMxTm9UMDFvaw?oc=5",
     "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObW1SV2NsQnB4WmE5MjU1YUQ2c0UybEdyaU5vcnBSdTB4NTdmNE05M2FaRHdpU1drMTNLQm9OOWxELUpVR212YTMzSENXSVR1MU1zRG1SeXRxQkl1UlB0LU9nVWQ1S2VsekxMbjBYYjN5M2EzdDVYaW9ZZTV3OWxYOElMOTJEQ2V5aXlubnNZc0V5YU5TMGhSMXRMSnNiRVpJU1pPVjBkU3Z0cVhMZFJTZ19zOWlrMDBzTTJWOFZwbjQ0eUVBRUNoZ0hyRVBybXU4bmJ2a0F6OWw4MGFxYklvelM1Rmk?oc=5"
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObW1SV2NsQnB4WmE5MjU1YUQ2c0UybEdyaU5vcnBSdTB4NTdmNE05M2FaRHdpU1drMTNLQm9OOWxELUpVR212YTMzSENXSVR1MU1zRG1SeXRxQkl1UlB0LU9nVWQ1S2VsekxMbjBYYjN5M2EzdDVYaW9ZZTV3OWxYOElMOTJEQ2V5aXlubnNZc0V5YU5TMGhSMXRMSnNiRVpJU1pPVjBkU3Z0cVhMZFJTZ19zOWlrMDBzTTJWOFZwbjQ0eUVBRUNoZ0hyRVBybXU4bmJ2a0F6OWw4MGFxYklvelM1Rmk?oc=5",
+    "https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people"
   ],
   "processedSignatures": [
+    {
+      "title": "CONGO LAUNCHES NEW EBOLA VACCINE TRIAL IN WAR-TORN ITURI PROVINCE",
+      "normalizedTokens": [
+        "congo",
+        "launches",
+        "ebola",
+        "vaccine",
+        "trial",
+        "war",
+        "torn",
+        "ituri",
+        "province"
+      ],
+      "date": "2026-12-02T05:18:02.311Z"
+    },
+    {
+      "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola, which has killed more than 6,000 people",
+      "normalizedTokens": [
+        "vaccine",
+        "tested",
+        "congo",
+        "aims",
+        "halt",
+        "spread",
+        "ebola",
+        "which",
+        "killed",
+        "000",
+        "people"
+      ],
+      "date": "2026-12-02T05:18:02.309Z"
+    },
     {
       "title": "RISING YIELDS AND CRUDE PRICES MASK REIGNITED STAGFLATION RISKS",
       "normalizedTokens": [
@@ -7184,33 +7217,6 @@
         "minority"
       ],
       "date": "2026-11-11T11:32:12.271Z"
-    },
-    {
-      "title": "COREWEAVE DEBT CONCERNS EASE AFTER NINE BILLION PREPAYMENTS",
-      "normalizedTokens": [
-        "coreweave",
-        "debt",
-        "concerns",
-        "ease",
-        "nine",
-        "billion",
-        "prepayments"
-      ],
-      "date": "2026-11-11T11:25:01.656Z"
-    },
-    {
-      "title": "CoreWeave’s stock pops as new financing playbook eases debt concerns",
-      "normalizedTokens": [
-        "coreweave",
-        "stock",
-        "pops",
-        "financing",
-        "playbook",
-        "eases",
-        "debt",
-        "concerns"
-      ],
-      "date": "2026-11-11T11:25:01.655Z"
     }
   ]
 }

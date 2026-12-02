@@ -24481,5 +24481,151 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-02T03:07:40.464Z"
+  },
+  {
+    "id": "queue-1796188682293-qww5s",
+    "news": {
+      "id": "i7inbdpjp",
+      "originalUrl": "https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people",
+      "originalTitle": "A new vaccine being tested in Congo aims to halt the spread of Ebola, which has killed more than 6,000 people",
+      "sourceName": "PBS NewsHour",
+      "category": "GEOPOLITICS",
+      "urgencyScore": 82,
+      "headline": "CONGO LAUNCHES NEW EBOLA VACCINE TRIAL IN WAR-TORN ITURI PROVINCE",
+      "subHeadline": "Health authorities in the Democratic Republic of Congo have initiated clinical trials for a new candidate vaccine in Bunia, targeting an Ebola outbreak that has killed more than 6,000 people.",
+      "blindSpotAngle": "While international outlets frame the trial as a medical breakthrough, running complex clinical research in active conflict zones highlights the total collapse of local state infrastructure. International donors and foreign NGOs are effectively replacing sovereign health institutions, creating long-term operational dependencies in eastern DRC.",
+      "facebookPost": "Medical teams in the Democratic Republic of Congo began administering a new candidate vaccine on Monday in Bunia, the epicenter of an Ebola outbreak that has claimed more than 6,000 lives. Official coverage presents the trial as a crucial step toward stemming viral transmission across the region.\n\nYet the operational reality reveals a deeper governance failure. Conducting high-stakes clinical research in Ituri Province—where armed conflict is persistent—requires external organizations to handle logistics and biosecurity, bypassing local state apparatuses entirely.\n\nCan international medical interventions build long-term regional stability when local health systems remain structurally underfunded?\n\nSource: PBS NewsHour\n\n#Ebola #DRC #Blindspot",
+      "telegramPost": "<b>CONGO LAUNCHES NEW EBOLA VACCINE TRIAL IN WAR-TORN ITURI PROVINCE</b>\n\n• <b>What happened:</b> Clinical trials for a candidate Ebola vaccine began on Monday in Bunia, targeting an epidemic responsible for over 6,000 deaths.\n• <b>Why it matters:</b> Executing clinical research within an active security vacuum shifts public health authority from the Congolese state to international donors and foreign research institutes.\n• <b>What is next:</b> Field teams face severe supply chain and monitoring hurdles as local militia activity in Ituri Province threatens follow-up protocols.",
+      "linkedInPost": "The deployment of a new Ebola vaccine trial in Bunia, the epicenter of an outbreak that has killed over 6,000 people in the Democratic Republic of Congo, highlights critical structural challenges in emergency response.\n\nExecuting clinical protocols in Ituri Province—a territory impacted by chronic instability—exposes how global health interventions often operate parallel to state institutions rather than building local capacity. For strategic risk analysts, reliance on foreign-funded crisis responses underlines long-term institutional fragility and biosecurity vulnerabilities across Central Africa.\n\nSource: PBS NewsHour\n\n#GlobalHealth #DRC #Blindspot",
+      "blueskyPost": "New Ebola vaccine trials opened in Bunia after 6,000 deaths in DRC. But conducting trials in active conflict zones exposes total state reliance on foreign donor infrastructure. #Blindspot #Geopolitics",
+      "copies": {
+        "facebook": "Medical teams in the Democratic Republic of Congo began administering a new candidate vaccine on Monday in Bunia, the epicenter of an Ebola outbreak that has claimed more than 6,000 lives. Official coverage presents the trial as a crucial step toward stemming viral transmission across the region.\n\nYet the operational reality reveals a deeper governance failure. Conducting high-stakes clinical research in Ituri Province—where armed conflict is persistent—requires external organizations to handle logistics and biosecurity, bypassing local state apparatuses entirely.\n\nCan international medical interventions build long-term regional stability when local health systems remain structurally underfunded? #Ebola #DRC #Blindspot",
+        "telegram": "<b>CONGO LAUNCHES NEW EBOLA VACCINE TRIAL IN WAR-TORN ITURI PROVINCE</b>\n\n• <b>What happened:</b> Clinical trials for a candidate Ebola vaccine began on Monday in Bunia, targeting an epidemic responsible for over 6,000 deaths.\n• <b>Why it matters:</b> Executing clinical research within an active security vacuum shifts public health authority from the Congolese state to international donors and foreign research institutes.\n• <b>What is next:</b> Field teams face severe supply chain and monitoring hurdles as local militia activity in Ituri Province threatens follow-up protocols.",
+        "bluesky": "New Ebola vaccine trials opened in Bunia after 6,000 deaths in DRC. But conducting trials in active conflict zones exposes total state reliance on foreign donor infrastructure. #Blindspot #Geopolitics",
+        "linkedIn": "The deployment of a new Ebola vaccine trial in Bunia, the epicenter of an outbreak that has killed over 6,000 people in the Democratic Republic of Congo, highlights critical structural challenges in emergency response.\n\nExecuting clinical protocols in Ituri Province—a territory impacted by chronic instability—exposes how global health interventions often operate parallel to state institutions rather than building local capacity. For strategic risk analysts, reliance on foreign-funded crisis responses underlines long-term institutional fragility and biosecurity vulnerabilities across Central Africa.\n\n#GlobalHealth #DRC #Blindspot"
+      },
+      "article": {
+        "slug": "democratic-republic-congo-begins-new-ebola-44df",
+        "title": "Democratic Republic of Congo Begins New Ebola Vaccine Trials in Conflict-Plagued Ituri",
+        "dek": "Public health teams in eastern Congo have begun testing a candidate Ebola vaccine following more than 6,000 deaths. The initiative highlights severe state capacity deficits in regions where chronic violence undermines civic infrastructure.",
+        "keyFacts": [
+          "Vaccine administration began on Monday in Bunia, located in Ituri Province.",
+          "Ituri Province serves as the geographic epicenter of the active Ebola outbreak.",
+          "The ongoing Ebola epidemic has resulted in more than 6,000 fatalities."
+        ],
+        "sections": [
+          {
+            "heading": "Initial Doses Administered in Bunia",
+            "paragraphs": [
+              "Health workers in the Democratic Republic of Congo began administering a new candidate Ebola vaccine on Monday in Bunia, the principal urban center of Ituri Province. The clinical trial targets a devastating epidemic that, according to official counts, has already killed more than 6,000 people across the affected zone.",
+              "Bunia was designated as the primary trial site due to its position at the center of viral transmission. Local clinics have struggled for months to isolate cases and trace contacts amid ongoing population movement across eastern Congo."
+            ]
+          },
+          {
+            "heading": "A Regional Crisis Compounded by Instability",
+            "paragraphs": [
+              "The health crisis in Ituri Province takes place against a background of chronic armed conflict, political fragmentation, and mass internal displacement. Medical workers operate under constant threat of violence, which historically has disrupted vaccination campaigns and fueled community distrust toward state authorities.",
+              "Previous interventions in eastern Congo demonstrated that clinical success depends heavily on security logistics. When health teams require armed escorts or face militia blockades, tracking trial participants and maintaining cold-chain storage for sensitive vaccines becomes extraordinarily difficult."
+            ]
+          },
+          {
+            "heading": "The Vulnerabilities of External Interventions",
+            "paragraphs": [
+              "While international news coverage focuses on the potential efficacy of the candidate vaccine, the broader systemic issue involves the erosion of sovereign health governance. Carrying out complex trials in a security vacuum forces international aid agencies and clinical sponsors to establish parallel administrative structures.",
+              "This dynamic leaves local healthcare systems dependent on foreign capital and external expertise. Once an epidemic subsides or research funding concludes, temporary clinical facilities often collapse, leaving the host nation equally unprepared for subsequent biological crises."
+            ]
+          },
+          {
+            "heading": "Institutional Realities and Resource Allocation",
+            "paragraphs": [
+              "Foreign research institutions and global health organizations secure valuable data and regulatory progress through these field trials, bolstering global biosecurity protocols. The successful deployment of novel vaccines enhances international emergency preparedness frameworks.",
+              "Conversely, local communities bear the primary operational risks without receiving permanent upgrades to civic health infrastructure. State officials in Kinshasa remain reliant on international consortiums to manage health emergencies within their own national borders."
+            ]
+          },
+          {
+            "heading": "Logistical Trajectories and Security Risks",
+            "paragraphs": [
+              "The success of the Bunia trials will depend on whether field workers can secure consistent access to rural communities despite active security threats. Any escalation in regional violence risks invalidating trial data by disrupting follow-up visits.",
+              "Analysts are monitoring whether international sponsors will invest in permanent laboratory and training facilities within Ituri, or if the current intervention will remain a transient effort driven entirely by external emergency funding."
+            ]
+          }
+        ],
+        "tags": [
+          "Ebola",
+          "Democratic Republic of Congo",
+          "Global Health",
+          "Ituri Province",
+          "Geopolitics",
+          "Public Health"
+        ],
+        "sources": [
+          {
+            "name": "PBS NewsHour",
+            "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola, which has killed more than 6,000 people",
+            "url": "https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people"
+          },
+          {
+            "name": "PBS",
+            "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola, which has killed more than 6,000 people",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOU1JnOHY2b3ZIb2tfeEVCNXZfRzhJbmZTWVVWNVFmYlgxQmRLLW9nc0ZUeDVGY1VJNVFKYUpOSmVKQmdZT0lDUFgzMmljeHN4aFNuTTF2MFlYeklEY180NHJ0RFdZa2Uza3JvbVZ4b202bWVab185b3p4NWNLVEpVRGIxemIyRTNpQWhQY3Vya29lOFFQOVUxVE02UFk4MWJQczBNbjViaUxmTGhZeUFONWcyMmJZazlfMS1fbUVRbXMwbDl4enFmbk5Rdy1xX2hrajNmZ09GSDJzbHZkZWhoUlN30gHiAUFVX3lxTE5TUmc4djZvdkhva194RUI1dl9HOEluZlNZVVY1UWZiWDFCZEstb2dzRlR4NUZjVUk1UUphSk5KZUpCZ1lPSUNQWDMyaWN4c3hoU25NMXYwWVh6SURjXzQ0cnREV1lrZTNrcm9tVnhvbTZtZVpvXzlveng1Y0tUSlVEYjF6YjJFM2lBaFBjdXJrb2U4UVA5VTFUTTZQWTgxYlBzME1uNWJpTGZMaFl5QU41ZzIyYllrOV8xLV9tRVFtczBsOXh6cWZuTlF3LXFfaGtqM2ZnT0ZIMnNsdmRlaGhSU3c?oc=5"
+          },
+          {
+            "name": "Caledonian Record",
+            "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola",
+            "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPY21RWm5idmUwdUVHLVRYV0FQNkw3TGhDRmhtdzlPdWswOXlNb0lPdXZNeFJ3YXZONnBERzB6eVRpN3FTeXNIVm52Nk96b0dCNVVtbFNNQ25DeThlRTl0M0wwR0gxV0xGX3ByNnFyeFVMMVl0eUZvN09YTVJUT3dudXJYT1Iyai15WjUtaVlXdHRfUnhDLXFEZU1zcC1xQ2dJOWVrdGIzQ2ItdW5FWlpZcnRUb0NfVVlhQmNFUjAtblhzczRaNlFMSVdhb1pyRmdIVDlDaVRFX3BRQnRsS01ub3NfSEVkTTRFaWNfNE5tOEhrMDgx?oc=5"
+          },
+          {
+            "name": "Ottumwa Courier",
+            "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola",
+            "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPV0NyNWxDQVA2Ui1vSjJHUVJoclctczlqbmVkeUx1YzBVbXYwWFhHVFM5SjlVU1VfUEJPemVxd2UyQ0RnY2hMQzYtbS1mai02RndONHhzODdmM2EyZ2dNQWN3dlRRSkN2UmJOdE10SHdxakhNazR2UFZrWE13MDFMWldXZTV4bUg2QlVONlVUdkdQUmRSb2FCcko0YkZLeklzZXp2ME5xekxyQjY3QWVrRURWNWp0Wmwxa1k2enk1VDZuaEVJdk1RbzBQQVFrYnhwVC1PaWFDY0NpMmFNcm5GZzFLbHFmYWpHNHR6VHF0R3VheHNSS3VXY1pNVko?oc=5"
+          },
+          {
+            "name": "Corsicana Daily Sun",
+            "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola",
+            "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYUJ2R1JWTVlBZ1dhOFZHSnE0dDh4NmV6TldtcWpuR283cUdVSUR5U180RmFwYXRRT1RlWWhDdkxYOE0zcXBJQ3N3VGVOQXk1N1hNVWpUYzVTR2RBcW9mUnFZZE1aYUpUbkNiY2hIVU1Xb2tZS3RuLVhGWkQ4QXhqNkU1WDNiNEs5aTU3YUswN0poNm1ncmlwa3dlSmVFTmFmeW1yVzBXYlRGMGVGRTNvSlV5VnZvS1pDN1YwSXg1Y2sxQURjSVgxanhyRnFJX1hXQzllM1VYTkNxZEk2RU02RWtZZkZ0em1zczlXZEVOS1AtSXM?oc=5"
+          }
+        ],
+        "wordCount": 412
+      },
+      "videoScript": {
+        "hook": "Congo just launched new Ebola vaccine trials in Bunia after over 6,000 deaths.",
+        "beats": [
+          "The clinical trials target an epidemic that has already claimed more than 6,000 lives in eastern Congo.",
+          "Testing vaccines in war-torn Ituri forces health teams to operate in an active security vacuum.",
+          "What nobody is talking about is how state health governance has been completely replaced by foreign donors."
+        ],
+        "close": "Read our full strategic analysis at the link in our bio."
+      },
+      "rawImageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-11-19T171627Z_1795590075_RC2G4OAXO2H7_RTRMADP_3_HEALTH-EBOLA-SCIENCE-1024x627.jpg",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "CIsiF26ttsU",
+        "title": "Deadly Ebola Outbreak: Congo Begins Vaccine Trials",
+        "channel": "NewsX World"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-02T05:17:59.159Z",
+      "cardImageUrl": "/news-cards/news-i7inbdpjp-1796188679159.jpg",
+      "reelCoverUrl": "/news-cards/news-i7inbdpjp-1796188680170-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-i7inbdpjp-1796188680973-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/democratic-republic-congo-begins-new-ebola-44df/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-02T05:18:02.293Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-02T05:18:02.293Z",
+    "isBreaking": true
   }
 ]
