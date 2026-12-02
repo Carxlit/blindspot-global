@@ -282,9 +282,33 @@
     "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies",
     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
     "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDVTWEpXWU04ZzBIb1B5YmNhZUY4YUxBaU52N1Y4VVB0Rm8xb1R3TG81SjRLM3JoNXVXX2JiSzAzWmpEcE5sSm1Wdko0cFdibTVpdEU5LTFjM1Rvbk5jZ3lfZTlYeF9zWG4tR1hfOFAtQ0FLd09JNHlvb29TTlVEREZVa1YyTE5rS2JSaGRTMHNmaDBONEExcVlMWEJQTGxheGlrXzVqT0FyWnZQbExjX3A1UldrdWROX3Vvb1FHcXcxUDMxTm9UMDFvaw?oc=5"
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxORDVTWEpXWU04ZzBIb1B5YmNhZUY4YUxBaU52N1Y4VVB0Rm8xb1R3TG81SjRLM3JoNXVXX2JiSzAzWmpEcE5sSm1Wdko0cFdibTVpdEU5LTFjM1Rvbk5jZ3lfZTlYeF9zWG4tR1hfOFAtQ0FLd09JNHlvb29TTlVEREZVa1YyTE5rS2JSaGRTMHNmaDBONEExcVlMWEJQTGxheGlrXzVqT0FyWnZQbExjX3A1UldrdWROX3Vvb1FHcXcxUDMxTm9UMDFvaw?oc=5",
+    "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "AUTOMOTIVE CYBERSECURITY WEAKNESSES THREATEN VEHICLE CONTROL INFRASTRUCTURE",
+      "normalizedTokens": [
+        "automotive",
+        "cybersecurity",
+        "weaknesses",
+        "threaten",
+        "vehicle",
+        "control",
+        "infrastructure"
+      ],
+      "date": "2026-12-02T02:14:38.517Z"
+    },
+    {
+      "title": "Could hackers take control of your car?",
+      "normalizedTokens": [
+        "hackers",
+        "take",
+        "control",
+        "car"
+      ],
+      "date": "2026-12-02T02:14:38.515Z"
+    },
     {
       "title": "UN ACCUSES ISRAEL OF WAR CRIMES IN LEBANON",
       "normalizedTokens": [
@@ -7185,34 +7209,6 @@
         "test"
       ],
       "date": "2026-11-11T11:02:06.157Z"
-    },
-    {
-      "title": "DR CONGO EBOLA OUTBREAK SURPASSES ELEVEN THOUSAND CASES",
-      "normalizedTokens": [
-        "congo",
-        "ebola",
-        "outbreak",
-        "surpasses",
-        "eleven",
-        "thousand",
-        "cases"
-      ],
-      "date": "2026-11-11T07:46:52.236Z"
-    },
-    {
-      "title": "RD Congo supera barrera de los 11.000 casos de ébola, incluidos 5.387 muertos",
-      "normalizedTokens": [
-        "congo",
-        "supera",
-        "barrera",
-        "000",
-        "casos",
-        "ebola",
-        "incluidos",
-        "387",
-        "muertos"
-      ],
-      "date": "2026-11-11T07:46:52.235Z"
     }
   ]
 }

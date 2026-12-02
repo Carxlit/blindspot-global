@@ -24334,5 +24334,144 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-02T01:18:55.330Z"
+  },
+  {
+    "id": "queue-1796177678507-cj67n",
+    "news": {
+      "id": "twutwfdpc",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "originalTitle": "Could hackers take control of your car?",
+      "sourceName": "BBC Business",
+      "category": "TECHNOLOGY & AI",
+      "urgencyScore": 82,
+      "headline": "AUTOMOTIVE CYBERSECURITY WEAKNESSES THREATEN VEHICLE CONTROL INFRASTRUCTURE",
+      "subHeadline": "Modern vehicles running over 100 million lines of code face unprecedented operational risks as 83% of industry developers anticipate major vehicle cyberattacks within three years.",
+      "blindSpotAngle": "While vehicle manufacturers push software-defined architectures to enable remote updates and monetization, fragmented third-party supply chains leave critical vehicle systems vulnerable. Security research shows peripheral weaknesses in Bluetooth and infotainment modules can offer threat actors access to physical control mechanisms like steering and locks.",
+      "facebookPost": "Modern connected vehicles now operate on more than 100 million lines of code, transforming everyday cars into complex software ecosystems. However, security investigations by PCA Cyber Security reveal that basic vulnerabilities, such as PerfektBlue in Bluetooth components or physical access through headlight wiring, allow unauthorized code execution inside vehicle systems.\n\nThe critical fracture lies in the automotive supply chain. Carmakers integrate software from dozens of sub-tier suppliers without complete hardware-level isolation. With 83% of automotive software developers acknowledging that major cyberattacks on vehicles are likely within three years, the industry is racing against systemic operational exposure.\n\nShould vehicle manufacturers be held legally accountable for cybersecurity flaws originating from third-party software suppliers?\n\nSource: BBC Business\n\n#Cybersecurity #AutomotiveTech #Blindspot",
+      "telegramPost": "<b>AUTOMOTIVE CYBERSECURITY WEAKNESSES THREATEN VEHICLE CONTROL INFRASTRUCTURE</b>\n\n• <b>What happened:</b> Security testing revealed widespread software vulnerabilities in connected vehicles, while 83% of surveyed automotive developers expect major vehicle cyberattacks within three years.\n• <b>Why it matters:</b> Modern vehicles contain over 100 million lines of code, and security researchers have demonstrated that entry points in infotainment units can lead to control over critical functions like steering.\n• <b>What is next:</b> Regulators will mandate strict software supply chain audits as automakers struggle to isolate infotainment systems from primary driving controls.",
+      "linkedInPost": "The strategic pivot toward software-defined vehicles is introducing unprecedented structural risk across the automotive ecosystem. Modern vehicles now incorporate more than 100 million lines of code, expanding the cyber attack surface across complex global supply chains.\n\nRecent vulnerability research from PCA Cyber Security highlights how entry points—ranging from Bluetooth protocols to exposed CAN bus wiring behind headlights—can compromise vehicle operations. Furthermore, 83% of surveyed automotive software developers anticipate major cyberattacks on vehicle fleets within three years.\n\nFor automotive OEMs, tier-one suppliers, and insurers, hardware-software integration points represent a critical operational vulnerability. Failure to establish rigorous component isolation and real-time threat monitoring risks severe financial liabilities, regulatory penalties, and widespread asset paralysis.\n\nSource: BBC Business\n\n#Automotive #Cybersecurity #Blindspot",
+      "blueskyPost": "Modern cars carry 100 million lines of code, but 83% of developers warn of major cyberattacks within 3 years. Weak infotainment links risk physical car control. #Blindspot #Technology",
+      "copies": {
+        "facebook": "Modern connected vehicles now operate on more than 100 million lines of code, transforming everyday cars into complex software ecosystems. However, security investigations by PCA Cyber Security reveal that basic vulnerabilities, such as PerfektBlue in Bluetooth components or physical access through headlight wiring, allow unauthorized code execution inside vehicle systems.\n\nThe critical fracture lies in the automotive supply chain. Carmakers integrate software from dozens of sub-tier suppliers without complete hardware-level isolation. With 83% of automotive software developers acknowledging that major cyberattacks on vehicles are likely within three years, the industry is racing against systemic operational exposure.\n\nShould vehicle manufacturers be held legally accountable for cybersecurity flaws originating from third-party software suppliers? #Cybersecurity #AutomotiveTech #Blindspot",
+        "telegram": "<b>AUTOMOTIVE CYBERSECURITY WEAKNESSES THREATEN VEHICLE CONTROL INFRASTRUCTURE</b>\n\n• <b>What happened:</b> Security testing revealed widespread software vulnerabilities in connected vehicles, while 83% of surveyed automotive developers expect major vehicle cyberattacks within three years.\n• <b>Why it matters:</b> Modern vehicles contain over 100 million lines of code, and security researchers have demonstrated that entry points in infotainment units can lead to control over critical functions like steering.\n• <b>What is next:</b> Regulators will mandate strict software supply chain audits as automakers struggle to isolate infotainment systems from primary driving controls.",
+        "bluesky": "Modern cars carry 100 million lines of code, but 83% of developers warn of major cyberattacks within 3 years. Weak infotainment links risk physical car control. #Blindspot #Technology",
+        "linkedIn": "The strategic pivot toward software-defined vehicles is introducing unprecedented structural risk across the automotive ecosystem. Modern vehicles now incorporate more than 100 million lines of code, expanding the cyber attack surface across complex global supply chains.\n\nRecent vulnerability research from PCA Cyber Security highlights how entry points—ranging from Bluetooth protocols to exposed CAN bus wiring behind headlights—can compromise vehicle operations. Furthermore, 83% of surveyed automotive software developers anticipate major cyberattacks on vehicle fleets within three years.\n\nFor automotive OEMs, tier-one suppliers, and insurers, hardware-software integration points represent a critical operational vulnerability. Failure to establish rigorous component isolation and real-time threat monitoring risks severe financial liabilities, regulatory penalties, and widespread asset paralysis.\n\n#Automotive #Cybersecurity #Blindspot"
+      },
+      "article": {
+        "slug": "software-vulnerabilities-turning-connected-vehicles-into-310h",
+        "title": "The Software Vulnerabilities Turning Connected Vehicles Into Networked Targets",
+        "dek": "Modern automobiles rely on over 100 million lines of code, creating systemic cybersecurity risks across critical vehicle functions. Industry developers warn that fleet-wide operational exploitation is becoming an urgent security reality.",
+        "keyFacts": [
+          "Modern vehicles operate using more than 100 million lines of code managing features from braking to infotainment.",
+          "An industry survey revealed 83% of automotive software developers expect major vehicle cyberattacks within three years.",
+          "Security researcher Ian Tabor had his vehicle stolen in 2023 via exploited electrical wiring behind the headlight assembly.",
+          "Russian car alarm provider Delta suffered a cyberattack in January that prevented owners from unlocking or starting vehicles.",
+          "PCA Cyber Security discovered PerfektBlue, a Bluetooth vulnerability affecting multiple global car manufacturers."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "According to BBC Business, the rapid digital transformation of the automotive industry has introduced over 100 million lines of code into modern vehicles. Computer networks now regulate everything from anti-lock braking systems to cabin climate controls, creating expansive digital entry points that expose vehicles to sophisticated cyber intrusions.",
+              "Industry warnings are escalating alongside technical exposure. In a survey of automotive software developers, 83% stated it was likely that modern vehicles would become primary targets for major cyberattacks within three years. Real-world breaches are already documenting this reality: in 2023, security researcher Ian Tabor's car was stolen after thieves tapped into internal wiring behind the headlight assembly, while a January cyberattack on Russian car alarm vendor Delta left vehicle owners unable to unlock or start their cars through its mobile application."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "Automakers have rapidly adopted consumer-facing digital technology, relying on vast networks of third-party hardware and software suppliers. Tamás Pentz, head of threat intelligence at PCA Cyber Security, emphasized that modern vehicles consist of an intricate chain of devices and software where every single link must remain secure to prevent malicious intrusion.",
+              "Independent researchers continue to uncover entry points across standard vehicle hardware. Researcher Eric McDonald identified a flaw named EvilValet, which allowed custom software installation on a Honda Civic's infotainment unit simply by inserting a USB drive. In separate testing, PCA Cyber Security discovered PerfektBlue, a flaw within Bluetooth software used across several major vehicle manufacturers that allowed attackers to run unauthorized software on in-vehicle infotainment systems."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "Mainstream discussions around car hacking often focus on localized physical vehicle theft or minor infotainment glitches. However, the critical blind spot lies in the structural integration between non-essential infotainment modules and primary vehicle control architecture.",
+              "According to PCA Cyber Security, controlled testing demonstrated that compromised in-vehicle infotainment units can, under specific conditions, allow threat actors to gain access to core driving systems, including steering. Gianfranco Vinucci, chief operating officer at PCA, noted that while pairing an external device often requires internal interaction, social engineering tactics can easily trick users into validating malicious connections. As artificial intelligence simplifies code exploitation, automakers face an architectural challenge where compromised peripheral hardware compromises overall vehicle safety."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Specialized automotive cybersecurity firms, threat intelligence vendors, and embedded software auditors stand to gain significant market share as regulatory mandates force carmakers to overhaul hardware isolation standards.",
+              "Conversely, traditional automotive OEMs and tier-one suppliers face severe financial exposure. Beyond immediate recall costs and software patching expenses, manufacturers incur expanding risk profiles from insurance underwriters and class-action liability claims whenever systemic security flaws are identified in deployed vehicle fleets."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Moving forward, analysts should monitor legislative initiatives in key markets aiming to mandate strict Software Bill of Materials standards for connected vehicles. The central indicator will be whether automakers can establish air-gapped isolation between secondary infotainment software and primary drive controls without disrupting vehicle functionality."
+            ]
+          }
+        ],
+        "tags": [
+          "Automotive",
+          "Cybersecurity",
+          "Software",
+          "SupplyChain",
+          "TechnologyRisk"
+        ],
+        "sources": [
+          {
+            "name": "BBC Business",
+            "title": "Could hackers take control of your car?",
+            "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "BBC",
+            "title": "What's the cyber security risk in modern cars?",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zTVpoUU4zT2F2VjdIY3IzYjY0bU43X3NkYk9KRzJYbDVPeUhXblloaVA3NFFjTUZfQ2JmVmFRWVRSaVdFWlhZNGxnbjNPQllLQjFBajdkX0ZDUlU?oc=5"
+          },
+          {
+            "name": "The Register",
+            "title": "Iran-linked crew takes aim at US waterworks, Britain's energy sector",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVG9aNm91UEhiOEpIYm1ReTFPMjdBWlVTWHVNeHJ0STFyY0F6V1FiNlZNRVNfcUdnb01DSHBxendWTkN4ZV8wRmJObHg2N0c1OFlHOWpzR1FXSWtfS2JiMVhkY21kTjZ4ZTJpandyNTk0akx4XzVKdmVBSzc3U1I5WE5EaVZGVm5VRFBDMFd2NVRVNE1EaUdiRW5qRmRNckc4YkpUTFNudnJ1anB5VkRra1B4Y0Y3ajUyaWpUcE54NTlSN1U?oc=5"
+          },
+          {
+            "name": "Axios",
+            "title": "AI's latest Linux discovery complicates the race to patch software",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9CNmZBX2RQM0h0Y1FEWm5aeXVoNkJWR1ZaTFFXeWdkak1Kb2pNR3VFU25aU3FlM2Y0bGU3V2RPcHUtU3QtWHpGRnIwNHl0RzUtdXQyS0xZV25ISjZ3MUc4TTduS0hvdWlFSWQxZ2IwbkQtSXp2?oc=5"
+          },
+          {
+            "name": "Benzinga",
+            "title": "FBI Cyber Chief Warns Hackers Can Infiltrate Networks in Under 3 Hours, Launches 90-Day Cybersecurity Campaign",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZmkzR3JqdmgyeGJhYmxpZW1vWXVhX3NMR2xnNldCOGFfTzV1cjdXYnNGWFhQSUE2TDd2eVl6Nl9DaGhhSFhNdThXMWJQRS1wdzI3LXkyRzFVemJyb0R1QXdOYzMxTVRJbko3am9qanVoamhISUpYLS1meUU3YWIzUEkxUDg?oc=5"
+          }
+        ],
+        "wordCount": 503
+      },
+      "videoScript": {
+        "hook": "Your modern car relies on over 100 million lines of software code.",
+        "beats": [
+          "In a recent survey 83% of automotive developers expect major vehicle cyberattacks within three years.",
+          "Researchers proved that access to basic infotainment systems can lead to critical components like steering.",
+          "The blind spot is how unvetted software supply chains turn basic car electronics into physical entry points."
+        ],
+        "close": "Read our full analysis on connected vehicle cybersecurity at the link in bio."
+      },
+      "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2953/live/f714a640-e3fe-11f1-99a1-253766e7ad8b.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-02T02:14:35.057Z",
+      "cardImageUrl": "/news-cards/news-twutwfdpc-1796177675057.jpg",
+      "reelCoverUrl": "/news-cards/news-twutwfdpc-1796177675912-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-twutwfdpc-1796177676751-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/software-vulnerabilities-turning-connected-vehicles-into-310h/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-02T11:11:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-02T02:14:38.507Z"
   }
 ]
