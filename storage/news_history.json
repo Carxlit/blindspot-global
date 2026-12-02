@@ -287,9 +287,38 @@
     "https://news.google.com/rss/articles/CBMi5AFBVV95cUxObW1SV2NsQnB4WmE5MjU1YUQ2c0UybEdyaU5vcnBSdTB4NTdmNE05M2FaRHdpU1drMTNLQm9OOWxELUpVR212YTMzSENXSVR1MU1zRG1SeXRxQkl1UlB0LU9nVWQ1S2VsekxMbjBYYjN5M2EzdDVYaW9ZZTV3OWxYOElMOTJEQ2V5aXlubnNZc0V5YU5TMGhSMXRMSnNiRVpJU1pPVjBkU3Z0cVhMZFJTZ19zOWlrMDBzTTJWOFZwbjQ0eUVBRUNoZ0hyRVBybXU4bmJ2a0F6OWw4MGFxYklvelM1Rmk?oc=5",
     "https://www.pbs.org/newshour/science/a-new-vaccine-being-tested-in-congo-aims-to-halt-the-spread-of-ebola-which-has-killed-more-than-6000-people",
     "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
-    "https://www.france24.com/en/americas/20261201-warren-buffett-legendary-investor-and-former-berkshire-hathaway-ceo-dies-at-96"
+    "https://www.france24.com/en/americas/20261201-warren-buffett-legendary-investor-and-former-berkshire-hathaway-ceo-dies-at-96",
+    "https://www.dw.com/es/más-de-50-muertos-dejan-brutales-ataques-de-bandas-armadas-en-aldeas-de-la-zona-centro-de-nigeria/a-80112775?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "ARMED GANGS KILL MORE THAN FIFTY IN CENTRAL NIGERIA",
+      "normalizedTokens": [
+        "armed",
+        "gangs",
+        "kill",
+        "fifty",
+        "central",
+        "nigeria"
+      ],
+      "date": "2026-12-02T06:32:05.351Z"
+    },
+    {
+      "title": "Más de 50 muertos dejan brutales ataques de bandas armadas en aldeas de la zona centro de Nigeria",
+      "normalizedTokens": [
+        "muertos",
+        "dejan",
+        "brutales",
+        "ataques",
+        "bandas",
+        "armadas",
+        "aldeas",
+        "zona",
+        "centro",
+        "nigeria"
+      ],
+      "date": "2026-12-02T06:32:05.349Z"
+    },
     {
       "title": "UPDATE: WARREN BUFFETT DIES AT AGE NINETY SIX",
       "normalizedTokens": [
@@ -7192,33 +7221,6 @@
         "talks"
       ],
       "date": "2026-11-11T17:17:07.081Z"
-    },
-    {
-      "title": "APPLE SUNSETS DISCUSSIONS FORUM ENDING DECADES OF COMMUNITY SUPPORT",
-      "normalizedTokens": [
-        "apple",
-        "sunsets",
-        "discussions",
-        "forum",
-        "ending",
-        "decades",
-        "community",
-        "support"
-      ],
-      "date": "2026-11-11T13:28:59.635Z"
-    },
-    {
-      "title": "Apple is killing its Support Community forum next week",
-      "normalizedTokens": [
-        "apple",
-        "killing",
-        "support",
-        "community",
-        "forum",
-        "next",
-        "week"
-      ],
-      "date": "2026-11-11T13:28:59.634Z"
     }
   ]
 }
