@@ -1648,5 +1648,15 @@
     "relevant": true,
     "reason": "The image shows Jensen Huang, the NVIDIA CEO mentioned in the headline and context.",
     "at": "2026-12-01T23:05:12.141Z"
+  },
+  "f4671c14e904bbf1:dy79xtuxk": {
+    "relevant": false,
+    "reason": "The image is a generic company logo rather than a photo illustrating the news story about generative AI model training and search history.",
+    "at": "2026-12-02T00:13:44.235Z"
+  },
+  "25a099ed08ac3f70:dy79xtuxk": {
+    "relevant": true,
+    "reason": "The image shows a screenshot of Google's Search Services History settings with the specific checkbox to allow or opt out of AI model training.",
+    "at": "2026-12-02T00:14:09.451Z"
   }
 }

@@ -1,5 +1,101 @@
 [
   {
+    "slug": "google-reverses-bundled-policy-search-history-osje",
+    "path": "news/google-reverses-bundled-policy-search-history-osje/",
+    "title": "Google Reverses Bundled Policy on Search History and AI Model Training",
+    "headline": "GOOGLE SEPARATES SEARCH HISTORY FROM GENERATIVE AI MODEL TRAINING",
+    "dek": "Tech giant introduces granular controls allowing users to opt out of AI training without forfeiting personalized search history. The shift comes after months of bundled data collection for proprietary generative models.",
+    "category": "TECHNOLOGY & AI",
+    "sourceName": "The Verge",
+    "image": "img/google-reverses-bundled-policy-search-history-osje.jpg",
+    "photo": "img/google-reverses-bundled-policy-search-history-osje-foto.jpg",
+    "publishedAt": "2026-12-02T00:14:14.130Z",
+    "article": {
+      "slug": "google-reverses-bundled-policy-search-history-osje",
+      "title": "Google Reverses Bundled Policy on Search History and AI Model Training",
+      "dek": "Tech giant introduces granular controls allowing users to opt out of AI training without forfeiting personalized search history. The shift comes after months of bundled data collection for proprietary generative models.",
+      "keyFacts": [
+        "Google is rolling out a dedicated setting to block activity across Search, Maps, Shopping, Flights, News, Hotels, and Translate from being used in AI training.",
+        "The update reverses a policy implemented earlier this year that required disabling Search Services History to block AI training.",
+        "The change was first reported by TechCrunch and confirmed by Google, with deployment planned for the coming months.",
+        "Disabling Search Services History previously disabled features like search autocomplete and personalized app experiences."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Google has announced a policy reversal that will allow users to opt out of generative AI model training across its product ecosystem without disabling their Search Services History. First reported by TechCrunch, the upcoming setting provides granular control over activity logs across core services including Google Search, Maps, Shopping, Flights, News, Hotels, and Translate.",
+            "Under the policy implemented earlier this year, users who wished to prevent their personal data from training Google’s generative AI models were required to turn off their Search Services History entirely. That requirement meant users had to sacrifice autocomplete recommendations, historical search logs, and personalized features across Google apps in order to maintain data privacy."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The dispute over Google’s data collection settings comes amid an aggressive drive among technology platforms to secure proprietary training data. Building competitive generative AI models requires massive volumes of real-world human interactions, query patterns, and search intent.",
+            "Earlier this year, Google merged its AI model training consent into the general Search Services History setting. The configuration grouped daily service utility with model training inputs, drawing criticism from digital rights groups who argued that user consent was being obtained coercively through functional degradation."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While official statements present the update as an enhancement to user privacy control, the strategic timing reveals a clear operational logic. By retaining the bundled policy during the crucial growth phase of its Gemini models, Google secured months of continuous user data without widespread opt-out friction.",
+            "The new setting allows Google to demonstrate compliance with evolving international data protection standards, particularly in the European Union where bundled consent faces legal challenges. However, the toggle applies primarily to future activity, leaving data harvested during the prior months embedded within existing model baselines."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Google achieves a tactical advantage by addressing regulatory criticism while retaining the benefits of the data gathered during its initial training sprint. End users regain privacy controls without losing search functionality on daily applications.",
+            "Conversely, regulatory bodies face ongoing enforcement challenges regarding asymmetric data collection. By the time granular privacy options are deployed, the competitive edge derived from early unconsented data harvesting has already been consolidated by incumbent platforms."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "The new control setting will roll out globally over the coming months on Google’s Search Services History management page. Analysts will watch whether European privacy commissioners launch formal inquiries into the retention of training data collected under the previous policy.",
+            "Furthermore, industry observers will monitor whether rival tech firms follow Google’s approach by unbundling service utility from AI training consent, setting new standards for commercial privacy controls."
+          ]
+        }
+      ],
+      "tags": [
+        "Google",
+        "Artificial Intelligence",
+        "Data Privacy",
+        "Tech Regulation",
+        "Gemini"
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "title": "Google will allow you to opt out of AI training without losing your search history",
+          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
+        },
+        {
+          "name": "Search Engine Roundtable",
+          "title": "Google Search History Setting Lets You Opt Out Of AI Training",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QSHRYcDdXUmVmSmJvWEZfTVZNWkhrY25Wbm1IclZKTlExRm95bUNmSk1sajlETFVUNS1ZaFljcnNvVVBvS0M3alduRDE5ZXlGWTdGX19iVDhHTkVIWFJzM1h2bmZuZ0hTYW9DZXRtbHlhajJpR2NEc1U3NFEtQQ?oc=5"
+        },
+        {
+          "name": "TechRepublic",
+          "title": "Google Will Let You Opt Out of AI Training Without Losing Search History",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMmROemNVUnotNUNaaDVERVdUNGdydnJTQ3JNZWc1dDZUNVhiT0F6TE8ySUplYl90eFBYc0FQR3N1dG9HT0VsOFFsaEo1NFV5YmUtRGxMT216TXcwVXBSZW5EVmVmeVlidzRRRVhkMHFZcmtiaEFNZlhHUE9vNzdfdHFpLVZkcjF3LUtacw?oc=5"
+        },
+        {
+          "name": "TechCrunch",
+          "title": "Google backtracks on controversial AI training policy",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPX0VmWDlWNkJ0a3k5cmJPQ2RTNlA0Qmt4azdDNG5FMVd3clY3a0VrbXVvX3BsWmtDTVhyYWhWNWNkMzFRaFBFRGVzWXF4RlJtYXZzdzg2RTFrcHJCOUQzV3ZtRkt1N2VoeGhScjBFcHkyTTFoeGExdzFsSHhGMDJXUVpydEZSVndJeXVuNXoxZ3NsUQ?oc=5"
+        },
+        {
+          "name": "PC Perspective",
+          "title": "Google Does Nice Things For A Change, SMS Account Recovery And AI Training Opt-Out",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMHg4eGU0RGllV1JJOWM5SnhBTHYwNWluOExyZWU5WWlSVXRRckp0MXIyYnhVUXhRR2VEYnROQk5BbkpzTWRrdkh2SWJFaXpjYXFVMXJpUWpNekJCWUhHU0hjUkpQQXBOSTFFODdiUkFpY2FTaHd5bnlyOTUwWWtGQzNIVmR2RXFPWUFyWV9GaDdhcExGeTVsVmUxd1V6NGZoWWRFcktGXzFDTXBj?oc=5"
+        }
+      ],
+      "wordCount": 449
+    },
+    "blindSpot": "By maintaining a bundled consent policy for months, Google secured a massive baseline of user search queries to train its Gemini models before facing public and regulatory pushback. Rolling out an unbundled opt-out setting after the intensive training cycle allows Google to claim privacy compliance while retaining the value of data already harvested."
+  },
+  {
     "slug": "nvidia-ceo-denies-leaking-secrets-suspected-5cy7",
     "path": "news/nvidia-ceo-denies-leaking-secrets-suspected-5cy7/",
     "title": "Nvidia CEO Denies Leaking Secrets to Suspected Chinese Agent Amid Industry Escalation",

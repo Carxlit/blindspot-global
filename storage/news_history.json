@@ -280,9 +280,38 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-reported-bassam-al-hassan-arrested-lebanon?traffic_source=rss",
     "https://www.europapress.es/internacional/noticia-menos-seis-supuestos-narcoterroristas-muertos-nuevo-bombardeo-eeuu-contra-embarcacion-mar-caribe-20261201033124.html",
     "https://www.npr.org/2026/12/01/nx-s1-6059957/haloti-ngata-ravens-dies",
-    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5"
+    "https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR?oc=5",
+    "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history"
   ],
   "processedSignatures": [
+    {
+      "title": "GOOGLE SEPARATES SEARCH HISTORY FROM GENERATIVE AI MODEL TRAINING",
+      "normalizedTokens": [
+        "google",
+        "separates",
+        "search",
+        "history",
+        "generative",
+        "model",
+        "training"
+      ],
+      "date": "2026-12-02T00:14:14.315Z"
+    },
+    {
+      "title": "Google will allow you to opt out of AI training without losing your search history",
+      "normalizedTokens": [
+        "google",
+        "allow",
+        "you",
+        "opt",
+        "training",
+        "without",
+        "losing",
+        "search",
+        "history"
+      ],
+      "date": "2026-12-02T00:14:14.313Z"
+    },
     {
       "title": "NVIDIA CEO DENIES SHARING SECRETS WITH SUSPECTED CHINESE SPY",
       "normalizedTokens": [
@@ -7183,34 +7212,6 @@
         "base"
       ],
       "date": "2026-11-11T07:16:34.114Z"
-    },
-    {
-      "title": "UPDATE: SENEGAL MIGRANT BOAT CAPSIZE LEAVES THIRTY NINE DEAD",
-      "normalizedTokens": [
-        "update",
-        "senegal",
-        "migrant",
-        "boat",
-        "capsize",
-        "leaves",
-        "thirty",
-        "nine",
-        "dead"
-      ],
-      "date": "2026-11-11T05:16:52.435Z"
-    },
-    {
-      "title": "Boat capsized off Senegal's northwest coast leaving 39 dead",
-      "normalizedTokens": [
-        "boat",
-        "capsized",
-        "senegal",
-        "northwest",
-        "coast",
-        "leaving",
-        "dead"
-      ],
-      "date": "2026-11-11T05:16:52.435Z"
     }
   ]
 }
