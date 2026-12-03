@@ -293,9 +293,39 @@
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZmdHejBJak5xMDAzRDItSTBDMl9WNGF1aUY1Z3hCdElkc291Smt2Y0llcEc0RXNWdzNocGlCczM4V3VtRS0tTXYtcjAtRFVfVGVWWnR2cFp4MlVpck8wVWE3Q1hXTTVTc1NqSFJRZmZvMnVEUlo3TFBQd0JFdmp5cU1uWUdrbTRKUWVoUi1BeGhxR0dlVV9xejFENTVHU29XWUk4RDhhbXd6elNv?oc=5",
     "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss",
     "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
-    "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
+    "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "GERMAN EMBASSY DAMAGED AS RUSSIAN STRIKES KILL 25",
+      "normalizedTokens": [
+        "german",
+        "embassy",
+        "damaged",
+        "russian",
+        "strikes",
+        "kill"
+      ],
+      "date": "2026-12-03T05:01:50.073Z"
+    },
+    {
+      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+      "normalizedTokens": [
+        "german",
+        "embassy",
+        "kyiv",
+        "damaged",
+        "killed",
+        "russian",
+        "attacks",
+        "across",
+        "ukraine",
+        "officials",
+        "say"
+      ],
+      "date": "2026-12-03T05:01:50.071Z"
+    },
     {
       "title": "RUBIO WARNS UKRAINE WAR RISKS WIDER GEOPOLITICAL SPILLOVER",
       "normalizedTokens": [
@@ -7190,28 +7220,6 @@
         "agency"
       ],
       "date": "2026-11-12T05:16:10.890Z"
-    },
-    {
-      "title": "THE KREMLIN CAN HIDE THE TOLL BUT NOT THE GRAVES",
-      "normalizedTokens": [
-        "kremlin",
-        "hide",
-        "toll",
-        "graves"
-      ],
-      "date": "2026-11-12T05:01:27.922Z"
-    },
-    {
-      "title": "The Kremlin can hide the death toll. It can’t hide the graves.",
-      "normalizedTokens": [
-        "kremlin",
-        "hide",
-        "death",
-        "toll",
-        "hide",
-        "graves"
-      ],
-      "date": "2026-11-12T05:01:27.922Z"
     }
   ]
 }

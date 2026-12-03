@@ -1,5 +1,107 @@
 [
   {
+    "slug": "german-embassy-damaged-deadly-russian-drone-ky0g",
+    "path": "news/german-embassy-damaged-deadly-russian-drone-ky0g/",
+    "title": "German embassy damaged as deadly Russian drone strikes hit across Ukraine",
+    "headline": "GERMAN EMBASSY DAMAGED AS RUSSIAN STRIKES KILL 25",
+    "dek": "Coordinated Russian attacks killed at least 25 people and damaged diplomatic and cultural sites in Kyiv, highlighting a severe escalation in the conflict.",
+    "category": "GEOPOLITICS",
+    "sourceName": "BBC News",
+    "image": "img/german-embassy-damaged-deadly-russian-drone-ky0g.jpg",
+    "photo": "img/german-embassy-damaged-deadly-russian-drone-ky0g-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "nuKpA2CWys4",
+      "title": "Russian strikes on Ukraine kill at least 17, damage German embassy",
+      "channel": "CBC News"
+    },
+    "publishedAt": "2026-12-03T05:01:49.916Z",
+    "article": {
+      "slug": "german-embassy-damaged-deadly-russian-drone-ky0g",
+      "title": "German embassy damaged as deadly Russian drone strikes hit across Ukraine",
+      "dek": "Coordinated Russian attacks killed at least 25 people and damaged diplomatic and cultural sites in Kyiv, highlighting a severe escalation in the conflict.",
+      "keyFacts": [
+        "At least 25 people were killed across Ukraine in coordinated Russian drone strikes.",
+        "Ten people were killed and over 50 injured in Kyiv, according to the state emergency service DSNS.",
+        "The German embassy facade was damaged, though no personnel were injured.",
+        "An 80-year-old member of the Ukrainian National Opera's orchestra, Oleksandr Iosipovich Melnyk, was killed.",
+        "Interior Minister Ivan Vyhivskyi reported that more than 90 people were injured nationwide."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "The German embassy in Kyiv suffered damage to its facade during a deadly wave of Russian drone strikes that left at least 25 people dead across Ukraine, according to official reports. President Volodymyr Zelensky denounced the assault on the capital as deliberate, brazen, and vile terror.",
+            "In Kyiv, at least 10 people were killed and dozens injured. Falling drone debris set cars ablaze in the city center, while Ukraine's National Opera House sustained damage to its facade. An 80-year-old double bass player with the orchestra, Oleksandr Iosipovich Melnyk, was among the dead, prompting the suspension of the troupe's activities."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The strikes extended far beyond the capital. According to officials, six people were killed and 34 injured in a strike on the main bus terminal in Kharkiv, Ukraine's second-largest city. Additional casualties were reported in the southern regions of Zaporizhzhia and Odesa, as well as the central Poltava region and the eastern city of Slovyansk.",
+            "Interior Minister Ivan Vyhivskyi stated that more than 90 people were injured nationwide, with 50 of those casualties concentrated in Kyiv. The attacks follow a long-standing pattern since the full-scale invasion launched by Russian President Vladimir Putin in February 2022, amid a backdrop of rejected ceasefire proposals from Kyiv and its European allies."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While international headlines naturally gravitate toward the tragic human cost and the symbolic breach of a foreign embassy, mainstream coverage largely overlooks the operational calculus behind the saturation tactics. Striking the heart of Kyiv alongside regional hubs demonstrates a systematic effort to exhaust local air defense capacities while normalizing proximity to Western diplomatic assets.",
+            "The European Union has strongly denounced the bombings, but the incident exposes the fragile security architecture protecting foreign missions in active combat zones. Moscow continues to push the boundary of what can be targeted without triggering a direct military response from NATO allies, effectively turning diplomatic infrastructure into collateral in a war of attrition."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "In terms of strategic leverage, Moscow maintains the initiative by demonstrating its capacity to strike central Kyiv at will, ignoring diplomatic facades. Conversely, European diplomatic corps and Ukrainian civilians bear the heavy cost of physical destruction and psychological pressure.",
+            "Germany and other EU member states find themselves in a difficult position, forced to balance the security of their diplomatic personnel against the political necessity of maintaining a physical presence in the Ukrainian capital."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Observers will monitor whether Berlin or other European nations alter their diplomatic posture or security protocols in Kyiv following the embassy damage. Furthermore, the capacity of Ukrainian air defenses to absorb multi-directional jet-powered drone swarms remains a critical metric for upcoming winter months."
+          ]
+        }
+      ],
+      "tags": [
+        "Geopolitics",
+        "Ukraine",
+        "Germany",
+        "Diplomacy",
+        "Conflict"
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Fox News",
+          "title": "'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSzI3dnlCQUJxLW1tLVZUQTl1eTVlRHdmeHlkRlo5cFUyTU9aNHFsbzB1aVZvblNQRTltc0pPN3ZSbXExQTJRU0hUTkFUMU1RMGktYXVmQVUxQWtpb0tuN3VPR2phVWlkUFBSbDRpY0k4VldneU12ZUk3b0xzVHpTalhvMTE3U1hlMGhxM0ROUGtVTW5yN1o5cmE2WExkM2x4LVlpcjY3azBYbllKMDh2elB6UTI0YVRU?oc=5"
+        },
+        {
+          "name": "Demócrata",
+          "title": "The EU denounces the recent Russian bombings on Kyiv and the damage to the German Embassy",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQd1R3eW9GeFlnd1Vac0F0UnI2cVFOcFA4VmJmX3RCOVBCZUtoOThLaVA5TUNmLUdFa1VCdlhQZzZISWljQlJqc0lfalVDYUxCbld6TWhzRkM3VWFlb2ZDSUpoUFY5OXo1RmZneDdLQXBTcmFxbkRLSTF1b3RVd0JmcFZTWlIzR0gwZXZnVlRQcGI2TTFTVVJiU0VHVldpVVFrRS1vTi1KMU02bDNjR05uWGpVTnJYOFhWc0tRYmlzVXZrUk4xcGNnN0tYcnHSAdIBQVVfeXFMT3Q2QWszY184czRpZWpvY0xnY1JNZ0lrRFBrR1pxVkJEd0JJZTZhbGp5RHFJQWJ1NU9zRWlKLXU2UVU3ZndZSy1fLXd4b2tZVWJiQXd1LTMzWUVad1AzckdwVVJZVWFRTHF1aTJGM09jZlF5UWlmSll3d3pualgzak9BZ1FsLXA1VGFTMXJKQ0Z6WV84emRwS2RYS2wweFppT0xFd0lrSmlNSFJna1hSWXpOc3JNN1p3SEk5R2h1MlpRcG1HT09LUXh2RXhWU0E5cElR?oc=5"
+        },
+        {
+          "name": "López-Dóriga Digital",
+          "title": "German embassy damaged as deadly Russian drone strikes hit across Ukraine (López-Dóriga Digital)",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa1J0amUtWmpLMFNoenphWVBndkgydTB0c1BEV2pqN1pjWUZNbEdMbDhzZkpjSU9ZV1RpZ191c2VJMVItTG8zU0RvU2kwSVREYmFncjQ5WU05TVg2WVRGblFyakVhb2xVNlhDNVZNYTRTeTc3eDJvd2lmRW55TDZkVFNXU0FmMnFGOG1EdXczRU9LNHkwRDc3ZDE1d2pMb2t6R0E?oc=5"
+        },
+        {
+          "name": "El Universo",
+          "title": "German embassy damaged as deadly Russian drone strikes hit across Ukraine (El Universo)",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUHJ3bjhRd01lbFpRRGNuWWRjN0FGSUtYMk5mdXB1aXU3T1FSRjJtVjNmSVI4WW50azExc2ZFRE9MeEptTGU0M25JaFRrSTVjWEdQcXAyTzd2ampudGhLVFFOeEJUelIxaVFYVm1wTWczNTVJTUxOQ3l0MUJzNzlDVk44S19MbTgzcnl3azlpaVkwRUR0emItNmJmQ0Fsb3RtLXRxQjZFcUQ3TUh0UXhPVmRjVGd1Q2gwcEs5NG5rLUtKSmphQXZQM2FJeFFSaDVvRzhqMUVuQU83X0FJMkV6ZVhDQXFvcG1UNWdr0gH_AUFVX3lxTE1qYjJzZnl2TWFMLWtYdFZmOGoxUTUxS24ya0lWdHhJcWZBRmJ6eG8tYlJfUlVVUWZ5MTdCaUNyaERBbl9JUnU5YXAwOU5CMUZWVlJPZlplalhONlBob05XbXllY2d6SERXQUF4VEI3eFo5WFdOazEtWFpMX2JiY05oOS1rZTNDcUd4eDdXU2VtdlBDa1p3UllwMUxJa004cnd6bG5LeEk4Q0dWODZjZGFrM1lnd2pHZFJ5U1NGWGdaZklVMkZoeE4xbjRTbVpOVDF4Rm1kdTVnbm1CQi1JaXFaNTdabmFoQ1hCTlc0c2s3ZEpDS3RoZHZycGZ6cy10MA?oc=5"
+        }
+      ],
+      "wordCount": 454
+    },
+    "blindSpot": "While mainstream coverage focuses on the immediate tragic toll and the symbolic damage to diplomatic buildings, the deeper strategic calculation involves testing Western red lines through coordinated multi-regional saturation. The striking of Kyiv's cultural hubs alongside diplomatic quarters underscores Moscow's intent to normalize high-risk proximity to allied assets without triggering a direct NATO article five response."
+  },
+  {
     "slug": "rubio-warns-war-spreading-nato-divisions-x4ad",
     "path": "news/rubio-warns-war-spreading-nato-divisions-x4ad/",
     "title": "As Rubio warns of war spreading, NATO divisions expose the limits of allied deterrence",
