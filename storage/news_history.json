@@ -294,9 +294,42 @@
     "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss",
     "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
     "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
-    "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+    "https://www.dw.com/en/nepal-declares-3-915-people-dead-more-than-three-months-after-a-flash-flood-devastated-its-himalayan-border-region/a-80125183?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "NEPAL DECLARES THOUSANDS DEAD AFTER HIMALAYAN FLASH FLOOD",
+      "normalizedTokens": [
+        "nepal",
+        "declares",
+        "thousands",
+        "dead",
+        "himalayan",
+        "flash",
+        "flood"
+      ],
+      "date": "2026-12-03T06:17:23.240Z"
+    },
+    {
+      "title": "Nepal declares 3,915 people dead more than three months after a flash flood devastated its Himalayan border region",
+      "normalizedTokens": [
+        "nepal",
+        "declares",
+        "915",
+        "people",
+        "dead",
+        "three",
+        "months",
+        "flash",
+        "flood",
+        "devastated",
+        "himalayan",
+        "border",
+        "region"
+      ],
+      "date": "2026-12-03T06:17:23.238Z"
+    },
     {
       "title": "GERMAN EMBASSY DAMAGED AS RUSSIAN STRIKES KILL 25",
       "normalizedTokens": [
@@ -7190,36 +7223,6 @@
         "massacre"
       ],
       "date": "2026-11-12T05:31:44.475Z"
-    },
-    {
-      "title": "ISRAELI STRIKE ON NASSER HOSPITAL KILLS AT LEAST FIVE",
-      "normalizedTokens": [
-        "israeli",
-        "strike",
-        "nasser",
-        "hospital",
-        "kills",
-        "least",
-        "five"
-      ],
-      "date": "2026-11-12T05:16:10.890Z"
-    },
-    {
-      "title": "Israeli strike on hospital kills at least five Palestinians, Gaza civil defence agency says",
-      "normalizedTokens": [
-        "israeli",
-        "strike",
-        "hospital",
-        "kills",
-        "least",
-        "five",
-        "palestinians",
-        "gaza",
-        "civil",
-        "defence",
-        "agency"
-      ],
-      "date": "2026-11-12T05:16:10.890Z"
     }
   ]
 }
