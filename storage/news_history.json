@@ -291,9 +291,37 @@
     "https://www.dw.com/es/más-de-50-muertos-dejan-brutales-ataques-de-bandas-armadas-en-aldeas-de-la-zona-centro-de-nigeria/a-80112775?maca=spa-rss-sp-all-1122-rdf",
     "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZmdHejBJak5xMDAzRDItSTBDMl9WNGF1aUY1Z3hCdElkc291Smt2Y0llcEc0RXNWdzNocGlCczM4V3VtRS0tTXYtcjAtRFVfVGVWWnR2cFp4MlVpck8wVWE3Q1hXTTVTc1NqSFJRZmZvMnVEUlo3TFBQd0JFdmp5cU1uWUdrbTRKUWVoUi1BeGhxR0dlVV9xejFENTVHU29XWUk4RDhhbXd6elNv?oc=5",
-    "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss",
+    "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
   ],
   "processedSignatures": [
+    {
+      "title": "SUPREME COURT DIVIDED OVER AR-15 BANS IN LANDMARK CASE",
+      "normalizedTokens": [
+        "supreme",
+        "court",
+        "divided",
+        "bans",
+        "landmark",
+        "case"
+      ],
+      "date": "2026-12-03T02:02:40.354Z"
+    },
+    {
+      "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+      "normalizedTokens": [
+        "supreme",
+        "court",
+        "gun",
+        "case",
+        "arguments",
+        "slam",
+        "dunk",
+        "either",
+        "side"
+      ],
+      "date": "2026-12-03T02:02:40.352Z"
+    },
     {
       "title": "AI-GENERATED FLOOD VIDEOS EXPOSE VULNERABILITY IN CRISIS REPORTING",
       "normalizedTokens": [
@@ -7183,37 +7211,6 @@
         "race"
       ],
       "date": "2026-11-11T23:36:21.255Z"
-    },
-    {
-      "title": "PARIS DEMANDS BERLIN CLARIFY MISSILE STRATEGY OVER ESCALATION RISKS",
-      "normalizedTokens": [
-        "paris",
-        "demands",
-        "berlin",
-        "clarify",
-        "missile",
-        "strategy",
-        "escalation",
-        "risks"
-      ],
-      "date": "2026-11-11T22:38:17.819Z"
-    },
-    {
-      "title": "France presses Germany to clarify long-range missile strategy over nuclear escalation risks - FT",
-      "normalizedTokens": [
-        "france",
-        "presses",
-        "germany",
-        "clarify",
-        "long",
-        "range",
-        "missile",
-        "strategy",
-        "nuclear",
-        "escalation",
-        "risks"
-      ],
-      "date": "2026-11-11T22:38:17.818Z"
     }
   ]
 }

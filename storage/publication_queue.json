@@ -24352,5 +24352,144 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-03T01:13:34.305Z"
+  },
+  {
+    "id": "queue-1796263360342-x0xon",
+    "news": {
+      "id": "lqq8wq2rs",
+      "originalUrl": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+      "originalTitle": "In Supreme Court gun case arguments, no slam dunk for either side",
+      "sourceName": "NPR News",
+      "category": "POWER & SOCIETY",
+      "urgencyScore": 88,
+      "headline": "SUPREME COURT DIVIDED OVER AR-15 BANS IN LANDMARK CASE",
+      "subHeadline": "The Supreme Court heard arguments on state bans targeting semi-automatic rifles like the AR-15, with conservative and liberal justices questioning both legislative authority and historical weapon definitions.",
+      "blindSpotAngle": "While public debate focuses on constitutional rights versus public safety, the deeper structural issue is how the court's reliance on historical weapon comparisons completely strips state legislatures of regulatory adaptability in the face of modern kinetic lethality.",
+      "facebookPost": "The conservative Supreme Court majority appeared inclined to strike down state bans on semi-automatic rifles like the AR-15 during oral arguments involving laws in Illinois and Connecticut. Yet, sharp questioning from Chief Justice John Roberts and Justice Amy Coney Barrett revealed deep internal divisions over how much deference is truly owed to state legislatures responding to mass shootings.\n\nWhile gun advocates argue that millions of these firearms in common use protect them under the Second Amendment, the underlying blind spot is that anchoring constitutional law strictly to ownership volume permanently leaves state lawmakers with zero legislative tools to address technological advancements in weapon lethality.\n\nHow can federal courts balance individual ownership volume against a state's fundamental obligation to regulate public safety in modern mass casualty events?\n\nSource: NPR News\n\n#PowerAndSociety #SecondAmendment #Blindspot",
+      "telegramPost": "<b>SUPREME COURT DIVIDED OVER AR-15 BANS IN LANDMARK CASE</b>\n\n• <b>What happened:</b> The Supreme Court weighed state bans on semi-automatic rifles like the AR-15 from Illinois and Connecticut, with justices expressing varied stances on common use and legislative deference.\n• <b>Why it matters:</b> A ruling against the states would strip local legislatures of any constitutional options to restrict high-lethality firearms, fundamentally reshaping domestic security enforcement.\n• <b>What is next:</b> A final decision from the court that will establish whether historical weapon comparisons override modern empirical evidence of mass casualty lethality.",
+      "linkedInPost": "The ongoing Supreme Court litigation regarding state bans on semi-automatic rifles carries profound implications for state legislative sovereignty and public safety risk management. As justices grapple with the constitutional definition of common use, the outcome will directly establish regulatory boundaries for domestic security and institutional control across local jurisdictions. Assessing second-order legal risks is essential as capital and populations navigate divergent state-level regulatory environments.\n\nSource: NPR News\n\n#PowerAndSociety #SupremeCourt #Blindspot",
+      "blueskyPost": "The Supreme Court is divided on AR-15 bans, but the real blind spot is how strict 'common use' tests strip state legislatures of any legal option to adapt to modern weapon lethality. #PowerAndSociety #Blindspot",
+      "copies": {
+        "facebook": "The conservative Supreme Court majority appeared inclined to strike down state bans on semi-automatic rifles like the AR-15 during oral arguments involving laws in Illinois and Connecticut. Yet, sharp questioning from Chief Justice John Roberts and Justice Amy Coney Barrett revealed deep internal divisions over how much deference is truly owed to state legislatures responding to mass shootings.\n\nWhile gun advocates argue that millions of these firearms in common use protect them under the Second Amendment, the underlying blind spot is that anchoring constitutional law strictly to ownership volume permanently leaves state lawmakers with zero legislative tools to address technological advancements in weapon lethality.\n\nHow can federal courts balance individual ownership volume against a state's fundamental obligation to regulate public safety in modern mass casualty events?\n\n#PowerAndSociety #SecondAmendment #Blindspot",
+        "telegram": "<b>SUPREME COURT DIVIDED OVER AR-15 BANS IN LANDMARK CASE</b>\n\n• <b>What happened:</b> The Supreme Court weighed state bans on semi-automatic rifles like the AR-15 from Illinois and Connecticut, with justices expressing varied stances on common use and legislative deference.\n• <b>Why it matters:</b> A ruling against the states would strip local legislatures of any constitutional options to restrict high-lethality firearms, fundamentally reshaping domestic security enforcement.\n• <b>What is next:</b> A final decision from the court that will establish whether historical weapon comparisons override modern empirical evidence of mass casualty lethality.",
+        "bluesky": "The Supreme Court is divided on AR-15 bans, but the real blind spot is how strict 'common use' tests strip state legislatures of any legal option to adapt to modern weapon lethality. #PowerAndSociety #Blindspot",
+        "linkedIn": "The ongoing Supreme Court litigation regarding state bans on semi-automatic rifles carries profound implications for state legislative sovereignty and public safety risk management. As justices grapple with the constitutional definition of common use, the outcome will directly establish regulatory boundaries for domestic security and institutional control across local jurisdictions. Assessing second-order legal risks is essential as capital and populations navigate divergent state-level regulatory environments. #PowerAndSociety #SupremeCourt #Blindspot"
+      },
+      "article": {
+        "slug": "supreme-court-grapples-constitutional-limits-semi-automatic-atbl",
+        "title": "Supreme Court grapples with constitutional limits on semi-automatic rifle bans",
+        "dek": "The Supreme Court weighed whether state-level bans on AR-15-style rifles violate the Second Amendment, exposing deep judicial skepticism over legislative authority.",
+        "keyFacts": [
+          "The laws under review were enacted in parts of Illinois and the state of Connecticut.",
+          "Connecticut's legislation followed a 2012 school shooting where 20 children and six school staff members were killed.",
+          "Lawyer Peter Patterson argued that millions of AR-15s in common use protect them under the Second Amendment.",
+          "The Trump administration's solicitor general, D. John Sauer, joined gun advocates in attacking the AR-15 bans."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "The conservative Supreme Court majority on Wednesday appeared inclined to bar state and local governments from enforcing bans on semi-automatic weapons such as the AR-15, according to reports from NPR News. However, the oral arguments proved to be far from a definitive victory for either side.",
+              "At the center of the litigation are restrictive statutes passed in parts of Illinois and the state of Connecticut. Connecticut's legislative action followed the 2012 Sandy Hook Elementary School shooting, where 20 children and six school staff members were killed with an AR-15-style rifle."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "Lawyer Peter Patterson, representing gun advocates, argued before the justices that state bans on semi-automatic firearms violate the Constitution. Patterson anchored his case on the assertion that millions of these weapons are in common use today, granting them protection under the Second Amendment's right to bear arms.",
+              "Conversely, liberal justices challenged this absolute framework. Justice Elena Kagan pressed Patterson on whether empirical evidence regarding the specific ways AR-15s are used and the frequency of casualties matters at all if a firearm is widely owned. Patterson maintained that states cannot act if the American people continue to own the weapons in large numbers. Justice Sonia Sotomayor countered that the vast majority of Americans do not own firearms, questioning the premise that a broad public choice has been made."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While public commentary fixates on the ideological split between conservative and liberal jurists, mainstream coverage largely misses the structural trap facing state legislatures. Even within the conservative bloc, skepticism emerged regarding the rigidity of the common use doctrine.",
+              "Chief Justice John Roberts noted that the common use standard does not seem to make logical sense in every application, while Justice Amy Coney Barrett repeatedly questioned what degree of deference is owed to local lawmakers. Barrett observed that absolute adherence to the gun advocates' logic leaves state legislatures without viable options to respond to mass casualty events, effectively institutionalizing a regulatory vacuum."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Gun rights advocates and the Trump administration's solicitor general, D. John Sauer, stand to gain significant leverage if the court issues a broad ruling invalidating state-level restrictions. Such a decision would permanently cement federal judicial supremacy over local safety regulations.",
+              "Conversely, state governments and gun control proponents bear the immediate cost, losing the legislative discretion to tailor public safety measures to technological evolutions in firearm lethality."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Observers must monitor how the court reconciles historical comparisons with modern lethality. Justice Neil Gorsuch noted the historical parallel of rifles being unusually lethal compared to muskets, highlighting the difficulty courts face when applying historical baselines to modern weaponry.",
+              "The eventual ruling will establish the definitive boundary between federal constitutional interpretation and state-level police powers for decades."
+            ]
+          }
+        ],
+        "tags": [
+          "SupremeCourt",
+          "SecondAmendment",
+          "GunControl",
+          "ConstitutionalLaw",
+          "PublicSafety"
+        ],
+        "sources": [
+          {
+            "name": "NPR News",
+            "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+            "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
+          },
+          {
+            "name": "NPR",
+            "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS2FIN194Nm1HVGhqR3d0elM0UUZLenJoOWFVY3RPM3V2WVo1Nk1fTlFRanZCRWJJZi1iTWxKVjc3Y0FFalNmU3h1SWVDME9CTnVuZS1rS251SkdBSkVpRVdjUUNLa3VDd1NsT0pWdmRWMzlXVU5LTE9wQ1hVeUlmU2RpUXJvMzBzSUtZelJvR2c5QXg5NGlSRg?oc=5"
+          },
+          {
+            "name": "SCOTUSblog",
+            "title": "Supreme Court appears divided over whether bans on AR-15-style semiautomatic rifles violate the Second Amendment",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWWtFTjYzQWh3VWNjV0c4WFBaQk5WM3JRYWxhbXV6eGlqNGk3aUd0LUxOYnBfY3ZnWF9zVFdyTGl6emNlcFdsOURsaFNMTnFyUENsUk1CNndRZWExX2lrTXhBYjdWeFkteGdXYm5KZTRfQmMtR2RtZFZqQ3Vpb1pZaTZMRG9FU3hFMHhVUG5Ldloxei1YLTFSU01OREtFdUU0LUdwZUdVZFlEUHREdHhlUUtsd0tuenU0ZUM4Ukk4cXN5bEoxRzh5WWJBOU8?oc=5"
+          },
+          {
+            "name": "PBS",
+            "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRzlVcnp6cENGMTlVRDRnemFDNGNRS0xLdWl1YVJqbDdIS20yUUdETHJXbkdQY25ubVh5VVlidVo1WjJtZ3BmbW5zNW9MLVc3UTZpNENjcEJZc3RCbjFUc3MtU0V1Ni1uREhKaWNnTThaNDR5cHNWaWJ4WFpsUmU5OVN1bGVPdjFCSlhZVUNQOVMzQUF1d21XV2Fhc3kwUkE?oc=5"
+          },
+          {
+            "name": "The Trace",
+            "title": "Supreme Court Grapples With Whether Assault Weapons Are Dangerous Enough to Ban",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdGVGblBYUkJYWlRMVDFIWVZwUnMtMFpVV2NmT0NiNFhpQjlZZzV1MUpQaExUVFg3Zi03NWRwamtqMW5vQzJISmFiYmNaby1KakRxUU13Q0JTT3Eydm9IWXNOU0xENV92Sk5EYi1FMVpLVVg3YTY4TEQzMXVkZmZRODd4Yw?oc=5"
+          }
+        ],
+        "wordCount": 462
+      },
+      "videoScript": {
+        "hook": "Are state legislatures powerless to ban AR-15s under the Constitution?",
+        "beats": [
+          "The Supreme Court heard arguments on state bans targeting semi-automatic rifles like the AR-15 in Illinois and Connecticut.",
+          "Gun advocates argue that because millions of these rifles are in common use, they are protected by the Second Amendment.",
+          "The blind spot is that this rigid standard leaves state lawmakers with zero legal options to address modern weapon lethality."
+        ],
+        "close": "Read the full analysis at the link in our bio."
+      },
+      "rawImageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x576+0+54/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1b%2Fe5%2Fcf3be0074c05bf701349a5347fb0%2Fgettyimages-2307913460.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-03T02:02:38.175Z",
+      "cardImageUrl": "/news-cards/news-lqq8wq2rs-1796263358176.jpg",
+      "reelCoverUrl": "/news-cards/news-lqq8wq2rs-1796263358757-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-lqq8wq2rs-1796263359268-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/supreme-court-grapples-constitutional-limits-semi-automatic-atbl/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-03T11:04:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-03T02:02:40.342Z"
   }
 ]
