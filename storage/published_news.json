@@ -1,5 +1,125 @@
 [
   {
+    "id": "inm3y1sqd",
+    "originalUrl": "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss",
+    "originalTitle": "What video is real and what's fake from California storm?",
+    "sourceName": "BBC Science",
+    "category": "TECHNOLOGY & AI",
+    "urgencyScore": 82,
+    "headline": "AI-GENERATED FLOOD VIDEOS EXPOSE VULNERABILITY IN CRISIS REPORTING",
+    "subHeadline": "As southern California absorbed a month's worth of rain in 24 hours, synthetic footage gained millions of views online, bypassing traditional editorial filters.",
+    "blindSpotAngle": "The proliferation of synthetic disaster footage is no longer just a verification challenge for newsrooms; it is a systemic degradation of public trust that weaponizes natural disasters for algorithmic engagement. While fact-checkers chase individual clips of fake floods and non-existent events, the broader structural failure lies in social platform architectures that financially reward panic and unverified chaos during critical emergencies.",
+    "facebookPost": "When southern California received a month's worth of rain in 24 hours, the deluge brought not only genuine destruction but a secondary wave of synthetic, AI-generated flood videos that amassed millions of views. \n\nWhile networks scrambled to verify actual rescue missions and sinkholes, algorithms actively promoted fabricated spectacles, exploiting public anxiety for engagement. The crisis reveals how easily emergency information ecosystems can be flooded with synthetic reality before traditional journalism can establish a baseline of truth.\n\nHow can emergency response systems maintain public compliance when every severe weather event is immediately contaminated by viral synthetic fabrications?\n\nSource: BBC Science\n\n#TechnologyAndAI #InformationIntegrity #Blindspot",
+    "telegramPost": "<b>AI-GENERATED FLOOD VIDEOS EXPOSE VULNERABILITY IN CRISIS REPORTING</b>\n\n• <b>What happened:</b> Following a slow-moving storm that dumped a month's worth of rain on parts of southern California in 24 hours, multiple AI-generated and misleading videos gained millions of views online.\n• <b>Why it matters:</b> The rapid spread of synthetic disaster media shows how generative tools are outstripping verification workflows, turning public emergencies into fertile ground for algorithmic manipulation.\n• <b>What is next:</b> Expect stricter algorithmic watermarking mandates and automated filtering tools from major platforms, which will increasingly shift content moderation responsibilities onto opaque software systems.",
+    "linkedInPost": "The intersection of extreme weather and generative media presents an acute risk to institutional stability and operational risk management. During the recent southern California storm, synthetic disaster footage generated millions of views, demonstrating that misinformation during crises has evolved from cheap text manipulation to convincing audio-visual fabrication. For organizations monitoring regional stability, supply chain disruptions, and physical infrastructure security, the baseline truth is increasingly obscured by algorithmic amplification of fakes. Enterprise risk assessment must now account for synthetic operational noise during natural disasters.\n\nSource: BBC Science\n\n#TechnologyAndAI #RiskManagement #Blindspot",
+    "blueskyPost": "AI-generated flood videos gathered millions of views during the southern California storm, proving that disaster misinformation has outpaced real-time journalistic verification tools. #TechnologyAndAI #Blindspot",
+    "copies": {
+      "facebook": "When southern California received a month's worth of rain in 24 hours, the deluge brought not only genuine destruction but a secondary wave of synthetic, AI-generated flood videos that amassed millions of views. \n\nWhile networks scrambled to verify actual rescue missions and sinkholes, algorithms actively promoted fabricated spectacles, exploiting public anxiety for engagement. The crisis reveals how easily emergency information ecosystems can be flooded with synthetic reality before traditional journalism can establish a baseline of truth.\n\nHow can emergency response systems maintain public compliance when every severe weather event is immediately contaminated by viral synthetic fabrications? #TechnologyAndAI #InformationIntegrity #Blindspot",
+      "telegram": "<b>AI-GENERATED FLOOD VIDEOS EXPOSE VULNERABILITY IN CRISIS REPORTING</b>\n\n• <b>What happened:</b> Following a slow-moving storm that dumped a month's worth of rain on parts of southern California in 24 hours, multiple AI-generated and misleading videos gained millions of views online.\n• <b>Why it matters:</b> The rapid spread of synthetic disaster media shows how generative tools are outstripping verification workflows, turning public emergencies into fertile ground for algorithmic manipulation.\n• <b>What is next:</b> Expect stricter algorithmic watermarking mandates and automated filtering tools from major platforms, which will increasingly shift content moderation responsibilities onto opaque software systems.",
+      "bluesky": "AI-generated flood videos gathered millions of views during the southern California storm, proving that disaster misinformation has outpaced real-time journalistic verification tools. #TechnologyAndAI #Blindspot",
+      "linkedIn": "The intersection of extreme weather and generative media presents an acute risk to institutional stability and operational risk management. During the recent southern California storm, synthetic disaster footage generated millions of views, demonstrating that misinformation during crises has evolved from cheap text manipulation to convincing audio-visual fabrication. For organizations monitoring regional stability, supply chain disruptions, and physical infrastructure security, the baseline truth is increasingly obscured by algorithmic amplification of fakes. Enterprise risk assessment must now account for synthetic operational noise during natural disasters. #TechnologyAndAI #RiskManagement #Blindspot"
+    },
+    "article": {
+      "slug": "how-synthetic-disaster-footage-polluting-crisis-0jnw",
+      "title": "How synthetic disaster footage is polluting crisis reporting during severe storms",
+      "dek": "Synthetic disaster videos are exploiting algorithmic incentives during extreme weather events, obscuring actual emergencies with fabricated spectacles. BBC Verify investigations highlight the growing divide between real-time crisis reality and synthetic online noise.",
+      "keyFacts": [
+        "Parts of southern California received a month's worth of rain in 24 hours during a slow-moving storm.",
+        "Misleading and AI-generated videos depicting the flooding gained millions of views online.",
+        "BBC Verify's Jake Horton examined the origins and contents of these viral clips."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "When a slow-moving storm battered southern California, dumping a month's worth of rain in just 24 hours, it triggered severe flooding, rescue missions, and infrastructure damage. However, the physical deluge was immediately mirrored by a digital one.",
+            "As authentic footage of sinkholes and flooded streets spread across social platforms, a parallel wave of misleading and AI-generated videos surged alongside it. According to investigations by BBC Verify, these synthetic clips successfully captured millions of views, blurring the line between actual emergency documentation and fabricated chaos."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The proliferation of synthetic media during natural disasters represents a predictable evolution in the weaponization of generative tools. Storms, conflicts, and geopolitical events provide high-emotion environments where users are primed to share without verifying.",
+            "In this instance, the California storm footage joins a growing catalog of recent synthetic media events, ranging from fabricated architectural destruction in Saudi Arabia to entirely fictional geopolitical anomalies. The velocity of these uploads consistently outpaces the capacity of traditional newsrooms to debunk them in real time."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "The mainstream narrative focuses primarily on the technical challenge of building better detection tools or training users to spot visual artifacts. But this framing misses the underlying economic architecture of modern social platforms.",
+            "Algorithms do not distinguish between authentic survival documentation and compelling synthetic fabrications; they optimize strictly for engagement. Because panic and spectacle generate superior financial returns for platform operators, the infrastructure itself actively incentivizes the distribution of synthetic disaster content. Fact-checking individual clips treats the symptom while leaving the monetization of algorithmic deception untouched."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The clear beneficiaries of this environment are engagement-driven content aggregators and purveyors of synthetic media tools who gain visibility through viral shock value. Conversely, local emergency services, municipal governments, and legitimate news organizations bear the heavy operational cost.",
+            "When the public cannot easily distinguish between a real sinkhole rescue and an AI-generated fiction, emergency coordination suffers, public trust erodes, and genuine appeals for assistance are drowned out by synthetic noise."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Regulatory bodies in the European Union and the United States are increasingly turning their attention toward mandatory provenance tracking and content labeling for generative media. However, enforcement remains weak.",
+            "Watch for platform-level implementation of cryptographic content credentials and automated watermarking over the coming months. If these technical standards fail to curb synthetic disaster content, public reliance on digital channels during emergencies will fracture permanently."
+          ]
+        }
+      ],
+      "tags": [
+        "Artificial Intelligence",
+        "Media Literacy",
+        "Crisis Management",
+        "Social Platforms",
+        "Weather"
+      ],
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "What video is real and what's fake from California storm?",
+          "url": "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Watch: What video is real and what's fake from California storm?",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DVzVTaTF6OUF1VUx4bVJTSTRaYkZ1MFd0T2d2VHFPdjhhbndGLTBOT2ZtVnluMkt6U04yaGtwd1J1Q0tjN1lsM1VNTXJ1X2pOeWdXcW1pYkxYQ00?oc=5"
+        },
+        {
+          "name": "France 24",
+          "title": "Truth or Fake - Ukraine war: Viral ‘Flying Sword’ bladed drones are AI fakes",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdlA1M3ZLMkJiNGRhbzFBV2k2ZWZ2ZTY4Sk9VWmV2YjNjeG9ZdHdlZmUtQzB6clAtMF9wY0xZZTdidFczSW1LTWZxYVZBMHdFejgzSGh5YW90dnZjWlMzcmtIZnp2djR4Tm5DRmdMcXMyRjBJb3hxN3ZsVDd6anlscno2Q3VuQmlrbm11WjFjbFN4cGhXWkpsM2xPTC14aVBNaXA1YlhGcFZ3UnVQWDZSR1lyWGJJcWNv?oc=5"
+        },
+        {
+          "name": "CBS News",
+          "title": "A real Christmas tree or an artificial one? The debate rages on",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTUZmbGd2UW11d2NQRkdpY2I3Nm1XVk5QaWJ4MjVjRjRaaEc4d2J1TTczRnBmOFN5MExVT1lNZnZJbEFFZ0JWY0pDQ25QWHFOUkxBb2tEaUlDWlRFUzQ4N0xpUTNlY2VWcDZoRGQ2eHEwTTZiTEIzd3BMMkQtdFp0RFFoWE9SUUhjN055X0xORV9EaXA4S3VMdE93bzQ3V2hGSlNZ?oc=5"
+        },
+        {
+          "name": "The Real Deal",
+          "title": "Caught on camera: The fake neighbors backing real developments",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ekNMRThXNUNhRGtJQW5qb2dnTFhNN2NjZV9GTjB5OGpqVENkdVpObTVWVVJGZ3JOTkRzVWRxc0tJSkZIcjRkZ0NGR3YzZjl2WGpTNTVZZ3IxRXha?oc=5"
+        }
+      ],
+      "wordCount": 417
+    },
+    "videoScript": {
+      "hook": "Can you tell which California storm video is real and which is fake?",
+      "beats": [
+        "Parts of southern California received a month's worth of rain in 24 hours.",
+        "As real footage spread, AI-generated clips gained millions of views online.",
+        "Algorithms reward viral panic, turning fake disasters into profitable content."
+      ],
+      "close": "Read the full analysis at the link in our bio."
+    },
+    "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e7d5/live/cc4ca310-ee8d-11f1-99a1-253766e7ad8b.png",
+    "status": "published",
+    "createdAt": "2026-12-03T01:13:29.008Z",
+    "cardImageUrl": "/news-cards/news-inm3y1sqd-1796260409008.jpg",
+    "reelCoverUrl": "/news-cards/news-inm3y1sqd-1796260412683-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-inm3y1sqd-1796260413194-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/how-synthetic-disaster-footage-polluting-crisis-0jnw/",
+    "publishedAt": "2026-12-03T03:03:26.533Z"
+  },
+  {
     "id": "qyw66snyg",
     "originalUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZmdHejBJak5xMDAzRDItSTBDMl9WNGF1aUY1Z3hCdElkc291Smt2Y0llcEc0RXNWdzNocGlCczM4V3VtRS0tTXYtcjAtRFVfVGVWWnR2cFp4MlVpck8wVWE3Q1hXTTVTc1NqSFJRZmZvMnVEUlo3TFBQd0JFdmp5cU1uWUdrbTRKUWVoUi1BeGhxR0dlVV9xejFENTVHU29XWUk4RDhhbXd6elNv?oc=5",
     "originalTitle": "Heavy rain floods tents, hospitals in war-battered Gaza",
@@ -24071,135 +24191,5 @@
     "instagramCardUrl": "/news-cards/news-r8b8yers8-1794546106744-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/fatal-washington-shooting-logan-circle-exposes-5q4q/",
     "publishedAt": "2026-11-13T05:06:02.363Z"
-  },
-  {
-    "id": "m112xx8s7",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/cqgm37dv20e8o?at_medium=RSS&at_campaign=rss",
-    "originalTitle": "Who is Nvidia's interim CEO Colette Kress - and who could take over permanently?",
-    "sourceName": "BBC Business",
-    "category": "GLOBAL ECONOMY",
-    "urgencyScore": 94,
-    "headline": "JENSEN HUANG RESIGNS FROM NVIDIA AMIDST CHINESE ESPIONAGE ALLEGATIONS",
-    "subHeadline": "Nvidia chief executive Jensen Huang has stepped down following reports of extramarital affairs involving a suspected Chinese intelligence operative, placing Chief Financial Officer Colette Kress in interim command.",
-    "blindSpotAngle": "While mainstream coverage focuses on the personal scandal, the core geopolitical crisis is national security exposure at the summit of critical AI infrastructure. Western intelligence agencies and Wall Street face a double failure: the compromise of key hardware leadership by state espionage actors, and the institutional vacuum left behind as Nvidia scrambles to balance financial stabilization against technical command.",
-    "facebookPost": "Nvidia founder Jensen Huang has officially resigned following allegations of extramarital relationships, including one involving a woman suspected of being a Chinese intelligence operative. In response, Chief Financial Officer Colette Kress has stepped in as interim CEO to steady market operations.\n\nBehind the corporate headline lies a serious intelligence and economic crisis. As Nvidia manufactures the hardware underpinning global artificial intelligence, the infiltration of its executive floor highlights how foreign espionage targets key tech figures rather than software code. Wall Street now faces a dual risk: stabilizing a company built around a single visionary while reassuring defense and technology partners that core intellectual property remains uncompromised.\n\nCan Nvidia maintain its technology dominance under institutional governance, or will the departure of its charismatic leader alter the balance of power in the semiconductor market?\n\nSource: BBC Business\n\n#Semiconductors #GlobalEconomy #Blindspot",
-    "telegramPost": "<b>JENSEN HUANG RESIGNS FROM NVIDIA AMIDST CHINESE ESPIONAGE ALLEGATIONS</b>\n\n• <b>What happened:</b> Nvidia chief executive Jensen Huang resigned after reports uncovered extramarital affairs, including one with a woman suspected of being a Chinese spy. CFO Colette Kress has been named interim CEO.\n• <b>Why it matters:</b> The crisis exposes critical national security vulnerabilities at the center of global AI infrastructure. The departure of Nvidia's co-founder removes the primary architect of Western computing dominance during an intensifying technological cold war.\n• <b>What is next:</b> Nvidia's board is weighing whether to retain Kress long-term or appoint an engineering lead like co-founder Chris Malachowsky, Arm chief Rene Haas, or computing chief Ian Buck as permanent CEO.",
-    "linkedInPost": "The unexpected resignation of Nvidia CEO Jensen Huang marks a major structural shift for the global semiconductor industry and international technology governance.\n\nReports linking Huang's departure to an investigation involving a suspected Chinese intelligence asset transform a corporate scandal into a strategic risk event. For over three decades, Nvidia's commercial strategy, architectural roadmap, and market position were anchored by Huang's direct leadership. With CFO Colette Kress stepping in as interim chief executive, the immediate priority is financial continuity and institutional calm.\n\nHowever, long-term market stability will require clarity on technological leadership. Whether the board selects an industry veteran like Kress, co-founder Chris Malachowsky, or an engineering executive such as Ian Buck, the company must now navigate heightened regulatory scrutiny, sovereign supply chain pressures, and competitive momentum from global rivals.\n\nSource: BBC Business\n\n#GlobalEconomy #Semiconductors #Blindspot",
-    "blueskyPost": "Nvidia CEO Jensen Huang resigns over ties to a suspected Chinese intelligence operative. CFO Colette Kress takes over as interim lead during an AI security crisis. #GlobalEconomy #Blindspot",
-    "copies": {
-      "facebook": "Nvidia founder Jensen Huang has officially resigned following allegations of extramarital relationships, including one involving a woman suspected of being a Chinese intelligence operative. In response, Chief Financial Officer Colette Kress has stepped in as interim CEO to steady market operations.\n\nBehind the corporate headline lies a serious intelligence and economic crisis. As Nvidia manufactures the hardware underpinning global artificial intelligence, the infiltration of its executive floor highlights how foreign espionage targets key tech figures rather than software code. Wall Street now faces a dual risk: stabilizing a company built around a single visionary while reassuring defense and technology partners that core intellectual property remains uncompromised.\n\nCan Nvidia maintain its technology dominance under institutional governance, or will the departure of its charismatic leader alter the balance of power in the semiconductor market?\n\n#Semiconductors #GlobalEconomy #Blindspot",
-      "telegram": "<b>JENSEN HUANG RESIGNS FROM NVIDIA AMIDST CHINESE ESPIONAGE ALLEGATIONS</b>\n\n• <b>What happened:</b> Nvidia chief executive Jensen Huang resigned after reports uncovered extramarital affairs, including one with a woman suspected of being a Chinese spy. CFO Colette Kress has been named interim CEO.\n• <b>Why it matters:</b> The crisis exposes critical national security vulnerabilities at the center of global AI infrastructure. The departure of Nvidia's co-founder removes the primary architect of Western computing dominance during an intensifying technological cold war.\n• <b>What is next:</b> Nvidia's board is weighing whether to retain Kress long-term or appoint an engineering lead like co-founder Chris Malachowsky, Arm chief Rene Haas, or computing chief Ian Buck as permanent CEO.",
-      "bluesky": "Nvidia CEO Jensen Huang resigns over ties to a suspected Chinese intelligence operative. CFO Colette Kress takes over as interim lead during an AI security crisis. #GlobalEconomy #Blindspot",
-      "linkedIn": "The unexpected resignation of Nvidia CEO Jensen Huang marks a major structural shift for the global semiconductor industry and international technology governance.\n\nReports linking Huang's departure to an investigation involving a suspected Chinese intelligence asset transform a corporate scandal into a strategic risk event. For over three decades, Nvidia's commercial strategy, architectural roadmap, and market position were anchored by Huang's direct leadership. With CFO Colette Kress stepping in as interim chief executive, the immediate priority is financial continuity and institutional calm.\n\nHowever, long-term market stability will require clarity on technological leadership. Whether the board selects an industry veteran like Kress, co-founder Chris Malachowsky, or an engineering executive such as Ian Buck, the company must now navigate heightened regulatory scrutiny, sovereign supply chain pressures, and competitive momentum from global rivals.\n\n#GlobalEconomy #Semiconductors #Blindspot"
-    },
-    "article": {
-      "slug": "nvidia-ceo-jensen-huang-resigns-following-klp9",
-      "title": "Nvidia CEO Jensen Huang Resigns Following Espionage Allegations Involving Suspected Intelligence Operative",
-      "dek": "The co-founder of the global chipmaker steps down amid reports of extramarital affairs linked to a foreign intelligence investigation. CFO Colette Kress takes the helm as the company navigates a high-stakes leadership transition.",
-      "keyFacts": [
-        "Jensen Huang resigned as CEO of Nvidia on Thursday after reports revealed extramarital affairs, one involving a woman suspected of being a Chinese spy.",
-        "Chief Financial Officer Colette Kress has been appointed interim CEO while the board conducts a search for a permanent successor.",
-        "Colette Kress brings more than 30 years of technology industry experience, including previous executive roles at Cisco and Microsoft.",
-        "Potential candidates for permanent CEO include Nvidia co-founder Chris Malachowsky, high-performance computing chief Ian Buck, and Arm CEO Rene Haas.",
-        "Nvidia was founded more than three decades ago in the early 1990s by Jensen Huang, Chris Malachowsky, and Curtis Priem."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "Nvidia co-founder and chief executive Jensen Huang abruptly resigned from his position on Thursday following internal and federal reviews regarding undisclosed personal relationships. According to reports cited by national media, the investigations uncovered extramarital affairs, including one with a woman suspected by intelligence authorities of acting on behalf of Chinese intelligence operations.",
-            "In the wake of Huang's departure, Nvidia's board of directors appointed Chief Financial Officer Colette Kress as interim chief executive. Kress, who also holds the title of executive vice president, has served as the firm's financial chief for over a decade and has been a central figure alongside Huang during public earnings briefings."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "Founded more than three decades ago in the early 1990s by Jensen Huang, Chris Malachowsky, and Curtis Priem, Nvidia evolved from a specialized designer of graphics processors for desktop gaming into the world's most critical manufacturer of hardware for artificial intelligence applications.",
-            "Huang's personal brand was deeply intertwined with the company's aggressive technological pivot toward data center computing and high-performance AI clusters. His sudden exit removes a central figure who led the business through its rise to multi-trillion-dollar market valuations."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "While public attention centers on the corporate scandal, the strategic implications extend far into sovereign defense and economic security. Nvidia holds a near-monopoly on advanced AI accelerators essential for supercomputing, national security laboratories, and sovereign intelligence systems across Western nations.",
-            "The involvement of a suspected foreign spy at the apex of Nvidia's leadership highlights how hardware manufacturers are now front-line targets for espionage. Beyond the personal misconduct, Western security regulators are examining whether proprietary roadmaps, supply chain architecture, or advanced computing designs were compromised during the relationship."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "In the short term, institutional investors gain operational continuity through Colette Kress, whose 30-year industry tenure at Microsoft, Cisco, and Nvidia offers financial predictability. However, Nvidia loses its primary visionary and lead public advocate at a moment of intensifying international competition.",
-            "Rival semiconductor designers and foreign chip initiatives stand to benefit from any organizational paralysis or delays in Nvidia's product development pipeline as the board debates its long-term corporate governance strategy."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "The key focus now turns to whether Nvidia selects an operational custodian or a technical engineer to succeed Huang permanently. Candidates under consideration include co-founder Chris Malachowsky, high-performance computing vice president Ian Buck, and Arm chief executive Rene Haas.",
-            "Concurrently, market analysts and security regulators will monitor upcoming public disclosures for any sign of operational disruption or federal regulatory actions regarding defense contract compliance."
-          ]
-        }
-      ],
-      "tags": [
-        "Nvidia",
-        "Semiconductors",
-        "Artificial Intelligence",
-        "Corporate Governance",
-        "Geopolitics",
-        "Supply Chain"
-      ],
-      "sources": [
-        {
-          "name": "BBC Business",
-          "title": "Who is Nvidia's interim CEO Colette Kress - and who could take over permanently?",
-          "url": "https://www.bbc.co.uk/news/articles/cqgm37dv20e8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "NVIDIA Newsroom",
-          "title": "NVIDIA Announces CEO Transition",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1ZNXBiTEpIYWNHT2hlMWVfSXJ1UWd6eEVKUW1URllFTkpERzVyRWpBOEgyaU90Sk5KVm9VZXRseUlXSEswU1JSNHhzeVhRN2lxQXRUbVk1cTBLZXRjSHFNWTNQRWNXb2FrQno3TzNzQTg2UXA1?oc=5"
-        },
-        {
-          "name": "NBC News",
-          "title": "Who is Colette Kress, Nvidia’s new interim CEO?",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOWJublJxbU9WTDIyYmY4T2Zjb1VFQVRPS2loY1FocS04aXF4cjFzYmRoYy1RaExETENRWXBQa2s0NGRERGFUQ080cU9FSXRaZFF4Xy1oemhwcHJDLVl1M0R6Ni1RNFRqZUVJYW9SMWIyb3VoTU5FekpaOTFzVzJ2azF1LUlrelhqRUgwSFczdnFidW1WSWdEaF9iWnd4cS1nZURoVzMxb1cxRHg4WWwzeGNZNEw?oc=5"
-        },
-        {
-          "name": "Breaking News, Latest News and Videos",
-          "title": "Who is Nvidia's interim CEO Colette Kress? A look at her career so far - ABC News",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUnNuc2xHSkhhNmhPd1N3U25JeGFFTXV0d0RKV0lvSTA5ZllLeUxCR1hqX1pUUGVZd1F4ZWduMi1ITkFCSE1LZk9MSmxxVWVGbkVUcHZKMTdQLU96Y2pxaUZPdVZURENHc3RhTVJ4T09sejVHa1dhSV9iVm9Sa3BPMWswVGk1Zi1Hb3fSAY8BQVVfeXFMUE1rZElVakRqRF8tUl9TZVROR2dhMEpVV3ZVbHBPX3JVWTdjcHp6SUtGbnRMTmw2dUE1NzliTmhraTVVd0VFZTF0NnJSeVlidU1CN00tYnZTVzFwc1J4NFZIRnJ5d0o5bUVFanJHTWpjeGhPeTJpa3V5NVZpUFlraU0teWRWQW0xTnNnazV3N0k?oc=5"
-        },
-        {
-          "name": "The New York Times",
-          "title": "Who Is Colette Kress, the Interim Nvidia CEO Replacing Jensen Huang?",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaGliajlaNEpxWDNkSmtUZzN5dTBVZkFiSHFCRWJQUC0wMk1xdm1nTXdfM1hZT0psZWJ4TF9HWTVqLTd4eUVfQmVleGtwT0lRWEhMWW1NZVkyOGFEVWdlOGJwemtiVUhldm1HQnJtQnlJc0lVUFJQdFQ5Wk9lSGRXc0g0b0xXTU0yZGc?oc=5"
-        }
-      ],
-      "wordCount": 440
-    },
-    "videoScript": {
-      "hook": "Nvidia CEO Jensen Huang just resigned over ties to a suspected Chinese spy.",
-      "beats": [
-        "Interim CEO Colette Kress steps in with over 30 years of technology industry experience.",
-        "The real story is not the personal scandal but the vulnerability of critical AI hardware.",
-        "Here is the catch: foreign intelligence targeted the top executive controlling world AI computing."
-      ],
-      "close": "Read our full analysis on the global impact at the link in bio."
-    },
-    "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1381/live/d9f5ab20-de97-11f1-a701-fddedf244c16.jpg",
-    "sourceVideo": {
-      "provider": "youtube",
-      "id": "WqVtKAYPWJk",
-      "title": "Jensen Huang RESIGNS! Colette Kress Takes Over NVIDIA | 5 Layers of AI Economy (2027)",
-      "channel": "Desi AI Labs",
-      "license": "cc-by"
-    },
-    "status": "published",
-    "createdAt": "2026-11-12T21:44:41.950Z",
-    "cardImageUrl": "/news-cards/news-m112xx8s7-1794519881951.jpg",
-    "reelCoverUrl": "/news-cards/news-m112xx8s7-1794519882653-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-m112xx8s7-1794519883306-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/nvidia-ceo-jensen-huang-resigns-following-klp9/",
-    "publishedAt": "2026-11-12T23:41:09.624Z"
   }
 ]
