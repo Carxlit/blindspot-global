@@ -24360,5 +24360,143 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-03T00:10:01.318Z"
+  },
+  {
+    "id": "queue-1796260414305-i6vug",
+    "news": {
+      "id": "inm3y1sqd",
+      "originalUrl": "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss",
+      "originalTitle": "What video is real and what's fake from California storm?",
+      "sourceName": "BBC Science",
+      "category": "TECHNOLOGY & AI",
+      "urgencyScore": 82,
+      "headline": "AI-GENERATED FLOOD VIDEOS EXPOSE VULNERABILITY IN CRISIS REPORTING",
+      "subHeadline": "As southern California absorbed a month's worth of rain in 24 hours, synthetic footage gained millions of views online, bypassing traditional editorial filters.",
+      "blindSpotAngle": "The proliferation of synthetic disaster footage is no longer just a verification challenge for newsrooms; it is a systemic degradation of public trust that weaponizes natural disasters for algorithmic engagement. While fact-checkers chase individual clips of fake floods and non-existent events, the broader structural failure lies in social platform architectures that financially reward panic and unverified chaos during critical emergencies.",
+      "facebookPost": "When southern California received a month's worth of rain in 24 hours, the deluge brought not only genuine destruction but a secondary wave of synthetic, AI-generated flood videos that amassed millions of views. \n\nWhile networks scrambled to verify actual rescue missions and sinkholes, algorithms actively promoted fabricated spectacles, exploiting public anxiety for engagement. The crisis reveals how easily emergency information ecosystems can be flooded with synthetic reality before traditional journalism can establish a baseline of truth.\n\nHow can emergency response systems maintain public compliance when every severe weather event is immediately contaminated by viral synthetic fabrications?\n\nSource: BBC Science\n\n#TechnologyAndAI #InformationIntegrity #Blindspot",
+      "telegramPost": "<b>AI-GENERATED FLOOD VIDEOS EXPOSE VULNERABILITY IN CRISIS REPORTING</b>\n\n• <b>What happened:</b> Following a slow-moving storm that dumped a month's worth of rain on parts of southern California in 24 hours, multiple AI-generated and misleading videos gained millions of views online.\n• <b>Why it matters:</b> The rapid spread of synthetic disaster media shows how generative tools are outstripping verification workflows, turning public emergencies into fertile ground for algorithmic manipulation.\n• <b>What is next:</b> Expect stricter algorithmic watermarking mandates and automated filtering tools from major platforms, which will increasingly shift content moderation responsibilities onto opaque software systems.",
+      "linkedInPost": "The intersection of extreme weather and generative media presents an acute risk to institutional stability and operational risk management. During the recent southern California storm, synthetic disaster footage generated millions of views, demonstrating that misinformation during crises has evolved from cheap text manipulation to convincing audio-visual fabrication. For organizations monitoring regional stability, supply chain disruptions, and physical infrastructure security, the baseline truth is increasingly obscured by algorithmic amplification of fakes. Enterprise risk assessment must now account for synthetic operational noise during natural disasters.\n\nSource: BBC Science\n\n#TechnologyAndAI #RiskManagement #Blindspot",
+      "blueskyPost": "AI-generated flood videos gathered millions of views during the southern California storm, proving that disaster misinformation has outpaced real-time journalistic verification tools. #TechnologyAndAI #Blindspot",
+      "copies": {
+        "facebook": "When southern California received a month's worth of rain in 24 hours, the deluge brought not only genuine destruction but a secondary wave of synthetic, AI-generated flood videos that amassed millions of views. \n\nWhile networks scrambled to verify actual rescue missions and sinkholes, algorithms actively promoted fabricated spectacles, exploiting public anxiety for engagement. The crisis reveals how easily emergency information ecosystems can be flooded with synthetic reality before traditional journalism can establish a baseline of truth.\n\nHow can emergency response systems maintain public compliance when every severe weather event is immediately contaminated by viral synthetic fabrications? #TechnologyAndAI #InformationIntegrity #Blindspot",
+        "telegram": "<b>AI-GENERATED FLOOD VIDEOS EXPOSE VULNERABILITY IN CRISIS REPORTING</b>\n\n• <b>What happened:</b> Following a slow-moving storm that dumped a month's worth of rain on parts of southern California in 24 hours, multiple AI-generated and misleading videos gained millions of views online.\n• <b>Why it matters:</b> The rapid spread of synthetic disaster media shows how generative tools are outstripping verification workflows, turning public emergencies into fertile ground for algorithmic manipulation.\n• <b>What is next:</b> Expect stricter algorithmic watermarking mandates and automated filtering tools from major platforms, which will increasingly shift content moderation responsibilities onto opaque software systems.",
+        "bluesky": "AI-generated flood videos gathered millions of views during the southern California storm, proving that disaster misinformation has outpaced real-time journalistic verification tools. #TechnologyAndAI #Blindspot",
+        "linkedIn": "The intersection of extreme weather and generative media presents an acute risk to institutional stability and operational risk management. During the recent southern California storm, synthetic disaster footage generated millions of views, demonstrating that misinformation during crises has evolved from cheap text manipulation to convincing audio-visual fabrication. For organizations monitoring regional stability, supply chain disruptions, and physical infrastructure security, the baseline truth is increasingly obscured by algorithmic amplification of fakes. Enterprise risk assessment must now account for synthetic operational noise during natural disasters. #TechnologyAndAI #RiskManagement #Blindspot"
+      },
+      "article": {
+        "slug": "how-synthetic-disaster-footage-polluting-crisis-0jnw",
+        "title": "How synthetic disaster footage is polluting crisis reporting during severe storms",
+        "dek": "Synthetic disaster videos are exploiting algorithmic incentives during extreme weather events, obscuring actual emergencies with fabricated spectacles. BBC Verify investigations highlight the growing divide between real-time crisis reality and synthetic online noise.",
+        "keyFacts": [
+          "Parts of southern California received a month's worth of rain in 24 hours during a slow-moving storm.",
+          "Misleading and AI-generated videos depicting the flooding gained millions of views online.",
+          "BBC Verify's Jake Horton examined the origins and contents of these viral clips."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "When a slow-moving storm battered southern California, dumping a month's worth of rain in just 24 hours, it triggered severe flooding, rescue missions, and infrastructure damage. However, the physical deluge was immediately mirrored by a digital one.",
+              "As authentic footage of sinkholes and flooded streets spread across social platforms, a parallel wave of misleading and AI-generated videos surged alongside it. According to investigations by BBC Verify, these synthetic clips successfully captured millions of views, blurring the line between actual emergency documentation and fabricated chaos."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The proliferation of synthetic media during natural disasters represents a predictable evolution in the weaponization of generative tools. Storms, conflicts, and geopolitical events provide high-emotion environments where users are primed to share without verifying.",
+              "In this instance, the California storm footage joins a growing catalog of recent synthetic media events, ranging from fabricated architectural destruction in Saudi Arabia to entirely fictional geopolitical anomalies. The velocity of these uploads consistently outpaces the capacity of traditional newsrooms to debunk them in real time."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "The mainstream narrative focuses primarily on the technical challenge of building better detection tools or training users to spot visual artifacts. But this framing misses the underlying economic architecture of modern social platforms.",
+              "Algorithms do not distinguish between authentic survival documentation and compelling synthetic fabrications; they optimize strictly for engagement. Because panic and spectacle generate superior financial returns for platform operators, the infrastructure itself actively incentivizes the distribution of synthetic disaster content. Fact-checking individual clips treats the symptom while leaving the monetization of algorithmic deception untouched."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "The clear beneficiaries of this environment are engagement-driven content aggregators and purveyors of synthetic media tools who gain visibility through viral shock value. Conversely, local emergency services, municipal governments, and legitimate news organizations bear the heavy operational cost.",
+              "When the public cannot easily distinguish between a real sinkhole rescue and an AI-generated fiction, emergency coordination suffers, public trust erodes, and genuine appeals for assistance are drowned out by synthetic noise."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Regulatory bodies in the European Union and the United States are increasingly turning their attention toward mandatory provenance tracking and content labeling for generative media. However, enforcement remains weak.",
+              "Watch for platform-level implementation of cryptographic content credentials and automated watermarking over the coming months. If these technical standards fail to curb synthetic disaster content, public reliance on digital channels during emergencies will fracture permanently."
+            ]
+          }
+        ],
+        "tags": [
+          "Artificial Intelligence",
+          "Media Literacy",
+          "Crisis Management",
+          "Social Platforms",
+          "Weather"
+        ],
+        "sources": [
+          {
+            "name": "BBC Science",
+            "title": "What video is real and what's fake from California storm?",
+            "url": "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "BBC",
+            "title": "Watch: What video is real and what's fake from California storm?",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DVzVTaTF6OUF1VUx4bVJTSTRaYkZ1MFd0T2d2VHFPdjhhbndGLTBOT2ZtVnluMkt6U04yaGtwd1J1Q0tjN1lsM1VNTXJ1X2pOeWdXcW1pYkxYQ00?oc=5"
+          },
+          {
+            "name": "France 24",
+            "title": "Truth or Fake - Ukraine war: Viral ‘Flying Sword’ bladed drones are AI fakes",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdlA1M3ZLMkJiNGRhbzFBV2k2ZWZ2ZTY4Sk9VWmV2YjNjeG9ZdHdlZmUtQzB6clAtMF9wY0xZZTdidFczSW1LTWZxYVZBMHdFejgzSGh5YW90dnZjWlMzcmtIZnp2djR4Tm5DRmdMcXMyRjBJb3hxN3ZsVDd6anlscno2Q3VuQmlrbm11WjFjbFN4cGhXWkpsM2xPTC14aVBNaXA1YlhGcFZ3UnVQWDZSR1lyWGJJcWNv?oc=5"
+          },
+          {
+            "name": "CBS News",
+            "title": "A real Christmas tree or an artificial one? The debate rages on",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTUZmbGd2UW11d2NQRkdpY2I3Nm1XVk5QaWJ4MjVjRjRaaEc4d2J1TTczRnBmOFN5MExVT1lNZnZJbEFFZ0JWY0pDQ25QWHFOUkxBb2tEaUlDWlRFUzQ4N0xpUTNlY2VWcDZoRGQ2eHEwTTZiTEIzd3BMMkQtdFp0RFFoWE9SUUhjN055X0xORV9EaXA4S3VMdE93bzQ3V2hGSlNZ?oc=5"
+          },
+          {
+            "name": "The Real Deal",
+            "title": "Caught on camera: The fake neighbors backing real developments",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50ekNMRThXNUNhRGtJQW5qb2dnTFhNN2NjZV9GTjB5OGpqVENkdVpObTVWVVJGZ3JOTkRzVWRxc0tJSkZIcjRkZ0NGR3YzZjl2WGpTNTVZZ3IxRXha?oc=5"
+          }
+        ],
+        "wordCount": 417
+      },
+      "videoScript": {
+        "hook": "Can you tell which California storm video is real and which is fake?",
+        "beats": [
+          "Parts of southern California received a month's worth of rain in 24 hours.",
+          "As real footage spread, AI-generated clips gained millions of views online.",
+          "Algorithms reward viral panic, turning fake disasters into profitable content."
+        ],
+        "close": "Read the full analysis at the link in our bio."
+      },
+      "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/e7d5/live/cc4ca310-ee8d-11f1-99a1-253766e7ad8b.png",
+      "status": "pending",
+      "createdAt": "2026-12-03T01:13:29.008Z",
+      "cardImageUrl": "/news-cards/news-inm3y1sqd-1796260409008.jpg",
+      "reelCoverUrl": "/news-cards/news-inm3y1sqd-1796260412683-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-inm3y1sqd-1796260413194-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/how-synthetic-disaster-footage-polluting-crisis-0jnw/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-03T03:03:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-03T01:13:34.305Z"
   }
 ]
