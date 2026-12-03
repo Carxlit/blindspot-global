@@ -289,9 +289,38 @@
     "https://www.theguardian.com/business/2026/dec/01/warren-buffett-dies",
     "https://www.france24.com/en/americas/20261201-warren-buffett-legendary-investor-and-former-berkshire-hathaway-ceo-dies-at-96",
     "https://www.dw.com/es/más-de-50-muertos-dejan-brutales-ataques-de-bandas-armadas-en-aldeas-de-la-zona-centro-de-nigeria/a-80112775?maca=spa-rss-sp-all-1122-rdf",
-    "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
+    "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZmdHejBJak5xMDAzRDItSTBDMl9WNGF1aUY1Z3hCdElkc291Smt2Y0llcEc0RXNWdzNocGlCczM4V3VtRS0tTXYtcjAtRFVfVGVWWnR2cFp4MlVpck8wVWE3Q1hXTTVTc1NqSFJRZmZvMnVEUlo3TFBQd0JFdmp5cU1uWUdrbTRKUWVoUi1BeGhxR0dlVV9xejFENTVHU29XWUk4RDhhbXd6elNv?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "HEAVY RAIN FLOODS GAZA TENTS AND WAR BATTTERED HOSPITALS",
+      "normalizedTokens": [
+        "heavy",
+        "rain",
+        "floods",
+        "gaza",
+        "tents",
+        "war",
+        "batttered",
+        "hospitals"
+      ],
+      "date": "2026-12-03T00:10:01.334Z"
+    },
+    {
+      "title": "Heavy rain floods tents, hospitals in war-battered Gaza",
+      "normalizedTokens": [
+        "heavy",
+        "rain",
+        "floods",
+        "tents",
+        "hospitals",
+        "war",
+        "battered",
+        "gaza"
+      ],
+      "date": "2026-12-03T00:10:01.332Z"
+    },
     {
       "title": "SECOND EPSTEIN TRANSPARENCY BILL HEADS TO TRUMP AFTER SENATE VOTE",
       "normalizedTokens": [
@@ -7189,40 +7218,6 @@
         "blacklist"
       ],
       "date": "2026-11-11T21:33:01.134Z"
-    },
-    {
-      "title": "SAUDI ARABIA LEADS OPEC OIL PRODUCTION RECOVERY TOWARD PREWAR LEVELS",
-      "normalizedTokens": [
-        "saudi",
-        "arabia",
-        "leads",
-        "opec",
-        "oil",
-        "production",
-        "recovery",
-        "toward",
-        "prewar",
-        "levels"
-      ],
-      "date": "2026-11-11T21:05:48.569Z"
-    },
-    {
-      "title": "OPEC+ oil output in October nears pre-Iran war rate, led by Saudi Arabia",
-      "normalizedTokens": [
-        "opec",
-        "oil",
-        "output",
-        "october",
-        "nears",
-        "pre",
-        "iran",
-        "war",
-        "rate",
-        "led",
-        "saudi",
-        "arabia"
-      ],
-      "date": "2026-11-11T21:05:48.568Z"
     }
   ]
 }
