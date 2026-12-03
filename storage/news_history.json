@@ -297,9 +297,35 @@
     "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/en/nepal-declares-3-915-people-dead-more-than-three-months-after-a-flash-flood-devastated-its-himalayan-border-region/a-80125183?maca=en-rss-en-all-1573-rdf",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGoyaC16eVVpUEhpUWhkVDV4S09yUDF4Wmlmck1kV2tKb3RKZDVVSUFzYi1pVVlSZ1lzaUxsaXFXcmQ1MjJyci1UellwaUo3SFpEU0JVdFVEbTNTdlZMRloxc0xieTRZRDFqWWJjNUc4NmhUT0hyU01hUjFUY1QxemdhU0VEREc3NnJKMFVtZ1VURG5vRzV4TVp5UTVzd1Z3?oc=5",
-    "https://es.euronews.com/video/2026/12/03/ucrania-ataques-de-drones-rusos-de-dia-matan-a-10-y-hieren-a-decenas-en-kiev"
+    "https://es.euronews.com/video/2026/12/03/ucrania-ataques-de-drones-rusos-de-dia-matan-a-10-y-hieren-a-decenas-en-kiev",
+    "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/"
   ],
   "processedSignatures": [
+    {
+      "title": "NSA AND BIG TECH WARN AI ACCELERATES ENCRYPTION THREAT",
+      "normalizedTokens": [
+        "nsa",
+        "big",
+        "tech",
+        "warn",
+        "accelerates",
+        "encryption",
+        "threat"
+      ],
+      "date": "2026-12-03T23:04:55.499Z"
+    },
+    {
+      "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+      "normalizedTokens": [
+        "understand",
+        "nsa",
+        "big",
+        "tech",
+        "encryption",
+        "warnings"
+      ],
+      "date": "2026-12-03T23:04:55.496Z"
+    },
     {
       "title": "RUBIO WARNS UKRAINE WAR RISKS WIDER GEOPOLITICAL SPILLOVER",
       "normalizedTokens": [
@@ -7196,34 +7222,6 @@
         "exec"
       ],
       "date": "2026-11-12T12:31:43.419Z"
-    },
-    {
-      "title": "NVIDIA SHARES PLUNGE 10 PERCENT AMID BOARD OUSTER REPORTS",
-      "normalizedTokens": [
-        "nvidia",
-        "shares",
-        "plunge",
-        "percent",
-        "board",
-        "ouster",
-        "reports"
-      ],
-      "date": "2026-11-12T11:32:01.967Z"
-    },
-    {
-      "title": "Nvidia shares plunge almost 10% on report board may oust Jensen Huang",
-      "normalizedTokens": [
-        "nvidia",
-        "shares",
-        "plunge",
-        "almost",
-        "report",
-        "board",
-        "oust",
-        "jensen",
-        "huang"
-      ],
-      "date": "2026-11-12T11:32:01.967Z"
     }
   ]
 }

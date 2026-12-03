@@ -24397,5 +24397,151 @@
     "maxAttempts": 3,
     "createdAt": "2026-12-03T12:18:23.177Z",
     "igDeferred": true
+  },
+  {
+    "id": "queue-1796339095484-ehqyq",
+    "news": {
+      "id": "cl3yxy5hh",
+      "originalUrl": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
+      "originalTitle": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+      "sourceName": "Wired",
+      "category": "TECHNOLOGY & AI",
+      "urgencyScore": 91,
+      "headline": "NSA AND BIG TECH WARN AI ACCELERATES ENCRYPTION THREAT",
+      "subHeadline": "The National Security Agency and major tech firms issued  warnings advising an immediate transition to post-quantum cryptography due to AI-accelerated code-breaking risks.",
+      "blindSpotAngle": "While public focus centers on futuristic quantum computers, the actual threat involves current frontier AI models potentially breaking classical encryption years ahead of schedule. Major tech companies are quietly restructuring deployment timelines, shifting the compliance and migration burden onto corporate infrastructure users.",
+      "facebookPost": "The National Security Agency alongside tech giants including Amazon, Google, and Microsoft released coordinated warnings urging an immediate shift to post-quantum cryptography. The official narrative frames this as preparation for future computational leaps, yet the underlying reality points to frontier AI models demonstrating code-breaking progress far sooner than anticipated.\n\nClassical encryption systems that web infrastructure relies on face accelerated obsolescence. Cloudflare has already pulled its migration deadline forward to the end of next year, signaling that the timeline for global cryptographic overhaul has shrunk from decades to months.\n\nHow will institutions manage the massive compliance and financial costs of rewriting foundational security infrastructure under a compressed timeline?\n\nSource: Wired\n\n#Technology #Cybersecurity #Blindspot",
+      "telegramPost": "<b>NSA AND BIG TECH WARN AI ACCELERATES ENCRYPTION THREAT</b>\n\n• <b>What happened:</b> The NSA and major tech firms issued an urgent advisory recommending an immediate transition to post-quantum cryptography to counter AI-accelerated code-breaking risks.\n• <b>Why it matters:</b> Frontier AI models have demonstrated progress toward breaking classical encryption systems without waiting for the arrival of working quantum computers, collapsing migration timelines.\n• <b>What is next:</b> Tech platforms are radically accelerating their security roadmaps, forcing organizations worldwide to overhaul core encryption before new techniques are operationalized.",
+      "linkedInPost": "Recent coordinated alerts from the NSA and major cloud providers mark a fundamental compression of enterprise cybersecurity roadmaps. The risk is no longer a hypothetical future quantum day, but rather AI-accelerated code-breaking techniques that render classical encryption vulnerable ahead of schedule. Organizations must reassess their cryptographic agility, supply chain dependencies, and capital allocation for immediate infrastructure upgrades.\n\nSource: Wired\n\n#Technology #Cybersecurity #Blindspot",
+      "blueskyPost": "AI models are threatening classical encryption years ahead of quantum computers, forcing the NSA and tech giants to demand immediate security overhauls. #Blindspot #Technology",
+      "copies": {
+        "facebook": "The National Security Agency alongside tech giants including Amazon, Google, and Microsoft released coordinated warnings urging an immediate shift to post-quantum cryptography. The official narrative frames this as preparation for future computational leaps, yet the underlying reality points to frontier AI models demonstrating code-breaking progress far sooner than anticipated.\n\nClassical encryption systems that web infrastructure relies on face accelerated obsolescence. Cloudflare has already pulled its migration deadline forward to the end of next year, signaling that the timeline for global cryptographic overhaul has shrunk from decades to months.\n\nHow will institutions manage the massive compliance and financial costs of rewriting foundational security infrastructure under a compressed timeline?\n\n#Technology #Cybersecurity #Blindspot",
+        "telegram": "<b>NSA AND BIG TECH WARN AI ACCELERATES ENCRYPTION THREAT</b>\n\n• <b>What happened:</b> The NSA and major tech firms issued an urgent advisory recommending an immediate transition to post-quantum cryptography to counter AI-accelerated code-breaking risks.\n• <b>Why it matters:</b> Frontier AI models have demonstrated progress toward breaking classical encryption systems without waiting for the arrival of working quantum computers, collapsing migration timelines.\n• <b>What is next:</b> Tech platforms are radically accelerating their security roadmaps, forcing organizations worldwide to overhaul core encryption before new techniques are operationalized.",
+        "bluesky": "AI models are threatening classical encryption years ahead of quantum computers, forcing the NSA and tech giants to demand immediate security overhauls. #Blindspot #Technology",
+        "linkedIn": "Recent coordinated alerts from the NSA and major cloud providers mark a fundamental compression of enterprise cybersecurity roadmaps. The risk is no longer a hypothetical future quantum day, but rather AI-accelerated code-breaking techniques that render classical encryption vulnerable ahead of schedule. Organizations must reassess their cryptographic agility, supply chain dependencies, and capital allocation for immediate infrastructure upgrades. #Technology #Cybersecurity #Blindspot"
+      },
+      "article": {
+        "slug": "how-understand-nsa-big-tech-ai-60c2",
+        "title": "How to understand the NSA and big tech AI encryption warnings",
+        "dek": "The NSA and major technology firms have issued urgent warnings to transition away from classical encryption. The move reveals that AI acceleration is collapsing the timeline for global cybersecurity overhauls.",
+        "keyFacts": [
+          "The NSA posted an advisory recommending an immediate transition to post-quantum cryptography.",
+          "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement supporting the assessment.",
+          "Cloudflare accelerated its internal post-quantum transition goal from 2029 to the end of next year.",
+          "A 2024 Global Risk Institute survey put the odds of Q-day by 2035 at around one in three."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "The National Security Agency published an advisory on its website recommending an immediate transition to post-quantum cryptography. According to the agency, frontier artificial intelligence companies engaged with the United States government to disclose recent discoveries impacting the security of existing cryptographic systems.",
+              "By Wednesday night, a coalition of major technology firms including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle released a joint statement echoing the assessment. The alerts warn that nearly all modern technology depending on cryptography for secure communications faces heightened vulnerability."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "For years, the cybersecurity community focused on Q-day, a hypothetical future scenario when a working quantum computer arrives to break classical encryption. A 2024 Global Risk Institute survey of cybersecurity experts estimated the probability of quantum code-breaking arriving by 2035 at approximately one in three.",
+              "However, the latest warnings decouple the threat from actual quantum hardware. Frontier artificial intelligence firms appear to have found and privately demonstrated progress toward breaking the same encryption systems using software and computational acceleration rather than subatomic physics."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "Mainstream coverage often frames these advisories as general technological progress, masking the operational panic occurring behind closed doors. By utilizing the Trump administration's shorthand term \"superintelligence\" in its disclosures, the NSA highlights how geopolitical competition intersects with commercial AI development.",
+              "The underlying reality is that companies can no longer afford a gradual transition. Cloudflare CEO Matthew Prince noted on social media that post-quantum cryptography is now more accurately termed post-AI, prompting his firm to pull its migration target forward by years."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Large cloud providers and specialized cybersecurity consultancies stand to gain strategic leverage as they dictate the new security standards. Organizations that control frontier AI models also wield immense indirect influence over global protocol adoption.",
+              "Conversely, smaller enterprises, legacy financial institutions, and organizations with rigid IT infrastructures bear the sudden cost of emergency cryptographic migration. The financial burden of rewriting foundational code falls disproportionately on those least equipped to pivot on short notice."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Observers should monitor how quickly secondary cloud providers and enterprise software vendors adopt post-quantum algorithms. Regulatory pressure from intelligence agencies will likely shift from voluntary guidance to mandatory compliance standards for critical infrastructure.",
+              "Additionally, market reactions to security vulnerabilities will continue to test the resilience of global digital ledgers and financial networks as the migration timeline contracts."
+            ]
+          }
+        ],
+        "tags": [
+          "Technology",
+          "Cybersecurity",
+          "Artificial Intelligence",
+          "NSA",
+          "Encryption"
+        ],
+        "sources": [
+          {
+            "name": "Wired",
+            "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+            "url": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/"
+          },
+          {
+            "name": "Time Magazine",
+            "title": "What to Know About the Growing AI Encryption Threat",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBScS1jOExYTXlVc1hyTWdpRXRhel9kZXBCOFU4cnRWdUw5T21pMy1RX3dNU2ZiR0ZhVlR3Z29ycXExX2ZrLUpLMUZ0aFZnRUx5dFhlZC1kNHY0aG5UXy1HZ0psX0tLeW5RMjVQUk1DVDdsdUJtUy1YaGNYWWp5Zw?oc=5"
+          },
+          {
+            "name": "CBC",
+            "title": "'Do not ignore this': AI giants urge organizations to urgently adopt post-quantum cryptography | CBC News",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOTFCbFZwUUNpXy1McWp2TmU5U2pzYlRVVjhweVRJb3M1Ty11bk8zVXhUM3JqcndzSUltVUppazVyVjNnT3l5dGM1VG1rWWVuM0NTQkMwX3BkU3E5RWItOHpkZ3IzRGRsbk5fSFZselFUMzRVa1dOVnhuZ0RMWFVUTjdGZw?oc=5"
+          },
+          {
+            "name": "NBC News",
+            "title": "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaGUzTWxkMndjbTRCYno0MkFOcFE0dWNXbmhpZ1VvcGY4VjNHc3RxVkFNaDJld1U5T0pBbE0xYy1rQnhONV80Y3F1YW5NMjFOWjlZT1A3dU9DWFF0WjliQW5fZXAzWUhpR01jbzBxNEN0T2FrSTRvZ1hwWFQ5U2NmUFhjcUZJekx0R2FpQU5aQzl4cGRlOXF3bmRETDF3M3p6UndhdXlqVWNZWU5rVjQ1OUk5SjFmMVk?oc=5"
+          },
+          {
+            "name": "Inc.com",
+            "title": "The NSA Just Issued an Urgent Warning About AI. The Biggest Tech Companies Agree",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdUs5bEJVVlpfTVZVVHBqZVgzLVl1SXE3ZlZCOXgzUzM5czFnUER3TWNPU2dneTBka3FnVk5PbWdid0FnV2NYLXJmbDNYYWxXeEdtQ2NiUXV3ZE5OUmtsQ1lmUGNicGs1d3lWLXk3d3JRWWRzUEVpSVE0VVJKZWNnVVJCMEZTS0x2b0FMQ1JHZDNXUWQ3OWczSmdEbFNyNEhPOVFfeHo0MDVZdVctMVVpSVhaZVZySTBseU9z?oc=5"
+          }
+        ],
+        "wordCount": 408
+      },
+      "videoScript": {
+        "hook": "The NSA and Big Tech just issued a sudden warning about AI and encryption.",
+        "beats": [
+          "Frontier AI models are showing the ability to break classical encryption years ahead of quantum computers.",
+          "Cloudflare has pulled its security migration target forward to the end of next year.",
+          "The blind spot is that the migration burden now falls entirely on unprepared enterprises."
+        ],
+        "close": "Read the full analysis at the link in our bio."
+      },
+      "rawImageUrl": "https://media.wired.com/photos/6b11a8f02f786aab48c3da85/master/pass/120326-AIENcryption.jpg",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "bOTgWFQxb9o",
+        "title": "Big Tech Issues Urgent Encryption Warning After NSA Alert",
+        "channel": "EarnThatCash",
+        "license": "cc-by"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-03T23:04:52.709Z",
+      "cardImageUrl": "/news-cards/news-cl3yxy5hh-1796339092709.jpg",
+      "reelCoverUrl": "/news-cards/news-cl3yxy5hh-1796339093635-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-cl3yxy5hh-1796339094268-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/how-understand-nsa-big-tech-ai-60c2/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-04T01:12:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-03T23:04:55.484Z"
   }
 ]
