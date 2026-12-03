@@ -301,6 +301,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "SUPREME COURT DIVIDED OVER AR-15 BANS IN LANDMARK CASE",
+      "normalizedTokens": [
+        "supreme",
+        "court",
+        "divided",
+        "bans",
+        "landmark",
+        "case"
+      ],
+      "date": "2026-12-03T11:04:33.579Z"
+    },
+    {
+      "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+      "normalizedTokens": [
+        "supreme",
+        "court",
+        "gun",
+        "case",
+        "arguments",
+        "slam",
+        "dunk",
+        "either",
+        "side"
+      ],
+      "date": "2026-12-03T11:04:33.576Z"
+    },
+    {
       "title": "DAYTIME RUSSIAN DRONE ATTACK KILLS TEN IN KIEV",
       "normalizedTokens": [
         "daytime",
@@ -7203,35 +7230,6 @@
         "dolares"
       ],
       "date": "2026-11-12T11:21:22.490Z"
-    },
-    {
-      "title": "CANADIAN OFFICIALS EUTHANIZE FOUR GRIZZLIES FOLLOWING FATAL ATTACK",
-      "normalizedTokens": [
-        "canadian",
-        "officials",
-        "euthanize",
-        "four",
-        "grizzlies",
-        "following",
-        "fatal",
-        "attack"
-      ],
-      "date": "2026-11-12T11:02:02.330Z"
-    },
-    {
-      "title": "Four grizzly bears killed in Canada after fatal attack on mother and daughter",
-      "normalizedTokens": [
-        "four",
-        "grizzly",
-        "bears",
-        "killed",
-        "canada",
-        "fatal",
-        "attack",
-        "mother",
-        "daughter"
-      ],
-      "date": "2026-11-12T11:02:02.329Z"
     }
   ]
 }

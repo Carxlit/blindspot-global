@@ -1,175 +1,5 @@
 [
   {
-    "id": "queue-1795139194608-atwaw",
-    "news": {
-      "id": "kiy6ncz0x",
-      "originalUrl": "https://www.theguardian.com/technology/2026/nov/19/nvidia-new-ceo-search-jensen-huang-arm-rene-haas",
-      "originalTitle": "Nvidia approaches Arm boss Rene Haas in search for new CEO",
-      "sourceName": "The Guardian Tech",
-      "category": "TECHNOLOGY & AI",
-      "urgencyScore": 94,
-      "headline": "NVIDIA HUNTERS APPROACH ARM CHIEF FOR HUANG SUCCESSOR",
-      "subHeadline": "Recruiters have targeted Arm chief executive Rene Haas to succeed Jensen Huang following his abrupt resignation over a security scandal. The board has firmly rejected public appeals for Huang's reinstatement.",
-      "blindSpotAngle": "The potential appointment of Arm's CEO by Nvidia threatens to formally collapse the fragile structural wall between neutral semiconductor intellectual property licensing and dominant hardware manufacturing. Mainstream coverage focuses on executive gossip and Trump's public lobbying, entirely ignoring the profound antitrust implications of absorbing the architectural chief of an ecosystem that supplies nearly all major tech firms into the world's most aggressive hardware monopoly.",
-      "facebookPost": "Nvidia is actively searching for a successor to co-founder Jensen Huang following his dramatic exit after admitting to an affair with a woman accused of spying for China. Headhunters have approached Arm chief executive Rene Haas to take the helm of the $3.6 trillion tech giant, making him the leading contender alongside industry heavyweights like Lisa Su and Johny Srouji.\n\nWhile political figures and Silicon Valley insiders publicly lobby for Huang's return, Nvidia's board has firmly shut the door on reinstatement. Yet, mainstream reports completely gloss over the profound structural conflict: Arm licenses its foundational chip architecture to roughly 500 companies worldwide, including rivals like Apple, Samsung, and Qualcomm. Placing Arm's chief at the top of Nvidia risks collapsing the institutional neutrality of the entire global mobile and computing design ecosystem.\n\nHow can the semiconductor industry maintain open intellectual property access when its foundational licensor is absorbed by its most dominant hardware titan?\n\nSource: The Guardian Tech\n\n#Technology #Semiconductors #Blindspot",
-      "telegramPost": "<b>NVIDIA BOARD TARGETS ARM CHIEF FOR CEO ROLE AMID POLITICAL PUSHBACK</b>\n\n• <b>What happened:</b> Headhunters for Nvidia have approached Arm chief executive Rene Haas to succeed Jensen Huang, who resigned following a security scandal.\n• <b>Why it matters:</b> Merging leadership between the dominant hardware manufacturer and the industry's primary neutral chip architect threatens the foundational IP licensing model relied upon by 500 global companies.\n• <b>What is next:</b> Despite public lobbying from Donald Trump and Silicon Valley figures for Huang's return, Nvidia's board insists the transition is permanent as interim CEO Colette Kress steers record financials.",
-      "linkedInPost": "Nvidia's executive search for Jensen Huang's successor has moved to the center of global semiconductor governance. Heidrick Struggles has approached Arm CEO Rene Haas for the top job at the $3.6tn firm.\n\nWhile market commentary fixates on executive pedigree and political lobbying from Silicon Valley figures, the second-order strategic implication is severe. Arm operates as the neutral architecture provider for over 500 licensees, including Apple, Samsung, and Qualcomm. Elevating Arm's chief executive to lead Nvidia risks compromising the structural firewall that ensures fair access to foundational chip designs globally.\n\nInvestors and regulatory strategists must monitor how supply chain dependencies and licensing neutrality shift as hardware consolidation accelerates.\n\nSource: The Guardian Tech\n\n#Semiconductors #GlobalEconomy #Blindspot",
-      "blueskyPost": "Nvidia's hunt for a new CEO targets Arm chief Rene Haas, risking the neutrality of chip designs licensed to 500 global firms while markets ignore the antitrust fallout. #Blindspot #Technology",
-      "copies": {
-        "facebook": "Nvidia is actively searching for a successor to co-founder Jensen Huang following his dramatic exit after admitting to an affair with a woman accused of spying for China. Headhunters have approached Arm chief executive Rene Haas to take the helm of the $3.6 trillion tech giant, making him the leading contender alongside industry heavyweights like Lisa Su and Johny Srouji.\n\nWhile political figures and Silicon Valley insiders publicly lobby for Huang's return, Nvidia's board has firmly shut the door on reinstatement. Yet, mainstream reports completely gloss over the profound structural conflict: Arm licenses its foundational chip architecture to roughly 500 companies worldwide, including rivals like Apple, Samsung, and Qualcomm. Placing Arm's chief at the top of Nvidia risks collapsing the institutional neutrality of the entire global mobile and computing design ecosystem.\n\nHow can the semiconductor industry maintain open intellectual property access when its foundational licensor is absorbed by its most dominant hardware titan?\n\n#Technology #Semiconductors #Blindspot",
-        "telegram": "<b>NVIDIA BOARD TARGETS ARM CHIEF FOR CEO ROLE AMID POLITICAL PUSHBACK</b>\n\n• <b>What happened:</b> Headhunters for Nvidia have approached Arm chief executive Rene Haas to succeed Jensen Huang, who resigned following a security scandal.\n• <b>Why it matters:</b> Merging leadership between the dominant hardware manufacturer and the industry's primary neutral chip architect threatens the foundational IP licensing model relied upon by 500 global companies.\n• <b>What is next:</b> Despite public lobbying from Donald Trump and Silicon Valley figures for Huang's return, Nvidia's board insists the transition is permanent as interim CEO Colette Kress steers record financials.",
-        "bluesky": "Nvidia's hunt for a new CEO targets Arm chief Rene Haas, risking the neutrality of chip designs licensed to 500 global firms while markets ignore the antitrust fallout. #Blindspot #Technology",
-        "linkedIn": "Nvidia's executive search for Jensen Huang's successor has moved to the center of global semiconductor governance. Heidrick Struggles has approached Arm CEO Rene Haas for the top job at the $3.6tn firm.\n\nWhile market commentary fixates on executive pedigree and political lobbying from Silicon Valley figures, the second-order strategic implication is severe. Arm operates as the neutral architecture provider for over 500 licensees, including Apple, Samsung, and Qualcomm. Elevating Arm's chief executive to lead Nvidia risks compromising the structural firewall that ensures fair access to foundational chip designs globally.\n\nInvestors and regulatory strategists must monitor how supply chain dependencies and licensing neutrality shift as hardware consolidation accelerates.\n\n#Semiconductors #GlobalEconomy #Blindspot"
-      },
-      "article": {
-        "slug": "nvidia-targets-arm-chief-rene-haas-etpz",
-        "title": "Nvidia targets Arm chief Rene Haas as board rejects Jensen Huang return",
-        "dek": "Nvidia's search for a successor to Jensen Huang has led recruiters to Arm chief executive Rene Haas. While markets fixate on political lobbying and executive drama, the move threatens the neutral architecture underpinning global chip design.",
-        "keyFacts": [
-          "Nvidia co-founder Jensen Huang resigned last week after admitting to an extramarital affair with a woman accused of spying for China.",
-          "Recruiting firm Heidrick Struggles approached Arm CEO Rene Haas, viewed as the leading contender for the $3.6tn company.",
-          "Arm employs over 7,000 staff, has about 500 users worldwide, and is valued at $196bn.",
-          "Nvidia's quarterly revenue doubled from the same period a year ago to $115.84bn under interim CEO Colette Kress."
-        ],
-        "sections": [
-          {
-            "heading": "What Happened",
-            "paragraphs": [
-              "According to Bloomberg and reports from The Guardian, Nvidia’s headhunters have approached Rene Haas, the chief executive of Cambridge-based chip company Arm, as part of the search for a new leader. The recruitment firm Heidrick Struggles has begun contacting potential candidates following the dramatic exit of Jensen Huang, one of the firm’s co-founders.",
-              "Huang resigned last week after admitting to an extramarital affair with a woman accused of spying for China. Haas, who joined Arm in 2013 and became chief executive in 2022, is reportedly viewed as the leading contender for the top job at the $3.6tn company, having previously spent seven years as the general manager of its computing products."
-            ]
-          },
-          {
-            "heading": "The Context",
-            "paragraphs": [
-              "The executive search unfolds amid intense political and industrial lobbying for Huang's reinstatement. US President Donald Trump and prominent Silicon Valley figures, including Elon Musk and venture capitalists, have publicly called for Huang to return. Huang himself stated that he would be honored to return if the board deemed it in the best interest of shareholders and America.",
-              "However, Nvidia chair Harvey Jones confirmed during the company's quarterly earnings results that the board does not intend to reinstate Huang. Interim CEO Colette Kress presented financial results showing that quarterly revenue had doubled year-on-year to $115.84bn. Alongside Haas, reported candidates for the permanent CEO role include Ian Buck, Lisa Su, and Johny Srouji."
-            ]
-          },
-          {
-            "heading": "The Blind Spot",
-            "paragraphs": [
-              "Mainstream coverage has largely framed the leadership transition around executive gossip, personal scandal, and political pressure from Washington. Yet, analysts note a glaring structural blind spot: Arm is the cornerstone of the global mobile and computing ecosystem. Listed in New York but headquartered in Cambridge, Arm provides chip designs to about 500 users worldwide, including direct Nvidia competitors like Apple, Samsung, and Qualcomm.",
-              "Placing Arm's sitting chief executive at the helm of Nvidia risks eroding the perceived neutrality of Arm's intellectual property licensing model. When the world's most dominant AI hardware manufacturer absorbs the leadership of the industry's primary architectural gatekeeper, antitrust regulators and rival firms face a profound conflict of interest that goes unaddressed in superficial accounts of the CEO search."
-            ]
-          },
-          {
-            "heading": "Winners and Losers",
-            "paragraphs": [
-              "Nvidia stands to cement its technological dominance by securing leadership deeply experienced in foundational computing architecture. Conversely, Arm's diverse global customer base—ranging from smartphone manufacturers to hyperscale cloud providers—bears the strategic cost of compromised neutrality.",
-              "Regulatory bodies in the UK, European Union, and United States also face renewed pressure, as any executive crossover between these two entities revives ghosts of abandoned acquisition attempts and market concentration anxieties."
-            ]
-          },
-          {
-            "heading": "What to Watch",
-            "paragraphs": [
-              "Observers should monitor whether Rene Haas formally enters negotiations with Nvidia's board or chooses to remain at Arm, where the company employs more than 3,000 staff in the UK alone.",
-              "Additionally, watch for formal commentary from major Arm licensees like Apple and Qualcomm regarding potential intellectual property conflicts if Nvidia succeeds in capturing Arm's executive leadership."
-            ]
-          }
-        ],
-        "tags": [
-          "Nvidia",
-          "Arm",
-          "Semiconductors",
-          "Artificial Intelligence",
-          "Corporate Governance"
-        ],
-        "sources": [
-          {
-            "name": "The Guardian Tech",
-            "title": "Nvidia approaches Arm boss Rene Haas in search for new CEO",
-            "url": "https://www.theguardian.com/technology/2026/nov/19/nvidia-new-ceo-search-jensen-huang-arm-rene-haas"
-          },
-          {
-            "name": "The Guardian",
-            "title": "Nvidia approaches Arm boss Rene Haas in search for new CEO",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS2F0OW5ZRHVmc3JObmpsY3V3UWZyMHMyb1dYNFZkaTMyNDJtN1FjdjVoQlZKRzB3WkxTVkM0cVJUTElVNm15a0QzWDVGNjlVbnNMLVJYZjNaYkc5TXBsMlBnZ3UwTjRQclVDWl9veGxxNU1WV2FzN1NHY0pkb3NZeDNGYk1zQVNhM3I3Q0dWTGlBLUhtRUVNeWN1dTN2RDRf?oc=5"
-          },
-          {
-            "name": "Yahoo Finance",
-            "title": "Nvidia reportedly approaches Arm CEO Rene Haas in search for Jensen Huang successor",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONkt2a1FuMHgxdndLQXlVbTExU05Vd3FoU25SWFhIY0pXZTlVZWdtWk1IUEt4Y2tzcnI2OUprTENuY0FYekpJcXVXWGhPdElMeUpvNXMtWGlob3hSaklkU0ZoWnJuU3dXM0dPR1h5bkVRVVZ2bFFSanUwdTVZMVpWdDdOMEhiZ0xBQnJRRmdtQnZWY0d4UlFyUFRtNXZzbUZsUVE?oc=5"
-          },
-          {
-            "name": "联合早报",
-            "title": "Nvidia board seeks Jensen Huang’s successor; headhunter approaches Arm CEO Haas",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbk1rU2NaVE4tTHV6dks2dGdrazU2YUQ4VkJjbEk0YjVTQVNSTFRmamlZeHBoSHNSUEpXVEJjWE1meGdZN1gzcHVBWkNKU1M2cHVRSHJucGotS0hMcEpVVUY5UlJMaEtZU09jSGFFUWtxLTFvcDIxLVBnLUtzVFl1RWprVmhzR2xMUTg0blFGWExQckY3MEFRYWRmUm1xZFdlRHhFMlFfYWZaenhPWHBwdm1SMm5YaFoy?oc=5"
-          },
-          {
-            "name": "Techloy",
-            "title": "How to Switch Characters in GTA 6: Jason and Lucia",
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Zc0ZrbkNQYTcyOU1pQmEyMXBFakZNbHFNSUhZVDJxNzQxc3E0SGVzelVIaVRNOUQwTXVTYVMxUmZpMEY3NXE5SUI2MmZzMmhVdHRXamFidXFwdFc5dEt6NFpGbkFIZ0lEX0YxaQ?oc=5"
-          }
-        ],
-        "wordCount": 504
-      },
-      "videoScript": {
-        "hook": "Nvidia is hunting for a new CEO and targeting the boss of Arm.",
-        "beats": [
-          "Jensen Huang resigned following a security scandal involving accusations of Chinese espionage.",
-          "Recruiters have approached Arm chief Rene Haas, who oversees designs used by 500 global tech firms.",
-          "While markets watch executive drama, absorbing the chief of a neutral chip architect threatens global tech competition."
-        ],
-        "close": "Read the full blind spot analysis at the link in bio."
-      },
-      "rawImageUrl": "https://i.guim.co.uk/img/media/ce0d34e7679c080109b46bd269b8671589afd5e7/319_0_3193_2556/master/3193.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a203ca0d09e0a45d6944127f919593a5",
-      "sourceVideo": {
-        "provider": "youtube",
-        "id": "xMHM0506uPQ",
-        "title": "Nvidia's Next CEO? Arm Boss Approached — Board Says NO!",
-        "channel": "AI decoded"
-      },
-      "status": "published",
-      "createdAt": "2026-11-20T01:46:32.397Z",
-      "cardImageUrl": "/news-cards/news-kiy6ncz0x-1795139192397.jpg",
-      "reelCoverUrl": "/news-cards/news-kiy6ncz0x-1795139193024-cover.jpg",
-      "instagramCardUrl": "/news-cards/news-kiy6ncz0x-1795139193560-ig.jpg",
-      "articleUrl": "https://blindspotglobal.pages.dev/news/nvidia-targets-arm-chief-rene-haas-etpz/",
-      "publishedAt": "2026-11-20T11:13:23.704Z"
-    },
-    "channels": {
-      "facebook": true,
-      "telegram": false,
-      "bluesky": false,
-      "linkedIn": false,
-      "instagram": true,
-      "facebookReel": true,
-      "mastodon": false,
-      "threads": false,
-      "youtube": true
-    },
-    "scheduledFor": "2026-11-20T11:13:00.000Z",
-    "status": "published",
-    "attempts": 1,
-    "maxAttempts": 3,
-    "createdAt": "2026-11-20T01:46:34.608Z",
-    "lastAttemptAt": "2026-11-20T11:13:15.380Z",
-    "results": {
-      "facebook": {
-        "success": true,
-        "postId": "122111476401539825",
-        "simulated": false
-      },
-      "instagram": {
-        "success": false,
-        "skipped": true,
-        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
-      },
-      "facebookReel": {
-        "success": false,
-        "skipped": true,
-        "error": "Noticia sin video libre: solo post con imagen"
-      },
-      "youtube": {
-        "success": false,
-        "skipped": true,
-        "error": "YouTube: tope diario de 3 Shorts alcanzado"
-      }
-    },
-    "publishedAt": "2026-11-20T11:13:23.704Z"
-  },
-  {
     "id": "queue-1795143619288-ho6d3",
     "news": {
       "id": "w08mqn11f",
@@ -23728,12 +23558,13 @@
         "close": "Read the full analysis at the link in our bio."
       },
       "rawImageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x576+0+54/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1b%2Fe5%2Fcf3be0074c05bf701349a5347fb0%2Fgettyimages-2307913460.jpg",
-      "status": "pending",
+      "status": "published",
       "createdAt": "2026-12-03T02:02:38.175Z",
       "cardImageUrl": "/news-cards/news-lqq8wq2rs-1796263358176.jpg",
       "reelCoverUrl": "/news-cards/news-lqq8wq2rs-1796263358757-cover.jpg",
       "instagramCardUrl": "/news-cards/news-lqq8wq2rs-1796263359268-ig.jpg",
-      "articleUrl": "https://blindspotglobal.pages.dev/news/supreme-court-grapples-constitutional-limits-semi-automatic-atbl/"
+      "articleUrl": "https://blindspotglobal.pages.dev/news/supreme-court-grapples-constitutional-limits-semi-automatic-atbl/",
+      "publishedAt": "2026-12-03T11:04:33.626Z"
     },
     "channels": {
       "facebook": true,
@@ -23747,10 +23578,34 @@
       "youtube": true
     },
     "scheduledFor": "2026-12-03T11:04:00.000Z",
-    "status": "queued",
-    "attempts": 0,
+    "status": "published",
+    "attempts": 1,
     "maxAttempts": 3,
-    "createdAt": "2026-12-03T02:02:40.342Z"
+    "createdAt": "2026-12-03T02:02:40.342Z",
+    "lastAttemptAt": "2026-12-03T11:04:15.269Z",
+    "results": {
+      "facebook": {
+        "success": true,
+        "postId": "122116377147539825",
+        "simulated": false
+      },
+      "instagram": {
+        "success": false,
+        "skipped": true,
+        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: solo post con imagen"
+      },
+      "youtube": {
+        "success": false,
+        "skipped": true,
+        "error": "YouTube: tope diario de 3 Shorts alcanzado"
+      }
+    },
+    "publishedAt": "2026-12-03T11:04:33.626Z"
   },
   {
     "id": "queue-1796267152094-0fxzj",
@@ -24562,5 +24417,145 @@
       }
     },
     "publishedAt": "2026-12-03T08:50:09.207Z"
+  },
+  {
+    "id": "queue-1796295873552-42pd7",
+    "news": {
+      "id": "lqq8wq2rs",
+      "originalUrl": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+      "originalTitle": "In Supreme Court gun case arguments, no slam dunk for either side",
+      "sourceName": "NPR News",
+      "category": "POWER & SOCIETY",
+      "urgencyScore": 88,
+      "headline": "SUPREME COURT DIVIDED OVER AR-15 BANS IN LANDMARK CASE",
+      "subHeadline": "The Supreme Court heard arguments on state bans targeting semi-automatic rifles like the AR-15, with conservative and liberal justices questioning both legislative authority and historical weapon definitions.",
+      "blindSpotAngle": "While public debate focuses on constitutional rights versus public safety, the deeper structural issue is how the court's reliance on historical weapon comparisons completely strips state legislatures of regulatory adaptability in the face of modern kinetic lethality.",
+      "facebookPost": "The conservative Supreme Court majority appeared inclined to strike down state bans on semi-automatic rifles like the AR-15 during oral arguments involving laws in Illinois and Connecticut. Yet, sharp questioning from Chief Justice John Roberts and Justice Amy Coney Barrett revealed deep internal divisions over how much deference is truly owed to state legislatures responding to mass shootings.\n\nWhile gun advocates argue that millions of these firearms in common use protect them under the Second Amendment, the underlying blind spot is that anchoring constitutional law strictly to ownership volume permanently leaves state lawmakers with zero legislative tools to address technological advancements in weapon lethality.\n\nHow can federal courts balance individual ownership volume against a state's fundamental obligation to regulate public safety in modern mass casualty events?\n\nSource: NPR News\n\n📖 Full analysis & sources in the first comment 👇\n\n#PowerAndSociety #SecondAmendment #Blindspot",
+      "telegramPost": "<b>SUPREME COURT DIVIDED OVER AR-15 BANS IN LANDMARK CASE</b>\n\n• <b>What happened:</b> The Supreme Court weighed state bans on semi-automatic rifles like the AR-15 from Illinois and Connecticut, with justices expressing varied stances on common use and legislative deference.\n• <b>Why it matters:</b> A ruling against the states would strip local legislatures of any constitutional options to restrict high-lethality firearms, fundamentally reshaping domestic security enforcement.\n• <b>What is next:</b> A final decision from the court that will establish whether historical weapon comparisons override modern empirical evidence of mass casualty lethality.",
+      "linkedInPost": "The ongoing Supreme Court litigation regarding state bans on semi-automatic rifles carries profound implications for state legislative sovereignty and public safety risk management. As justices grapple with the constitutional definition of common use, the outcome will directly establish regulatory boundaries for domestic security and institutional control across local jurisdictions. Assessing second-order legal risks is essential as capital and populations navigate divergent state-level regulatory environments.\n\nSource: NPR News\n\nFull analysis: https://blindspotglobal.pages.dev/news/supreme-court-grapples-constitutional-limits-semi-automatic-atbl/\n\n#PowerAndSociety #SupremeCourt #Blindspot",
+      "blueskyPost": "The Supreme Court is divided on AR-15 bans, but the real blind spot is how strict 'common use' tests strip state legislatures of any legal option to adapt to modern weapon lethality. #PowerAndSociety #Blindspot",
+      "copies": {
+        "facebook": "The conservative Supreme Court majority appeared inclined to strike down state bans on semi-automatic rifles like the AR-15 during oral arguments involving laws in Illinois and Connecticut. Yet, sharp questioning from Chief Justice John Roberts and Justice Amy Coney Barrett revealed deep internal divisions over how much deference is truly owed to state legislatures responding to mass shootings.\n\nWhile gun advocates argue that millions of these firearms in common use protect them under the Second Amendment, the underlying blind spot is that anchoring constitutional law strictly to ownership volume permanently leaves state lawmakers with zero legislative tools to address technological advancements in weapon lethality.\n\nHow can federal courts balance individual ownership volume against a state's fundamental obligation to regulate public safety in modern mass casualty events?\n\n#PowerAndSociety #SecondAmendment #Blindspot",
+        "telegram": "<b>SUPREME COURT DIVIDED OVER AR-15 BANS IN LANDMARK CASE</b>\n\n• <b>What happened:</b> The Supreme Court weighed state bans on semi-automatic rifles like the AR-15 from Illinois and Connecticut, with justices expressing varied stances on common use and legislative deference.\n• <b>Why it matters:</b> A ruling against the states would strip local legislatures of any constitutional options to restrict high-lethality firearms, fundamentally reshaping domestic security enforcement.\n• <b>What is next:</b> A final decision from the court that will establish whether historical weapon comparisons override modern empirical evidence of mass casualty lethality.",
+        "bluesky": "The Supreme Court is divided on AR-15 bans, but the real blind spot is how strict 'common use' tests strip state legislatures of any legal option to adapt to modern weapon lethality. #PowerAndSociety #Blindspot",
+        "linkedIn": "The ongoing Supreme Court litigation regarding state bans on semi-automatic rifles carries profound implications for state legislative sovereignty and public safety risk management. As justices grapple with the constitutional definition of common use, the outcome will directly establish regulatory boundaries for domestic security and institutional control across local jurisdictions. Assessing second-order legal risks is essential as capital and populations navigate divergent state-level regulatory environments. #PowerAndSociety #SupremeCourt #Blindspot"
+      },
+      "article": {
+        "slug": "supreme-court-grapples-constitutional-limits-semi-automatic-atbl",
+        "title": "Supreme Court grapples with constitutional limits on semi-automatic rifle bans",
+        "dek": "The Supreme Court weighed whether state-level bans on AR-15-style rifles violate the Second Amendment, exposing deep judicial skepticism over legislative authority.",
+        "keyFacts": [
+          "The laws under review were enacted in parts of Illinois and the state of Connecticut.",
+          "Connecticut's legislation followed a 2012 school shooting where 20 children and six school staff members were killed.",
+          "Lawyer Peter Patterson argued that millions of AR-15s in common use protect them under the Second Amendment.",
+          "The Trump administration's solicitor general, D. John Sauer, joined gun advocates in attacking the AR-15 bans."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "The conservative Supreme Court majority on Wednesday appeared inclined to bar state and local governments from enforcing bans on semi-automatic weapons such as the AR-15, according to reports from NPR News. However, the oral arguments proved to be far from a definitive victory for either side.",
+              "At the center of the litigation are restrictive statutes passed in parts of Illinois and the state of Connecticut. Connecticut's legislative action followed the 2012 Sandy Hook Elementary School shooting, where 20 children and six school staff members were killed with an AR-15-style rifle."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "Lawyer Peter Patterson, representing gun advocates, argued before the justices that state bans on semi-automatic firearms violate the Constitution. Patterson anchored his case on the assertion that millions of these weapons are in common use today, granting them protection under the Second Amendment's right to bear arms.",
+              "Conversely, liberal justices challenged this absolute framework. Justice Elena Kagan pressed Patterson on whether empirical evidence regarding the specific ways AR-15s are used and the frequency of casualties matters at all if a firearm is widely owned. Patterson maintained that states cannot act if the American people continue to own the weapons in large numbers. Justice Sonia Sotomayor countered that the vast majority of Americans do not own firearms, questioning the premise that a broad public choice has been made."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While public commentary fixates on the ideological split between conservative and liberal jurists, mainstream coverage largely misses the structural trap facing state legislatures. Even within the conservative bloc, skepticism emerged regarding the rigidity of the common use doctrine.",
+              "Chief Justice John Roberts noted that the common use standard does not seem to make logical sense in every application, while Justice Amy Coney Barrett repeatedly questioned what degree of deference is owed to local lawmakers. Barrett observed that absolute adherence to the gun advocates' logic leaves state legislatures without viable options to respond to mass casualty events, effectively institutionalizing a regulatory vacuum."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Gun rights advocates and the Trump administration's solicitor general, D. John Sauer, stand to gain significant leverage if the court issues a broad ruling invalidating state-level restrictions. Such a decision would permanently cement federal judicial supremacy over local safety regulations.",
+              "Conversely, state governments and gun control proponents bear the immediate cost, losing the legislative discretion to tailor public safety measures to technological evolutions in firearm lethality."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Observers must monitor how the court reconciles historical comparisons with modern lethality. Justice Neil Gorsuch noted the historical parallel of rifles being unusually lethal compared to muskets, highlighting the difficulty courts face when applying historical baselines to modern weaponry.",
+              "The eventual ruling will establish the definitive boundary between federal constitutional interpretation and state-level police powers for decades."
+            ]
+          }
+        ],
+        "tags": [
+          "SupremeCourt",
+          "SecondAmendment",
+          "GunControl",
+          "ConstitutionalLaw",
+          "PublicSafety"
+        ],
+        "sources": [
+          {
+            "name": "NPR News",
+            "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+            "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
+          },
+          {
+            "name": "NPR",
+            "title": "In Supreme Court gun case arguments, no slam dunk for either side",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS2FIN194Nm1HVGhqR3d0elM0UUZLenJoOWFVY3RPM3V2WVo1Nk1fTlFRanZCRWJJZi1iTWxKVjc3Y0FFalNmU3h1SWVDME9CTnVuZS1rS251SkdBSkVpRVdjUUNLa3VDd1NsT0pWdmRWMzlXVU5LTE9wQ1hVeUlmU2RpUXJvMzBzSUtZelJvR2c5QXg5NGlSRg?oc=5"
+          },
+          {
+            "name": "SCOTUSblog",
+            "title": "Supreme Court appears divided over whether bans on AR-15-style semiautomatic rifles violate the Second Amendment",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWWtFTjYzQWh3VWNjV0c4WFBaQk5WM3JRYWxhbXV6eGlqNGk3aUd0LUxOYnBfY3ZnWF9zVFdyTGl6emNlcFdsOURsaFNMTnFyUENsUk1CNndRZWExX2lrTXhBYjdWeFkteGdXYm5KZTRfQmMtR2RtZFZqQ3Vpb1pZaTZMRG9FU3hFMHhVUG5Ldloxei1YLTFSU01OREtFdUU0LUdwZUdVZFlEUHREdHhlUUtsd0tuenU0ZUM4Ukk4cXN5bEoxRzh5WWJBOU8?oc=5"
+          },
+          {
+            "name": "PBS",
+            "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRzlVcnp6cENGMTlVRDRnemFDNGNRS0xLdWl1YVJqbDdIS20yUUdETHJXbkdQY25ubVh5VVlidVo1WjJtZ3BmbW5zNW9MLVc3UTZpNENjcEJZc3RCbjFUc3MtU0V1Ni1uREhKaWNnTThaNDR5cHNWaWJ4WFpsUmU5OVN1bGVPdjFCSlhZVUNQOVMzQUF1d21XV2Fhc3kwUkE?oc=5"
+          },
+          {
+            "name": "The Trace",
+            "title": "Supreme Court Grapples With Whether Assault Weapons Are Dangerous Enough to Ban",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdGVGblBYUkJYWlRMVDFIWVZwUnMtMFpVV2NmT0NiNFhpQjlZZzV1MUpQaExUVFg3Zi03NWRwamtqMW5vQzJISmFiYmNaby1KakRxUU13Q0JTT3Eydm9IWXNOU0xENV92Sk5EYi1FMVpLVVg3YTY4TEQzMXVkZmZRODd4Yw?oc=5"
+          }
+        ],
+        "wordCount": 462
+      },
+      "videoScript": {
+        "hook": "Are state legislatures powerless to ban AR-15s under the Constitution?",
+        "beats": [
+          "The Supreme Court heard arguments on state bans targeting semi-automatic rifles like the AR-15 in Illinois and Connecticut.",
+          "Gun advocates argue that because millions of these rifles are in common use, they are protected by the Second Amendment.",
+          "The blind spot is that this rigid standard leaves state lawmakers with zero legal options to address modern weapon lethality."
+        ],
+        "close": "Read the full analysis at the link in our bio."
+      },
+      "rawImageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x576+0+54/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1b%2Fe5%2Fcf3be0074c05bf701349a5347fb0%2Fgettyimages-2307913460.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-03T02:02:38.175Z",
+      "cardImageUrl": "/news-cards/news-lqq8wq2rs-1796263358176.jpg",
+      "reelCoverUrl": "/news-cards/news-lqq8wq2rs-1796263358757-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-lqq8wq2rs-1796263359268-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/supreme-court-grapples-constitutional-limits-semi-automatic-atbl/"
+    },
+    "channels": {
+      "facebook": false,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": false,
+      "mastodon": false,
+      "threads": false,
+      "youtube": false
+    },
+    "scheduledFor": "2026-12-03T23:00:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-03T11:04:33.552Z",
+    "igDeferred": true
   }
 ]
