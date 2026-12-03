@@ -295,9 +295,40 @@
     "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
     "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
     "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
-    "https://www.dw.com/en/nepal-declares-3-915-people-dead-more-than-three-months-after-a-flash-flood-devastated-its-himalayan-border-region/a-80125183?maca=en-rss-en-all-1573-rdf"
+    "https://www.dw.com/en/nepal-declares-3-915-people-dead-more-than-three-months-after-a-flash-flood-devastated-its-himalayan-border-region/a-80125183?maca=en-rss-en-all-1573-rdf",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGoyaC16eVVpUEhpUWhkVDV4S09yUDF4Wmlmck1kV2tKb3RKZDVVSUFzYi1pVVlSZ1lzaUxsaXFXcmQ1MjJyci1UellwaUo3SFpEU0JVdFVEbTNTdlZMRloxc0xieTRZRDFqWWJjNUc4NmhUT0hyU01hUjFUY1QxemdhU0VEREc3NnJKMFVtZ1VURG5vRzV4TVp5UTVzd1Z3?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "SMALL PLANE CRASH IGNITES RESIDENTIAL FIRE NEAR DALLAS",
+      "normalizedTokens": [
+        "small",
+        "plane",
+        "crash",
+        "ignites",
+        "residential",
+        "fire",
+        "near",
+        "dallas"
+      ],
+      "date": "2026-12-03T06:47:25.883Z"
+    },
+    {
+      "title": "Small plane crashes into home and bursts into flames in small town southeast of Dallas",
+      "normalizedTokens": [
+        "small",
+        "plane",
+        "crashes",
+        "home",
+        "bursts",
+        "flames",
+        "small",
+        "town",
+        "southeast",
+        "dallas"
+      ],
+      "date": "2026-12-03T06:47:25.881Z"
+    },
     {
       "title": "NEPAL DECLARES THOUSANDS DEAD AFTER HIMALAYAN FLASH FLOOD",
       "normalizedTokens": [
@@ -7198,31 +7229,6 @@
         "atentado"
       ],
       "date": "2026-11-12T05:46:36.449Z"
-    },
-    {
-      "title": "UN AND SOUTH SUDAN BLAMED FOR VILLAGE MASSACRE",
-      "normalizedTokens": [
-        "south",
-        "sudan",
-        "blamed",
-        "village",
-        "massacre"
-      ],
-      "date": "2026-11-12T05:31:44.476Z"
-    },
-    {
-      "title": "Amnesty says UN, South Sudan officials failed to prevent village massacre",
-      "normalizedTokens": [
-        "amnesty",
-        "south",
-        "sudan",
-        "officials",
-        "failed",
-        "prevent",
-        "village",
-        "massacre"
-      ],
-      "date": "2026-11-12T05:31:44.475Z"
     }
   ]
 }

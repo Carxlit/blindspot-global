@@ -1728,5 +1728,15 @@
     "relevant": true,
     "reason": "The image depicts severe destruction, debris, and damaged buildings consistent with the aftermath of a catastrophic Himalayan flash flood mentioned in the headline and context.",
     "at": "2026-12-03T06:17:16.825Z"
+  },
+  "ff68e7c0c99dbd6f:r8iaumqxe": {
+    "relevant": false,
+    "reason": "The image is a corporate logo for ABC News, which does not visually represent the plane crash or residential fire described in the headline.",
+    "at": "2026-12-03T06:47:16.016Z"
+  },
+  "a1f1d4d759dec719:r8iaumqxe": {
+    "relevant": true,
+    "reason": "The aerial photograph shows the aftermath of a plane crash and fire at a building, directly illustrating the news story.",
+    "at": "2026-12-03T06:47:22.166Z"
   }
 }
