@@ -296,9 +296,40 @@
     "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
     "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/en/nepal-declares-3-915-people-dead-more-than-three-months-after-a-flash-flood-devastated-its-himalayan-border-region/a-80125183?maca=en-rss-en-all-1573-rdf",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGoyaC16eVVpUEhpUWhkVDV4S09yUDF4Wmlmck1kV2tKb3RKZDVVSUFzYi1pVVlSZ1lzaUxsaXFXcmQ1MjJyci1UellwaUo3SFpEU0JVdFVEbTNTdlZMRloxc0xieTRZRDFqWWJjNUc4NmhUT0hyU01hUjFUY1QxemdhU0VEREc3NnJKMFVtZ1VURG5vRzV4TVp5UTVzd1Z3?oc=5"
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGoyaC16eVVpUEhpUWhkVDV4S09yUDF4Wmlmck1kV2tKb3RKZDVVSUFzYi1pVVlSZ1lzaUxsaXFXcmQ1MjJyci1UellwaUo3SFpEU0JVdFVEbTNTdlZMRloxc0xieTRZRDFqWWJjNUc4NmhUT0hyU01hUjFUY1QxemdhU0VEREc3NnJKMFVtZ1VURG5vRzV4TVp5UTVzd1Z3?oc=5",
+    "https://es.euronews.com/video/2026/12/03/ucrania-ataques-de-drones-rusos-de-dia-matan-a-10-y-hieren-a-decenas-en-kiev"
   ],
   "processedSignatures": [
+    {
+      "title": "DAYTIME RUSSIAN DRONE ATTACK KILLS TEN IN KIEV",
+      "normalizedTokens": [
+        "daytime",
+        "russian",
+        "drone",
+        "attack",
+        "kills",
+        "ten",
+        "kiev"
+      ],
+      "date": "2026-12-03T08:46:46.730Z"
+    },
+    {
+      "title": "Un ataque ruso con drones a plena luz del día deja 10 muertos y decenas de heridos en Kiev",
+      "normalizedTokens": [
+        "ataque",
+        "ruso",
+        "drones",
+        "plena",
+        "luz",
+        "dia",
+        "deja",
+        "muertos",
+        "decenas",
+        "heridos",
+        "kiev"
+      ],
+      "date": "2026-12-03T08:46:46.726Z"
+    },
     {
       "title": "SMALL PLANE CRASH IGNITES RESIDENTIAL FIRE NEAR DALLAS",
       "normalizedTokens": [
@@ -7201,34 +7232,6 @@
         "daughter"
       ],
       "date": "2026-11-12T11:02:02.329Z"
-    },
-    {
-      "title": "MEXICO GRANTS ASYLUM TO LAWYER NADIA BELLER",
-      "normalizedTokens": [
-        "mexico",
-        "grants",
-        "asylum",
-        "lawyer",
-        "nadia",
-        "beller"
-      ],
-      "date": "2026-11-12T05:46:36.450Z"
-    },
-    {
-      "title": "Informe desde Ciudad de México: Nadia Beller recibe asilo político tras sobrevivir a atentado",
-      "normalizedTokens": [
-        "informe",
-        "ciudad",
-        "mexico",
-        "nadia",
-        "beller",
-        "recibe",
-        "asilo",
-        "politico",
-        "sobrevivir",
-        "atentado"
-      ],
-      "date": "2026-11-12T05:46:36.449Z"
     }
   ]
 }
