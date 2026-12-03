@@ -301,6 +301,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "RUBIO WARNS UKRAINE WAR RISKS WIDER GEOPOLITICAL SPILLOVER",
+      "normalizedTokens": [
+        "rubio",
+        "warns",
+        "ukraine",
+        "war",
+        "risks",
+        "wider",
+        "geopolitical",
+        "spillover"
+      ],
+      "date": "2026-12-03T12:18:23.196Z"
+    },
+    {
+      "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+      "normalizedTokens": [
+        "rubio",
+        "warns",
+        "ukraine",
+        "war",
+        "spread",
+        "nato",
+        "drawn"
+      ],
+      "date": "2026-12-03T12:18:23.193Z"
+    },
+    {
       "title": "SUPREME COURT DIVIDED OVER AR-15 BANS IN LANDMARK CASE",
       "normalizedTokens": [
         "supreme",
@@ -7197,39 +7224,6 @@
         "huang"
       ],
       "date": "2026-11-12T11:32:01.967Z"
-    },
-    {
-      "title": "UKRAINIAN COURT ORDERS RUSSIA TO PAY 5.1 MILLION FOR SEIZED RESORT",
-      "normalizedTokens": [
-        "ukrainian",
-        "court",
-        "orders",
-        "russia",
-        "pay",
-        "million",
-        "seized",
-        "resort"
-      ],
-      "date": "2026-11-12T11:21:22.491Z"
-    },
-    {
-      "title": "Un ucraniano construyó el hotel de sus sueños y entonces lo invadió Rusia. A Moscú le acaba de llegar una factura de 5,1 millones de dólares",
-      "normalizedTokens": [
-        "ucraniano",
-        "construyo",
-        "hotel",
-        "suenos",
-        "entonces",
-        "invadio",
-        "rusia",
-        "moscu",
-        "acaba",
-        "llegar",
-        "factura",
-        "millones",
-        "dolares"
-      ],
-      "date": "2026-11-12T11:21:22.490Z"
     }
   ]
 }
