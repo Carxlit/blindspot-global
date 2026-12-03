@@ -292,9 +292,37 @@
     "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZmdHejBJak5xMDAzRDItSTBDMl9WNGF1aUY1Z3hCdElkc291Smt2Y0llcEc0RXNWdzNocGlCczM4V3VtRS0tTXYtcjAtRFVfVGVWWnR2cFp4MlVpck8wVWE3Q1hXTTVTc1NqSFJRZmZvMnVEUlo3TFBQd0JFdmp5cU1uWUdrbTRKUWVoUi1BeGhxR0dlVV9xejFENTVHU29XWUk4RDhhbXd6elNv?oc=5",
     "https://www.bbc.co.uk/news/videos/cr20v89ey01lo?at_medium=RSS&at_campaign=rss",
-    "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
+    "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
+    "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "RUBIO WARNS UKRAINE WAR RISKS WIDER GEOPOLITICAL SPILLOVER",
+      "normalizedTokens": [
+        "rubio",
+        "warns",
+        "ukraine",
+        "war",
+        "risks",
+        "wider",
+        "geopolitical",
+        "spillover"
+      ],
+      "date": "2026-12-03T03:05:52.107Z"
+    },
+    {
+      "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
+      "normalizedTokens": [
+        "rubio",
+        "warns",
+        "ukraine",
+        "war",
+        "spread",
+        "nato",
+        "drawn"
+      ],
+      "date": "2026-12-03T03:05:52.105Z"
+    },
     {
       "title": "SUPREME COURT DIVIDED OVER AR-15 BANS IN LANDMARK CASE",
       "normalizedTokens": [
@@ -7184,33 +7212,6 @@
         "graves"
       ],
       "date": "2026-11-12T05:01:27.922Z"
-    },
-    {
-      "title": "DEMOCRAT SCOTT COLOM SEIZES HISTORIC MISSISSIPPI SENATE SEAT",
-      "normalizedTokens": [
-        "democrat",
-        "scott",
-        "colom",
-        "seizes",
-        "historic",
-        "mississippi",
-        "senate",
-        "seat"
-      ],
-      "date": "2026-11-11T23:36:21.255Z"
-    },
-    {
-      "title": "Democrat Scott Colom wins Mississippi Senate race",
-      "normalizedTokens": [
-        "democrat",
-        "scott",
-        "colom",
-        "wins",
-        "mississippi",
-        "senate",
-        "race"
-      ],
-      "date": "2026-11-11T23:36:21.255Z"
     }
   ]
 }
