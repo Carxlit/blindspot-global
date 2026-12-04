@@ -298,9 +298,37 @@
     "https://www.dw.com/en/nepal-declares-3-915-people-dead-more-than-three-months-after-a-flash-flood-devastated-its-himalayan-border-region/a-80125183?maca=en-rss-en-all-1573-rdf",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGoyaC16eVVpUEhpUWhkVDV4S09yUDF4Wmlmck1kV2tKb3RKZDVVSUFzYi1pVVlSZ1lzaUxsaXFXcmQ1MjJyci1UellwaUo3SFpEU0JVdFVEbTNTdlZMRloxc0xieTRZRDFqWWJjNUc4NmhUT0hyU01hUjFUY1QxemdhU0VEREc3NnJKMFVtZ1VURG5vRzV4TVp5UTVzd1Z3?oc=5",
     "https://es.euronews.com/video/2026/12/03/ucrania-ataques-de-drones-rusos-de-dia-matan-a-10-y-hieren-a-decenas-en-kiev",
-    "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/"
+    "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
+    "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "NVIDIA CHIP DIVERSION EXPOSES CAPITOL HILL SECURITY BLIND SPOT",
+      "normalizedTokens": [
+        "nvidia",
+        "chip",
+        "diversion",
+        "exposes",
+        "capitol",
+        "hill",
+        "security",
+        "blind",
+        "spot"
+      ],
+      "date": "2026-12-04T00:17:13.258Z"
+    },
+    {
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "normalizedTokens": [
+        "biggest",
+        "revelations",
+        "jensen",
+        "huang",
+        "week",
+        "washington"
+      ],
+      "date": "2026-12-04T00:17:13.256Z"
+    },
     {
       "title": "NSA AND BIG TECH WARN AI ACCELERATES ENCRYPTION THREAT",
       "normalizedTokens": [
@@ -7195,33 +7223,6 @@
         "war"
       ],
       "date": "2026-11-12T13:42:30.945Z"
-    },
-    {
-      "title": "NVIDIA BOARD PREPARES TO OUST CEO JENSEN HUANG",
-      "normalizedTokens": [
-        "nvidia",
-        "board",
-        "prepares",
-        "oust",
-        "ceo",
-        "jensen",
-        "huang"
-      ],
-      "date": "2026-11-12T12:31:43.419Z"
-    },
-    {
-      "title": "Jensen Huang accused of having another affair — with an Nvidia exec",
-      "normalizedTokens": [
-        "jensen",
-        "huang",
-        "accused",
-        "having",
-        "another",
-        "affair",
-        "nvidia",
-        "exec"
-      ],
-      "date": "2026-11-12T12:31:43.419Z"
     }
   ]
 }
