@@ -303,9 +303,36 @@
     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTE9RX3pFSm1rcWQwcHVIbWJxbmZoRzdjT1B2MWRnOUt1QTAwNy1Fb2pRbXdJeHZDOFZRcnhGcXNqaXFiUFhWczVkaWZZLU1BandLNXctR1otNjBKUUFTbGRHYjlvclBXUTcxYjBYYzRKUE1FZ09XZ3NtbExpLWZXMndTaEZVRlRCeHhwX1JYWmJVQWJ3b1ZJM3NoV3F1OEtWSUx6SFB5NUVkX21mandtV1hIZnBpUDJGVnVlcm9SM2VDc1haRUI4dDdrVWt0Uk5CSTk4Z2JoekE?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTUE4b2RVcjNTd2tCdlZFVVNFLXM4SlEyMmpHdTk4R1lkczFZNnc0akFqZDAwZUMwZzdTV2NRdFp1YVBKMTloM3NRTHF0WE9NVFVQaGNpZEkwM1IzVnZRdGdJSHNBTFg3OWpxWjE3elJEWTZ0eTZCa19GWjBrc1dLSjM1NGI?oc=5",
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZjJWN1B1RWJpNzVWZFJ5aGlfcnRjVGRNQmtodHg5elIwUllVOWhVNHpZYXZwVDg3SEE2VjJGRTQ3cEJOdDZ3ZUNCSW1PcG5zMzI0akZseE01OXgzaTFkNjBxQ09GYkhHTk9JNkp6bk1XQ2ZqZFJnUFZjUlcyQ3E0aVJWcU9tdndQcFo0Q1NJY214cGc2U3dIYUo2aU9mYjA1MHFoT08tNUdCOEZ4ZW5XT0RzWFRDUURIY2lfQnJyc9IBxAFBVV95cUxNdmNreGZsdnkwc3ZkbzlVQzl1VXE3VXVibEFSZHp1c2dETWdJYWpMeVQ5LXZqZGZiWFYycFU1ZVloLUFHMl9OQ01wck9mS2N6TmxQZHlFNzZQUGxtTnFaNmI0UTB1U3M5anV0eENtUjZEZ2JWaTFFQUQ5X0Q0MVVwa2t5bXhHa0tSdVN0cWQwZGt4dzRrdFNfNktiNXlMeFAzT0JtVjRmUDB1VGQ1dnhnME1TYXc5WDFHNHB2MzV6MnA5ZzJt?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMk9sNTBRZHBMa2xHa19NLUhtd1FqclNkb3Y4TVd1WkVoeWlQVzdmbmlMeGJvaVB2LV9oTFdMSHloOHlFam9zV3pQTG44Q2RaSU04VDB6RXVTbmJEVmhuREh1RnJBUEREd3ZRX3NESWZFbGQtcFBDNUpIWnhTSDJNcDU5X3Jnb2NCWUZydG5xWUQ3TUlEWTZtTEx4NE9iR2VpbDRxVEI5LXVsYW5fS2c?oc=5"
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMk9sNTBRZHBMa2xHa19NLUhtd1FqclNkb3Y4TVd1WkVoeWlQVzdmbmlMeGJvaVB2LV9oTFdMSHloOHlFam9zV3pQTG44Q2RaSU04VDB6RXVTbmJEVmhuREh1RnJBUEREd3ZRX3NESWZFbGQtcFBDNUpIWnhTSDJNcDU5X3Jnb2NCWUZydG5xWUQ3TUlEWTZtTEx4NE9iR2VpbDRxVEI5LXVsYW5fS2c?oc=5",
+    "https://www.japantimes.co.jp/news/2026/12/04/japan/crime-legal/fukuoka-arson-attack-trial/"
   ],
   "processedSignatures": [
+    {
+      "title": "PROSECUTORS SEEK DEATH PENALTY IN KITAKYUSHU ARSON TRIAL",
+      "normalizedTokens": [
+        "prosecutors",
+        "seek",
+        "death",
+        "penalty",
+        "kitakyushu",
+        "arson",
+        "trial"
+      ],
+      "date": "2026-12-04T05:32:10.965Z"
+    },
+    {
+      "title": "Death penalty sought over deadly arson attack in Kitakyushu",
+      "normalizedTokens": [
+        "death",
+        "penalty",
+        "sought",
+        "deadly",
+        "arson",
+        "attack",
+        "kitakyushu"
+      ],
+      "date": "2026-12-04T05:32:10.962Z"
+    },
     {
       "title": "DOORDASH REVEALS AI-POWERED ATTACK EXPOSED USER CONTACT DATA",
       "normalizedTokens": [
@@ -7212,33 +7239,6 @@
         "petersburg"
       ],
       "date": "2026-11-12T19:21:24.068Z"
-    },
-    {
-      "title": "NVIDIA SHARES RECOVER AFTER CEO SUDDEN DEPARTURE",
-      "normalizedTokens": [
-        "nvidia",
-        "shares",
-        "recover",
-        "ceo",
-        "sudden",
-        "departure"
-      ],
-      "date": "2026-11-12T18:12:58.480Z"
-    },
-    {
-      "title": "AI stocks pare losses as investors assess fallout of Nvidia CEO's exit",
-      "normalizedTokens": [
-        "stocks",
-        "pare",
-        "losses",
-        "investors",
-        "assess",
-        "fallout",
-        "nvidia",
-        "ceo",
-        "exit"
-      ],
-      "date": "2026-11-12T18:12:58.479Z"
     }
   ]
 }
