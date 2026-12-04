@@ -24528,5 +24528,144 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-04T03:34:28.816Z"
+  },
+  {
+    "id": "queue-1796361435687-xesdp",
+    "news": {
+      "id": "bntoooagc",
+      "originalUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMk9sNTBRZHBMa2xHa19NLUhtd1FqclNkb3Y4TVd1WkVoeWlQVzdmbmlMeGJvaVB2LV9oTFdMSHloOHlFam9zV3pQTG44Q2RaSU04VDB6RXVTbmJEVmhuREh1RnJBUEREd3ZRX3NESWZFbGQtcFBDNUpIWnhTSDJNcDU5X3Jnb2NCWUZydG5xWUQ3TUlEWTZtTEx4NE9iR2VpbDRxVEI5LXVsYW5fS2c?oc=5",
+      "originalTitle": "DoorDash says AI-powered attack exposed user contact information",
+      "sourceName": "Reuters",
+      "category": "TECHNOLOGY & AI",
+      "urgencyScore": 82,
+      "headline": "DOORDASH REVEALS AI-POWERED ATTACK EXPOSED USER CONTACT DATA",
+      "subHeadline": "Food delivery giant DoorDash disclosed a security breach executed through artificial intelligence that compromised customer contact information.",
+      "blindSpotAngle": "While public attention focuses on the immediate cybersecurity failure, the incident exposes the alarming evolution of automated, AI-driven vector threats against hyper-scaled consumer platforms. Corporations are deploying automated defensive layers while threat actors leverage the exact same technologies to bypass legacy perimeters at scale.",
+      "facebookPost": "DoorDash has confirmed that an AI-powered cyberattack successfully exposed sensitive user contact information, drawing immediate attention from global news wires and regulators alike.\n\nYet the mainstream narrative stops at the corporate perimeter, ignoring the second-order reality: this is not merely a data leak, but a proof of concept for automated, weaponized AI scaling attacks against consumer logistics networks faster than compliance frameworks can adapt.\n\nHow can centralized digital platforms secure millions of daily transactions when offensive artificial intelligence operates at machine speed against static defenses?\n\nSource: Reuters\n\n#Technology #Cybersecurity #Blindspot",
+      "telegramPost": "<b>DOORDASH REVEALS AI-POWERED ATTACK EXPOSED USER CONTACT DATA</b>\n\n• <b>What happened:</b> Food delivery giant DoorDash reported a security breach executed via artificial intelligence that exposed user contact information.\n• <b>Why it matters:</b> It marks a clear escalation in threat sophistication, showing how malicious actors use automated systems to pierce consumer platforms.\n• <b>What is next:</b> Expect heightened regulatory pressure on gig-economy platforms and a rush to adopt automated countermeasures.",
+      "linkedInPost": "DoorDash's disclosure of an AI-driven security breach highlights a structural vulnerability across digital consumer platforms. As malicious actors weaponize artificial intelligence to automate reconnaissance and exploit entry points, legacy security architectures are increasingly proving obsolete. For institutional investors and tech governance boards, the incident underscores mounting operational risk, potential regulatory liabilities, and the urgent need for machine-speed defensive infrastructure.\n\nSource: Reuters\n\n#Technology #Cybersecurity #Blindspot",
+      "blueskyPost": "DoorDash confirmed an AI-powered attack exposed user contact info. Beyond the breach, it proves automated threats are outstripping static corporate defenses. #Technology #Blindspot",
+      "copies": {
+        "facebook": "DoorDash has confirmed that an AI-powered cyberattack successfully exposed sensitive user contact information, drawing immediate attention from global news wires and regulators alike.\n\nYet the mainstream narrative stops at the corporate perimeter, ignoring the second-order reality: this is not merely a data leak, but a proof of concept for automated, weaponized AI scaling attacks against consumer logistics networks faster than compliance frameworks can adapt.\n\nHow can centralized digital platforms secure millions of daily transactions when offensive artificial intelligence operates at machine speed against static defenses? \n\n#Technology #Cybersecurity #Blindspot",
+        "telegram": "<b>DOORDASH REVEALS AI-POWERED ATTACK EXPOSED USER CONTACT DATA</b>\n\n• <b>What happened:</b> Food delivery giant DoorDash reported a security breach executed via artificial intelligence that exposed user contact information.\n• <b>Why it matters:</b> It marks a clear escalation in threat sophistication, showing how malicious actors use automated systems to pierce consumer platforms.\n• <b>What is next:</b> Expect heightened regulatory pressure on gig-economy platforms and a rush to adopt automated countermeasures.",
+        "bluesky": "DoorDash confirmed an AI-powered attack exposed user contact info. Beyond the breach, it proves automated threats are outstripping static corporate defenses. #Technology #Blindspot",
+        "linkedIn": "DoorDash's disclosure of an AI-driven security breach highlights a structural vulnerability across digital consumer platforms. As malicious actors weaponize artificial intelligence to automate reconnaissance and exploit entry points, legacy security architectures are increasingly proving obsolete. For institutional investors and tech governance boards, the incident underscores mounting operational risk, potential regulatory liabilities, and the urgent need for machine-speed defensive infrastructure. #Technology #Cybersecurity #Blindspot"
+      },
+      "article": {
+        "slug": "doordash-breach-exposes-vulnerabilities-ai-powered-attacks-3rrx",
+        "title": "DoorDash breach exposes vulnerabilities as AI-powered attacks target logistics platforms",
+        "dek": "A reported security breach at DoorDash highlights the rising threat of automated, AI-driven attacks against massive consumer data pools. The incident forces a hard look at how platforms defend against machine-speed exploits.",
+        "keyFacts": [
+          "DoorDash reported that an AI-powered attack exposed user contact information.",
+          "Coverage of the incident was confirmed across multiple major news sources including Reuters and Investing.com.",
+          "The breach centers on the exposure of user contact details via automated threat vectors."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "According to reporting from Reuters and other outlets, delivery platform DoorDash disclosed that an artificial intelligence-powered attack compromised user contact information. The incident places the company at the center of growing concerns regarding automated cyber threats.",
+              "The attack sequence, as indicated by initial corporate disclosures, utilized automated capabilities to navigate security perimeters and access user records without immediate containment."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The food delivery sector holds massive repositories of sensitive consumer data, including home addresses, phone numbers, and transactional histories. Platforms like DoorDash operate as critical infrastructure for urban commerce, making them high-value targets for malicious actors.",
+              "Historically, breaches in this sector stemmed from credential stuffing or traditional phishing campaigns. The pivot to AI-powered attack vectors represents a qualitative shift in threat sophistication."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While media coverage fixates on the specific records exposed and standard corporate apologies, the deeper systemic reality goes unaddressed. Threat actors are no longer relying on human labor to probe corporate networks; they are deploying adaptive, machine-learning agents that find structural weaknesses instantly.",
+              "Corporate defense budgets are expanding, yet they remain anchored to reactive protocols. When offense operates at autonomous speed, static compliance checklists become liabilities rather than safeguards."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Cybersecurity firms specializing in automated defense and AI-driven threat intelligence stand to gain as boardrooms panic over perimeter vulnerabilities. Conversely, consumer-facing tech platforms face mounting compliance costs and erosion of customer trust.",
+              "Regulatory bodies also find renewed justification for imposing stricter data minimization mandates on logistics giants."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Monitor upcoming disclosures from DoorDash regarding the exact scale of the exposed database and whether internal operational systems were compromised. Additional scrutiny from privacy watchdogs will likely follow.",
+              "Observe whether other major logistics and delivery networks report similar automated intrusions in the coming quarters."
+            ]
+          }
+        ],
+        "tags": [
+          "Technology",
+          "Cybersecurity",
+          "Artificial Intelligence",
+          "Data Privacy",
+          "Blindspot"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "title": "DoorDash says AI-powered attack exposed user contact information",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMk9sNTBRZHBMa2xHa19NLUhtd1FqclNkb3Y4TVd1WkVoeWlQVzdmbmlMeGJvaVB2LV9oTFdMSHloOHlFam9zV3pQTG44Q2RaSU04VDB6RXVTbmJEVmhuREh1RnJBUEREd3ZRX3NESWZFbGQtcFBDNUpIWnhTSDJNcDU5X3Jnb2NCWUZydG5xWUQ3TUlEWTZtTEx4NE9iR2VpbDRxVEI5LXVsYW5fS2c?oc=5"
+          },
+          {
+            "name": "Investing.com",
+            "title": "DoorDash says AI-powered attack exposed user contact information By Reuters",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNEZ2UmtVSHNud1lFQUdrRHNVY0JWTFByWjlOeFdmOUtwQmMyN2N5bTZCS1dHck0wM0I3ek5rNEpUbmw4c0lZelRUVXc4MjBaYWR3NTRzVlZuRG0zTXhWVWVLVTduXzJTUTVvbldsOU9mQXlsNnNUenY1azF5MEFwM0t4dUNnMmplaG9ZaHJSZ3NQY2g3SC1DSkgwU2l5bnFKRGExNEowUFZEUG8ydlR5M1FaS1Z6WVNpN2Vxbg?oc=5"
+          },
+          {
+            "name": "marketscreener.com",
+            "title": "DoorDash says AI-powered attack exposed user contact information",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTUU3b3B1RTVZb2JJV2REaUFDYnNZdWZCN0k2Vi10LXdGaUZZS1RIdkxYclMweDczRFNzSUY3TzBZVHExS0xMcmpnZHdPTmFrN2J5cTBjVUJlQzBtSC0tdDF4STFyTXFGY21nUmZ3QXg5MTBudnBtZVBKRmVrWmRUWDVmTDAtSnVZYlF2YkVPaXhnbWZITHVrTTlfR3U2UzNRV3pUM1BiMTU2aTFGaFJzeDk3dUsweDVa?oc=5"
+          },
+          {
+            "name": "Idaho Statesman",
+            "title": "DoorDash says AI-powered attack exposed user contact information",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE01dkJlWnlaZ3MxWXZ0cDFLczg2TVhLZXhRem5IcEJ3UXJnd29MT2RJY0gtQm1tT1hFNVREdEpMaHl4UWtndVItTXhRRFdlSjlEcXpTV2Rfb3JQVWJIczctS1BFNWxvVjdyRW90bXY3bGdQTmlC?oc=5"
+          },
+          {
+            "name": "The Globe and Mail",
+            "title": "DoorDash says AI-powered attack exposed user contact information",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOT3FZSFFOSnNOa1BkQnV4V01Oc3phRjdIYjZkaV9zY3VWbjdLeWszZzFsbVpzdlVmVS15eWFJNlVCckR1ZDJiajNOaEhSRGo4VmdhXzRMVGgzYjNEbUdzR0d1eVBpVWtycElHM1otbG4xWDFYUGkyelRpLU1RZ1ExTFgtSTY3eFRpTkVaMUxBLXRZNXVLMHhGSEFuNjE1WWVVd2dGTW95c19najZBdUhaZlZMXzc?oc=5"
+          }
+        ],
+        "wordCount": 313
+      },
+      "videoScript": {
+        "hook": "DoorDash just confirmed an AI-powered attack exposed user contact data.",
+        "beats": [
+          "The food delivery giant revealed that malicious actors used artificial intelligence to breach its systems.",
+          "This incident marks a clear shift toward automated threats targeting consumer platforms.",
+          "The real story is how machine-speed attacks are easily outpacing traditional corporate defenses."
+        ],
+        "close": "Read the full analysis at the link in our bio."
+      },
+      "rawImageUrl": "https://cdn.thepcenthusiast.com/wp-content/uploads/2026/12/DoorDash-Data-Breach-AI-Attack-980x551.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-04T05:17:13.134Z",
+      "cardImageUrl": "/news-cards/news-bntoooagc-1796361433134.jpg",
+      "reelCoverUrl": "/news-cards/news-bntoooagc-1796361433786-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-bntoooagc-1796361434447-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/doordash-breach-exposes-vulnerabilities-ai-powered-attacks-3rrx/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-04T05:17:15.687Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-04T05:17:15.687Z",
+    "isBreaking": true
   }
 ]

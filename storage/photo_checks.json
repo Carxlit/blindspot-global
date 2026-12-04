@@ -1778,5 +1778,15 @@
     "relevant": true,
     "reason": "The image depicts Delta Air Lines airplanes parked at an airport, directly illustrating the airline mentioned in the headline about technology outages and flight delays.",
     "at": "2026-12-04T03:34:24.539Z"
+  },
+  "943bf0423ab25617:bntoooagc": {
+    "relevant": false,
+    "reason": "The image is a generic DoorDash logo sticker on a glass door, which does not represent the specific news story about an AI-powered security breach compromising user data.",
+    "at": "2026-12-04T05:17:08.847Z"
+  },
+  "7a96d430e9460d0e:bntoooagc": {
+    "relevant": true,
+    "reason": "The image depicts a smartphone with the DoorDash logo surrounded by security icons (padlock, credit card, warning symbol), visually representing a cybersecurity breach related to t",
+    "at": "2026-12-04T05:17:11.711Z"
   }
 }

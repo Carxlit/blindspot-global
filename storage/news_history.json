@@ -302,9 +302,37 @@
     "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTE9RX3pFSm1rcWQwcHVIbWJxbmZoRzdjT1B2MWRnOUt1QTAwNy1Fb2pRbXdJeHZDOFZRcnhGcXNqaXFiUFhWczVkaWZZLU1BandLNXctR1otNjBKUUFTbGRHYjlvclBXUTcxYjBYYzRKUE1FZ09XZ3NtbExpLWZXMndTaEZVRlRCeHhwX1JYWmJVQWJ3b1ZJM3NoV3F1OEtWSUx6SFB5NUVkX21mandtV1hIZnBpUDJGVnVlcm9SM2VDc1haRUI4dDdrVWt0Uk5CSTk4Z2JoekE?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTUE4b2RVcjNTd2tCdlZFVVNFLXM4SlEyMmpHdTk4R1lkczFZNnc0akFqZDAwZUMwZzdTV2NRdFp1YVBKMTloM3NRTHF0WE9NVFVQaGNpZEkwM1IzVnZRdGdJSHNBTFg3OWpxWjE3elJEWTZ0eTZCa19GWjBrc1dLSjM1NGI?oc=5",
-    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZjJWN1B1RWJpNzVWZFJ5aGlfcnRjVGRNQmtodHg5elIwUllVOWhVNHpZYXZwVDg3SEE2VjJGRTQ3cEJOdDZ3ZUNCSW1PcG5zMzI0akZseE01OXgzaTFkNjBxQ09GYkhHTk9JNkp6bk1XQ2ZqZFJnUFZjUlcyQ3E0aVJWcU9tdndQcFo0Q1NJY214cGc2U3dIYUo2aU9mYjA1MHFoT08tNUdCOEZ4ZW5XT0RzWFRDUURIY2lfQnJyc9IBxAFBVV95cUxNdmNreGZsdnkwc3ZkbzlVQzl1VXE3VXVibEFSZHp1c2dETWdJYWpMeVQ5LXZqZGZiWFYycFU1ZVloLUFHMl9OQ01wck9mS2N6TmxQZHlFNzZQUGxtTnFaNmI0UTB1U3M5anV0eENtUjZEZ2JWaTFFQUQ5X0Q0MVVwa2t5bXhHa0tSdVN0cWQwZGt4dzRrdFNfNktiNXlMeFAzT0JtVjRmUDB1VGQ1dnhnME1TYXc5WDFHNHB2MzV6MnA5ZzJt?oc=5"
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZjJWN1B1RWJpNzVWZFJ5aGlfcnRjVGRNQmtodHg5elIwUllVOWhVNHpZYXZwVDg3SEE2VjJGRTQ3cEJOdDZ3ZUNCSW1PcG5zMzI0akZseE01OXgzaTFkNjBxQ09GYkhHTk9JNkp6bk1XQ2ZqZFJnUFZjUlcyQ3E0aVJWcU9tdndQcFo0Q1NJY214cGc2U3dIYUo2aU9mYjA1MHFoT08tNUdCOEZ4ZW5XT0RzWFRDUURIY2lfQnJyc9IBxAFBVV95cUxNdmNreGZsdnkwc3ZkbzlVQzl1VXE3VXVibEFSZHp1c2dETWdJYWpMeVQ5LXZqZGZiWFYycFU1ZVloLUFHMl9OQ01wck9mS2N6TmxQZHlFNzZQUGxtTnFaNmI0UTB1U3M5anV0eENtUjZEZ2JWaTFFQUQ5X0Q0MVVwa2t5bXhHa0tSdVN0cWQwZGt4dzRrdFNfNktiNXlMeFAzT0JtVjRmUDB1VGQ1dnhnME1TYXc5WDFHNHB2MzV6MnA5ZzJt?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMk9sNTBRZHBMa2xHa19NLUhtd1FqclNkb3Y4TVd1WkVoeWlQVzdmbmlMeGJvaVB2LV9oTFdMSHloOHlFam9zV3pQTG44Q2RaSU04VDB6RXVTbmJEVmhuREh1RnJBUEREd3ZRX3NESWZFbGQtcFBDNUpIWnhTSDJNcDU5X3Jnb2NCWUZydG5xWUQ3TUlEWTZtTEx4NE9iR2VpbDRxVEI5LXVsYW5fS2c?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "DOORDASH REVEALS AI-POWERED ATTACK EXPOSED USER CONTACT DATA",
+      "normalizedTokens": [
+        "doordash",
+        "reveals",
+        "powered",
+        "attack",
+        "exposed",
+        "user",
+        "contact",
+        "data"
+      ],
+      "date": "2026-12-04T05:17:15.707Z"
+    },
+    {
+      "title": "DoorDash says AI-powered attack exposed user contact information",
+      "normalizedTokens": [
+        "doordash",
+        "powered",
+        "attack",
+        "exposed",
+        "user",
+        "contact",
+        "information"
+      ],
+      "date": "2026-12-04T05:17:15.705Z"
+    },
     {
       "title": "DELTA AIR LINES SUFFERS REPEATED TECHNOLOGY OUTAGES AMID INFRASTRUCTURE STRAIN",
       "normalizedTokens": [
@@ -7211,36 +7239,6 @@
         "exit"
       ],
       "date": "2026-11-12T18:12:58.479Z"
-    },
-    {
-      "title": "TRUMP REJECTS IRAN NEGOTIATIONS PRIORITIZING DOMESTIC CORRUPTION INVESTIGATIONS",
-      "normalizedTokens": [
-        "trump",
-        "rejects",
-        "iran",
-        "negotiations",
-        "prioritizing",
-        "domestic",
-        "corruption",
-        "investigations"
-      ],
-      "date": "2026-11-12T16:59:22.454Z"
-    },
-    {
-      "title": "Trump says US does not \"need\" Iran deal, directs Vance to focus on domestic corruption",
-      "normalizedTokens": [
-        "trump",
-        "does",
-        "need",
-        "iran",
-        "deal",
-        "directs",
-        "vance",
-        "focus",
-        "domestic",
-        "corruption"
-      ],
-      "date": "2026-11-12T16:59:22.453Z"
     }
   ]
 }
