@@ -305,9 +305,38 @@
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZjJWN1B1RWJpNzVWZFJ5aGlfcnRjVGRNQmtodHg5elIwUllVOWhVNHpZYXZwVDg3SEE2VjJGRTQ3cEJOdDZ3ZUNCSW1PcG5zMzI0akZseE01OXgzaTFkNjBxQ09GYkhHTk9JNkp6bk1XQ2ZqZFJnUFZjUlcyQ3E0aVJWcU9tdndQcFo0Q1NJY214cGc2U3dIYUo2aU9mYjA1MHFoT08tNUdCOEZ4ZW5XT0RzWFRDUURIY2lfQnJyc9IBxAFBVV95cUxNdmNreGZsdnkwc3ZkbzlVQzl1VXE3VXVibEFSZHp1c2dETWdJYWpMeVQ5LXZqZGZiWFYycFU1ZVloLUFHMl9OQ01wck9mS2N6TmxQZHlFNzZQUGxtTnFaNmI0UTB1U3M5anV0eENtUjZEZ2JWaTFFQUQ5X0Q0MVVwa2t5bXhHa0tSdVN0cWQwZGt4dzRrdFNfNktiNXlMeFAzT0JtVjRmUDB1VGQ1dnhnME1TYXc5WDFHNHB2MzV6MnA5ZzJt?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMk9sNTBRZHBMa2xHa19NLUhtd1FqclNkb3Y4TVd1WkVoeWlQVzdmbmlMeGJvaVB2LV9oTFdMSHloOHlFam9zV3pQTG44Q2RaSU04VDB6RXVTbmJEVmhuREh1RnJBUEREd3ZRX3NESWZFbGQtcFBDNUpIWnhTSDJNcDU5X3Jnb2NCWUZydG5xWUQ3TUlEWTZtTEx4NE9iR2VpbDRxVEI5LXVsYW5fS2c?oc=5",
     "https://www.japantimes.co.jp/news/2026/12/04/japan/crime-legal/fukuoka-arson-attack-trial/",
-    "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
+    "https://www.japantimes.co.jp/news/2026/12/04/world/politics/ukrainian-ballerina/"
   ],
   "processedSignatures": [
+    {
+      "title": "RUSSIAN DRONE ATTACK ON KYIV OPERA TARGETS UKRAINIAN CULTURAL IDENTITY",
+      "normalizedTokens": [
+        "russian",
+        "drone",
+        "attack",
+        "kyiv",
+        "opera",
+        "targets",
+        "ukrainian",
+        "cultural",
+        "identity"
+      ],
+      "date": "2026-12-04T08:47:03.790Z"
+    },
+    {
+      "title": "Ukrainian ballerina vows to dance on after Russian attack on venue",
+      "normalizedTokens": [
+        "ukrainian",
+        "ballerina",
+        "vows",
+        "dance",
+        "russian",
+        "attack",
+        "venue"
+      ],
+      "date": "2026-12-04T08:47:03.788Z"
+    },
     {
       "title": "INDONESIAN FORCES DEPLOY AFTER PAPUA UNREST LEAVES SIXTY-TWO DEAD",
       "normalizedTokens": [
@@ -7212,35 +7241,6 @@
         "permanently"
       ],
       "date": "2026-11-12T21:44:44.563Z"
-    },
-    {
-      "title": "UPDATE: ISRAELI STRIKE ON NASSER HOSPITAL KILLS SIX",
-      "normalizedTokens": [
-        "update",
-        "israeli",
-        "strike",
-        "nasser",
-        "hospital",
-        "kills",
-        "six"
-      ],
-      "date": "2026-11-12T20:43:05.671Z"
-    },
-    {
-      "title": "Israeli strike on Gaza hospital kills six, including surgeon, medics say",
-      "normalizedTokens": [
-        "israeli",
-        "strike",
-        "gaza",
-        "hospital",
-        "kills",
-        "six",
-        "including",
-        "surgeon",
-        "medics",
-        "say"
-      ],
-      "date": "2026-11-12T20:43:05.670Z"
     }
   ]
 }
