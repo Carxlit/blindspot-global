@@ -304,9 +304,39 @@
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTUE4b2RVcjNTd2tCdlZFVVNFLXM4SlEyMmpHdTk4R1lkczFZNnc0akFqZDAwZUMwZzdTV2NRdFp1YVBKMTloM3NRTHF0WE9NVFVQaGNpZEkwM1IzVnZRdGdJSHNBTFg3OWpxWjE3elJEWTZ0eTZCa19GWjBrc1dLSjM1NGI?oc=5",
     "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZjJWN1B1RWJpNzVWZFJ5aGlfcnRjVGRNQmtodHg5elIwUllVOWhVNHpZYXZwVDg3SEE2VjJGRTQ3cEJOdDZ3ZUNCSW1PcG5zMzI0akZseE01OXgzaTFkNjBxQ09GYkhHTk9JNkp6bk1XQ2ZqZFJnUFZjUlcyQ3E0aVJWcU9tdndQcFo0Q1NJY214cGc2U3dIYUo2aU9mYjA1MHFoT08tNUdCOEZ4ZW5XT0RzWFRDUURIY2lfQnJyc9IBxAFBVV95cUxNdmNreGZsdnkwc3ZkbzlVQzl1VXE3VXVibEFSZHp1c2dETWdJYWpMeVQ5LXZqZGZiWFYycFU1ZVloLUFHMl9OQ01wck9mS2N6TmxQZHlFNzZQUGxtTnFaNmI0UTB1U3M5anV0eENtUjZEZ2JWaTFFQUQ5X0Q0MVVwa2t5bXhHa0tSdVN0cWQwZGt4dzRrdFNfNktiNXlMeFAzT0JtVjRmUDB1VGQ1dnhnME1TYXc5WDFHNHB2MzV6MnA5ZzJt?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMk9sNTBRZHBMa2xHa19NLUhtd1FqclNkb3Y4TVd1WkVoeWlQVzdmbmlMeGJvaVB2LV9oTFdMSHloOHlFam9zV3pQTG44Q2RaSU04VDB6RXVTbmJEVmhuREh1RnJBUEREd3ZRX3NESWZFbGQtcFBDNUpIWnhTSDJNcDU5X3Jnb2NCWUZydG5xWUQ3TUlEWTZtTEx4NE9iR2VpbDRxVEI5LXVsYW5fS2c?oc=5",
-    "https://www.japantimes.co.jp/news/2026/12/04/japan/crime-legal/fukuoka-arson-attack-trial/"
+    "https://www.japantimes.co.jp/news/2026/12/04/japan/crime-legal/fukuoka-arson-attack-trial/",
+    "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "INDONESIAN FORCES DEPLOY AFTER PAPUA UNREST LEAVES SIXTY-TWO DEAD",
+      "normalizedTokens": [
+        "indonesian",
+        "forces",
+        "deploy",
+        "papua",
+        "unrest",
+        "leaves",
+        "sixty",
+        "two",
+        "dead"
+      ],
+      "date": "2026-12-04T08:17:59.093Z"
+    },
+    {
+      "title": "Indonesian police report at least 62 people killed in Papua unrest",
+      "normalizedTokens": [
+        "indonesian",
+        "police",
+        "report",
+        "least",
+        "people",
+        "killed",
+        "papua",
+        "unrest"
+      ],
+      "date": "2026-12-04T08:17:59.092Z"
+    },
     {
       "title": "PROSECUTORS SEEK DEATH PENALTY IN KITAKYUSHU ARSON TRIAL",
       "normalizedTokens": [
@@ -7211,34 +7241,6 @@
         "say"
       ],
       "date": "2026-11-12T20:43:05.670Z"
-    },
-    {
-      "title": "RUSSIAN AIR FORCE COLONEL KILLED IN SAINT PETERSBURG CAR BOMBING",
-      "normalizedTokens": [
-        "russian",
-        "air",
-        "force",
-        "colonel",
-        "killed",
-        "saint",
-        "petersburg",
-        "car",
-        "bombing"
-      ],
-      "date": "2026-11-12T19:21:24.069Z"
-    },
-    {
-      "title": "Russia: Soldier killed in car explosion in Saint Petersburg",
-      "normalizedTokens": [
-        "russia",
-        "soldier",
-        "killed",
-        "car",
-        "explosion",
-        "saint",
-        "petersburg"
-      ],
-      "date": "2026-11-12T19:21:24.068Z"
     }
   ]
 }
