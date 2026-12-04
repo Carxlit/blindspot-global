@@ -1,5 +1,133 @@
 [
   {
+    "id": "cl3yxy5hh",
+    "originalUrl": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
+    "originalTitle": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+    "sourceName": "Wired",
+    "category": "TECHNOLOGY & AI",
+    "urgencyScore": 91,
+    "headline": "NSA AND BIG TECH WARN AI ACCELERATES ENCRYPTION THREAT",
+    "subHeadline": "The National Security Agency and major tech firms issued  warnings advising an immediate transition to post-quantum cryptography due to AI-accelerated code-breaking risks.",
+    "blindSpotAngle": "While public focus centers on futuristic quantum computers, the actual threat involves current frontier AI models potentially breaking classical encryption years ahead of schedule. Major tech companies are quietly restructuring deployment timelines, shifting the compliance and migration burden onto corporate infrastructure users.",
+    "facebookPost": "The National Security Agency alongside tech giants including Amazon, Google, and Microsoft released coordinated warnings urging an immediate shift to post-quantum cryptography. The official narrative frames this as preparation for future computational leaps, yet the underlying reality points to frontier AI models demonstrating code-breaking progress far sooner than anticipated.\n\nClassical encryption systems that web infrastructure relies on face accelerated obsolescence. Cloudflare has already pulled its migration deadline forward to the end of next year, signaling that the timeline for global cryptographic overhaul has shrunk from decades to months.\n\nHow will institutions manage the massive compliance and financial costs of rewriting foundational security infrastructure under a compressed timeline?\n\nSource: Wired\n\n#Technology #Cybersecurity #Blindspot",
+    "telegramPost": "<b>NSA AND BIG TECH WARN AI ACCELERATES ENCRYPTION THREAT</b>\n\n• <b>What happened:</b> The NSA and major tech firms issued an urgent advisory recommending an immediate transition to post-quantum cryptography to counter AI-accelerated code-breaking risks.\n• <b>Why it matters:</b> Frontier AI models have demonstrated progress toward breaking classical encryption systems without waiting for the arrival of working quantum computers, collapsing migration timelines.\n• <b>What is next:</b> Tech platforms are radically accelerating their security roadmaps, forcing organizations worldwide to overhaul core encryption before new techniques are operationalized.",
+    "linkedInPost": "Recent coordinated alerts from the NSA and major cloud providers mark a fundamental compression of enterprise cybersecurity roadmaps. The risk is no longer a hypothetical future quantum day, but rather AI-accelerated code-breaking techniques that render classical encryption vulnerable ahead of schedule. Organizations must reassess their cryptographic agility, supply chain dependencies, and capital allocation for immediate infrastructure upgrades.\n\nSource: Wired\n\n#Technology #Cybersecurity #Blindspot",
+    "blueskyPost": "AI models are threatening classical encryption years ahead of quantum computers, forcing the NSA and tech giants to demand immediate security overhauls. #Blindspot #Technology",
+    "copies": {
+      "facebook": "The National Security Agency alongside tech giants including Amazon, Google, and Microsoft released coordinated warnings urging an immediate shift to post-quantum cryptography. The official narrative frames this as preparation for future computational leaps, yet the underlying reality points to frontier AI models demonstrating code-breaking progress far sooner than anticipated.\n\nClassical encryption systems that web infrastructure relies on face accelerated obsolescence. Cloudflare has already pulled its migration deadline forward to the end of next year, signaling that the timeline for global cryptographic overhaul has shrunk from decades to months.\n\nHow will institutions manage the massive compliance and financial costs of rewriting foundational security infrastructure under a compressed timeline?\n\n#Technology #Cybersecurity #Blindspot",
+      "telegram": "<b>NSA AND BIG TECH WARN AI ACCELERATES ENCRYPTION THREAT</b>\n\n• <b>What happened:</b> The NSA and major tech firms issued an urgent advisory recommending an immediate transition to post-quantum cryptography to counter AI-accelerated code-breaking risks.\n• <b>Why it matters:</b> Frontier AI models have demonstrated progress toward breaking classical encryption systems without waiting for the arrival of working quantum computers, collapsing migration timelines.\n• <b>What is next:</b> Tech platforms are radically accelerating their security roadmaps, forcing organizations worldwide to overhaul core encryption before new techniques are operationalized.",
+      "bluesky": "AI models are threatening classical encryption years ahead of quantum computers, forcing the NSA and tech giants to demand immediate security overhauls. #Blindspot #Technology",
+      "linkedIn": "Recent coordinated alerts from the NSA and major cloud providers mark a fundamental compression of enterprise cybersecurity roadmaps. The risk is no longer a hypothetical future quantum day, but rather AI-accelerated code-breaking techniques that render classical encryption vulnerable ahead of schedule. Organizations must reassess their cryptographic agility, supply chain dependencies, and capital allocation for immediate infrastructure upgrades. #Technology #Cybersecurity #Blindspot"
+    },
+    "article": {
+      "slug": "how-understand-nsa-big-tech-ai-60c2",
+      "title": "How to understand the NSA and big tech AI encryption warnings",
+      "dek": "The NSA and major technology firms have issued urgent warnings to transition away from classical encryption. The move reveals that AI acceleration is collapsing the timeline for global cybersecurity overhauls.",
+      "keyFacts": [
+        "The NSA posted an advisory recommending an immediate transition to post-quantum cryptography.",
+        "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement supporting the assessment.",
+        "Cloudflare accelerated its internal post-quantum transition goal from 2029 to the end of next year.",
+        "A 2024 Global Risk Institute survey put the odds of Q-day by 2035 at around one in three."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "The National Security Agency published an advisory on its website recommending an immediate transition to post-quantum cryptography. According to the agency, frontier artificial intelligence companies engaged with the United States government to disclose recent discoveries impacting the security of existing cryptographic systems.",
+            "By Wednesday night, a coalition of major technology firms including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle released a joint statement echoing the assessment. The alerts warn that nearly all modern technology depending on cryptography for secure communications faces heightened vulnerability."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "For years, the cybersecurity community focused on Q-day, a hypothetical future scenario when a working quantum computer arrives to break classical encryption. A 2024 Global Risk Institute survey of cybersecurity experts estimated the probability of quantum code-breaking arriving by 2035 at approximately one in three.",
+            "However, the latest warnings decouple the threat from actual quantum hardware. Frontier artificial intelligence firms appear to have found and privately demonstrated progress toward breaking the same encryption systems using software and computational acceleration rather than subatomic physics."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Mainstream coverage often frames these advisories as general technological progress, masking the operational panic occurring behind closed doors. By utilizing the Trump administration's shorthand term \"superintelligence\" in its disclosures, the NSA highlights how geopolitical competition intersects with commercial AI development.",
+            "The underlying reality is that companies can no longer afford a gradual transition. Cloudflare CEO Matthew Prince noted on social media that post-quantum cryptography is now more accurately termed post-AI, prompting his firm to pull its migration target forward by years."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Large cloud providers and specialized cybersecurity consultancies stand to gain strategic leverage as they dictate the new security standards. Organizations that control frontier AI models also wield immense indirect influence over global protocol adoption.",
+            "Conversely, smaller enterprises, legacy financial institutions, and organizations with rigid IT infrastructures bear the sudden cost of emergency cryptographic migration. The financial burden of rewriting foundational code falls disproportionately on those least equipped to pivot on short notice."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Observers should monitor how quickly secondary cloud providers and enterprise software vendors adopt post-quantum algorithms. Regulatory pressure from intelligence agencies will likely shift from voluntary guidance to mandatory compliance standards for critical infrastructure.",
+            "Additionally, market reactions to security vulnerabilities will continue to test the resilience of global digital ledgers and financial networks as the migration timeline contracts."
+          ]
+        }
+      ],
+      "tags": [
+        "Technology",
+        "Cybersecurity",
+        "Artificial Intelligence",
+        "NSA",
+        "Encryption"
+      ],
+      "sources": [
+        {
+          "name": "Wired",
+          "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+          "url": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/"
+        },
+        {
+          "name": "Time Magazine",
+          "title": "What to Know About the Growing AI Encryption Threat",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBScS1jOExYTXlVc1hyTWdpRXRhel9kZXBCOFU4cnRWdUw5T21pMy1RX3dNU2ZiR0ZhVlR3Z29ycXExX2ZrLUpLMUZ0aFZnRUx5dFhlZC1kNHY0aG5UXy1HZ0psX0tLeW5RMjVQUk1DVDdsdUJtUy1YaGNYWWp5Zw?oc=5"
+        },
+        {
+          "name": "CBC",
+          "title": "'Do not ignore this': AI giants urge organizations to urgently adopt post-quantum cryptography | CBC News",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOTFCbFZwUUNpXy1McWp2TmU5U2pzYlRVVjhweVRJb3M1Ty11bk8zVXhUM3JqcndzSUltVUppazVyVjNnT3l5dGM1VG1rWWVuM0NTQkMwX3BkU3E5RWItOHpkZ3IzRGRsbk5fSFZselFUMzRVa1dOVnhuZ0RMWFVUTjdGZw?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaGUzTWxkMndjbTRCYno0MkFOcFE0dWNXbmhpZ1VvcGY4VjNHc3RxVkFNaDJld1U5T0pBbE0xYy1rQnhONV80Y3F1YW5NMjFOWjlZT1A3dU9DWFF0WjliQW5fZXAzWUhpR01jbzBxNEN0T2FrSTRvZ1hwWFQ5U2NmUFhjcUZJekx0R2FpQU5aQzl4cGRlOXF3bmRETDF3M3p6UndhdXlqVWNZWU5rVjQ1OUk5SjFmMVk?oc=5"
+        },
+        {
+          "name": "Inc.com",
+          "title": "The NSA Just Issued an Urgent Warning About AI. The Biggest Tech Companies Agree",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdUs5bEJVVlpfTVZVVHBqZVgzLVl1SXE3ZlZCOXgzUzM5czFnUER3TWNPU2dneTBka3FnVk5PbWdid0FnV2NYLXJmbDNYYWxXeEdtQ2NiUXV3ZE5OUmtsQ1lmUGNicGs1d3lWLXk3d3JRWWRzUEVpSVE0VVJKZWNnVVJCMEZTS0x2b0FMQ1JHZDNXUWQ3OWczSmdEbFNyNEhPOVFfeHo0MDVZdVctMVVpSVhaZVZySTBseU9z?oc=5"
+        }
+      ],
+      "wordCount": 408
+    },
+    "videoScript": {
+      "hook": "The NSA and Big Tech just issued a sudden warning about AI and encryption.",
+      "beats": [
+        "Frontier AI models are showing the ability to break classical encryption years ahead of quantum computers.",
+        "Cloudflare has pulled its security migration target forward to the end of next year.",
+        "The blind spot is that the migration burden now falls entirely on unprepared enterprises."
+      ],
+      "close": "Read the full analysis at the link in our bio."
+    },
+    "rawImageUrl": "https://media.wired.com/photos/6b11a8f02f786aab48c3da85/master/pass/120326-AIENcryption.jpg",
+    "sourceVideo": {
+      "provider": "youtube",
+      "id": "bOTgWFQxb9o",
+      "title": "Big Tech Issues Urgent Encryption Warning After NSA Alert",
+      "channel": "EarnThatCash",
+      "license": "cc-by"
+    },
+    "status": "published",
+    "createdAt": "2026-12-03T23:04:52.709Z",
+    "cardImageUrl": "/news-cards/news-cl3yxy5hh-1796339092709.jpg",
+    "reelCoverUrl": "/news-cards/news-cl3yxy5hh-1796339093635-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-cl3yxy5hh-1796339094268-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/how-understand-nsa-big-tech-ai-60c2/",
+    "publishedAt": "2026-12-04T01:12:28.497Z"
+  },
+  {
     "id": "3u3zn63tw",
     "originalUrl": "https://www.aljazeera.com/news/2026/12/3/as-rubio-warns-ukraine-war-could-spread-how-could-nato-be-drawn-in?traffic_source=rss",
     "originalTitle": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
@@ -24073,133 +24201,5 @@
     "instagramCardUrl": "/news-cards/news-jy1oe0be5-1794572025381-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/why-homeowners-bypassing-contractors-calculate-their-j94j/",
     "publishedAt": "2026-11-13T14:17:54.849Z"
-  },
-  {
-    "id": "zk78q7jog",
-    "originalUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjhnZVFHWnV4RHpscnFyUjFWOEl5VndNZ0Y4MFdEVlpueUNaeHRPMVdCbjA4Mmktc0tYWnFsZWdZSkd4dFNvTmszUHFWdC15S0pja2ozaTg0R0dOdEY3aDJtenZwREh5dmRvTGVTUkxVUDNjN3huQU1TRTU1bEVBampuYzdsTjJJZ2tBUXQwal85QnRsWDU4OWNvbDVzN0VUR1R0clNkZmpkaXZMaWh5dExSNHRCUQ?oc=5",
-    "originalTitle": "Iran's Guards say they targeted a US early-warning radar in Bahrain",
-    "sourceName": "Reuters",
-    "category": "SECURITY & DEFENSE",
-    "urgencyScore": 88,
-    "headline": "IRAN CLAIMS STRIKE ON US EARLY WARNING RADAR IN BAHRAIN",
-    "subHeadline": "Teheran's Islamic Revolutionary Guard Corps claims to have targeted a U.S. early-warning radar installation in Bahrain following a telecom disruption in Sirik.",
-    "blindSpotAngle": "While public statements present the strike as direct retaliation for infrastructure attacks in Sirik, Teheran's operational choice reveals a strategic shift. By targeting radar detection nodes rather than combat vessels, Iran aims to degrade maritime intelligence capabilities around the Persian Gulf while remaining just below the threshold that forces catastrophic military confrontation.",
-    "facebookPost": "Iran's Islamic Revolutionary Guard Corps has claimed responsibility for targeting a U.S. early-warning radar system in Bahrain, framing the strike as direct retaliation for a recent telecom attack in Sirik. In response, Washington reiterated its posture, with U.S. President Donald Trump warning that any action threatening American naval ships or regional partners would meet immediate military response.\n\nBehind the diplomatic confrontation lies a deliberate tactical maneuver. By focusing on sensor infrastructure instead of frontline warships, Teheran is testing the operational resilience of U.S. detection networks across the Persian Gulf. Targeting critical early-warning nodes degrades regional maritime intelligence while calculating that Washington will hesitate to launch a full-scale regional war over non-lethal equipment damage.\n\nCan static military surveillance installations in the Gulf maintain deterrence against asymmetric targeted strikes on their command networks?\n\nSource: Reuters\n\n#SecurityAndDefense #PersianGulf #Blindspot",
-    "telegramPost": "<b>IRAN CLAIMS STRIKE ON US EARLY WARNING RADAR IN BAHRAIN</b>\n\n• <b>What happened:</b> Iran's Revolutionary Guards claimed a targeted strike on a U.S. early-warning radar site in Bahrain, citing retaliation for a telecom attack in Sirik.\n• <b>Why it matters:</b> The operation targets critical maritime intelligence nodes, probing American defensive thresholds while increasing security pressures on Gulf host nations.\n• <b>What is next:</b> U.S. forces are likely to harden detection assets in the Gulf, while Washington weighs targeted responses against Iranian proxy capabilities.",
-    "linkedInPost": "The Iranian strike on a U.S. early-warning radar installation in Bahrain represents a significant operational development for maritime risk management in the Persian Gulf. By targeting surveillance infrastructure, Iran directly impacts the intelligence grid protecting naval transit and commercial shipping lanes surrounding the Strait of Hormuz.\n\nFor sovereign host nations like Bahrain, which houses the U.S. Navy's Fifth Fleet, fixed surveillance sites represent high-value vulnerability points. Heightened risks around critical sensor nodes will likely translate into increased insurance premiums for maritime freight and force energy sector logistics operators to factor regional surveillance disruptions into short-term contingency planning.\n\nAs tension accelerates, corporate supply chain planners must monitor potential degradation in Gulf situational awareness and the corresponding adjustments to U.S. military posture in regional waters.\n\nSource: Reuters\n\n#SecurityAndDefense #PersianGulf #Blindspot",
-    "blueskyPost": "Iran targeted a US early-warning radar in Bahrain, framing it as retaliation for a Sirik telecom attack. Teheran is testing U.S. red lines by blinding sensors rather than hitting ships. #Blindspot #SecurityAndDefense",
-    "copies": {
-      "facebook": "Iran's Islamic Revolutionary Guard Corps has claimed responsibility for targeting a U.S. early-warning radar system in Bahrain, framing the strike as direct retaliation for a recent telecom attack in Sirik. In response, Washington reiterated its posture, with U.S. President Donald Trump warning that any action threatening American naval ships or regional partners would meet immediate military response.\n\nBehind the diplomatic confrontation lies a deliberate tactical maneuver. By focusing on sensor infrastructure instead of frontline warships, Teheran is testing the operational resilience of U.S. detection networks across the Persian Gulf. Targeting critical early-warning nodes degrades regional maritime intelligence while calculating that Washington will hesitate to launch a full-scale regional war over non-lethal equipment damage.\n\nCan static military surveillance installations in the Gulf maintain deterrence against asymmetric targeted strikes on their command networks? #SecurityAndDefense #PersianGulf #Blindspot",
-      "telegram": "<b>IRAN CLAIMS STRIKE ON US EARLY WARNING RADAR IN BAHRAIN</b>\n\n• <b>What happened:</b> Iran's Revolutionary Guards claimed a targeted strike on a U.S. early-warning radar site in Bahrain, citing retaliation for a telecom attack in Sirik.\n• <b>Why it matters:</b> The operation targets critical maritime intelligence nodes, probing American defensive thresholds while increasing security pressures on Gulf host nations.\n• <b>What is next:</b> U.S. forces are likely to harden detection assets in the Gulf, while Washington weighs targeted responses against Iranian proxy capabilities.",
-      "bluesky": "Iran targeted a US early-warning radar in Bahrain, framing it as retaliation for a Sirik telecom attack. Teheran is testing U.S. red lines by blinding sensors rather than hitting ships. #Blindspot #SecurityAndDefense",
-      "linkedIn": "The Iranian strike on a U.S. early-warning radar installation in Bahrain represents a significant operational development for maritime risk management in the Persian Gulf. By targeting surveillance infrastructure, Iran directly impacts the intelligence grid protecting naval transit and commercial shipping lanes surrounding the Strait of Hormuz.\n\nFor sovereign host nations like Bahrain, which houses the U.S. Navy's Fifth Fleet, fixed surveillance sites represent high-value vulnerability points. Heightened risks around critical sensor nodes will likely translate into increased insurance premiums for maritime freight and force energy sector logistics operators to factor regional surveillance disruptions into short-term contingency planning.\n\nAs tension accelerates, corporate supply chain planners must monitor potential degradation in Gulf situational awareness and the corresponding adjustments to U.S. military posture in regional waters. #SecurityAndDefense #PersianGulf #Blindspot"
-    },
-    "article": {
-      "slug": "teheran-targets-u-s-early-warning-radar-j16h",
-      "title": "Teheran Targets U.S. Early-Warning Radar Site in Bahrain Escalation",
-      "dek": "Iran's Revolutionary Guards claim responsibility for striking a U.S. radar installation in Bahrain following a telecom attack in Sirik. The move signals an attempt to blind maritime surveillance networks while avoiding immediate full-scale war.",
-      "keyFacts": [
-        "Iran's Revolutionary Guards claimed responsibility for targeting a U.S. early-warning radar in Bahrain.",
-        "Teheran cited a recent attack on telecommunications infrastructure in Sirik as the driver for retaliation.",
-        "U.S. President Donald Trump stated Iran would face immediate strikes if it threatened U.S. ships or regional allies.",
-        "Bahrain serves as the operational headquarters for the U.S. Navy's Fifth Fleet."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "Iran's Islamic Revolutionary Guard Corps announced it targeted a U.S. early-warning radar facility located in Bahrain. According to statements published by Iranian state media and reported by Reuters and Al Jazeera, the strike was executed in response to a telecom attack targeting Sirik.",
-            "Following the announcement, public warnings escalated rapidly. As reported by Armenpress, U.S. President Donald Trump warned that Washington would respond with no hesitation should Iran threaten American vessels or allied personnel across the region."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "Bahrain hosts the headquarters of the U.S. Navy's Fifth Fleet and acts as a central hub for Western maritime security operations throughout the Persian Gulf and Red Sea. The regional early-warning radar installations stationed there provide real-time tracking of air and missile activity over critical trade corridors.",
-            "The announcement follows reported disruptions to telecommunications infrastructure in Sirik, Iran. Teheran has routinely attributed internal cyber operations and infrastructure sabotage to foreign intelligence services, using claimed retaliatory strikes to maintain internal political credibility."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "Mainstream reporting focuses primarily on the rhetorical warnings exchanged between Washington and Teheran. However, the specific selection of an early-warning radar site highlights a calculated military logic: blinding maritime situational awareness rather than striking high-visibility offensive assets.",
-            "By attacking static sensor infrastructure, Iran tests American defensive reaction times and probes red lines without causing the catastrophic loss of life that would compel an immediate war. This approach forces U.S. commanders to spend costly defense resources reinforcing stationary surveillance nodes across the Gulf."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "Iran gains tactical intelligence by observing Western detection and alert responses to targeted sensor disruptions, while maintaining its domestic narrative of swift retaliation.",
-            "Bahrain and neighboring Gulf host countries bear the immediate burden of elevated security risks, finding their domestic territory targeted in broader regional shadow conflicts. U.S. naval forces face increased operational costs to secure static intelligence assets."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "Key developments to monitor include official battle damage assessments from the U.S. Department of Defense regarding radar readiness in Bahrain. Any physical operational downtime in sensor capability could lead to temporary adjustments in Fifth Fleet patrol routes and heightened defense postures across the Arabian Peninsula."
-          ]
-        }
-      ],
-      "tags": [
-        "Iran",
-        "Bahrain",
-        "US Navy",
-        "Persian Gulf",
-        "Military Intelligence",
-        "Strait of Hormuz"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "title": "Iran's Guards say they targeted a US early-warning radar in Bahrain",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcjhnZVFHWnV4RHpscnFyUjFWOEl5VndNZ0Y4MFdEVlpueUNaeHRPMVdCbjA4Mmktc0tYWnFsZWdZSkd4dFNvTmszUHFWdC15S0pja2ozaTg0R0dOdEY3aDJtenZwREh5dmRvTGVTUkxVUDNjN3huQU1TRTU1bEVBampuYzdsTjJJZ2tBUXQwal85QnRsWDU4OWNvbDVzN0VUR1R0clNkZmpkaXZMaWh5dExSNHRCUQ?oc=5"
-        },
-        {
-          "name": "The Jerusalem Post",
-          "title": "Iran claims strike on US radar in Bahrain retaliation for Sirik telecom attack",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5qZWhoaVp5V1BxSWw2MC1OU21JR0xpMVhxeHBuaWFCak9tZlFwN2ZXdHItWnQ1Mk5iRExJdWpFLTJEMklfMC15ZXFwNnNpN3hlY1laUkUxdWhKQ0FuMXVTUjZVc2RCaWEzNXc?oc=5"
-        },
-        {
-          "name": "Al Jazeera",
-          "title": "Iran says it targeted US radar site in Bahrain",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNay1kUVVvaTJ4b2FManZ4aVVnSDhvQzdZRDFQa3FSZlRsQlJ6cGY5bVhwMkM0TGlWQ0FwYVg3bXNORDM4ZjI3dzR3Qy14a3hBSE9lRXZUaDhydHlzOWozdUtieDl6dl9Gd3JXdHUzUUdKRWV0WXczNm1jd0RaQ21Vam1CMk5CVVF2OGx1ODUzUdIBlAFBVV95cUxQZk1ES2dVRlM4NU1ENWxJalhucE5CY1FKQXdMTXEwdFFuYmVxNkRKbnp1TDdicmh3bDk2TWNiaFhUNXhTMy1nV2JVQnFFMlFUSVViYUV6V3ZrMEJLTW96dnJ3VC1DZ29ld2ctV002aklRSWpvcWR6RFhkdFpZeFFXZ3pObjdSZG02VDZIdVc0VGZMcVBr?oc=5"
-        },
-        {
-          "name": "ASHARQ AL-AWSAT English",
-          "title": "Iran's Guards Say They Targeted US Radar System in Bahrain",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOHh1bzNHaUNUeDg0djNBRGhzTHJJMjlvUVhJaE5DRkhXWWZzb3BCdEV4VXdfUXRadzFTQjByaEZnS1ZtREU2Q0dsU3pNVlBMMFY1S3hoQ09FaFM4VlhwSUZITTlVTnlpWUQxaXpWbzBFY2hJVmxrVHpqdGNDZUlfeFhzUlo3T3RQYnVFTS1pa3puTDZ3MlBSRWxn?oc=5"
-        },
-        {
-          "name": "Armenpress",
-          "title": "Trump says Iran would be hit with 'no hesitation' if it threatens allies, U.S. ships",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NamtIQ2h3UVZuUkFMWlM0ZTllM3lXWldFeWU2eUhGc29MRFZCYXJuRllwbWpqaVA0a0VVZW9aMjF0aE5tSU1pTWM3eUJJYVFTWEHSAVdBVV95cUxQc18yWkFyMVdEZGloV2R4X0FmTlBIbk5uMVllVFZCdGk5Um9VbzgwdnlTNUs3S2loUVREZTBfYkc2dkx3a1JjQkN5NGN5Si1QcjJwSjltb2c?oc=5"
-        }
-      ],
-      "wordCount": 378
-    },
-    "videoScript": {
-      "hook": "Iran just targeted a U.S. early-warning radar site in Bahrain.",
-      "beats": [
-        "Teheran claimed the strike was direct retaliation for a telecom attack in Sirik.",
-        "Here is the catch: targeting radar nodes degrades U.S. maritime vision without triggering an immediate open war.",
-        "What nobody is talking about is how vulnerable static detection networks have become in the Persian Gulf."
-      ],
-      "close": "Read our full analysis on the strategic shift at the link in bio."
-    },
-    "rawImageUrl": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/746204",
-    "sourceVideo": {
-      "provider": "youtube",
-      "id": "owlYAy8OKgQ",
-      "title": "Iran Claims Strike on US Radar in Bahrain",
-      "channel": "Daily News Explained",
-      "license": "cc-by"
-    },
-    "status": "published",
-    "createdAt": "2026-11-13T11:32:14.199Z",
-    "cardImageUrl": "/news-cards/news-zk78q7jog-1794569534200.jpg",
-    "reelCoverUrl": "/news-cards/news-zk78q7jog-1794569534801-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-zk78q7jog-1794569535453-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/teheran-targets-u-s-early-warning-radar-j16h/",
-    "publishedAt": "2026-11-13T13:19:46.886Z"
   }
 ]
