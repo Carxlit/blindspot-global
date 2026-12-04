@@ -310,6 +310,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "SYRIAN NAVY CHIEF KILLED IN SAUDI ARABIA BASE ATTACK",
+      "normalizedTokens": [
+        "syrian",
+        "navy",
+        "chief",
+        "killed",
+        "saudi",
+        "arabia",
+        "base",
+        "attack"
+      ],
+      "date": "2026-12-04T11:20:24.534Z"
+    },
+    {
+      "title": "Syrian navy chief and military officers killed in Saudi Arabia",
+      "normalizedTokens": [
+        "syrian",
+        "navy",
+        "chief",
+        "military",
+        "officers",
+        "killed",
+        "saudi",
+        "arabia"
+      ],
+      "date": "2026-12-04T11:20:24.532Z"
+    },
+    {
       "title": "RUSSIAN DRONE ATTACK ON KYIV OPERA TARGETS UKRAINIAN CULTURAL IDENTITY",
       "normalizedTokens": [
         "russian",
@@ -7214,33 +7242,6 @@
         "himself"
       ],
       "date": "2026-11-13T05:01:48.058Z"
-    },
-    {
-      "title": "JENSEN HUANG RESIGNS FROM NVIDIA AMIDST CHINESE ESPIONAGE ALLEGATIONS",
-      "normalizedTokens": [
-        "jensen",
-        "huang",
-        "resigns",
-        "nvidia",
-        "amidst",
-        "chinese",
-        "espionage",
-        "allegations"
-      ],
-      "date": "2026-11-12T21:44:44.564Z"
-    },
-    {
-      "title": "Who is Nvidia's interim CEO Colette Kress - and who could take over permanently?",
-      "normalizedTokens": [
-        "nvidia",
-        "interim",
-        "ceo",
-        "colette",
-        "kress",
-        "take",
-        "permanently"
-      ],
-      "date": "2026-11-12T21:44:44.563Z"
     }
   ]
 }
