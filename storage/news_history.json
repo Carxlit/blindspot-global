@@ -299,9 +299,44 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGoyaC16eVVpUEhpUWhkVDV4S09yUDF4Wmlmck1kV2tKb3RKZDVVSUFzYi1pVVlSZ1lzaUxsaXFXcmQ1MjJyci1UellwaUo3SFpEU0JVdFVEbTNTdlZMRloxc0xieTRZRDFqWWJjNUc4NmhUT0hyU01hUjFUY1QxemdhU0VEREc3NnJKMFVtZ1VURG5vRzV4TVp5UTVzd1Z3?oc=5",
     "https://es.euronews.com/video/2026/12/03/ucrania-ataques-de-drones-rusos-de-dia-matan-a-10-y-hieren-a-decenas-en-kiev",
     "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
-    "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTE9RX3pFSm1rcWQwcHVIbWJxbmZoRzdjT1B2MWRnOUt1QTAwNy1Fb2pRbXdJeHZDOFZRcnhGcXNqaXFiUFhWczVkaWZZLU1BandLNXctR1otNjBKUUFTbGRHYjlvclBXUTcxYjBYYzRKUE1FZ09XZ3NtbExpLWZXMndTaEZVRlRCeHhwX1JYWmJVQWJ3b1ZJM3NoV3F1OEtWSUx6SFB5NUVkX21mandtV1hIZnBpUDJGVnVlcm9SM2VDc1haRUI4dDdrVWt0Uk5CSTk4Z2JoekE?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "POLISH DEFENCE CHIEF WARNS NATO LACKS AIR DEFENCE",
+      "normalizedTokens": [
+        "polish",
+        "defence",
+        "chief",
+        "warns",
+        "nato",
+        "lacks",
+        "air",
+        "defence"
+      ],
+      "date": "2026-12-04T01:14:57.211Z"
+    },
+    {
+      "title": "EXCLUSIVE: Polish defence chief warns NATO lacks air defence to handle Russian threats, letter shows",
+      "normalizedTokens": [
+        "exclusive",
+        "polish",
+        "defence",
+        "chief",
+        "warns",
+        "nato",
+        "lacks",
+        "air",
+        "defence",
+        "handle",
+        "russian",
+        "threats",
+        "letter",
+        "shows"
+      ],
+      "date": "2026-12-04T01:14:57.207Z"
+    },
     {
       "title": "NVIDIA CHIP DIVERSION EXPOSES CAPITOL HILL SECURITY BLIND SPOT",
       "normalizedTokens": [
@@ -7196,33 +7231,6 @@
         "rubble"
       ],
       "date": "2026-11-12T14:32:09.245Z"
-    },
-    {
-      "title": "WASHINGTON AND TEHRAN EXHAUST STRATEGIC OPTIONS IN REGIONAL WAR",
-      "normalizedTokens": [
-        "washington",
-        "tehran",
-        "exhaust",
-        "strategic",
-        "options",
-        "regional",
-        "war"
-      ],
-      "date": "2026-11-12T13:42:30.946Z"
-    },
-    {
-      "title": "COMMENTARY: Just like the US, Iran has squandered its good options to end the war",
-      "normalizedTokens": [
-        "commentary",
-        "like",
-        "iran",
-        "squandered",
-        "good",
-        "options",
-        "end",
-        "war"
-      ],
-      "date": "2026-11-12T13:42:30.945Z"
     }
   ]
 }
