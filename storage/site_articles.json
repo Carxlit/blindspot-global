@@ -1,5 +1,101 @@
 [
   {
+    "slug": "wall-street-moves-23-hour-trading-global-tp2y",
+    "path": "news/wall-street-moves-23-hour-trading-global-tp2y/",
+    "title": "Wall Street Moves to 23-Hour Trading as Global Capital Shifts",
+    "headline": "WALL STREET PREPARES FOR 23-HOUR DAILY TRADING SYSTEM",
+    "dek": "US equity exchanges are preparing to extend trading windows to 23 hours a day across weekdays. The structural shift threatens to drain liquidity from foreign exchanges while introducing severe off-hour volatility.",
+    "category": "GLOBAL ECONOMY",
+    "sourceName": "Reuters",
+    "image": "img/wall-street-moves-23-hour-trading-global-tp2y.jpg",
+    "photo": "img/wall-street-moves-23-hour-trading-global-tp2y-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "G2oEVARy2dM",
+      "title": "Nasdaq Trading: US Stock Market Moves To 23-Hour Trading From December 6",
+      "channel": "WION"
+    },
+    "publishedAt": "2026-12-04T23:05:39.341Z",
+    "article": {
+      "slug": "wall-street-moves-23-hour-trading-global-tp2y",
+      "title": "Wall Street Moves to 23-Hour Trading as Global Capital Shifts",
+      "dek": "US equity exchanges are preparing to extend trading windows to 23 hours a day across weekdays. The structural shift threatens to drain liquidity from foreign exchanges while introducing severe off-hour volatility.",
+      "keyFacts": [
+        "Wall Street stock exchanges are gearing up to offer trading 23 hours a day, 5 days a week.",
+        "The operational shift targets growing retail investor demand across Asian and European time zones.",
+        "Exchanges and market infrastructure providers are developing overnight clearing and settlement capabilities."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "US financial markets are preparing to dismantle the traditional operational trading day by extending equity trading to 23 hours a day, five days a week, according to reports from Reuters and Yahoo Finance. The structural shift allows investors to execute trades almost continuously from Sunday evening through Friday afternoon."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "For decades, standard Wall Street equity trading operated within defined daily hours, supported by limited pre-market and after-hours sessions. The rapid expansion of retail trading applications and sustained interest from European and Asian time zones have eroded the rationale for static market hours. Financial infrastructure providers and brokerages are now upgrading technical systems to handle continuous clearing and settlement functions."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While industry proponents frame continuous trading as a modernization effort, critical structural vulnerabilities remain largely ignored. Overnight trading sessions characteristically suffer from shallow liquidity and restricted order-book depth. Under these low-volume conditions, bid-ask spreads widen significantly, leaving individual orders vulnerable to aggressive price slippage. High-frequency market-making firms stand to profit disproportionately by capturing wide spreads and executing statistical arbitrage against retail flow."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The primary beneficiaries of round-the-clock trading are high-frequency market makers and major exchange operators, which will capture higher aggregate order volumes and transactional fees. Conversely, retail investors face elevated risk from sudden off-hour price fluctuations. Internationally, domestic stock exchanges in Europe and Asia risk losing market share as global capital routes directly into US equity markets during local business hours."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Regulators and clearing agencies will face intense scrutiny regarding capital adequacy rules and overnight margin management. Market analysts will monitor whether off-hour price volatility triggers unexpected circuit breakers or destabilizes standard morning opening auctions when deep institutional liquidity returns."
+          ]
+        }
+      ],
+      "tags": [
+        "Wall Street",
+        "Financial Markets",
+        "Trading Infrastructure",
+        "Global Economy",
+        "Liquidity Risk"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Wall Street gears up for 23/5 trading: What investors need to know",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXp2cUpab09pWmJLajdlSWNBTjJOUGRjeWc1WERBQkRwMXU5clpDR0JmZmJvdXYtQUJIZUF0cDN1NkRjWlh2d2hSMGR1ckxNb0xPeVJTbTVYcVBxUVJ2d0FpSi1Wb2ZKM3BFUkY3blVCWUQ3UmRZajUxTTI3clctUzBBRHFlVnZJa3FxcGt4NWJQMjJieUpZaUxXZzI3WVlvdWIzbA?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Wall Street Is Moving to 23-Hour Trading. Why Patient Investors Can Shrug.",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUF9oa0xtcGdhMHB5Wk1ZVEExYS0tdG4zNkZqNVFvZXZIZnNnZkt0dm5UaFpLcEJHTEUxM0s4RzFSWXREaHJWN2dXTDV4OWZxRndyQ0dFYkl2VUk1LURWeFBXUmpjY0djVTRuQUNHZFJMRjN3R0N2UVJjWk84N180TC1hS0JDNFdrbmVrdWpvWDlfT3A5QUE?oc=5"
+        },
+        {
+          "name": "Bangkok Post",
+          "title": "Wall Street gears up for 23/5 trading",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWVAtSzBsam5mdDBYWldsTGxHaThSVS01NUlydTc2QXpIcDBDdWo4LU1abDlEa2ZzRUx1aXpPck1yc3YtM0ljUkVfNnE0a2RWWXdQbXI4OE50X2YyTTVxdFl1RmU4QU01TGdjS3c0OGtXUm1wcjduVlNHbHJlam1jLXo3N2Y4MGFCVEFYVDBvZ2JvRkE?oc=5"
+        },
+        {
+          "name": "Bloomberg.com",
+          "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWY5am9ZcXo0aUhmcjVpY0haa0E3eVNHN3MtT0RFX2VjYVBaWUdZZjJvZjhwWF9Pa3hHYUxnREY4QjhZcnhDeExldlVCZzhMMnhhQXFLd01rMFI5REtFbTJBSmpqZ0VROXpVM3hCSy14NVcxd3NrLUlxRWtUZ2pHNlMtQXhUTDBXLU5IcUJabW56Y0ZNdDl3bVNDRQ?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "title": "Wall Street gears up for 23/5 trading: What investors need to know",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbjFSTmU5Y1VmY2ZxYWRYeTl4WEZTaDdtcHRGb25oVjE2MGFuRUNMSG9QcWowUk1UMDJrM2oyV2s1OUFHT09GVEpySXdRQVZycWd3QVFZVC1GdkxEVmZCMi1ka0RlcE5TUi1PQ0ljek83eEdNTFBXb0VRbEN0T25pR3RQV3dNTXNOM2dHM3BvcHBobUlWNTRlQklEaUNZZEx0QWVvUFNQcDU2bmpxc19GSzNsVFZPNHdkeS13Vk1UWXpxbDV0cXJSVUp0V0QtVUdE?oc=5"
+        }
+      ],
+      "wordCount": 301
+    },
+    "blindSpot": "While framed as an advance in market access, continuous trading severely fragments off-hour liquidity and expands bid-ask spreads. High-frequency algorithmic market makers stand to capture substantial arbitrage profits during low-volume hours, while institutional clearinghouses face unprecedented overnight margin exposure."
+  },
+  {
     "slug": "russian-air-strike-hits-kyiv-opera-6v5s",
     "path": "news/russian-air-strike-hits-kyiv-opera-6v5s/",
     "title": "Russian Air Strike Hits Kyiv Opera House as Cultural Frontline Deepens",

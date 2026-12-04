@@ -306,9 +306,36 @@
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMk9sNTBRZHBMa2xHa19NLUhtd1FqclNkb3Y4TVd1WkVoeWlQVzdmbmlMeGJvaVB2LV9oTFdMSHloOHlFam9zV3pQTG44Q2RaSU04VDB6RXVTbmJEVmhuREh1RnJBUEREd3ZRX3NESWZFbGQtcFBDNUpIWnhTSDJNcDU5X3Jnb2NCWUZydG5xWUQ3TUlEWTZtTEx4NE9iR2VpbDRxVEI5LXVsYW5fS2c?oc=5",
     "https://www.japantimes.co.jp/news/2026/12/04/japan/crime-legal/fukuoka-arson-attack-trial/",
     "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
-    "https://www.japantimes.co.jp/news/2026/12/04/world/politics/ukrainian-ballerina/"
+    "https://www.japantimes.co.jp/news/2026/12/04/world/politics/ukrainian-ballerina/",
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXp2cUpab09pWmJLajdlSWNBTjJOUGRjeWc1WERBQkRwMXU5clpDR0JmZmJvdXYtQUJIZUF0cDN1NkRjWlh2d2hSMGR1ckxNb0xPeVJTbTVYcVBxUVJ2d0FpSi1Wb2ZKM3BFUkY3blVCWUQ3UmRZajUxTTI3clctUzBBRHFlVnZJa3FxcGt4NWJQMjJieUpZaUxXZzI3WVlvdWIzbA?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "WALL STREET PREPARES FOR 23-HOUR DAILY TRADING SYSTEM",
+      "normalizedTokens": [
+        "wall",
+        "street",
+        "prepares",
+        "hour",
+        "daily",
+        "trading",
+        "system"
+      ],
+      "date": "2026-12-04T23:05:39.520Z"
+    },
+    {
+      "title": "Wall Street gears up for 23/5 trading: What investors need to know",
+      "normalizedTokens": [
+        "wall",
+        "street",
+        "gears",
+        "trading",
+        "investors",
+        "need",
+        "know"
+      ],
+      "date": "2026-12-04T23:05:39.518Z"
+    },
     {
       "title": "DELTA AIR LINES SUFFERS REPEATED TECHNOLOGY OUTAGES AMID INFRASTRUCTURE STRAIN",
       "normalizedTokens": [
@@ -7223,31 +7250,6 @@
         "summit"
       ],
       "date": "2026-11-13T06:31:52.688Z"
-    },
-    {
-      "title": "COMMUNITY MOURNS LOSS AMID ISOLATED TRAGEDIES ACROSS REGIONS",
-      "normalizedTokens": [
-        "community",
-        "mourns",
-        "loss",
-        "isolated",
-        "tragedies",
-        "across",
-        "regions"
-      ],
-      "date": "2026-11-13T05:16:45.866Z"
-    },
-    {
-      "title": "Community remembers man killed in plane crash",
-      "normalizedTokens": [
-        "community",
-        "remembers",
-        "man",
-        "killed",
-        "plane",
-        "crash"
-      ],
-      "date": "2026-11-13T05:16:45.865Z"
     }
   ]
 }
