@@ -310,6 +310,40 @@
   ],
   "processedSignatures": [
     {
+      "title": "DELTA AIR LINES SUFFERS REPEATED TECHNOLOGY OUTAGES AMID INFRASTRUCTURE STRAIN",
+      "normalizedTokens": [
+        "delta",
+        "air",
+        "lines",
+        "suffers",
+        "repeated",
+        "technology",
+        "outages",
+        "infrastructure",
+        "strain"
+      ],
+      "date": "2026-12-04T12:13:22.964Z"
+    },
+    {
+      "title": "Delta Air Lines hit by second technology outage in two weeks as early morning flights delayed",
+      "normalizedTokens": [
+        "delta",
+        "air",
+        "lines",
+        "hit",
+        "second",
+        "technology",
+        "outage",
+        "two",
+        "weeks",
+        "early",
+        "morning",
+        "flights",
+        "delayed"
+      ],
+      "date": "2026-12-04T12:13:22.962Z"
+    },
+    {
       "title": "SYRIAN NAVY CHIEF KILLED IN SAUDI ARABIA BASE ATTACK",
       "normalizedTokens": [
         "syrian",
@@ -7214,34 +7248,6 @@
         "crash"
       ],
       "date": "2026-11-13T05:16:45.865Z"
-    },
-    {
-      "title": "FATAL WASHINGTON SHOOTING LEAVES ONE DEAD AND FOUR INJURED",
-      "normalizedTokens": [
-        "fatal",
-        "washington",
-        "shooting",
-        "leaves",
-        "one",
-        "dead",
-        "four",
-        "injured"
-      ],
-      "date": "2026-11-13T05:01:48.059Z"
-    },
-    {
-      "title": "5 people are shot in DC, including 1 killed at a gym, and then suspect kills himself",
-      "normalizedTokens": [
-        "people",
-        "shot",
-        "including",
-        "killed",
-        "gym",
-        "suspect",
-        "kills",
-        "himself"
-      ],
-      "date": "2026-11-13T05:01:48.058Z"
     }
   ]
 }
