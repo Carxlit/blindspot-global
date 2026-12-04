@@ -1,5 +1,101 @@
 [
   {
+    "slug": "delta-air-lines-hit-second-technology-ose8",
+    "path": "news/delta-air-lines-hit-second-technology-ose8/",
+    "title": "Delta Air Lines hit by second technology outage as aviation infrastructure shows deep cracks",
+    "headline": "DELTA AIR LINES SUFFERS REPEATED TECHNOLOGY OUTAGES AMID INFRASTRUCTURE STRAIN",
+    "dek": "Delta Air Lines experienced its second tech disruption in two weeks, exposing the fragile state of legacy aviation software and federal infrastructure.",
+    "category": "TECHNOLOGY & AI",
+    "sourceName": "Fox Business",
+    "image": "img/delta-air-lines-hit-second-technology-ose8.jpg",
+    "photo": "img/delta-air-lines-hit-second-technology-ose8-foto.jpg",
+    "publishedAt": "2026-12-04T03:34:28.651Z",
+    "article": {
+      "slug": "delta-air-lines-hit-second-technology-ose8",
+      "title": "Delta Air Lines hit by second technology outage as aviation infrastructure shows deep cracks",
+      "dek": "Delta Air Lines experienced its second tech disruption in two weeks, exposing the fragile state of legacy aviation software and federal infrastructure.",
+      "keyFacts": [
+        "Delta Air Lines suffered two technology-related operational disruptions within a span of less than two weeks.",
+        "A previous Nov. 22 automation failure involving aircraft weight and balance calculations delayed more than 1,000 flights.",
+        "Transportation Secretary Sean Duffy testified that a misconfigured router installed by FAA contractor L3Harris triggered a nationwide ground stop affecting over 15,000 flights.",
+        "Transportation Secretary Sean Duffy requested $50 billion in funding to modernize air traffic control."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Delta Air Lines faced a fresh operational disruption on Thursday morning when a technology glitch delayed early morning flights across its network. According to reports from major hubs, the impact was heavily concentrated at airports such as Los Angeles International, while operations in Atlanta saw manageable delays.",
+            "The carrier released a brief statement confirming that systems had been restored and operations had returned to normal, though executives declined to specify how many flights were delayed, how long the disruption lasted, or what precisely triggered the system failure."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "This latest hiccup is far from an isolated event. It compounds a punishing month for Delta, which suffered a major automation failure on Nov. 22 that crippled its aircraft weight and balance calculation systems. That incident delayed more than 1,000 flights, forcing ground crews to resort to manual calculations.",
+            "These airline-specific headaches coincide with severe federal infrastructure failures. On Nov. 13, a nationwide FAA network outage forced a complete ground stop that impacted over 15,000 flights. Testifying before a Senate panel, Transportation Secretary Sean Duffy attributed that failure to a misconfigured router installed by contractor L3Harris in Arkansas, which triggered a data-looping overload."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Mainstream coverage routinely frames these events as disconnected technical hiccups or unfortunate contractor errors. However, the Blindspot investigation reveals a more systemic rot: decades of underinvestment in core IT architecture across both federal aviation bodies and private carriers.",
+            "Airlines have aggressively squeezed operational margins by leaning on legacy software frameworks rather than funding full-scale architectural modernization. When combined with outsourced maintenance and complex contractor supply chains, the entire system operates with razor-thin fault tolerance."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Cybersecurity contractors and defense-adjacent IT primes stand to gain significantly as Washington demands stricter oversight and pushes massive modernization budgets, such as Duffy's $50 billion funding request.",
+            "Conversely, commercial airline passengers and corporate logistics networks bear the direct cost of repeated delays, missed connections, and degraded trust in national transit reliability."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Monitor legislative hearings on FAA contractor accountability and potential regulatory penalties for major carriers experiencing recurring automation failures.",
+            "Observe whether airlines begin disclosing capital expenditure allocations dedicated strictly to rebuilding internal software redundancy."
+          ]
+        }
+      ],
+      "tags": [
+        "Technology",
+        "Aviation",
+        "Infrastructure",
+        "Software",
+        "Blindspot"
+      ],
+      "sources": [
+        {
+          "name": "Fox Business",
+          "title": "Delta Air Lines hit by second technology outage in two weeks as early morning flights delayed",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZjJWN1B1RWJpNzVWZFJ5aGlfcnRjVGRNQmtodHg5elIwUllVOWhVNHpZYXZwVDg3SEE2VjJGRTQ3cEJOdDZ3ZUNCSW1PcG5zMzI0akZseE01OXgzaTFkNjBxQ09GYkhHTk9JNkp6bk1XQ2ZqZFJnUFZjUlcyQ3E0aVJWcU9tdndQcFo0Q1NJY214cGc2U3dIYUo2aU9mYjA1MHFoT08tNUdCOEZ4ZW5XT0RzWFRDUURIY2lfQnJyc9IBxAFBVV95cUxNdmNreGZsdnkwc3ZkbzlVQzl1VXE3VXVibEFSZHp1c2dETWdJYWpMeVQ5LXZqZGZiWFYycFU1ZVloLUFHMl9OQ01wck9mS2N6TmxQZHlFNzZQUGxtTnFaNmI0UTB1U3M5anV0eENtUjZEZ2JWaTFFQUQ5X0Q0MVVwa2t5bXhHa0tSdVN0cWQwZGt4dzRrdFNfNktiNXlMeFAzT0JtVjRmUDB1VGQ1dnhnME1TYXc5WDFHNHB2MzV6MnA5ZzJt?oc=5"
+        },
+        {
+          "name": "Simple Flying",
+          "title": "Delta Air Lines Suffers Second Tech Outage In 2 Weeks After Glitch Delayed 1,000+ Flights",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRSlhHV2puX29fY09KWGNoMmY4RVlmNjFnMkk0b0pRdVpvazdOOUp0Ym1lOEpySHBDODEtTzAwd0xnZEk3TXpyRE9SUE42NUwxU1lyUExXYm52N0pXSEVrZ1FLemdhS1FGLWQzQkRsaE9Wc0E1VEVVd3dR?oc=5"
+        },
+        {
+          "name": "Crain's Chicago Business",
+          "title": "O’Hare soars to world’s second-busiest airport",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc1Aza05kOXpsMGZXZER3bEJBenlFb0JjMWRRcHdQVVp3eXo5bXA5TmtqMGZWalJrQUVSRnR5SVNMYi16U29SZ0oxRGVWQWtYdHIyLXc1cVBwQzN4cl9WaExxS3dYQjFKMjFDVmJXQURvYWctZC1lUUZ4R1llUkpKU01aRlYtOEZwY3o1LW03VFBuVjg?oc=5"
+        },
+        {
+          "name": "The Press Democrat",
+          "title": "October was the busiest month ever at Charles M. Schulz–Sonoma County Airport",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQlFzVWtrQTdITi1wb1JPZDBuOEtxNnNqS2hxVm9ULW9pUFVlck55NGNRYzNiODVGTEpxZXI2dXBGQWtQUENtWVFPdUZyTzlRMGJwYVdnMjU4aktiQ1NvNm1kOHNmSHB5eVNINTRQbDlyVzVTb19OSWJVMUpFeHVPeUZ0ZUhUNGZIbExB?oc=5"
+        },
+        {
+          "name": "London School of Business and Research (LSBR)",
+          "title": "Delta Air Lines hit by second technology outage in two we...",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQazVuMEhmelE1Zy1XV2ZPaWNLcDdsWXNUM0JocF9NTlFHNDdwcTVHTGZ2QWg4RzlMcVh0LWMzaGtqMGFwVTZpVVpHa2JCbDRUbGY1OHJYdDA2Tk91eU40UGRxMG1LQUVoMlB3R3ZvMW1NV3JxYUlJTDBldjVQSzhRV0h3cmVPalR4bkJ5X0hwcy1XYldNVXpSSHFXcEFMNHlsNFp2VGF2bnZ0Um54cmxHa1dtSEtQQmtiRXc?oc=5"
+        }
+      ],
+      "wordCount": 370
+    },
+    "blindSpot": "While mainstream coverage focuses on software glitches and vendor errors like the L3Harris router misconfiguration, the deeper structural crisis lies in the extreme fragility of legacy operational technology running on brittle codebases. Airlines and regulators are desperately duct-taping decades-old infrastructure while aggressively cutting internal IT resilience budgets to protect short-term yields."
+  },
+  {
     "slug": "syrian-naval-chief-killed-houthi-strike-nd6b",
     "path": "news/syrian-naval-chief-killed-houthi-strike-nd6b/",
     "title": "Syrian Naval Chief Killed in Houthi Strike on Saudi Military Base",
