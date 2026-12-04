@@ -300,9 +300,38 @@
     "https://es.euronews.com/video/2026/12/03/ucrania-ataques-de-drones-rusos-de-dia-matan-a-10-y-hieren-a-decenas-en-kiev",
     "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
     "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTE9RX3pFSm1rcWQwcHVIbWJxbmZoRzdjT1B2MWRnOUt1QTAwNy1Fb2pRbXdJeHZDOFZRcnhGcXNqaXFiUFhWczVkaWZZLU1BandLNXctR1otNjBKUUFTbGRHYjlvclBXUTcxYjBYYzRKUE1FZ09XZ3NtbExpLWZXMndTaEZVRlRCeHhwX1JYWmJVQWJ3b1ZJM3NoV3F1OEtWSUx6SFB5NUVkX21mandtV1hIZnBpUDJGVnVlcm9SM2VDc1haRUI4dDdrVWt0Uk5CSTk4Z2JoekE?oc=5"
+    "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTE9RX3pFSm1rcWQwcHVIbWJxbmZoRzdjT1B2MWRnOUt1QTAwNy1Fb2pRbXdJeHZDOFZRcnhGcXNqaXFiUFhWczVkaWZZLU1BandLNXctR1otNjBKUUFTbGRHYjlvclBXUTcxYjBYYzRKUE1FZ09XZ3NtbExpLWZXMndTaEZVRlRCeHhwX1JYWmJVQWJ3b1ZJM3NoV3F1OEtWSUx6SFB5NUVkX21mandtV1hIZnBpUDJGVnVlcm9SM2VDc1haRUI4dDdrVWt0Uk5CSTk4Z2JoekE?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxPTUE4b2RVcjNTd2tCdlZFVVNFLXM4SlEyMmpHdTk4R1lkczFZNnc0akFqZDAwZUMwZzdTV2NRdFp1YVBKMTloM3NRTHF0WE9NVFVQaGNpZEkwM1IzVnZRdGdJSHNBTFg3OWpxWjE3elJEWTZ0eTZCa19GWjBrc1dLSjM1NGI?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "SYRIAN NAVY CHIEF KILLED IN SAUDI ARABIA BASE ATTACK",
+      "normalizedTokens": [
+        "syrian",
+        "navy",
+        "chief",
+        "killed",
+        "saudi",
+        "arabia",
+        "base",
+        "attack"
+      ],
+      "date": "2026-12-04T02:28:45.025Z"
+    },
+    {
+      "title": "Syrian navy chief and military officers killed in Saudi Arabia",
+      "normalizedTokens": [
+        "syrian",
+        "navy",
+        "chief",
+        "military",
+        "officers",
+        "killed",
+        "saudi",
+        "arabia"
+      ],
+      "date": "2026-12-04T02:28:45.024Z"
+    },
     {
       "title": "POLISH DEFENCE CHIEF WARNS NATO LACKS AIR DEFENCE",
       "normalizedTokens": [
@@ -7202,35 +7231,6 @@
         "unravelling"
       ],
       "date": "2026-11-12T15:38:14.778Z"
-    },
-    {
-      "title": "BROOKLYN BUILDING COLLAPSE DEATH TOLL RISES TO EIGHT",
-      "normalizedTokens": [
-        "brooklyn",
-        "building",
-        "collapse",
-        "death",
-        "toll",
-        "rises",
-        "eight"
-      ],
-      "date": "2026-11-12T14:32:09.246Z"
-    },
-    {
-      "title": "Death toll rises to 6 in Brooklyn building collapse as rescuers dig through rubble",
-      "normalizedTokens": [
-        "death",
-        "toll",
-        "rises",
-        "brooklyn",
-        "building",
-        "collapse",
-        "rescuers",
-        "dig",
-        "through",
-        "rubble"
-      ],
-      "date": "2026-11-12T14:32:09.245Z"
     }
   ]
 }

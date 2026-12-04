@@ -1763,5 +1763,15 @@
     "relevant": true,
     "reason": "The image depicts a Polish military official in uniform, directly relating to the Polish defense chief warning about NATO's air defense capabilities.",
     "at": "2026-12-04T01:14:52.899Z"
+  },
+  "4b3e6bb66f297e06:qj11b847h": {
+    "relevant": false,
+    "reason": "The image shows Saudi Crown Prince Mohammed bin Salman with former Lebanese Prime Minister Saad Hariri, rather than the Syrian navy chief or an attack on a Saudi base.",
+    "at": "2026-12-04T02:28:36.511Z"
+  },
+  "ac0a02d71ee01d3d:qj11b847h": {
+    "relevant": true,
+    "reason": "The image depicts military officers in white naval and camo uniforms who visually align with the context of Syrian naval leadership mentioned in the story.",
+    "at": "2026-12-04T02:28:41.620Z"
   }
 }
