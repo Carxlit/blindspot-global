@@ -1,5 +1,126 @@
 [
   {
+    "id": "t7iex1m4p",
+    "originalUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXp2cUpab09pWmJLajdlSWNBTjJOUGRjeWc1WERBQkRwMXU5clpDR0JmZmJvdXYtQUJIZUF0cDN1NkRjWlh2d2hSMGR1ckxNb0xPeVJTbTVYcVBxUVJ2d0FpSi1Wb2ZKM3BFUkY3blVCWUQ3UmRZajUxTTI3clctUzBBRHFlVnZJa3FxcGt4NWJQMjJieUpZaUxXZzI3WVlvdWIzbA?oc=5",
+    "originalTitle": "Wall Street gears up for 23/5 trading: What investors need to know",
+    "sourceName": "Reuters",
+    "category": "GLOBAL ECONOMY",
+    "urgencyScore": 82,
+    "headline": "WALL STREET PREPARES FOR 23-HOUR DAILY TRADING SYSTEM",
+    "subHeadline": "Major US stock exchanges are preparing to expand trading windows to 23 hours a day across five weekdays. The move aims to capture round-the-clock global retail demand and internalize off-hours trading volumes.",
+    "blindSpotAngle": "While framed as an advance in market access, continuous trading severely fragments off-hour liquidity and expands bid-ask spreads. High-frequency algorithmic market makers stand to capture substantial arbitrage profits during low-volume hours, while institutional clearinghouses face unprecedented overnight margin exposure.",
+    "facebookPost": "Major Wall Street exchanges are moving toward a 23-hour, five-day trading structure, dismantling the traditional closing bell. Driven by surging demand from international retail investors and competition from overnight trading venues, US equity markets are expanding to cover nearly every hour of the workweek.\n\nHowever, continuous trading carries structural risks that the official narrative overlooks. Off-hours trading traditionally suffers from thin market depth, causing sharp price distortions and wider bid-ask spreads. High-frequency market makers will profit off these inefficiencies, while retail traders absorb heightened risk without institutional counter-depth.\n\nDoes continuous trading improve overall capital efficiency, or does it merely expose retail market participants to volatile off-hour liquidity traps?\n\nSource: Reuters\n\n#GlobalEconomy #WallStreet #Blindspot",
+    "telegramPost": "<b>WALL STREET PREPARES FOR 23-HOUR DAILY TRADING SYSTEM</b>\n\n• <b>What happened:</b> Wall Street exchanges are expanding equity trading to 23 hours a day across five weekdays to capture global overnight order flow.\n• <b>Why it matters:</b> Shallow off-hours liquidity hands a structural advantage to high-frequency algorithms while retail investors absorb overnight price slippage.\n• <b>What is next:</b> Regulators and central clearinghouses will face pressure to adapt margin frameworks to manage continuous settlement risk.",
+    "linkedInPost": "The transition of US equity markets toward a 23-hour daily trading model represents a structural realignment of global capital architecture. By extending execution windows across European and Asian business hours, US exchanges seek to capture order flow currently routed through foreign venues and dark pools. However, institutional risk managers face significant operational hurdles. Overnight trading windows consistently exhibit thin order-book depth, amplifying price slippage and settlement risk for clearing members. Furthermore, this structural shift reinforces the primacy of US-denominated assets, placing competitive pressure on international exchanges to adjust their operating hours or cede market share. Market participants must re-evaluate algorithmic execution protocols and collateral management frameworks.\n\nSource: Reuters\n\n#GlobalEconomy #MarketStructure #Blindspot",
+    "blueskyPost": "Wall Street moving to 23/5 trading isn't just convenience; thin overnight liquidity exposes retail traders to wider spreads while high-frequency algorithms soak up arbitrage profits. #Blindspot #GlobalEconomy",
+    "copies": {
+      "facebook": "Major Wall Street exchanges are moving toward a 23-hour, five-day trading structure, dismantling the traditional closing bell. Driven by surging demand from international retail investors and competition from overnight trading venues, US equity markets are expanding to cover nearly every hour of the workweek.\n\nHowever, continuous trading carries structural risks that the official narrative overlooks. Off-hours trading traditionally suffers from thin market depth, causing sharp price distortions and wider bid-ask spreads. High-frequency market makers will profit off these inefficiencies, while retail traders absorb heightened risk without institutional counter-depth.\n\nDoes continuous trading improve overall capital efficiency, or does it merely expose retail market participants to volatile off-hour liquidity traps? #GlobalEconomy #WallStreet #Blindspot",
+      "telegram": "<b>WALL STREET PREPARES FOR 23-HOUR DAILY TRADING SYSTEM</b>\n\n• <b>What happened:</b> Wall Street exchanges are expanding equity trading to 23 hours a day across five weekdays to capture global overnight order flow.\n• <b>Why it matters:</b> Shallow off-hours liquidity hands a structural advantage to high-frequency algorithms while retail investors absorb overnight price slippage.\n• <b>What is next:</b> Regulators and central clearinghouses will face pressure to adapt margin frameworks to manage continuous settlement risk.",
+      "bluesky": "Wall Street moving to 23/5 trading isn't just convenience; thin overnight liquidity exposes retail traders to wider spreads while high-frequency algorithms soak up arbitrage profits. #Blindspot #GlobalEconomy",
+      "linkedIn": "The transition of US equity markets toward a 23-hour daily trading model represents a structural realignment of global capital architecture. By extending execution windows across European and Asian business hours, US exchanges seek to capture order flow currently routed through foreign venues and dark pools. However, institutional risk managers face significant operational hurdles. Overnight trading windows consistently exhibit thin order-book depth, amplifying price slippage and settlement risk for clearing members. Furthermore, this structural shift reinforces the primacy of US-denominated assets, placing competitive pressure on international exchanges to adjust their operating hours or cede market share. Market participants must re-evaluate algorithmic execution protocols and collateral management frameworks. #GlobalEconomy #MarketStructure #Blindspot"
+    },
+    "article": {
+      "slug": "wall-street-moves-23-hour-trading-global-tp2y",
+      "title": "Wall Street Moves to 23-Hour Trading as Global Capital Shifts",
+      "dek": "US equity exchanges are preparing to extend trading windows to 23 hours a day across weekdays. The structural shift threatens to drain liquidity from foreign exchanges while introducing severe off-hour volatility.",
+      "keyFacts": [
+        "Wall Street stock exchanges are gearing up to offer trading 23 hours a day, 5 days a week.",
+        "The operational shift targets growing retail investor demand across Asian and European time zones.",
+        "Exchanges and market infrastructure providers are developing overnight clearing and settlement capabilities."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "US financial markets are preparing to dismantle the traditional operational trading day by extending equity trading to 23 hours a day, five days a week, according to reports from Reuters and Yahoo Finance. The structural shift allows investors to execute trades almost continuously from Sunday evening through Friday afternoon."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "For decades, standard Wall Street equity trading operated within defined daily hours, supported by limited pre-market and after-hours sessions. The rapid expansion of retail trading applications and sustained interest from European and Asian time zones have eroded the rationale for static market hours. Financial infrastructure providers and brokerages are now upgrading technical systems to handle continuous clearing and settlement functions."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While industry proponents frame continuous trading as a modernization effort, critical structural vulnerabilities remain largely ignored. Overnight trading sessions characteristically suffer from shallow liquidity and restricted order-book depth. Under these low-volume conditions, bid-ask spreads widen significantly, leaving individual orders vulnerable to aggressive price slippage. High-frequency market-making firms stand to profit disproportionately by capturing wide spreads and executing statistical arbitrage against retail flow."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The primary beneficiaries of round-the-clock trading are high-frequency market makers and major exchange operators, which will capture higher aggregate order volumes and transactional fees. Conversely, retail investors face elevated risk from sudden off-hour price fluctuations. Internationally, domestic stock exchanges in Europe and Asia risk losing market share as global capital routes directly into US equity markets during local business hours."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Regulators and clearing agencies will face intense scrutiny regarding capital adequacy rules and overnight margin management. Market analysts will monitor whether off-hour price volatility triggers unexpected circuit breakers or destabilizes standard morning opening auctions when deep institutional liquidity returns."
+          ]
+        }
+      ],
+      "tags": [
+        "Wall Street",
+        "Financial Markets",
+        "Trading Infrastructure",
+        "Global Economy",
+        "Liquidity Risk"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Wall Street gears up for 23/5 trading: What investors need to know",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXp2cUpab09pWmJLajdlSWNBTjJOUGRjeWc1WERBQkRwMXU5clpDR0JmZmJvdXYtQUJIZUF0cDN1NkRjWlh2d2hSMGR1ckxNb0xPeVJTbTVYcVBxUVJ2d0FpSi1Wb2ZKM3BFUkY3blVCWUQ3UmRZajUxTTI3clctUzBBRHFlVnZJa3FxcGt4NWJQMjJieUpZaUxXZzI3WVlvdWIzbA?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Wall Street Is Moving to 23-Hour Trading. Why Patient Investors Can Shrug.",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUF9oa0xtcGdhMHB5Wk1ZVEExYS0tdG4zNkZqNVFvZXZIZnNnZkt0dm5UaFpLcEJHTEUxM0s4RzFSWXREaHJWN2dXTDV4OWZxRndyQ0dFYkl2VUk1LURWeFBXUmpjY0djVTRuQUNHZFJMRjN3R0N2UVJjWk84N180TC1hS0JDNFdrbmVrdWpvWDlfT3A5QUE?oc=5"
+        },
+        {
+          "name": "Bangkok Post",
+          "title": "Wall Street gears up for 23/5 trading",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWVAtSzBsam5mdDBYWldsTGxHaThSVS01NUlydTc2QXpIcDBDdWo4LU1abDlEa2ZzRUx1aXpPck1yc3YtM0ljUkVfNnE0a2RWWXdQbXI4OE50X2YyTTVxdFl1RmU4QU01TGdjS3c0OGtXUm1wcjduVlNHbHJlam1jLXo3N2Y4MGFCVEFYVDBvZ2JvRkE?oc=5"
+        },
+        {
+          "name": "Bloomberg.com",
+          "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWY5am9ZcXo0aUhmcjVpY0haa0E3eVNHN3MtT0RFX2VjYVBaWUdZZjJvZjhwWF9Pa3hHYUxnREY4QjhZcnhDeExldlVCZzhMMnhhQXFLd01rMFI5REtFbTJBSmpqZ0VROXpVM3hCSy14NVcxd3NrLUlxRWtUZ2pHNlMtQXhUTDBXLU5IcUJabW56Y0ZNdDl3bVNDRQ?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "title": "Wall Street gears up for 23/5 trading: What investors need to know",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbjFSTmU5Y1VmY2ZxYWRYeTl4WEZTaDdtcHRGb25oVjE2MGFuRUNMSG9QcWowUk1UMDJrM2oyV2s1OUFHT09GVEpySXdRQVZycWd3QVFZVC1GdkxEVmZCMi1ka0RlcE5TUi1PQ0ljek83eEdNTFBXb0VRbEN0T25pR3RQV3dNTXNOM2dHM3BvcHBobUlWNTRlQklEaUNZZEx0QWVvUFNQcDU2bmpxc19GSzNsVFZPNHdkeS13Vk1UWXpxbDV0cXJSVUp0V0QtVUdE?oc=5"
+        }
+      ],
+      "wordCount": 301
+    },
+    "videoScript": {
+      "hook": "Wall Street is preparing to move to 23-hour daily trading.",
+      "beats": [
+        "Major exchanges plan to operate 23 hours a day to capture global retail demand.",
+        "Here is the catch: thin overnight liquidity leads to severe price slippage.",
+        "High-frequency algorithms will profit off wider spreads while retail traders absorb the risk."
+      ],
+      "close": "Read the full analysis at the link in our bio."
+    },
+    "rawImageUrl": "https://static.bangkokpost.com/media/content/20261204/c1_3366501_261204185751_700.jpg",
+    "sourceVideo": {
+      "provider": "youtube",
+      "id": "G2oEVARy2dM",
+      "title": "Nasdaq Trading: US Stock Market Moves To 23-Hour Trading From December 6",
+      "channel": "WION"
+    },
+    "status": "published",
+    "createdAt": "2026-12-04T23:05:36.826Z",
+    "cardImageUrl": "/news-cards/news-t7iex1m4p-1796425536826.jpg",
+    "reelCoverUrl": "/news-cards/news-t7iex1m4p-1796425537490-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-t7iex1m4p-1796425538107-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/wall-street-moves-23-hour-trading-global-tp2y/",
+    "publishedAt": "2026-12-05T01:09:36.793Z"
+  },
+  {
     "id": "d9hgbikn5",
     "originalUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZjJWN1B1RWJpNzVWZFJ5aGlfcnRjVGRNQmtodHg5elIwUllVOWhVNHpZYXZwVDg3SEE2VjJGRTQ3cEJOdDZ3ZUNCSW1PcG5zMzI0akZseE01OXgzaTFkNjBxQ09GYkhHTk9JNkp6bk1XQ2ZqZFJnUFZjUlcyQ3E0aVJWcU9tdndQcFo0Q1NJY214cGc2U3dIYUo2aU9mYjA1MHFoT08tNUdCOEZ4ZW5XT0RzWFRDUURIY2lfQnJyc9IBxAFBVV95cUxNdmNreGZsdnkwc3ZkbzlVQzl1VXE3VXVibEFSZHp1c2dETWdJYWpMeVQ5LXZqZGZiWFYycFU1ZVloLUFHMl9OQ01wck9mS2N6TmxQZHlFNzZQUGxtTnFaNmI0UTB1U3M5anV0eENtUjZEZ2JWaTFFQUQ5X0Q0MVVwa2t5bXhHa0tSdVN0cWQwZGt4dzRrdFNfNktiNXlMeFAzT0JtVjRmUDB1VGQ1dnhnME1TYXc5WDFHNHB2MzV6MnA5ZzJt?oc=5",
     "originalTitle": "Delta Air Lines hit by second technology outage in two weeks as early morning flights delayed",
@@ -24106,126 +24227,5 @@
     "instagramCardUrl": "/news-cards/news-2t2lb1pk8-1794633437012-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/inside-milagro-fund-crisis-political-pressure-ietb/",
     "publishedAt": "2026-11-14T05:20:55.516Z"
-  },
-  {
-    "id": "s4eeddvpp",
-    "originalUrl": "https://www.npr.org/2026/11/13/g-s1-153578/whats-trumps-strategy-now-with-iran-to-keep-things-as-they-are",
-    "originalTitle": "What's Trump's strategy now with Iran? To keep things as they are",
-    "sourceName": "NPR World",
-    "category": "GEOPOLITICS",
-    "urgencyScore": 88,
-    "headline": "TRUMP PIVOTS TO STATUS QUO AS IRAN WAR DRAGS ON",
-    "subHeadline": "Nine months into the conflict with Iran, President Trump dismisses the need for a deal while Gulf economies contract up to 16%.",
-    "blindSpotAngle": "While mainstream coverage frames Trump's inaction as mere stagnation, the enforced status quo masks a deeper structural crisis for Gulf Arab states. Kuwait, Qatar, Iraq, and Bahrain are experiencing severe economic contractions despite higher oil prices, revealing that maritime chokeholds in the Strait of Hormuz are doing structural damage that conventional military postures cannot fix.",
-    "facebookPost": "President Donald Trump has dismissed the necessity of a diplomatic settlement with Tehran, pointing to billions of frozen Iranian dollars as Washington settles into a protracted holding pattern nine months into the war.\n\nYet the official narrative of containment hides a deteriorating reality on the ground. According to the International Monetary Fund, Gulf Arab states are trapped in an economic recession, with Kuwait, Qatar, and Iraq contracting roughly 16% this year, while critical supply lines through the Strait of Hormuz remain effectively paralyzed.\n\nHow long can Gulf states sustain an economic contraction of this magnitude while Washington relies on an indefinite holding strategy?\n\nSource: NPR World\n\n#Geopolitics #MiddleEast #Blindspot",
-    "telegramPost": "<b>TRUMP PIVOTS TO STATUS QUO AS IRAN WAR DRAGS ON</b>\n\n• <b>What happened:</b> Nine months into the war with Iran, President Trump dismissed the need for a diplomatic deal, citing billions in frozen Iranian funds and pointing to a strategy of maintaining the current economic pressure.\n• <b>Why it matters:</b> While Washington frames the holding pattern as stable, the International Monetary Fund reports that Gulf economies like Kuwait, Qatar, and Iraq are contracting by 16% this year due to maritime disruptions in the Strait of Hormuz.\n• <b>What is next:</b> With the U.S. dispatching a third aircraft carrier and domestic political pressure mounting after midterm losses, the fragile status quo leaves open the constant threat of renewed escalation.",
-    "linkedInPost": "Washington's strategic pivot toward maintaining the status quo in the Iran conflict carries profound economic externalities for the Gulf region. While U.S. naval escorts near Oman's coastline permit partial oil exports, vital trade routes and pre-war production levels for liquefied natural gas, fertilizer, and aluminum remain severely disrupted.\n\nInstitutional investors must evaluate the compounding risks of regional economic contractions, highlighted by the IMF's latest assessments showing double-digit GDP declines across multiple Gulf states. Long-term supply chain stability in the Middle East remains fundamentally unaddressed by current military postures.\n\nSource: NPR World\n\n#GlobalEconomy #Geopolitics #Blindspot",
-    "blueskyPost": "Trump says no deal with Iran is needed, betting on a shaky status quo. But IMF data shows Gulf economies shrinking up to 16% as maritime chokeholds persist. #Geopolitics #Blindspot",
-    "copies": {
-      "facebook": "President Donald Trump has dismissed the necessity of a diplomatic settlement with Tehran, pointing to billions of frozen Iranian dollars as Washington settles into a protracted holding pattern nine months into the war.\n\nYet the official narrative of containment hides a deteriorating reality on the ground. According to the International Monetary Fund, Gulf Arab states are trapped in an economic recession, with Kuwait, Qatar, and Iraq contracting roughly 16% this year, while critical supply lines through the Strait of Hormuz remain effectively paralyzed.\n\nHow long can Gulf states sustain an economic contraction of this magnitude while Washington relies on an indefinite holding strategy? #Geopolitics #MiddleEast #Blindspot",
-      "telegram": "<b>TRUMP PIVOTS TO STATUS QUO AS IRAN WAR DRAGS ON</b>\n\n• <b>What happened:</b> Nine months into the war with Iran, President Trump dismissed the need for a diplomatic deal, citing billions in frozen Iranian funds and pointing to a strategy of maintaining the current economic pressure.\n• <b>Why it matters:</b> While Washington frames the holding pattern as stable, the International Monetary Fund reports that Gulf economies like Kuwait, Qatar, and Iraq are contracting by 16% this year due to maritime disruptions in the Strait of Hormuz.\n• <b>What is next:</b> With the U.S. dispatching a third aircraft carrier and domestic political pressure mounting after midterm losses, the fragile status quo leaves open the constant threat of renewed escalation.",
-      "bluesky": "Trump says no deal with Iran is needed, betting on a shaky status quo. But IMF data shows Gulf economies shrinking up to 16% as maritime chokeholds persist. #Geopolitics #Blindspot",
-      "linkedIn": "Washington's strategic pivot toward maintaining the status quo in the Iran conflict carries profound economic externalities for the Gulf region. While U.S. naval escorts near Oman's coastline permit partial oil exports, vital trade routes and pre-war production levels for liquefied natural gas, fertilizer, and aluminum remain severely disrupted.\n\nInstitutional investors must evaluate the compounding risks of regional economic contractions, highlighted by the IMF's latest assessments showing double-digit GDP declines across multiple Gulf states. Long-term supply chain stability in the Middle East remains fundamentally unaddressed by current military postures. #GlobalEconomy #Geopolitics #Blindspot"
-    },
-    "article": {
-      "slug": "trump-bets-fragile-status-quo-war-qies",
-      "title": "Trump bets on a fragile status quo as the war with Iran strains Gulf economies",
-      "dek": "Nine months into the conflict, Washington has abandoned immediate plans for military strikes or negotiations. Beneath the surface, Gulf states are paying a heavy economic price.",
-      "keyFacts": [
-        "Nine months have passed since the outbreak of the war with Iran.",
-        "Kuwait, Qatar, and Iraq economies are contracting approximately 16% this year, according to the IMF.",
-        "Bahrain's economy is down 11% as a result of the war.",
-        "The U.S. is deploying a third aircraft carrier and thousands of troops to the region."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "President Donald Trump has signaled a major shift in Washington's approach to the ongoing war with Iran, stating that the United States no longer requires a diplomatic settlement. Writing on social media, Trump pointed to billions of dollars of Iranian funds frozen in overseas accounts as justification for abandoning negotiations.",
-            "This pivot away from potential deals follows political setbacks both domestically and abroad. In the United States, the ruling party lost its congressional majority in midterm elections, with Vice President JD Vance attributing the losses to voter dissatisfaction regarding the war and ties to Israel. Meanwhile, Israeli Prime Minister Benjamin Netanyahu faces the prospect of losing power following elections."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "Diplomatic efforts led by Qatari mediators have stalled. According to NPR and regional reporting, Trump met with Qatar's prime minister at the White House and noted that Gulf Arab allies currently prefer the continuation of economic pressure on Tehran. Although Trump previously threatened rapid, intense strikes against Iranian targets, those options have been reevaluated in light of electoral realities and domestic political friction.",
-            "On the ground, the conflict has fundamentally disrupted regional commerce. Iranian forces continue to enforce new navigation rules in the Strait of Hormuz, forcing the U.S. military to escort oil tankers along alternative routes close to Oman's coastline."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "Mainstream analysis often frames the current U.S. posture as a controlled containment strategy. However, the blind spot lies in the severe structural damage inflicted upon America's own regional partners. While naval escorts assist oil tankers, they fail to restore pre-war production levels for critical commodities such as liquefied natural gas, fertilizer, and aluminum, nor do they allow neighboring economies to properly stock their ports.",
-            "According to data from the International Monetary Fund, Gulf Arab states are suffering deep economic contractions despite elevated global oil prices. Kuwait, Qatar, and Iraq are seeing their economies contract by approximately 16% this year, while Bahrain's output is down 11%. The status quo is not a stable plateau; it is an economic drain on dependent allied states."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "The primary beneficiaries of the current holding pattern are hardline elements within Tehran who continue to project asymmetric power through maritime chokeholds and domestic military showcases, such as the unveiling of a new underground missile production site. Conversely, Gulf economies bear the heaviest direct costs through prolonged recessionary pressures and trade blockades.",
-            "Washington maintains military leverage through the dispatch of a third aircraft carrier and thousands of additional troops, keeping the option of future escalation alive while insulating itself from immediate diplomatic demands."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "Observers should monitor the political transitions in Israel and the domestic legislative battles in Washington, both of which could constrain or liberate executive war powers. Furthermore, senior UAE diplomat Anwar Gargash warned in Abu Dhabi that the region must prepare for a prolonged period of uncertainty where neither decisive resolution nor regional stability can be guaranteed.",
-            "Any shift in the security posture around the Strait of Hormuz or further deterioration in Gulf GDP metrics will serve as primary indicators of whether the shaky status quo can hold."
-          ]
-        }
-      ],
-      "tags": [
-        "Geopolitics",
-        "Iran",
-        "Middle East",
-        "Global Economy",
-        "Blindspot"
-      ],
-      "sources": [
-        {
-          "name": "NPR World",
-          "title": "What's Trump's strategy now with Iran? To keep things as they are",
-          "url": "https://www.npr.org/2026/11/13/g-s1-153578/whats-trumps-strategy-now-with-iran-to-keep-things-as-they-are"
-        },
-        {
-          "name": "NPR",
-          "title": "What's Trump's strategy now with Iran? To keep things as they are",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcXIwbkFRM3dlZktvS0VBdHVLQURXY28xdmxYVnNnUUk3Sy1RRmd0dTNBeFhWS29TVVM1RVh3aGd5cmpObC1naWw4a25qTXRPOTRndFY0REw5UlY4d2tlR1dzMFNhbmlXc0NHSXMwWVpZcFZhOE1vQllfT3ZWZXU1X00wLWhiRnNPdmdnQnI4SUJrb0Q5eHRPRmlKYzg1akt0U0ZnM29LejY?oc=5"
-        },
-        {
-          "name": "Bloomberg.com",
-          "title": "Trump Bets Shaky Iran Status Quo Will Hold After Midterm Loss",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVE8zbG1nOS1wbW9jblRMemdVSHZsbkFteVloZWxhZWJJS3pSTWc0VjlFTXd5YVRsSFJmV1JBTW8zRUVReWdzWlBjMzdyRTdvWkNmd2RWcWY5SFVMbFhKeUNpM1pOUlNUR25lZzNQX3EzWVUtZF9rajBuV0dxYkdsQS00N2xLaFJWTE5SY0dNdDV5V0dZRldUZ1NrM3JiRkYwalZFcnVraWgzU2hCWHc5NkpB?oc=5"
-        },
-        {
-          "name": "The New York Times",
-          "title": "Trump Signals New Strategy on Iran: A Waiting Game",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51bnYyZ0xDaHVCc05TYXYxdDlPME5fNmNfbklWSm9GMk53TTJHdnhGMm1JQWZyR0VHZ0VZQlhFdzZyVmFnRm9QdmNocUJ2OXJLUGgwenNPb2dsbTFqRU5RYVJISVFlLWducVRCTzhRaXN5dXZMalU4MnJFWQ?oc=5"
-        },
-        {
-          "name": "Iran International",
-          "title": "Trump shifts Vance away from Iran talks, says deal unnecessary",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CdEFTa3hHRlZmejA4NjZWLUJ1QWtDanRlbU5wSzk0OWcwVG5yT04yTzJldGh4aTNTbXIwUElwNE0tcjJUaC1wbldMVzJReUt1SXc?oc=5"
-        }
-      ],
-      "wordCount": 528
-    },
-    "videoScript": {
-      "hook": "President Trump says the United States no longer needs a deal with Iran.",
-      "beats": [
-        "Nine months into the war, Washington is banking on a holding strategy to keep regional pressure intact.",
-        "Yet the International Monetary Fund reports that Gulf economies like Kuwait, Qatar, and Iraq are contracting 16% this year.",
-        "The real blind spot is that while oil tankers get escorts, regional trade remains choked in a silent recession."
-      ],
-      "close": "Read the full analysis at the link in our bio."
-    },
-    "rawImageUrl": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i0aAbL5eiGO8/v1/1200x800.jpg",
-    "status": "published",
-    "createdAt": "2026-11-13T20:51:59.868Z",
-    "cardImageUrl": "/news-cards/news-s4eeddvpp-1794603119868.jpg",
-    "reelCoverUrl": "/news-cards/news-s4eeddvpp-1794603120564-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-s4eeddvpp-1794603121292-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/trump-bets-fragile-status-quo-war-qies/",
-    "publishedAt": "2026-11-13T22:58:10.711Z"
   }
 ]
