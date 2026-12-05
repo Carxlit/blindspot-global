@@ -316,9 +316,39 @@
     "https://www.dw.com/es/incendio-en-un-túnel-vial-causa-26-muertos-en-el-este-de-china/a-80147413?maca=spa-rss-sp-all-1122-rdf",
     "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
     "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
-    "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxORTJnc1gtWkhjLUN0WEp0SEl3VzNEdDVvMkF0MGdVYVRWYWZkeVFUWGVEYWZ5Z0pBMGZ6RTlmVlU5U2xNZVBnZjk2SS1IeHRndEhrd3hpOXEwcWo5YUctM29fN3RwY0YtNUQ1SURNb21Id1RwbTQ2bURzWHNGWmwtb3A2U09UVFN4eXNCNUNHeUhzdjlBcDlGeHYtbl9OZw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "SUPREME COURT CLEARS FIRST MILITARY EXECUTION IN SIXTY-FIVE YEARS",
+      "normalizedTokens": [
+        "supreme",
+        "court",
+        "clears",
+        "first",
+        "military",
+        "execution",
+        "sixty",
+        "five",
+        "years"
+      ],
+      "date": "2026-12-05T23:06:15.258Z"
+    },
+    {
+      "title": "US Supreme Court clears way for Fort Hood shooter's execution",
+      "normalizedTokens": [
+        "supreme",
+        "court",
+        "clears",
+        "way",
+        "fort",
+        "hood",
+        "shooter",
+        "execution"
+      ],
+      "date": "2026-12-05T23:06:15.256Z"
+    },
     {
       "title": "ANTHROPIC INVESTOR JAAN TALLINN WARNS OF AI EXTINCTION RISKS",
       "normalizedTokens": [
@@ -7237,31 +7267,6 @@
         "ucrania"
       ],
       "date": "2026-11-13T18:29:20.388Z"
-    },
-    {
-      "title": "MICROSOFT RESTORES SERVICES AFTER 18-HOUR GLOBAL OUTAGE",
-      "normalizedTokens": [
-        "microsoft",
-        "restores",
-        "services",
-        "hour",
-        "global",
-        "outage"
-      ],
-      "date": "2026-11-13T17:35:31.844Z"
-    },
-    {
-      "title": "Los servicios de Microsoft retoman la normalidad tras una caída global de más de 18 horas",
-      "normalizedTokens": [
-        "servicios",
-        "microsoft",
-        "retoman",
-        "normalidad",
-        "caida",
-        "global",
-        "horas"
-      ],
-      "date": "2026-11-13T17:35:31.844Z"
     }
   ]
 }
