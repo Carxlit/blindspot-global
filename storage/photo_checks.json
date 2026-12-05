@@ -1868,5 +1868,10 @@
     "relevant": false,
     "reason": "The image shows hostage posters in Israel related to the October 7, 2023 attacks, while the story is about a hostage crisis involving mining workers in Pakistan.",
     "at": "2026-12-05T06:31:41.806Z"
+  },
+  "5af8373cdfad430d:pkehfjfbk": {
+    "relevant": true,
+    "reason": "The image depicts Jaan Tallinn, the Anthropic investor named in the main headline.",
+    "at": "2026-12-05T12:13:30.667Z"
   }
 }

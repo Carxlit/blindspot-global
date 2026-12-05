@@ -315,9 +315,37 @@
     "https://www.france24.com/es/video/20261205-francia-rinde-homenaje-a-las-v%C3%ADctimas-del-atentado-racista-del-23-de-octubre-en-trappes",
     "https://www.dw.com/es/incendio-en-un-túnel-vial-causa-26-muertos-en-el-este-de-china/a-80147413?maca=spa-rss-sp-all-1122-rdf",
     "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
-    "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan"
+    "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
+    "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "ANTHROPIC INVESTOR JAAN TALLINN WARNS OF AI EXTINCTION RISKS",
+      "normalizedTokens": [
+        "anthropic",
+        "investor",
+        "jaan",
+        "tallinn",
+        "warns",
+        "extinction",
+        "risks"
+      ],
+      "date": "2026-12-05T12:13:34.546Z"
+    },
+    {
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "normalizedTokens": [
+        "keep",
+        "human",
+        "control",
+        "risk",
+        "extinction",
+        "anthropic",
+        "investor",
+        "warns"
+      ],
+      "date": "2026-12-05T12:13:34.539Z"
+    },
     {
       "title": "US ECONOMY UNEXPECTEDLY LOSES 6,000 JOBS AHEAD OF FED DECISION",
       "normalizedTokens": [
@@ -7234,38 +7262,6 @@
         "horas"
       ],
       "date": "2026-11-13T17:35:31.844Z"
-    },
-    {
-      "title": "UKRAINE FIRES NEARLY 1,200 DRONES AT RUSSIA IN MASSIVE STRIKE",
-      "normalizedTokens": [
-        "ukraine",
-        "fires",
-        "nearly",
-        "200",
-        "drones",
-        "russia",
-        "massive",
-        "strike"
-      ],
-      "date": "2026-11-13T16:41:50.560Z"
-    },
-    {
-      "title": "Ukraine fires nearly 1,200 drones at Russia as U.S.-led talks consider wider European security",
-      "normalizedTokens": [
-        "ukraine",
-        "fires",
-        "nearly",
-        "200",
-        "drones",
-        "russia",
-        "led",
-        "talks",
-        "consider",
-        "wider",
-        "european",
-        "security"
-      ],
-      "date": "2026-11-13T16:41:50.558Z"
     }
   ]
 }

@@ -1,5 +1,107 @@
 [
   {
+    "slug": "anthropic-investor-jaan-tallinn-calls-ai-fs6o",
+    "path": "news/anthropic-investor-jaan-tallinn-calls-ai-fs6o/",
+    "title": "Anthropic Investor Jaan Tallinn Calls for AI Moratorium Over Human Extinction Risks",
+    "headline": "ANTHROPIC INVESTOR JAAN TALLINN WARNS OF AI EXTINCTION RISKS",
+    "dek": "Skype co-founder Jaan Tallinn warns that recursive AI self-improvement is outpacing public governance. Beneath existential warnings lies a broader battle over regulatory capture and state control.",
+    "category": "TECHNOLOGY & AI",
+    "sourceName": "BBC Technology",
+    "image": "img/anthropic-investor-jaan-tallinn-calls-ai-fs6o.jpg",
+    "photo": "img/anthropic-investor-jaan-tallinn-calls-ai-fs6o-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "n2RKXzE1OOU",
+      "title": "Anthropic investor calls for global AI regulations or risk extinction",
+      "channel": "Max Herrera"
+    },
+    "publishedAt": "2026-12-05T12:13:34.330Z",
+    "article": {
+      "slug": "anthropic-investor-jaan-tallinn-calls-ai-fs6o",
+      "title": "Anthropic Investor Jaan Tallinn Calls for AI Moratorium Over Human Extinction Risks",
+      "dek": "Skype co-founder Jaan Tallinn warns that recursive AI self-improvement is outpacing public governance. Beneath existential warnings lies a broader battle over regulatory capture and state control.",
+      "keyFacts": [
+        "Jaan Tallinn, co-founder of Skype and the Centre for the Study of Existential Risk, was an early investor in both Anthropic and Google DeepMind.",
+        "Tallinn called for an immediate moratorium on training advanced AI models during an interview on BBC's Sunday with Laura Kuenssberg.",
+        "The Trump administration intervened to halt the public release of an advanced model developed by Anthropic.",
+        "Tallinn warned that AI capabilities are accelerating exponentially as models are increasingly used to develop more powerful AI systems without human involvement."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Technology investor and Skype co-founder Jaan Tallinn warned that failure to regulate artificial intelligence could result in human extinction within years. Speaking on BBC's Sunday with Laura Kuenssberg, Tallinn asserted that state leaders have failed to comprehend the trajectory of exponential AI advancement.",
+            "Tallinn, an early backer of frontier AI entities Anthropic and Google DeepMind, urged governments to institute a binding moratorium on training next-generation models. He argued that current systems should remain in active use while regulatory frameworks are established to manage further capability escalations."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Tallinn, who co-founded the Centre for the Study of Existential Risk at the University of Cambridge, joins a growing number of industry insiders raising alarms over unconstrained development. State responses to the rapid expansion of AI technology remain highly fragmented across global jurisdictions.",
+            "According to reports by the BBC, government approaches range from light-touch regulatory regimes designed to spur commercial investment to direct national security enforcement. Tallinn referenced actions by the Trump administration to prevent the public distribution of an advanced Anthropic model as evidence of necessary state-level intervention."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While public debates focus primarily on existential threat scenarios, mainstream reporting overlooks the market dynamics of proposed training pauses. Demands for an industry-wide moratorium favor established market leaders like Anthropic and DeepMind, which already command significant computational infrastructure and frontier model weights.",
+            "Imposing a freeze on high-capacity training runs creates substantial barriers to entry for smaller labs and open-source developers. Furthermore, as systems are increasingly applied to automate their own code generation and architecture, recursive acceleration threatens to bypass standard auditing mechanisms entirely."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The primary beneficiaries of strict state-enforced training restrictions are well-capitalized frontier laboratories and national defense establishments. Leading developers consolidate market share while aligning their deployment pipelines with state security requirements.",
+            "Conversely, smaller competitors, open-source researchers, and regulatory bodies bear the operational burden. Lacking direct access to proprietary lab environments, public institutions remain reliant on self-reported data from the very entities they seek to oversee."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Future developments will center on whether major powers formalize regulatory caps on compute allocation or maintain light-touch frameworks to preserve geopolitical competitiveness.",
+            "Additionally, direct executive restrictions on private model releases will indicate the extent to which national security imperatives take priority over open commercial markets."
+          ]
+        }
+      ],
+      "tags": [
+        "Artificial Intelligence",
+        "Jaan Tallinn",
+        "Anthropic",
+        "Tech Policy",
+        "AI Governance"
+      ],
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5"
+        },
+        {
+          "name": "X",
+          "title": "🇺🇸 Anthropic investor: Keep AI under human control or risk extinction Jaan Tallinn's biggest concern is that AI is increasingly being used to develop more powerful AI, accelerating its own advancement and potentially taking the process beyond human control.",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14TFFxQjNEamE5NVl3Rm9nN2JBSVNqMU9MdjBaX0pYVWhOMHhEQjdQUDF5ZEl2X3RzSmJRZnRoU2NsbzRCdmNPQ1U4ckgtZmI5TzU5LUZSb0J5Yk83eGZQWmxVTjhCWE5YY1pnRw?oc=5"
+        },
+        {
+          "name": "The Tech Buzz",
+          "title": "Anthropic Investor Warns: AI Extinction Risk Within Years",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaGI2NVJwRnBSQjMxTTlWSFhYSUZIQzZkZFpjNm9wRVlYdmpzelFtUXB4UEtHV0JhVGhHak9kVlNNQWFLejlGcjRiYjMwQUxLMXJoZGN6Z2E3SXZiaUxCQXRzTE1jMkRFZVZRYng0NW5iT0lfNS1IMzBzREVoOFByajZfZFdqQ0liLVkzV20xU2hIb2M?oc=5"
+        },
+        {
+          "name": "Free Press Kashmir",
+          "title": "Anthropic investor warns AI could threaten humanity with extinction",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQm94ZVVhSm4zc2VMcGdaNmsxeGxBQWdiZmcxQWhsRzZhMkM4d3JwV1pXWVJNMlIyd1NkMlVYTGJyNk9OcnNEazJaZGhrNGVaeGZRcnhoSXoyeWZqc0M3aHJUdlFXOFFkOEV6azZkWXVyQXIxQ1NhRmFBbVdqakNzLWdsMkNrQ1RpSURVdzVFcFdhSnFlemdxQi1WVDlVNS1mbjRkWXlfLTM0UlVMTTB2aEt6Y9IBswFBVV95cUxQQm94ZVVhSm4zc2VMcGdaNmsxeGxBQWdiZmcxQWhsRzZhMkM4d3JwV1pXWVJNMlIyd1NkMlVYTGJyNk9OcnNEazJaZGhrNGVaeGZRcnhoSXoyeWZqc0M3aHJUdlFXOFFkOEV6azZkWXVyQXIxQ1NhRmFBbVdqakNzLWdsMkNrQ1RpSURVdzVFcFdhSnFlemdxQi1WVDlVNS1mbjRkWXlfLTM0UlVMTTB2aEt6Yw?oc=5"
+        }
+      ],
+      "wordCount": 393
+    },
+    "blindSpot": "While high-profile warnings frame training moratoriums as urgent public safety measures, mandatory pauses inherently protect incumbent tech leaders by locking in their technological advantages. Furthermore, actions like state interventions halting model releases demonstrate how national security apparatuses are quietly absorbing frontier AI governance."
+  },
+  {
     "slug": "hostage-crisis-canadian-run-reko-diq-mine-tusp",
     "path": "news/hostage-crisis-canadian-run-reko-diq-mine-tusp/",
     "title": "Hostage crisis at Canadian-run Reko Diq mine exposes Pakistan investment risks",
