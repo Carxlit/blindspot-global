@@ -307,9 +307,41 @@
     "https://www.japantimes.co.jp/news/2026/12/04/japan/crime-legal/fukuoka-arson-attack-trial/",
     "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
     "https://www.japantimes.co.jp/news/2026/12/04/world/politics/ukrainian-ballerina/",
-    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXp2cUpab09pWmJLajdlSWNBTjJOUGRjeWc1WERBQkRwMXU5clpDR0JmZmJvdXYtQUJIZUF0cDN1NkRjWlh2d2hSMGR1ckxNb0xPeVJTbTVYcVBxUVJ2d0FpSi1Wb2ZKM3BFUkY3blVCWUQ3UmRZajUxTTI3clctUzBBRHFlVnZJa3FxcGt4NWJQMjJieUpZaUxXZzI3WVlvdWIzbA?oc=5"
+    "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXp2cUpab09pWmJLajdlSWNBTjJOUGRjeWc1WERBQkRwMXU5clpDR0JmZmJvdXYtQUJIZUF0cDN1NkRjWlh2d2hSMGR1ckxNb0xPeVJTbTVYcVBxUVJ2d0FpSi1Wb2ZKM3BFUkY3blVCWUQ3UmRZajUxTTI3clctUzBBRHFlVnZJa3FxcGt4NWJQMjJieUpZaUxXZzI3WVlvdWIzbA?oc=5",
+    "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization"
   ],
   "processedSignatures": [
+    {
+      "title": "FBI INTERVIEWS EX-USAID STAFF FOLLOWING WHITE HOUSE DOCUMENT LEAK",
+      "normalizedTokens": [
+        "fbi",
+        "interviews",
+        "usaid",
+        "staff",
+        "following",
+        "white",
+        "house",
+        "document",
+        "leak"
+      ],
+      "date": "2026-12-05T00:10:50.949Z"
+    },
+    {
+      "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+      "normalizedTokens": [
+        "fbi",
+        "interviews",
+        "former",
+        "usaid",
+        "officials",
+        "documents",
+        "newly",
+        "posted",
+        "agency",
+        "website"
+      ],
+      "date": "2026-12-05T00:10:50.947Z"
+    },
     {
       "title": "WALL STREET PREPARES FOR 23-HOUR DAILY TRADING SYSTEM",
       "normalizedTokens": [
@@ -7224,32 +7256,6 @@
         "volgogrado"
       ],
       "date": "2026-11-13T08:17:18.003Z"
-    },
-    {
-      "title": "GRETA THUNBERG REAPPEARS AT COP31 TO CONDEMN GOVERNMENTS",
-      "normalizedTokens": [
-        "greta",
-        "thunberg",
-        "reappears",
-        "cop31",
-        "condemn",
-        "governments"
-      ],
-      "date": "2026-11-13T06:31:52.693Z"
-    },
-    {
-      "title": "The planet ‘is being killed’, Greta Thunberg tells Cop31 climate summit",
-      "normalizedTokens": [
-        "planet",
-        "killed",
-        "greta",
-        "thunberg",
-        "tells",
-        "cop31",
-        "climate",
-        "summit"
-      ],
-      "date": "2026-11-13T06:31:52.688Z"
     }
   ]
 }

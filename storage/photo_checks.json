@@ -1808,5 +1808,20 @@
     "relevant": true,
     "reason": "The photo shows a trader on the floor of a Wall Street stock exchange using a tablet, directly illustrating trading activity on Wall Street.",
     "at": "2026-12-04T23:05:35.415Z"
+  },
+  "e3e9ddac9f21f81c:9rz9c4guc": {
+    "relevant": false,
+    "reason": "The image shows workers carrying sacks of USAID food aid, rather than FBI agents interviewing former USAID officials regarding a document leak.",
+    "at": "2026-12-05T00:10:30.407Z"
+  },
+  "0260884d1d7615aa:9rz9c4guc": {
+    "relevant": false,
+    "reason": "The image features Elon Musk, who is not part of the story, and shows a staged or AI-generated arrest scene rather than actual FBI interviews.",
+    "at": "2026-12-05T00:10:43.592Z"
+  },
+  "2a6e9beb862b93b7:9rz9c4guc": {
+    "relevant": true,
+    "reason": "The image shows a screenshot of the USAID Files website publishing internal agency documents, directly illustrating the document leak referenced in the story.",
+    "at": "2026-12-05T00:10:48.959Z"
   }
 }
