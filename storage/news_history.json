@@ -313,9 +313,38 @@
     "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcUpfbDFRU3lCd2hlb09keVFtUlh3Qk9OZ2JiMUZLWWxfcnBYSEUyWWNOQ1pqNUdYSnRlMUVQSXpaWWtJeU5SMk1yMkdMazE5MkgzYlg1QkhoN2F1aXM3cW5XdjhRTkR4cUpWWTV6MGVYSHJ1VVZ3Vy1fVUNfSFhieXg3QWNfdThLdkZRVUQyMlllVG9mN3RoTVdnc3RTOFY5aURjUA?oc=5",
     "https://www.france24.com/es/video/20261205-francia-rinde-homenaje-a-las-v%C3%ADctimas-del-atentado-racista-del-23-de-octubre-en-trappes",
-    "https://www.dw.com/es/incendio-en-un-túnel-vial-causa-26-muertos-en-el-este-de-china/a-80147413?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/incendio-en-un-túnel-vial-causa-26-muertos-en-el-este-de-china/a-80147413?maca=spa-rss-sp-all-1122-rdf",
+    "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "RUSSIAN BALLISTIC STRIKES ON KYIV TEST AIR DEFENSES",
+      "normalizedTokens": [
+        "russian",
+        "ballistic",
+        "strikes",
+        "kyiv",
+        "test",
+        "air",
+        "defenses"
+      ],
+      "date": "2026-12-05T06:16:47.298Z"
+    },
+    {
+      "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+      "normalizedTokens": [
+        "two",
+        "people",
+        "killed",
+        "least",
+        "wounded",
+        "russian",
+        "missile",
+        "attack",
+        "kyiv"
+      ],
+      "date": "2026-12-05T06:16:47.296Z"
+    },
     {
       "title": "HIGHWAY TUNNEL FIRE KILLS TWENTY-SIX IN EASTERN CHINA",
       "normalizedTokens": [
@@ -7233,36 +7262,6 @@
         "house"
       ],
       "date": "2026-11-13T14:19:39.515Z"
-    },
-    {
-      "title": "GLOBAL MICROSOFT OUTAGE EXPOSES DANGEROUS SINGLE POINT OF FAILURE",
-      "normalizedTokens": [
-        "global",
-        "microsoft",
-        "outage",
-        "exposes",
-        "dangerous",
-        "single",
-        "point",
-        "failure"
-      ],
-      "date": "2026-11-13T13:21:40.749Z"
-    },
-    {
-      "title": "Microsoft outage live: millions still affected as disruption stretches beyond 18 hours",
-      "normalizedTokens": [
-        "microsoft",
-        "outage",
-        "live",
-        "millions",
-        "still",
-        "affected",
-        "disruption",
-        "stretches",
-        "beyond",
-        "hours"
-      ],
-      "date": "2026-11-13T13:21:40.748Z"
     }
   ]
 }

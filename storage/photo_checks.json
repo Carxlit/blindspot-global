@@ -1853,5 +1853,10 @@
     "relevant": false,
     "reason": "The image shows firefighters extinguishing burning cars on a city street, whereas the headline refers to a highway tunnel fire in China.",
     "at": "2026-12-05T05:46:43.009Z"
+  },
+  "20a44b15369ea7d1:87gymw2ny": {
+    "relevant": true,
+    "reason": "The image depicts the aftermath of a ballistic strike in Kyiv, showing a local resident amidst the destruction, directly illustrating the human impact of the attack mentioned in th",
+    "at": "2026-12-05T06:16:44.320Z"
   }
 }

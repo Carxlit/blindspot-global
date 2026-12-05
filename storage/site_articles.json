@@ -1,5 +1,107 @@
 [
   {
+    "slug": "russian-ballistic-strikes-kyiv-expose-mounting-8b0m",
+    "path": "news/russian-ballistic-strikes-kyiv-expose-mounting-8b0m/",
+    "title": "Russian ballistic strikes on Kyiv expose mounting attrition and shifting diplomatic currents",
+    "headline": "RUSSIAN BALLISTIC STRIKES ON KYIV TEST AIR DEFENSES",
+    "dek": "Recent missile attacks on the Ukrainian capital leave multiple dead and wounded as Moscow targets energy infrastructure ahead of winter. Beneath the immediate destruction lies a quiet diplomatic recalibration in Washington.",
+    "category": "GEOPOLITICS",
+    "sourceName": "Al Jazeera",
+    "image": "img/russian-ballistic-strikes-kyiv-expose-mounting-8b0m.jpg",
+    "photo": "img/russian-ballistic-strikes-kyiv-expose-mounting-8b0m-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "nm_CgH93-Rk",
+      "title": "At least four people killed as Russian strike hits shopping mall in Kyiv",
+      "channel": "Kanal13",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-05T06:16:47.117Z",
+    "article": {
+      "slug": "russian-ballistic-strikes-kyiv-expose-mounting-8b0m",
+      "title": "Russian ballistic strikes on Kyiv expose mounting attrition and shifting diplomatic currents",
+      "dek": "Recent missile attacks on the Ukrainian capital leave multiple dead and wounded as Moscow targets energy infrastructure ahead of winter. Beneath the immediate destruction lies a quiet diplomatic recalibration in Washington.",
+      "keyFacts": [
+        "At least two people were killed and between 11 and 12 wounded in Friday evening ballistic missile strikes on Kyiv.",
+        "Wounded victims included two 16-year-old boys, according to Kyiv Mayor Vitali Klitschko.",
+        "Thursday's strike on an Obolon shopping centre killed at least four people and hospitalized 20.",
+        "US Secretary of State Marco Rubio warned on Wednesday of a growing risk that the war would spread to Poland and neighboring countries."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "At least two people were killed and a dozen others injured after Russian ballistic missiles struck the Ukrainian capital on Friday evening, according to city officials and Mayor Vitali Klitschko. The strikes followed days of sustained aerial bombardment across Kyiv, including a Thursday attack on a shopping centre in the northern district of Obolon that left four dead and 20 hospitalized.",
+            "Friday's assault also involved drone debris falling on a central roadway near a pharmacy, damaging an administrative building and wounding four individuals. Mayor Klitschko noted that residents, including children, were believed trapped under rubble at two sites on the east side of the Dnipro River as emergency services scrambled to respond."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "According to regional reporting, Moscow has systematically intensified its aerial bombardments of Ukraine as winter sets in, focusing heavily on the country's energy network to maximize civilian hardship. The broader conflict approaches its fifth year with diplomatic pathways gridlocked.",
+            "Speaking on Wednesday, US Secretary of State Marco Rubio warned of a growing risk that the conflict could spread beyond Ukraine's borders, pointing to errant missiles and drones landing in Poland and other neighboring nations."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While daily reporting understandably fixates on casualty counts, hospital admissions, and air defense interception rates, mainstream coverage frequently detaches these tactical bombings from simultaneous diplomatic maneuvers. Washington has quietly moved to warm its ties with Moscow even as peace efforts remain deadlocked.",
+            "This divergence suggests that the intensification of winter strikes is not merely a tactical escalation by Russia, but a test of endurance designed to soften negotiating stances while Western backing shows subtle signs of fatigue and re-evaluation."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The immediate losers are Ukrainian civilians bearing the brunt of infrastructure destruction and urban missile impacts during freezing temperatures. On the geopolitical ledger, the Kremlin stands to gain leverage if relentless attrition successfully fractures Western unity.",
+            "Conversely, traditional transatlantic hardliners who favor unconditional, long-term military underwriting find their strategy increasingly complicated by Washington's diplomatic overtures toward Moscow."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Observers should monitor the frequency and payload capacity of subsequent strikes on Ukraine's remaining power grid nodes as temperatures drop further. Simultaneously, any concrete shifts in US diplomatic messaging or backchannel communications with Moscow will offer vital clues regarding the longevity of Western financial and military commitments."
+          ]
+        }
+      ],
+      "tags": [
+        "Geopolitics",
+        "Ukraine",
+        "Russia",
+        "Energy",
+        "Diplomacy"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+          "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
+        },
+        {
+          "name": "Kyiv Post",
+          "title": "2 Killed, 12 Wounded in Russian Ballistic Attack on Kyiv",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBHTDBQcUZncmUwaDVBem1oRi05Umpwbkd6S0EtOU5wY3R2em5CSHEzMFpURjZkaU1JZ2Vxbmd1V1lIY0hpbXUzYWVVaw?oc=5"
+        },
+        {
+          "name": "Charlotte Observer",
+          "title": "Russian missile attack kills two, injures at least 11 in Kyiv, officials say",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPby0tcnhTcFR0ZDJBZ1dMVm9ob1dRMENHUU5ISW93UnZSMDQxQXJJVlJ2bWN6TEtMVVU0VGxEbk1nMVNuczhsbkJHUE5TTWZjbTBtRUVMRWJHV0ZpcTRPZTRhU2hVSmVmMXRTV18tTDJFNXVydXR3MUZHbXFia2lrajZxWXU4dw?oc=5"
+        },
+        {
+          "name": "Українські Національні Новини (УНН)",
+          "title": "Attack on Kyiv: at least two killed and 12 injured",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmUHJ0aTJQMjdwYjNTNjhsZjF5S2pnanIwYkdoT0tWWEtTd2Z2RUhJMXV1dVVlMnlYREhEQzJ2dTFSYVJCYjE4OGJ4Y1QyTnk1OUZNaUJrYm1GTjZIZ002TWpWVnRNZTdKcWxnYjZZWXZ1X3RqSGhBRGJJZlbSAXtBVV95cUxQTXNjLVd3NU9wQThwVGJOcXFTWUR2ZS02aWVnQUROajREbkE2UTZ1MjdBS3pPNGwzVTlkTHlDbEdheEZVZGNTRDBoUmtQRDlvTElLMzFGTWdmUWE3aDJlV3BLLXBsTFphdDFuRUNqN0xWbU9uVDlkSnZTdnc?oc=5"
+        },
+        {
+          "name": "The Kyiv Independent",
+          "title": "At least 11 killed, 77 injured in Russian attacks across Ukraine over past day, as Moscow ramps up strikes on Ukrainian energy infrastructure",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPS1FtbjZRU0EtWXE5QmhicS1LWlhzblBiVWxPekp2WXg1ZVJXakloTGQ2aWFMWXFNQWw1VHhHVnJxSkp6UURQYkc3Y2xvdDYtWGFyVGRTbmk0M1lVdDVURjkxdmp5UTlsbTRfT1VnYlZyWUJXbDU4TzMyYVU5cFA5ZlVIRW9CWGlGWFJGN1ZZcnBQQmFpQnk3d3dGOXdLN0lWbHBaRDUxU3l5MG1pNzNETDhTQ29uYmY5amFDZGpYMFZCWldnMkVoeURoMjh3UV93X2hFZVpwQm9aUWhIcUZpQ2RBaHZSaTYtSUxOVHhSTjBVWlFIT1I0TmtWcks?oc=5"
+        }
+      ],
+      "wordCount": 400
+    },
+    "blindSpot": "While mainstream coverage focuses on the immediate human toll and winter energy targeting, the strategic pivot in Washington—marked by US Secretary of State Marco Rubio warming ties with Moscow—signals an ongoing erosion of Western backing. This diplomatic shift occurs precisely as Moscow escalates aerial bombardment, testing whether mounting civilian attrition will force a fragmented diplomatic settlement."
+  },
+  {
     "slug": "highway-tunnel-fire-kills-twenty-six-people-8tfd",
     "path": "news/highway-tunnel-fire-kills-twenty-six-people-8tfd/",
     "title": "Highway tunnel fire kills twenty-six people in eastern China",
