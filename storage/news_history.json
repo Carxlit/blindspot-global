@@ -308,9 +308,39 @@
     "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss",
     "https://www.japantimes.co.jp/news/2026/12/04/world/politics/ukrainian-ballerina/",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXp2cUpab09pWmJLajdlSWNBTjJOUGRjeWc1WERBQkRwMXU5clpDR0JmZmJvdXYtQUJIZUF0cDN1NkRjWlh2d2hSMGR1ckxNb0xPeVJTbTVYcVBxUVJ2d0FpSi1Wb2ZKM3BFUkY3blVCWUQ3UmRZajUxTTI3clctUzBBRHFlVnZJa3FxcGt4NWJQMjJieUpZaUxXZzI3WVlvdWIzbA?oc=5",
-    "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization"
+    "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+    "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories"
   ],
   "processedSignatures": [
+    {
+      "title": "NVIDIA CEO CLAIMS MEMORY LOSS IN CONGRESSIONAL CHIP INQUIRY",
+      "normalizedTokens": [
+        "nvidia",
+        "ceo",
+        "claims",
+        "memory",
+        "loss",
+        "congressional",
+        "chip",
+        "inquiry"
+      ],
+      "date": "2026-12-05T01:11:37.184Z"
+    },
+    {
+      "title": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
+      "normalizedTokens": [
+        "jensen",
+        "huang",
+        "recall",
+        "100",
+        "times",
+        "house",
+        "testimony",
+        "other",
+        "takeaways"
+      ],
+      "date": "2026-12-05T01:11:37.175Z"
+    },
     {
       "title": "FBI INTERVIEWS EX-USAID STAFF FOLLOWING WHITE HOUSE DOCUMENT LEAK",
       "normalizedTokens": [
@@ -7223,39 +7253,6 @@
         "action"
       ],
       "date": "2026-11-13T11:02:44.663Z"
-    },
-    {
-      "title": "UKRAINIAN DRONE STRIKES HIT RUSSIAN INDUSTRIAL ZONES AS MOSCOW CLAIMS MASSIVE INTERCEPTIONS",
-      "normalizedTokens": [
-        "ukrainian",
-        "drone",
-        "strikes",
-        "hit",
-        "russian",
-        "industrial",
-        "zones",
-        "moscow",
-        "claims",
-        "massive",
-        "interceptions"
-      ],
-      "date": "2026-11-13T08:17:18.004Z"
-    },
-    {
-      "title": "Mueren cuatro personas en un ataque de Ucrania contra una zona industrial en la región rusa de Volgogrado",
-      "normalizedTokens": [
-        "mueren",
-        "cuatro",
-        "personas",
-        "ataque",
-        "ucrania",
-        "zona",
-        "industrial",
-        "region",
-        "rusa",
-        "volgogrado"
-      ],
-      "date": "2026-11-13T08:17:18.003Z"
     }
   ]
 }

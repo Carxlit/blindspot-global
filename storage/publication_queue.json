@@ -24366,5 +24366,143 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-05T00:10:50.935Z"
+  },
+  {
+    "id": "queue-1796433097157-pie21",
+    "news": {
+      "id": "j3ex3x38w",
+      "originalUrl": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+      "originalTitle": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
+      "sourceName": "MarketWatch",
+      "category": "TECHNOLOGY & AI",
+      "urgencyScore": 84,
+      "headline": "NVIDIA CEO CLAIMS MEMORY LOSS IN CONGRESSIONAL CHIP INQUIRY",
+      "subHeadline": "Transcripts from a private House committee hearing reveal Nvidia CEO Jensen Huang said he did not know or could not recall key details over 200 times. The disclosure comes as the company acknowledges delays in a critical regulatory filing.",
+      "blindSpotAngle": "Corporate amnesia during congressional testimony functions as a calculated legal shield to avoid perjury while obscuring compliance with US export controls on advanced AI hardware. By pairing non-answers with delayed financial filings, tech executives buy time to recalibrate global supply chains away from public oversight.",
+      "facebookPost": "Transcripts from a private House committee interview show Nvidia CEO Jensen Huang answered questions regarding chip sales by stating he did not know or could not recall key details more than 200 times. The release of the testimony occurred alongside an announcement that Nvidia is delaying a crucial regulatory filing.\n\nWhile mainstream outlets highlight the political drama of executive testimony, the underlying reality is a deliberate corporate defense strategy. Facing tightening US sanctions on advanced AI hardware, tech giants are employing strategic amnesia to avoid binding commitments while shielding high-stakes export practices from legislative interference.\n\nWill legislative pressure force greater transparency in semiconductor exports, or will corporate maneuvers continue to outpace Washington regulators?\n\nSource: MarketWatch\n\n#Semiconductors #Nvidia #Blindspot",
+      "telegramPost": "<b>NVIDIA CEO CLAIMS MEMORY LOSS IN CONGRESSIONAL CHIP INQUIRY</b>\n\n• <b>What happened:</b> Transcripts released by the House show Nvidia CEO Jensen Huang claimed lack of knowledge or recollection more than 200 times during a closed-door interview on chip sales, coinciding with a delay in a key company regulatory filing.\n• <b>Why it matters:</b> The refusal to provide explicit details highlights growing friction between sovereign export restrictions and corporate efforts to maintain global AI hardware market dominance.\n• <b>What is next:</b> Expect heightened regulatory scrutiny from House committees and potential disclosure adjustments in Nvidia's upcoming financial filings.",
+      "linkedInPost": "The recent release of Nvidia CEO Jensen Huang's testimony before a House committee—in which he cited a lack of recollection over 200 times—underlines escalating regulatory risks for the global semiconductor industry. Coupled with Nvidia delaying a key regulatory filing, the event signals expanding friction between tech giants and state oversight.\n\nAs Washington tightens export controls on advanced AI chips, corporate leadership faces severe compliance challenges across international supply chains. Strategic evasiveness in congressional hearings reflects the high stakes: navigating federal policy without compromising commercial positioning in key overseas markets.\n\nFor institutional investors and risk management executives, compliance opacity and delayed disclosures represent a growing geopolitical premium on technology stocks.\n\nSource: MarketWatch\n\n#Semiconductors #SupplyChain #Blindspot",
+      "blueskyPost": "Nvidia CEO Jensen Huang cited non-recollection 200 times in House chip testimony, timed alongside a delayed key filing. Corporate amnesia hides deeper export compliance friction. #Blindspot #Semiconductors",
+      "copies": {
+        "facebook": "Transcripts from a private House committee interview show Nvidia CEO Jensen Huang answered questions regarding chip sales by stating he did not know or could not recall key details more than 200 times. The release of the testimony occurred alongside an announcement that Nvidia is delaying a crucial regulatory filing.\n\nWhile mainstream outlets highlight the political drama of executive testimony, the underlying reality is a deliberate corporate defense strategy. Facing tightening US sanctions on advanced AI hardware, tech giants are employing strategic amnesia to avoid binding commitments while shielding high-stakes export practices from legislative interference.\n\nWill legislative pressure force greater transparency in semiconductor exports, or will corporate maneuvers continue to outpace Washington regulators?\n\n#Semiconductors #Nvidia #Blindspot",
+        "telegram": "<b>NVIDIA CEO CLAIMS MEMORY LOSS IN CONGRESSIONAL CHIP INQUIRY</b>\n\n• <b>What happened:</b> Transcripts released by the House show Nvidia CEO Jensen Huang claimed lack of knowledge or recollection more than 200 times during a closed-door interview on chip sales, coinciding with a delay in a key company regulatory filing.\n• <b>Why it matters:</b> The refusal to provide explicit details highlights growing friction between sovereign export restrictions and corporate efforts to maintain global AI hardware market dominance.\n• <b>What is next:</b> Expect heightened regulatory scrutiny from House committees and potential disclosure adjustments in Nvidia's upcoming financial filings.",
+        "bluesky": "Nvidia CEO Jensen Huang cited non-recollection 200 times in House chip testimony, timed alongside a delayed key filing. Corporate amnesia hides deeper export compliance friction. #Blindspot #Semiconductors",
+        "linkedIn": "The recent release of Nvidia CEO Jensen Huang's testimony before a House committee—in which he cited a lack of recollection over 200 times—underlines escalating regulatory risks for the global semiconductor industry. Coupled with Nvidia delaying a key regulatory filing, the event signals expanding friction between tech giants and state oversight.\n\nAs Washington tightens export controls on advanced AI chips, corporate leadership faces severe compliance challenges across international supply chains. Strategic evasiveness in congressional hearings reflects the high stakes: navigating federal policy without compromising commercial positioning in key overseas markets.\n\nFor institutional investors and risk management executives, compliance opacity and delayed disclosures represent a growing geopolitical premium on technology stocks.\n\n#Semiconductors #SupplyChain #Blindspot"
+      },
+      "article": {
+        "slug": "nvidia-ceo-cites-non-recollection-over-200-cnnm",
+        "title": "Nvidia CEO Cites Non-Recollection Over 200 Times in House Chip Inquiry",
+        "dek": "Transcripts from a private congressional hearing show Nvidia chief executive Jensen Huang repeatedly dodged specific questions regarding chip distribution. The release coincided with a unexpected delay in a key corporate regulatory filing.",
+        "keyFacts": [
+          "Nvidia CEO Jensen Huang stated he did not know or could not recall information over 200 times during a private House interview.",
+          "The transcript was released by the House committee examining semiconductor technology and export issues.",
+          "Nvidia acknowledged a delay in a key regulatory filing moments before the testimony transcripts were made public."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "House lawmakers released the transcript of a private, closed-door interview with Nvidia Chief Executive Officer Jensen Huang regarding the company's semiconductor operations and export practices. According to official transcripts cited by AP News and MarketWatch, Huang stated he did not know or could not recall specific details more than 200 times during the proceeding.",
+              "The public release of the transcript coincided directly with an announcement from Nvidia acknowledging a delay in submitting a key regulatory filing, raising questions among analysts and lawmakers regarding corporate disclosure timelines."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The semiconductor sector has become the primary battleground in global technology governance, as the US government tightens restrictions on the export of high-performance artificial intelligence chips. Major technology companies operate under intense regulatory scrutiny to ensure compliance with federal trade directives.",
+              "Congressional committees have escalated inquiries into how leading hardware manufacturers structure their international sales and navigate export constraints. Huang's appearance before the House panel formed part of this broader oversight effort."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "Mainstream commentary has largely framed the hearing around executive deflection, but the strategic reliance on non-recollection serves a explicit legal function. By repeatedly offering vague or non-committal answers under oath, corporate leadership minimizes perjury risks while avoiding formal statements that could trigger stricter regulatory enforcement or antitrust action.",
+              "Furthermore, pairing evasive testimony with a delayed regulatory filing suggests internal friction within corporate compliance departments as firms attempt to reconcile aggressive commercial expansion with increasingly restrictive state mandates."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Capitol Hill committees gain political leverage by demonstrating tough oversight on high-tech trade, keeping public pressure on major market players. Conversely, Nvidia faces short-term reputational friction and heightened scrutiny from market regulators and institutional investors concerned about disclosure delays.",
+              "Competitors and foreign chipmakers watch closely as US regulatory bottlenecks potentially create openings in international markets that American vendors struggle to serve under tight export parameters."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Observers must monitor the eventual submission of Nvidia's delayed regulatory filing to identify potential restatements or compliance disclosures related to chip shipments. Additional congressional follow-ups or subpoena issuances could further escalate pressure on hardware executives."
+            ]
+          }
+        ],
+        "tags": [
+          "Nvidia",
+          "Jensen Huang",
+          "Semiconductors",
+          "US Congress",
+          "Technology Regulation",
+          "Global Trade"
+        ],
+        "sources": [
+          {
+            "name": "MarketWatch",
+            "title": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
+            "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories"
+          },
+          {
+            "name": "WTAP",
+            "title": "Nvidia CEO Jensen Huang said he did not know or could not recall more than 200 times in private interview",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWmVzbXFPZDYxN2s1ZDJUYXJqaExqekNNU2VfWTdhT3pJTDBOVDZPcEwzUW1rOFAzS1J1NDdiZi14OEd1UU5fcWNoU2JCZlUzeXZzWHVfcGdhY3I1bWtwVnlvbS1YX09TNVFBeVFwYXNveUhabWJfSnlBQWY2RVNHVHV1bzFHNVBCUG93Mm1vbW83akpEOEI2RGZRUW1yQmp1Y0MzSE0xU1IybVFsaUJ1ZnVDQjlRZkp5TVZoQTZQVWhJMl9YdjFuVXIxSzhnNnhC0gHkAUFVX3lxTE96VTBHYW1wcEllM241Nl9SWW1pdXUxcHNSOGxfRXpRNjZLaDAyWHJ3RGg0eUpjVnp5bmQ2QlNlajR3dXRkdTZsY1VmUGtRSGVJSnZrWDVJR0dzQ3ZQZTNVZDYzRUlEU1dibUpBTU14dFRqOUFZVUpBR29iTnVIaHF6NU1kVXBGRWtEZUNCeEl5N2dFSEw4MVkwMEQtS0E1THR4SktTNFU5dXU0NDZOcDN3Xzl2TlMtdExZOC02WXF5MEJqRUdqVHQ5M0dycU9QOEh3SkhldFhhLWFjaU1LQ2FIdU5OZg?oc=5"
+          },
+          {
+            "name": "Audacy",
+            "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObkVsWk1ZZDNfQzk0OS1LTXR3NlNSbjFyand5QVk5ODJEc2ZZQWRrNG5CV01LS09hWFFKMks0VEJjNEZsM0NMbjhBcEJFN2lnSXNtbHpZaHhpTW5rUWZOZm1xeWZDQ2hVa3VvZHozWS1MV1V1TkJweUIwSV9TNFJwY0Y0TVZPRUZRMk1tQWNSUkplWmRrc3lxM3NoaTBIWHBWUmZlZlNLeFZfTzFZY3c?oc=5"
+          },
+          {
+            "name": "The Defiant",
+            "title": "House Releases Nvidia Chip Testimony as Filing Slips",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbjJvVk0xN2kzMFpxR1pHQ2NDS3l1dmRFSktZS0RuaUJNbWowZ0pjZ3Z4ZVRVV0E5b2RiOTlBMjdKRkRKWjBTQllNWGU3enRfNGR1N0N2VExDWFdkU2tUcVIxeTZtQ1dkekFod2R0QUtIZ0hWT01oazBQWjBCdkdaQkhjOWhfamJKdVp4Ul85SQ?oc=5"
+          },
+          {
+            "name": "AP News",
+            "title": "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRmYzYU9ZVFdYejBVRFVvcG9iLUppVnhWMmVIRERsSC1mRGd4OGwwa0pKZlVscVVFSDVsOUVpUXlrNjY1Z3ZLUHB3VlhrWDlxVFo4TGVETTNUYkp3YkRRYUNGQlFodEZCRTcteVZDdlNFem9wbGRLalhKYUhqUE9uQnRyZkJjVnZTM0JrVEs2OUpyYjFRd05xZUdB?oc=5"
+          }
+        ],
+        "wordCount": 367
+      },
+      "videoScript": {
+        "hook": "Why did Nvidia's chief executive claim memory loss over two hundred times in Congress?",
+        "beats": [
+          "House transcripts show Nvidia chief Jensen Huang stated he could not recall details over 200 times during a private interview.",
+          "The release happened just as Nvidia announced a delay in submitting a key regulatory filing.",
+          "Here is the catch: corporate amnesia shields firms from legal exposure while navigating strict export controls."
+        ],
+        "close": "Read the full geopolitical analysis of this tech inquiry at the link in bio."
+      },
+      "rawImageUrl": "https://images.mktw.net/im-97498503",
+      "status": "pending",
+      "createdAt": "2026-12-05T01:11:34.648Z",
+      "cardImageUrl": "/news-cards/news-j3ex3x38w-1796433094648.jpg",
+      "reelCoverUrl": "/news-cards/news-j3ex3x38w-1796433095324-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-j3ex3x38w-1796433095907-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/nvidia-ceo-cites-non-recollection-over-200-cnnm/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-05T02:59:15.345Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-05T01:11:37.157Z"
   }
 ]
