@@ -309,9 +309,39 @@
     "https://www.japantimes.co.jp/news/2026/12/04/world/politics/ukrainian-ballerina/",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXp2cUpab09pWmJLajdlSWNBTjJOUGRjeWc1WERBQkRwMXU5clpDR0JmZmJvdXYtQUJIZUF0cDN1NkRjWlh2d2hSMGR1ckxNb0xPeVJTbTVYcVBxUVJ2d0FpSi1Wb2ZKM3BFUkY3blVCWUQ3UmRZajUxTTI3clctUzBBRHFlVnZJa3FxcGt4NWJQMjJieUpZaUxXZzI3WVlvdWIzbA?oc=5",
     "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
-    "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories"
+    "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+    "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "US ECONOMY UNEXPECTEDLY LOSES 6,000 JOBS AHEAD OF FED DECISION",
+      "normalizedTokens": [
+        "economy",
+        "unexpectedly",
+        "loses",
+        "000",
+        "jobs",
+        "ahead",
+        "fed",
+        "decision"
+      ],
+      "date": "2026-12-05T02:07:29.440Z"
+    },
+    {
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "normalizedTokens": [
+        "surprise",
+        "000",
+        "fall",
+        "jobs",
+        "november",
+        "ahead",
+        "fed",
+        "rate",
+        "decision"
+      ],
+      "date": "2026-12-05T02:07:29.438Z"
+    },
     {
       "title": "NVIDIA CEO CLAIMS MEMORY LOSS IN CONGRESSIONAL CHIP INQUIRY",
       "normalizedTokens": [
@@ -7226,33 +7256,6 @@
         "outage"
       ],
       "date": "2026-11-13T11:24:00.973Z"
-    },
-    {
-      "title": "LUTNICK FACES REMOVAL OVER NVIDIA EXPORT CONTROL DELAYS",
-      "normalizedTokens": [
-        "lutnick",
-        "faces",
-        "removal",
-        "nvidia",
-        "export",
-        "control",
-        "delays"
-      ],
-      "date": "2026-11-13T11:02:44.664Z"
-    },
-    {
-      "title": "Nvidia scandal: Howard Lutnick under pressure over alleged lack of action",
-      "normalizedTokens": [
-        "nvidia",
-        "scandal",
-        "howard",
-        "lutnick",
-        "pressure",
-        "alleged",
-        "lack",
-        "action"
-      ],
-      "date": "2026-11-13T11:02:44.663Z"
     }
   ]
 }

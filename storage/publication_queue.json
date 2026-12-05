@@ -24359,5 +24359,151 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-05T01:11:37.157Z"
+  },
+  {
+    "id": "queue-1796436449429-k74vc",
+    "news": {
+      "id": "55eqxri0c",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+      "originalTitle": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "sourceName": "BBC Business",
+      "category": "GLOBAL ECONOMY",
+      "urgencyScore": 84,
+      "headline": "US ECONOMY UNEXPECTEDLY LOSES 6,000 JOBS AHEAD OF FED DECISION",
+      "subHeadline": "The United States economy unexpectedly shed 6,000 jobs in November while the unemployment rate fell to 4%, defying economist projections of a 90,000 gain. Heavy downward revisions knocked an additional 78,000 jobs off the figures reported for September and October.",
+      "blindSpotAngle": "Mainstream coverage highlights the drop in unemployment to 4% as a sign of resilience, yet this decline masks underlying structural contraction and a shrinking labor participation base. Net negative revisions totaling 78,000 jobs for prior months show that hiring momentum had already stalled earlier in the autumn. Furthermore, average hourly wage growth of 3% continues to lag behind the 3.7% inflation rate, quietly eroding real household purchasing power while complicating central bank policy.",
+      "facebookPost": "The official narrative following the latest US employment report centers on headline resilience: while the economy lost 6,000 jobs in November against forecasts of a 90,000 gain, the official unemployment rate manage to drop to 4%. On the surface, corporate leaders and policymakers are portraying the movement as a minor friction within a steady expansion.\n\nHowever, the underlying data reveals a far more fragile picture. The Bureau of Labor Statistics revised previous estimates for September and October downward by a combined 78,000 jobs, confirming that employment growth was significantly weaker than initially reported. Compounding this challenge, annual wage growth of 3% remains trailing behind the 3.7% inflation rate, meaning American workers are suffering real earnings declines despite nominal pay increases.\n\nAs businesses hold back on both hiring and layoffs amid economic uncertainty, can the Federal Reserve maintain high interest rates without tipping a cooling labor market into systemic contraction?\n\nSource: BBC Business\n\n#GlobalEconomy #FederalReserve #Blindspot",
+      "telegramPost": "<b>US ECONOMY UNEXPECTEDLY LOSES 6,000 JOBS AHEAD OF FED DECISION</b>\n\n• <b>What happened:</b> The US economy lost 6,000 jobs in November against analyst expectations of a 90,000 increase, though the unemployment rate edged down from 4.1% to 4%.\n• <b>Why it matters:</b> Prior reports for September and October were revised down by 78,000 jobs, showing earlier momentum was overstated, while 3% wage growth fails to offset 3.7% inflation.\n• <b>What is next:</b> The Federal Reserve meets next week under pressure to evaluate whether elevated interest rates are accelerating labor market weakness.",
+      "linkedInPost": "The November US employment dataset presents a clear divergence between surface indicators and structural trends. While headline unemployment ticked down to 4%, the net loss of 6,000 jobs alongside a cumulative downward revision of 78,000 jobs for September and October indicates that hiring velocity has effectively stalled across key sectors.\n\nFor enterprise strategy and risk management, the sector breakdown is telling. Contractions in retail trade, transportation, and warehousing signal softening consumer demand and supply chain recalibration, even as healthcare and manufacturing maintained modest expansion. Crucially, with average hourly earnings growing at 3% against 3.7% inflation, real purchasing power continues to shrink, placing pressure on margin expectations across consumer-facing industries.\n\nAs the Federal Reserve prepares for its upcoming rate decision, institutional investors must account for a prolonged environment of high capital costs paired with decelerating domestic demand.\n\nSource: BBC Business\n\n#GlobalEconomy #Macroeconomics #Blindspot",
+      "blueskyPost": "US lost 6,000 jobs in Nov while prior months were revised down by 78,000. With 3.7% inflation outpacing 3% wage growth, real purchasing power is quietly eroding. #Blindspot #GlobalEconomy",
+      "copies": {
+        "facebook": "The official narrative following the latest US employment report centers on headline resilience: while the economy lost 6,000 jobs in November against forecasts of a 90,000 gain, the official unemployment rate manage to drop to 4%. On the surface, corporate leaders and policymakers are portraying the movement as a minor friction within a steady expansion.\n\nHowever, the underlying data reveals a far more fragile picture. The Bureau of Labor Statistics revised previous estimates for September and October downward by a combined 78,000 jobs, confirming that employment growth was significantly weaker than initially reported. Compounding this challenge, annual wage growth of 3% remains trailing behind the 3.7% inflation rate, meaning American workers are suffering real earnings declines despite nominal pay increases.\n\nAs businesses hold back on both hiring and layoffs amid economic uncertainty, can the Federal Reserve maintain high interest rates without tipping a cooling labor market into systemic contraction?\n\n#GlobalEconomy #FederalReserve #Blindspot",
+        "telegram": "<b>US ECONOMY UNEXPECTEDLY LOSES 6,000 JOBS AHEAD OF FED DECISION</b>\n\n• <b>What happened:</b> The US economy lost 6,000 jobs in November against analyst expectations of a 90,000 increase, though the unemployment rate edged down from 4.1% to 4%.\n• <b>Why it matters:</b> Prior reports for September and October were revised down by 78,000 jobs, showing earlier momentum was overstated, while 3% wage growth fails to offset 3.7% inflation.\n• <b>What is next:</b> The Federal Reserve meets next week under pressure to evaluate whether elevated interest rates are accelerating labor market weakness.",
+        "bluesky": "US lost 6,000 jobs in Nov while prior months were revised down by 78,000. With 3.7% inflation outpacing 3% wage growth, real purchasing power is quietly eroding. #Blindspot #GlobalEconomy",
+        "linkedIn": "The November US employment dataset presents a clear divergence between surface indicators and structural trends. While headline unemployment ticked down to 4%, the net loss of 6,000 jobs alongside a cumulative downward revision of 78,000 jobs for September and October indicates that hiring velocity has effectively stalled across key sectors.\n\nFor enterprise strategy and risk management, the sector breakdown is telling. Contractions in retail trade, transportation, and warehousing signal softening consumer demand and supply chain recalibration, even as healthcare and manufacturing maintained modest expansion. Crucially, with average hourly earnings growing at 3% against 3.7% inflation, real purchasing power continues to shrink, placing pressure on margin expectations across consumer-facing industries.\n\nAs the Federal Reserve prepares for its upcoming rate decision, institutional investors must account for a prolonged environment of high capital costs paired with decelerating domestic demand.\n\n#GlobalEconomy #Macroeconomics #Blindspot"
+      },
+      "article": {
+        "slug": "us-economy-sheds-6-000-jobs-mcuh",
+        "title": "US Economy Sheds 6,000 Jobs in November as Inflation Outpaces Wage Growth",
+        "dek": "Unexpected payroll cuts and heavy prior-month revisions signal structural cooling in the US labor market. Meanwhile, persistent inflation continues to erode real worker earnings ahead of the Federal Reserve's policy meeting.",
+        "keyFacts": [
+          "The US economy lost 6,000 jobs in November, missing Bloomberg and Reuters consensus estimates of a 90,000 gain.",
+          "The national unemployment rate fell to 4% in November, down from 4.1% in October.",
+          "The Bureau of Labor Statistics revised combined job totals for September and October downward by 78,000.",
+          "Average hourly earnings rose 3% over the past 12 months, trailing the 3.7% annual inflation rate."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "The United States labor market experienced an unexpected contraction in November, shedding 6,000 jobs according to data published by the Bureau of Labor Statistics. The result missed economic forecasts compiled by Bloomberg and Reuters, which had projected a net addition of 90,000 positions for the month. Despite the reduction in total payrolls, the headline unemployment rate fell slightly to 4%, down from 4.1% recorded in October.",
+              "Sectoral data revealed a sharp divide across the domestic economy. Job creation remained positive within health care and manufacturing, providing a partial counterweight to heavy losses recorded in retail trade as well as transportation and warehousing. Overall corporate posture across major industries has shifted toward an operational pause, characterized by frozen headcount expansion rather than mass layoffs."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The employment report arrives at a sensitive moment for central bank officials, coming directly ahead of the Federal Reserve's final monetary policy meeting of the year. The central bank had previously opted to hold interest rates steady following a sustained period of monetary tightening intended to curb elevated consumer prices.",
+              "Market participants had largely anticipated that the central bank would consider raising borrowing costs to counter persistent price pressures. However, financial analysts noted that mixed labor signals create a delicate environment for committee members, who must balance inflation control against the risk of inducing broader macroeconomic stagnation."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While public commentary has focused on the drop in unemployment to 4% as a sign of underlying stability, a closer examination of the underlying metrics demonstrates mounting underlying distress. The Bureau of Labor Statistics announced substantial downward revisions to historical payroll figures, removing 78,000 jobs from the aggregate totals previously reported for September and October. This structural adjustment indicates that labor market momentum had begun weakening earlier in the autumn than official narratives suggested.",
+              "Furthermore, real household purchasing power faces continuous compression. Over the past 12 months, average hourly earnings grew by 3%, failing to keep pace with an annual inflation rate of 3.7%. According to financial market analysts, this negative real wage spread implies that consumer spending power is systematically shrinking, which will ultimately constrain business revenues and future hiring capacity."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Capital allocation patterns reflect clear sectoral divergence under current economic conditions. Essential sectors such as healthcare continue to demonstrate structural labor demand, benefiting from non-discretionary funding flows and demographic requirements. Manufacturing also managed to log modest headcount increases despite broader systemic headwinds.",
+              "Conversely, freight logistics, warehousing, and retail trade are absorbing the brunt of consumer pullbacks. Companies reliant on discretionary household spending face narrowing margins as wage gains lag living costs, forcing management teams to curtail seasonal hiring and reduce logistics throughput."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "The immediate focus rests on the upcoming Federal Reserve interest rate decision. Central bank officials must decide whether high benchmark interest rates remain appropriate given the contraction in monthly payrolls and negative prior-month revisions.",
+              "Institutional investors will closely evaluate upcoming labor force participation rate figures and secondary inflation data to determine whether November's payroll decline marks an isolated anomaly or the beginning of a sustained trend in corporate labor retrenchment."
+            ]
+          }
+        ],
+        "tags": [
+          "United States",
+          "Federal Reserve",
+          "Labor Market",
+          "Inflation",
+          "Macroeconomics",
+          "Interest Rates"
+        ],
+        "sources": [
+          {
+            "name": "BBC Business",
+            "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+            "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "Reuters",
+            "title": "US suffers surprise job losses in November, but labor market not unraveling",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNejN1dEFoWUNaY1BhWFBsMEluWEowUXI5STZYYnFwblU3TlpHR0pXWnBxSEpWT0xhNXNqam1IMEZvZ0RYSmFtRlpCcWI5Z0RVNTdlNEFJMVR4dnQzTnZnb3RYdzZ6dkkwdHBLTkNpTXVlVm1OSGRrbDdaVFdYMW1HVlB2Z2RoRHNCdTIxQkRmbmNoTW5ycmRtb18xOFp6RGlGRVVIX1hZUkROUUJCTFZQRzZacXQ?oc=5"
+          },
+          {
+            "name": "AP News",
+            "title": "US loses 6,000 jobs but unemployment falls as retirements, immigration crackdown reshape job market",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVFJfU2JkaDFtV1VCdnFSNjdKTDYya2VhNzRWN1VWYUdoNGpZYVJ2Vmcwc08wNDFrQWl5MFdPQlQ0b0NKNHNLdjQ2ZTRHdGIzbkp1a0Mycl9OT1dvdElOTVUtWV9WYlF6RVU1dkJ4d09IaU4zNnpXUnp4WVF3T09VSW5oSEZuN3d2Y19UdXphUml4dVpqMXBxdmVyMFN4T1NjWXJwY2k5UGtPZjRqbTdxRGdQckpMMkdY?oc=5"
+          },
+          {
+            "name": "Bloomberg.com",
+            "title": "US Employers Unexpectedly Cut 6,000 Jobs, Unemployment Falls",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlg5S3ZUSTdvc05iTzlEWDdYM0dwUEhlbjZJOEdEU0FQamctZ2tXX0kxaHlCNW5JNFVfQjlQVzJwbzY2Z3VmMUhwMzFyV3p5b19RS0NUYXoxdVpmU3E3NXZEejZseW5KWVR6UDVCNENQVkQ4b1ZJOVhINHBMNnRhS1FmZl9MV2gtNFdEU1RCMHd3cUVETk4xUWl3Y1VvYWJjNmlmaVBIN2dXZFN1YUF3?oc=5"
+          },
+          {
+            "name": "BBC",
+            "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83MzJ5OEQzcUZGa1lwWGkyU3FJMlJlUmRmYXlWdnJqUW04RGVwRk5Vb2l0WXhqLUtxbjNRd0dsQ1Y3aDRJRmxHZjdFTFdjMkNSbFJRRkdSZkVUcUk?oc=5"
+          }
+        ],
+        "wordCount": 535
+      },
+      "videoScript": {
+        "hook": "The American job market just delivered a surprise that central bankers cannot ignore.",
+        "beats": [
+          "The US economy unexpectedly lost 6,000 jobs in November while missing forecasts by nearly one hundred thousand.",
+          "Revised figures revealed that September and October actually produced 78,000 fewer jobs than officially reported.",
+          "Here is the catch: with inflation at 3.7 percent, worker earnings are quietly falling behind rising living costs."
+        ],
+        "close": "Read our full geopolitical analysis on the US economy at the link in bio."
+      },
+      "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/6acd/live/cdb15520-efeb-11f1-94e8-f5fc2bd6120d.jpg",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "pG1GHa87V70",
+        "title": "The US Economy Lost 6,000 Jobs: Will the Fed Still Hike?",
+        "channel": "Winstead Media"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-05T02:07:26.998Z",
+      "cardImageUrl": "/news-cards/news-55eqxri0c-1796436446998.jpg",
+      "reelCoverUrl": "/news-cards/news-55eqxri0c-1796436447639-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-55eqxri0c-1796436448203-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/us-economy-sheds-6-000-jobs-mcuh/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-05T11:00:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-05T02:07:29.429Z"
   }
 ]
