@@ -312,9 +312,36 @@
     "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
     "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcUpfbDFRU3lCd2hlb09keVFtUlh3Qk9OZ2JiMUZLWWxfcnBYSEUyWWNOQ1pqNUdYSnRlMUVQSXpaWWtJeU5SMk1yMkdMazE5MkgzYlg1QkhoN2F1aXM3cW5XdjhRTkR4cUpWWTV6MGVYSHJ1VVZ3Vy1fVUNfSFhieXg3QWNfdThLdkZRVUQyMlllVG9mN3RoTVdnc3RTOFY5aURjUA?oc=5",
-    "https://www.france24.com/es/video/20261205-francia-rinde-homenaje-a-las-v%C3%ADctimas-del-atentado-racista-del-23-de-octubre-en-trappes"
+    "https://www.france24.com/es/video/20261205-francia-rinde-homenaje-a-las-v%C3%ADctimas-del-atentado-racista-del-23-de-octubre-en-trappes",
+    "https://www.dw.com/es/incendio-en-un-túnel-vial-causa-26-muertos-en-el-este-de-china/a-80147413?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "HIGHWAY TUNNEL FIRE KILLS TWENTY-SIX IN EASTERN CHINA",
+      "normalizedTokens": [
+        "highway",
+        "tunnel",
+        "fire",
+        "kills",
+        "twenty",
+        "six",
+        "eastern",
+        "china"
+      ],
+      "date": "2026-12-05T05:46:46.103Z"
+    },
+    {
+      "title": "Incendio en un túnel vial causa 26 muertos en el este de China",
+      "normalizedTokens": [
+        "incendio",
+        "tunel",
+        "vial",
+        "causa",
+        "muertos",
+        "china"
+      ],
+      "date": "2026-12-05T05:46:46.100Z"
+    },
     {
       "title": "FRANCE HONORS VICTIMS OF RACIST ATTACK IN TRAPPES",
       "normalizedTokens": [
@@ -7236,32 +7263,6 @@
         "hours"
       ],
       "date": "2026-11-13T13:21:40.748Z"
-    },
-    {
-      "title": "HOMEOWNERS TURN TO APPS TO AVOID HVAC MISCALCULATIONS",
-      "normalizedTokens": [
-        "homeowners",
-        "turn",
-        "apps",
-        "avoid",
-        "hvac",
-        "miscalculations"
-      ],
-      "date": "2026-11-13T12:13:46.599Z"
-    },
-    {
-      "title": "Heat pumps: How much heat does your home really need?",
-      "normalizedTokens": [
-        "heat",
-        "pumps",
-        "much",
-        "heat",
-        "does",
-        "home",
-        "really",
-        "need"
-      ],
-      "date": "2026-11-13T12:13:46.598Z"
     }
   ]
 }

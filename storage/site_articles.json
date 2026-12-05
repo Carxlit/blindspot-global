@@ -1,5 +1,96 @@
 [
   {
+    "slug": "highway-tunnel-fire-kills-twenty-six-people-8tfd",
+    "path": "news/highway-tunnel-fire-kills-twenty-six-people-8tfd/",
+    "title": "Highway tunnel fire kills twenty-six people in eastern China",
+    "headline": "HIGHWAY TUNNEL FIRE KILLS TWENTY-SIX IN EASTERN CHINA",
+    "dek": "A heavy semi-trailer blaze inside a Fujian expressway tunnel left twenty-six dead, underscoring ongoing safety enforcement challenges in vital logistics corridors.",
+    "category": "GEOPOLITICS",
+    "sourceName": "DW Español",
+    "image": "img/highway-tunnel-fire-kills-twenty-six-people-8tfd.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "i0Dq_9S-FMk",
+      "title": "China Tunnel Fire: 22 Dead, Four Injured In Fujian Highway Inferno",
+      "channel": "NewsX World"
+    },
+    "publishedAt": "2026-12-05T05:46:45.927Z",
+    "article": {
+      "slug": "highway-tunnel-fire-kills-twenty-six-people-8tfd",
+      "title": "Highway tunnel fire kills twenty-six people in eastern China",
+      "dek": "A heavy semi-trailer blaze inside a Fujian expressway tunnel left twenty-six dead, underscoring ongoing safety enforcement challenges in vital logistics corridors.",
+      "keyFacts": [
+        "The incident occurred on Friday at 23:50 local time.",
+        "The fire took place in a subterranean passage of the Shenyang-Haikou highway in Fujian province.",
+        "State broadcaster CCTV initially reported twenty-two dead and four injured before revising the death toll to twenty-six.",
+        "Traffic controls were implemented, closing sections of the highway near the tunnel."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "An accidental fire involving a heavy semi-trailer inside a highway tunnel in eastern China resulted in at least twenty-six deaths, state media reported on Saturday. The incident occurred at 23:50 local time on Friday in a subterranean passage along the Shenyang-Haikou expressway located in Fujian province.",
+            "According to state broadcaster CCTV, citing competent authorities, the blaze trapped vehicles and people within the enclosed space. The initial casualty toll of twenty-two dead and four injured was later revised upward to twenty-six fatalities once rescue and containment operations progressed inside the tunnel."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The fire has been extinguished, and local authorities have launched a formal investigation into the exact cause of the semi-trailer ignition. Following the incident, traffic control measures were rapidly deployed, with Baidu Maps applications showing closures on several segments of the expressway near the affected tunnel on Saturday morning.",
+            "Transport accidents resulting in massive loss of life remain a recurrent challenge within the country's vast highway network, frequently attributed by observers to chronic issues with safety standard enforcement and driver practices."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While official reports emphasize the immediate response, the containment of the fire, and the subsequent investigation, mainstream coverage often overlooks the systemic institutional factors that allow such catastrophes to recur in high-density transit corridors.",
+            "The friction between maintaining aggressive commercial throughput and enforcing rigorous safety architecture highlights an unacknowledged regulatory deficit in national infrastructure planning."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Transport operators and commercial logistics firms bear the immediate operational costs through localized road closures and heightened scrutiny on freight transport safety compliance.",
+            "Meanwhile, regional oversight bodies face mounting pressure to demonstrate stricter enforcement without disrupting vital inter-provincial supply chains."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Observers should monitor the findings of the official investigation and any subsequent nationwide directives regarding heavy vehicle safety regulations inside enclosed highway infrastructure.",
+            "Additionally, the pace at which normal traffic is restored along the Shenyang-Haikou expressway will serve as an indicator of local administrative efficiency following major transit disruptions."
+          ]
+        }
+      ],
+      "tags": [
+        "China",
+        "Infrastructure",
+        "Logistics",
+        "Safety",
+        "Transport"
+      ],
+      "sources": [
+        {
+          "name": "DW Español",
+          "title": "Highway tunnel fire kills twenty-six people in eastern China",
+          "url": "https://www.dw.com/es/incendio-en-un-túnel-vial-causa-26-muertos-en-el-este-de-china/a-80147413?maca=spa-rss-sp-all-1122-rdf"
+        },
+        {
+          "name": "Yahoo",
+          "title": "Highway tunnel fire kills twenty-six people in eastern China (Yahoo)",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONXhJNFZ3ZVBXa05GQzZvNWxLU25IT3VvdVM5bkNkWmotYllqNUFLYmxfYm11MVJHa1RQY21kcnB4WFI0QW5MZ2lzSDRVeUp6T1BCVzdtZWhwNDEtUkNWeFNvLTFZalhEemxtc19nOXpOckdhNGxDSENYLUlVdDA0c09FME9IUGU2?oc=5"
+        },
+        {
+          "name": "N+",
+          "title": "Highway tunnel fire kills twenty-six people in eastern China (N+)",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeFF6cS1SNU9fcEtLOGZRckhELTk3blA4TmxMVFl4ME5yNDhya3ZsUVBvNTJNRkV4UTNHWWFrUk9CVFVYNDFfVmVWbnNNZFl5cF95czV0YnRBRTRnelBzZ2YyeTBNLWhDMmtUeTBaYXQ1U2hmUGVvR2ZSYkNrOWpKaVhnWkFVOF9uTFlrcV9MSjF0cU1UOWV5T1I3dTJkcVY0b2lMb2VlY1hqbmxq?oc=5"
+        }
+      ],
+      "wordCount": 336
+    },
+    "blindSpot": "While state media focuses on initial investigations and traffic control measures, the recurring industrial and transport disasters highlight systemic vulnerabilities in infrastructure enforcement and safety oversight across major commercial corridors."
+  },
+  {
     "slug": "france-honors-victims-trappes-racist-attack-ws66",
     "path": "news/france-honors-victims-trappes-racist-attack-ws66/",
     "title": "France honors victims of the Trappes racist attack amid mounting political controversy",

@@ -1838,5 +1838,20 @@
     "relevant": true,
     "reason": "The image shows people attending an official solemn commemoration ceremony in France, matching the headline.",
     "at": "2026-12-05T05:01:30.103Z"
+  },
+  "881a8530e2bff80a:kp7zmirs6": {
+    "relevant": false,
+    "reason": "The image shows generic emergency vehicle lights and does not depict the highway tunnel fire in China.",
+    "at": "2026-12-05T05:46:31.055Z"
+  },
+  "c9ecd6d4fbf59165:kp7zmirs6": {
+    "relevant": false,
+    "reason": "The image shows a generic police car with motion blur, which does not depict the specific highway tunnel fire in China mentioned in the headline.",
+    "at": "2026-12-05T05:46:37.726Z"
+  },
+  "4c63deed0977955e:kp7zmirs6": {
+    "relevant": false,
+    "reason": "The image shows firefighters extinguishing burning cars on a city street, whereas the headline refers to a highway tunnel fire in China.",
+    "at": "2026-12-05T05:46:43.009Z"
   }
 }
