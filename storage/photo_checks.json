@@ -1858,5 +1858,15 @@
     "relevant": true,
     "reason": "The image depicts the aftermath of a ballistic strike in Kyiv, showing a local resident amidst the destruction, directly illustrating the human impact of the attack mentioned in th",
     "at": "2026-12-05T06:16:44.320Z"
+  },
+  "3e67243b9e2ce34d:cyo6gjpwn": {
+    "relevant": false,
+    "reason": "The image shows a mining transport vehicle in a desert landscape, but it does not depict the specific Reko Diq copper and gold project in Pakistan or the hostage crisis mentioned i",
+    "at": "2026-12-05T06:31:33.520Z"
+  },
+  "d06a69e8ae01b6dc:cyo6gjpwn": {
+    "relevant": false,
+    "reason": "The image shows hostage posters in Israel related to the October 7, 2023 attacks, while the story is about a hostage crisis involving mining workers in Pakistan.",
+    "at": "2026-12-05T06:31:41.806Z"
   }
 }

@@ -314,9 +314,39 @@
     "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcUpfbDFRU3lCd2hlb09keVFtUlh3Qk9OZ2JiMUZLWWxfcnBYSEUyWWNOQ1pqNUdYSnRlMUVQSXpaWWtJeU5SMk1yMkdMazE5MkgzYlg1QkhoN2F1aXM3cW5XdjhRTkR4cUpWWTV6MGVYSHJ1VVZ3Vy1fVUNfSFhieXg3QWNfdThLdkZRVUQyMlllVG9mN3RoTVdnc3RTOFY5aURjUA?oc=5",
     "https://www.france24.com/es/video/20261205-francia-rinde-homenaje-a-las-v%C3%ADctimas-del-atentado-racista-del-23-de-octubre-en-trappes",
     "https://www.dw.com/es/incendio-en-un-túnel-vial-causa-26-muertos-en-el-este-de-china/a-80147413?maca=spa-rss-sp-all-1122-rdf",
-    "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
+    "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan"
   ],
   "processedSignatures": [
+    {
+      "title": "HOSTAGE CRISIS THREATENS PAKISTANI MINING AMBITIONS",
+      "normalizedTokens": [
+        "hostage",
+        "crisis",
+        "threatens",
+        "pakistani",
+        "mining",
+        "ambitions"
+      ],
+      "date": "2026-12-05T06:31:44.820Z"
+    },
+    {
+      "title": "At least 30 hostages taken at Canadian-run Reko Diq copper-gold mine in Pakistan",
+      "normalizedTokens": [
+        "least",
+        "hostages",
+        "taken",
+        "canadian",
+        "run",
+        "reko",
+        "diq",
+        "copper",
+        "gold",
+        "mine",
+        "pakistan"
+      ],
+      "date": "2026-12-05T06:31:44.818Z"
+    },
     {
       "title": "RUSSIAN BALLISTIC STRIKES ON KYIV TEST AIR DEFENSES",
       "normalizedTokens": [
@@ -7236,32 +7266,6 @@
         "say"
       ],
       "date": "2026-11-13T15:10:39.987Z"
-    },
-    {
-      "title": "NVIDIA SCANDAL THREATENS US EXPORT CONTROLS AND COMMERCE CHIEF",
-      "normalizedTokens": [
-        "nvidia",
-        "scandal",
-        "threatens",
-        "export",
-        "controls",
-        "commerce",
-        "chief"
-      ],
-      "date": "2026-11-13T14:19:39.516Z"
-    },
-    {
-      "title": "How a sex scandal at Nvidia is putting pressure on the White House",
-      "normalizedTokens": [
-        "sex",
-        "scandal",
-        "nvidia",
-        "putting",
-        "pressure",
-        "white",
-        "house"
-      ],
-      "date": "2026-11-13T14:19:39.515Z"
     }
   ]
 }
