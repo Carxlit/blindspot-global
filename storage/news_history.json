@@ -317,9 +317,38 @@
     "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss",
     "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
     "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxORTJnc1gtWkhjLUN0WEp0SEl3VzNEdDVvMkF0MGdVYVRWYWZkeVFUWGVEYWZ5Z0pBMGZ6RTlmVlU5U2xNZVBnZjk2SS1IeHRndEhrd3hpOXEwcWo5YUctM29fN3RwY0YtNUQ1SURNb21Id1RwbTQ2bURzWHNGWmwtb3A2U09UVFN4eXNCNUNHeUhzdjlBcDlGeHYtbl9OZw?oc=5"
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxORTJnc1gtWkhjLUN0WEp0SEl3VzNEdDVvMkF0MGdVYVRWYWZkeVFUWGVEYWZ5Z0pBMGZ6RTlmVlU5U2xNZVBnZjk2SS1IeHRndEhrd3hpOXEwcWo5YUctM29fN3RwY0YtNUQ1SURNb21Id1RwbTQ2bURzWHNGWmwtb3A2U09UVFN4eXNCNUNHeUhzdjlBcDlGeHYtbl9OZw?oc=5",
+    "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
   ],
   "processedSignatures": [
+    {
+      "title": "MI6 CHIEF WARNS AI ACCELERATES RUSSIAN COGNITIVE WARFARE",
+      "normalizedTokens": [
+        "mi6",
+        "chief",
+        "warns",
+        "accelerates",
+        "russian",
+        "cognitive",
+        "warfare"
+      ],
+      "date": "2026-12-05T23:55:50.208Z"
+    },
+    {
+      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+      "normalizedTokens": [
+        "mi6",
+        "chief",
+        "warns",
+        "catastrophic",
+        "risks",
+        "russian",
+        "use",
+        "cognitive",
+        "warfare"
+      ],
+      "date": "2026-12-05T23:55:50.206Z"
+    },
     {
       "title": "SUPREME COURT CLEARS FIRST MILITARY EXECUTION IN SIXTY-FIVE YEARS",
       "normalizedTokens": [
@@ -7243,30 +7272,6 @@
         "china"
       ],
       "date": "2026-11-13T19:32:39.182Z"
-    },
-    {
-      "title": "EU WARNS OF RUSSIAN TRAPS IN UKRAINE PEACE TALKS",
-      "normalizedTokens": [
-        "warns",
-        "russian",
-        "traps",
-        "ukraine",
-        "peace",
-        "talks"
-      ],
-      "date": "2026-11-13T18:29:20.389Z"
-    },
-    {
-      "title": "UE advierte sobre las \"trampas\" de Rusia ante las negociaciones de paz en Ucrania",
-      "normalizedTokens": [
-        "advierte",
-        "trampas",
-        "rusia",
-        "negociaciones",
-        "paz",
-        "ucrania"
-      ],
-      "date": "2026-11-13T18:29:20.388Z"
     }
   ]
 }

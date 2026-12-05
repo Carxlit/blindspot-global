@@ -1878,5 +1878,15 @@
     "relevant": true,
     "reason": "The image shows the Fort Hood Memorial, directly connected to the Fort Hood shooting mentioned in the headline and context.",
     "at": "2026-12-05T23:06:13.271Z"
+  },
+  "d534b94aa59d8ca7:wvhvodopd": {
+    "relevant": false,
+    "reason": "The image shows Finnish Foreign Minister Elina Valtonen speaking at the Doha Forum, not the Chief of MI6.",
+    "at": "2026-12-05T23:55:29.192Z"
+  },
+  "43953146460db11c:wvhvodopd": {
+    "relevant": true,
+    "reason": "The image shows MI6 Chief Blaise Metreweli, who is the main subject delivering the warning in the headline.",
+    "at": "2026-12-05T23:55:46.869Z"
   }
 }
