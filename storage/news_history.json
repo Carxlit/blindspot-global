@@ -319,6 +319,35 @@
   ],
   "processedSignatures": [
     {
+      "title": "US ECONOMY UNEXPECTEDLY LOSES 6,000 JOBS AHEAD OF FED DECISION",
+      "normalizedTokens": [
+        "economy",
+        "unexpectedly",
+        "loses",
+        "000",
+        "jobs",
+        "ahead",
+        "fed",
+        "decision"
+      ],
+      "date": "2026-12-05T11:00:24.555Z"
+    },
+    {
+      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "normalizedTokens": [
+        "surprise",
+        "000",
+        "fall",
+        "jobs",
+        "november",
+        "ahead",
+        "fed",
+        "rate",
+        "decision"
+      ],
+      "date": "2026-12-05T11:00:24.553Z"
+    },
+    {
       "title": "HOSTAGE CRISIS THREATENS PAKISTANI MINING AMBITIONS",
       "normalizedTokens": [
         "hostage",
@@ -7237,35 +7266,6 @@
         "security"
       ],
       "date": "2026-11-13T16:41:50.558Z"
-    },
-    {
-      "title": "CHINA STAGES UNANNOUNCED PACIFIC DRILLS TARGETING TAIWAN",
-      "normalizedTokens": [
-        "china",
-        "stages",
-        "unannounced",
-        "pacific",
-        "drills",
-        "targeting",
-        "taiwan"
-      ],
-      "date": "2026-11-13T15:10:39.988Z"
-    },
-    {
-      "title": "China stages unannounced Pacific drills in 'silent intimidation' of Taiwan, officials say",
-      "normalizedTokens": [
-        "china",
-        "stages",
-        "unannounced",
-        "pacific",
-        "drills",
-        "silent",
-        "intimidation",
-        "taiwan",
-        "officials",
-        "say"
-      ],
-      "date": "2026-11-13T15:10:39.987Z"
     }
   ]
 }
