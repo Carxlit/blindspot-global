@@ -329,6 +329,32 @@
   ],
   "processedSignatures": [
     {
+      "title": "US DEFENSE CHIEF PUSHES MASSIVE PENTAGON BUDGET EXPANSION",
+      "normalizedTokens": [
+        "defense",
+        "chief",
+        "pushes",
+        "massive",
+        "pentagon",
+        "budget",
+        "expansion"
+      ],
+      "date": "2026-12-06T12:19:23.605Z"
+    },
+    {
+      "title": "US defense chief presses for massive Pentagon spending boost",
+      "normalizedTokens": [
+        "defense",
+        "chief",
+        "presses",
+        "massive",
+        "pentagon",
+        "spending",
+        "boost"
+      ],
+      "date": "2026-12-06T12:19:23.603Z"
+    },
+    {
       "title": "TRUMP NAMES MIKE WALTZ AS WHITE HOUSE PRESS SECRETARY",
       "normalizedTokens": [
         "trump",
@@ -7258,33 +7284,6 @@
         "2026"
       ],
       "date": "2026-11-14T12:49:20.984Z"
-    },
-    {
-      "title": "HOUSE DEMOCRATS FAIL TO ADVANCE PETE HEGSETH IMPEACHMENT RESOLUTION",
-      "normalizedTokens": [
-        "house",
-        "democrats",
-        "fail",
-        "advance",
-        "pete",
-        "hegseth",
-        "impeachment",
-        "resolution"
-      ],
-      "date": "2026-11-14T11:40:56.547Z"
-    },
-    {
-      "title": "Hegseth's failed impeachment was a warning to Democrats. Where will they go from here?",
-      "normalizedTokens": [
-        "hegseth",
-        "failed",
-        "impeachment",
-        "warning",
-        "democrats",
-        "they",
-        "here"
-      ],
-      "date": "2026-11-14T11:40:56.545Z"
     }
   ]
 }
