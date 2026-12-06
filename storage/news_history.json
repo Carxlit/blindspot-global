@@ -329,6 +329,37 @@
   ],
   "processedSignatures": [
     {
+      "title": "TRUMP NAMES MIKE WALTZ AS WHITE HOUSE PRESS SECRETARY",
+      "normalizedTokens": [
+        "trump",
+        "names",
+        "mike",
+        "waltz",
+        "white",
+        "house",
+        "press",
+        "secretary"
+      ],
+      "date": "2026-12-06T11:10:25.760Z"
+    },
+    {
+      "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+      "normalizedTokens": [
+        "trump",
+        "picks",
+        "ambassador",
+        "mike",
+        "waltz",
+        "added",
+        "journalist",
+        "signal",
+        "chat",
+        "press",
+        "secretary"
+      ],
+      "date": "2026-12-06T11:10:25.759Z"
+    },
+    {
       "title": "UK INTELLIGENCE ESTIMATES RUSSIAN CASUALTIES EXCEED 600,000 DEAD",
       "normalizedTokens": [
         "intelligence",
@@ -7254,35 +7285,6 @@
         "here"
       ],
       "date": "2026-11-14T11:40:56.545Z"
-    },
-    {
-      "title": "TURKEY AND QATAR SIGN MUTUAL DEFENSE PACT IN ISTANBUL",
-      "normalizedTokens": [
-        "turkey",
-        "qatar",
-        "sign",
-        "mutual",
-        "defense",
-        "pact",
-        "istanbul"
-      ],
-      "date": "2026-11-14T11:16:34.942Z"
-    },
-    {
-      "title": "Turkey, Qatar sign mutual defence agreement, pledge unified stance against attack",
-      "normalizedTokens": [
-        "turkey",
-        "qatar",
-        "sign",
-        "mutual",
-        "defence",
-        "agreement",
-        "pledge",
-        "unified",
-        "stance",
-        "attack"
-      ],
-      "date": "2026-11-14T11:16:34.941Z"
     }
   ]
 }
