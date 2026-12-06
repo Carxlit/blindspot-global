@@ -24563,5 +24563,150 @@
       }
     },
     "publishedAt": "2026-12-06T05:07:00.199Z"
+  },
+  {
+    "id": "queue-1796534390444-36ly8",
+    "news": {
+      "id": "gkbxvx0lh",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "originalTitle": "Surfer dies in shark attack in eastern Australia",
+      "sourceName": "BBC News",
+      "category": "POWER & SOCIETY",
+      "urgencyScore": 68,
+      "headline": "AUSTRALIAN COASTAL SAFETY FAILS AMID SURGING SHARK ATTACKS",
+      "subHeadline": "A surfer in his 20s died off Handkerchief Beach in Narooma, marking a mounting toll of coastal fatalities that has forced widespread beach closures.",
+      "blindSpotAngle": "While mainstream coverage focuses on the tragic individual losses and environmental factors like heavy rain, it largely ignores the systemic policy paralysis of local governments failing to modernize coastal surveillance and preventative infrastructure. As beach closures ripple across New South Wales and Queensland, the economic fallout on coastal tourism and the true cost of delayed modernization remain unaddressed.",
+      "facebookPost": "A young surfer has died following a fatal shark attack off Handkerchief Beach in Narooma, prompting regional authorities to shut down multiple stretches of coastline in New South Wales.\n\nWhile officials point to environmental triggers like heavy rain and bull shark activity following storms, the recurring nature of these tragedies exposes a deeper municipal failure to upgrade coastal monitoring and safety infrastructure.\n\nHow long can coastal communities rely on reactive beach closures rather than proactive technological defenses?\n\nSource: BBC News\n\n#PowerAndSociety #CoastalSafety #Blindspot",
+      "telegramPost": "<b>AUSTRALIAN COASTAL SAFETY FAILS AMID SURGING SHARK ATTACKS</b>\n\n• <b>What happened:</b> A surfer in his 20s died after a shark attack off Handkerchief Beach in Narooma, eastern Australia, with police recovering human remains and a damaged surfboard.\n• <b>Why it matters:</b> This incident adds to a grim tally of fatal and severe attacks across Australian waters this year, forcing emergency beach closures and hitting regional tourism economies.\n• <b>What is next:</b> Municipal authorities face mounting pressure to balance public safety with economic survival as calls to respect closures grow louder.",
+      "linkedInPost": "The recent fatality off Narooma highlights a persistent structural vulnerability in Australia's coastal management. Beyond the immediate human tragedy, recurring attacks and subsequent beach closures introduce severe friction into regional tourism supply chains and municipal resource allocation. Relying on reactive closures rather than systemic technological investment leaves coastal economies exposed.\n\nSource: BBC News\n\n#PowerAndSociety #RiskManagement #Blindspot",
+      "blueskyPost": "Reactive beach closures mask a deeper municipal failure to modernize coastal safety infrastructure as fatal shark attacks mount across Australia. #PowerAndSociety #Blindspot",
+      "copies": {
+        "facebook": "A young surfer has died following a fatal shark attack off Handkerchief Beach in Narooma, prompting regional authorities to shut down multiple stretches of coastline in New South Wales.\n\nWhile officials point to environmental triggers like heavy rain and bull shark activity following storms, the recurring nature of these tragedies exposes a deeper municipal failure to upgrade coastal monitoring and safety infrastructure.\n\nHow long can coastal communities rely on reactive beach closures rather than proactive technological defenses? \n\n#PowerAndSociety #CoastalSafety #Blindspot",
+        "telegram": "<b>AUSTRALIAN COASTAL SAFETY FAILS AMID SURGING SHARK ATTACKS</b>\n\n• <b>What happened:</b> A surfer in his 20s died after a shark attack off Handkerchief Beach in Narooma, eastern Australia, with police recovering human remains and a damaged surfboard.\n• <b>Why it matters:</b> This incident adds to a grim tally of fatal and severe attacks across Australian waters this year, forcing emergency beach closures and hitting regional tourism economies.\n• <b>What is next:</b> Municipal authorities face mounting pressure to balance public safety with economic survival as calls to respect closures grow louder.",
+        "bluesky": "Reactive beach closures mask a deeper municipal failure to modernize coastal safety infrastructure as fatal shark attacks mount across Australia. #PowerAndSociety #Blindspot",
+        "linkedIn": "The recent fatality off Narooma highlights a persistent structural vulnerability in Australia's coastal management. Beyond the immediate human tragedy, recurring attacks and subsequent beach closures introduce severe friction into regional tourism supply chains and municipal resource allocation. Relying on reactive closures rather than systemic technological investment leaves coastal economies exposed. #PowerAndSociety #RiskManagement #Blindspot"
+      },
+      "article": {
+        "slug": "australian-coastal-safety-fails-amid-surging-d67j",
+        "title": "Australian coastal safety fails amid surging shark attacks and mounting closures",
+        "dek": "A surfer's death off Narooma exposes the limits of reactive coastal management as fatal attacks mount across eastern Australia. Municipal authorities face difficult questions regarding infrastructure and public safety.",
+        "keyFacts": [
+          "A man in his 20s went missing and died after being attacked by a shark off Handkerchief Beach in Narooma.",
+          "Emergency services responded to the scene at about 7:40am on Sunday.",
+          "In January, four attacks occurred in just 48 hours, leaving two people seriously injured.",
+          "On 13 June, 35-year-old Leah Stewart suffered severe injuries and had an arm amputated following an attack at Coogee beach."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "A surfer in his 20s has died following a shark attack off Handkerchief Beach, near Narooma in New South Wales. According to police statements, emergency services were called to the beach at approximately 7:40am on Sunday after reports that a surfer had been attacked and had not resurfaced.",
+              "A subsequent search and rescue operation recovered human remains alongside parts of the victim's broken surfboard. In response to the incident, local law enforcement closed Handkerchief Beach and several neighboring coastal areas to the public."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "This tragedy forms part of a volatile sequence of shark encounters along the Australian coastline this year. In January alone, four separate attacks occurred within a 48-hour window, resulting in two serious injuries. Later that month, a 12-year-old boy died following an attack while swimming in Sydney Harbour.",
+              "Environmental conditions often precede these unprovoked encounters. Experts previously noted that heavy rainfall frequently drives bull sharks closer to shore. Further incidents include fatal spearfishing attacks in Queensland in May and Western Australia in June, alongside a severe attack at Sydney's Coogee beach in June that left a victim in an induced coma for 10 days."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While public discourse remains anchored on environmental triggers and seasonal weather patterns, mainstream reporting largely overlooks the institutional stagnation surrounding coastal defense infrastructure. Local mayors, including Narooma's Matthew Hatcher, have urged compliance with beach closures, yet reliance on temporary prohibitions points to an absence of long-term technological adaptation.",
+              "Communities rely on century-old methods of restriction rather than deploying advanced telemetry, drone surveillance, or non-lethal deterrent systems. This reactive posture transfers the entirety of the risk onto individual water users while local governments manage optics rather than systemic prevention."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Regional tourism operators and local businesses bear the direct economic cost of extended beach closures during peak periods. Municipal authorities absorb political liability when safety measures prove insufficient.",
+              "Conversely, technology vendors specializing in marine monitoring and defense solutions find themselves positioned to capture growing municipal budgets if regional governments eventually pivot toward permanent technological investment."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Monitor upcoming municipal budget allocations in New South Wales and Queensland for dedicated infrastructure spending on coastal surveillance. Policy shifts away from mere reactive closures toward proactive technological deployments will signal whether regional governments are adapting to the rising frequency of coastal incidents."
+            ]
+          }
+        ],
+        "tags": [
+          "Coastal Safety",
+          "Australia",
+          "Tourism",
+          "Public Policy",
+          "Infrastructure"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "Surfer dies in shark attack in eastern Australia",
+            "url": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "BBC",
+            "title": "Surfer dies in shark attack in eastern Australia",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FXzB0UC1ONGhxX2hVTDlmajJycmpIeUd4a092eE54RklDZjg1clpTNlNvSlMxd3pZOExNU09tLU5EVzJTcnI5T2VhRFRZOXRhRGRPcHF2UXJQREE?oc=5"
+          },
+          {
+            "name": "DW.com",
+            "title": "Human remains found after shark attack on surfer in Australia",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR00ydFhhUnZyNnktUGRCZWo1bEtlYXhRWmYzMnZBaDBQaTNVV3VJYzNxZ2J3MUk3b3BaVEpBTFFiT2ZVX2gzQkxfVHJ1OXQybklHVTQ4UVZyS3Z4UFBGM1Q0UTBTcDJUYVpHbndJM2FJY1ZtdWdNcHJGSk5nSjFPbGhPS2JoRUJiRFZoVHo1akhnbURqNUl4a3pB0gGaAUFVX3lxTE1zRnFTSmtPUTFRbDdmcGcyMjVjMklpbXF3Y1FjNGk0UVlhVk9keEJ1MW9wUkZlRV9MaTZ2ZE1meUdrUU9jb1JSOFM0aTVuVkxVa2pBWWtxMU01M0RmTUtjT3lVZXVOaXVWb0hhRjhERWgxalF1Tk1OWmRGRE9JaWtFOW9jZUUtbW4wSWFSc29GMjIweF92U016REE?oc=5"
+          },
+          {
+            "name": "Inquirer.net",
+            "title": "Shark attacks surfer in eastern Australia, remains found",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMndVbzJHckp0Z0haVjdRVjRMZlJMdkJHLUhjeVpxbTFVcUpaS2ljSl9tQnJpNmN0RV9ocmw4ZU1OU0VQaTlaZDdGclIzenAwM3FDRUNCREVuMUdXUEJqRUNqUmFyd1prbVNHVkJvSkNIc1pkWm5SX1BUbGZ4R2NfemlCV1lxOGg0WlUyTkRvc1lYRDlKM2tBenFpYm_SAaIBQVVfeXFMTVJJRXU0RU5VQjRDQkc1WktsUS1ua0RlYmQ2bUlIYVpUTEdTeXNBYTVDeFNCT0hJS2ZZdXRTclc1S2JCMmZJZGJZTDRQV0lHbFVwNHN3Mzl2bWV0anRLZjBkTWF1YXYxWTl3eHA4N0dEcjI1RW1EazZXN2pVWVpMQzhzbm1SQlQ0bWRpRjJEblZZQl95OTM5dXhMR1hKUnFsRk53?oc=5"
+          },
+          {
+            "name": "Malay Mail",
+            "title": "Australia’s fifth shark death this year? Surfer vanishes off coast, police find human remains and a broken surfboard",
+            "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOQXBZZ2VDQ2pXYU1WbGd5RnprVDczUTVocE9mVnJvckNMX05RNi1iSk5SNWc1cXlBVW9BWi1OQl9pNEVxUm5PZ2VlN2VXTTh6ZzNVVVdlUTVESGpqUVJESXRObEYtS1VyOVJoS1VZVU9CN29Ja2lrdXk3SlRHNGdCdlNFc1lzb0w1T25NMjdFS3NwRzRfR2pFaHhTR25Za0xBald0aUJ1WDlpQkM5UUVmMlNSd3A1ZmRYTURVaWNIenBSVndrb1Z2M0dxS1FkN1hzREF0WGpEOW9xbUhYUUtTakdaYzI1cGdSQTBQdWJYa0NZMGQzUmptOUtGWFlUQ2YyTlHSAYICQVVfeXFMTkFwWWdlQ0NqV2FNVmxneUZ6a1Q3M1E1aHBPZlZyb3JDTF9OUTYtYkpOUjVnNXF5QVVvQVotTkJfaTRFcVJuT2dlZTdlV004emczVVVXZVE1REhqalFSREl0TmxGLUtVcjlSaEtVWVVPQjdvSWtpa3V5N0pURzRnQnZTRXNZc29MNU9uTTI3RUtzcEc0X0dqRWh4U0duWWtMQWpXdGlCdVg5aUJDOVFFZjJTUndwNWZkWE1EVWljSHpwUlZ3a29WdjNHcUtRZDdYc0RBdFhqRDlvcW1IWFFLU2pHWmMyNXBnUkEwUHViWGtDWTBkM1JqbTlLRlhZVENmMk5R?oc=5"
+          }
+        ],
+        "wordCount": 402
+      },
+      "videoScript": {
+        "hook": "Another fatal shark attack exposes Australia's outdated coastal safety measures.",
+        "beats": [
+          "A young surfer lost his life off Handkerchief Beach near Narooma on Sunday morning.",
+          "Emergency services recovered human remains and parts of a broken surfboard during the search.",
+          "Authorities continue relying on temporary beach closures instead of modernizing preventative infrastructure."
+        ],
+        "close": "Read the full analysis at the link in bio."
+      },
+      "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "Mu7VOm5s8lE",
+        "title": "Surfer killed in shark attack at Narooma, NSW, Australia | Dec 5, 2026",
+        "channel": "Revision4News"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-06T05:19:47.616Z",
+      "cardImageUrl": "/news-cards/news-gkbxvx0lh-1796534387617.jpg",
+      "reelCoverUrl": "/news-cards/news-gkbxvx0lh-1796534388498-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-gkbxvx0lh-1796534389094-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/australian-coastal-safety-fails-amid-surging-d67j/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-06T05:19:50.444Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-06T05:19:50.444Z",
+    "isBreaking": true
   }
 ]

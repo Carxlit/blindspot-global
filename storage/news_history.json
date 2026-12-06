@@ -322,9 +322,35 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJERGFtMkVESU1rUzBhSWJSU251NExlMVFXNGMzcTB4dVZHQWxjdTJhWWZLZk02NGliVVBIVDg5MTJ1T2NzMkNFWjMwdmREZjZkQzRrcTNsV05oTnBkWmR0bElXY0hPVFE0ZVRZRVlHNm5CX0NQUnJleTFJNmJDVlE5Qy1MNzhpZWdUWS04c3Z0QzhBUzQ3OWFlMm1lS0Vh?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaXJ2blZWamxoZVA0Qy14VF9ERTB2Q3l1ekdzRG5LZlpPUldrTGtRYXNQRWpEbUNBRkJOMHJScmt0SzFCMlJiVzZxdWtHZ3RtekpjT0R0Nk53TEpoajdzUmJPeXVua00tRzVtaHoyWVBjaFhYM3RMWW5wQ0JfLVFoOVFwYV8xSDZVR1ZpdVNSbFVwdGk4eTlkUlNGSQ?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTdVTEszNHk5T2hzekZzWlFUMGhka2tncUFUeS1uUWI0UFdUSm1vYXE4cUZEc1E2Tk0wcVhFYkxZanFnVl80dW42NU83dWk5MzhtNGMtMmo1X1hCTzZ5SkJPRzJCRWV1Q1JtZnM1Q0FtR3paUUsya2dMakxKSzI1azg3QTFFa3dmdTA5S2FzZVZNUG9Wb3VkWUMyZ055NlhHa3c2TTVtcDZ6VjY1UGMwRG5QR3NVSXFCQ25j?oc=5",
-    "https://www.france24.com/es/video/20261206-militantes-separatistas-del-baluchist%C3%A1n-reivindican-ataque-con-toma-de-rehenes-en-mina-en-pakist%C3%A1n"
+    "https://www.france24.com/es/video/20261206-militantes-separatistas-del-baluchist%C3%A1n-reivindican-ataque-con-toma-de-rehenes-en-mina-en-pakist%C3%A1n",
+    "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "AUSTRALIAN COASTAL SAFETY FAILS AMID SURGING SHARK ATTACKS",
+      "normalizedTokens": [
+        "australian",
+        "coastal",
+        "safety",
+        "fails",
+        "surging",
+        "shark",
+        "attacks"
+      ],
+      "date": "2026-12-06T05:19:50.465Z"
+    },
+    {
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "normalizedTokens": [
+        "surfer",
+        "dies",
+        "shark",
+        "attack",
+        "eastern",
+        "australia"
+      ],
+      "date": "2026-12-06T05:19:50.462Z"
+    },
     {
       "title": "BALUCH SEPARATISTS LAUNCH DEADLY ATTACK ON REKO DIQ MINE",
       "normalizedTokens": [
@@ -7253,38 +7279,6 @@
         "muertos"
       ],
       "date": "2026-11-14T10:16:42.308Z"
-    },
-    {
-      "title": "IRAN REPORTS THREE OIL TANKERS MINED IN HORMUZ STRAIT",
-      "normalizedTokens": [
-        "iran",
-        "reports",
-        "three",
-        "oil",
-        "tankers",
-        "mined",
-        "hormuz",
-        "strait"
-      ],
-      "date": "2026-11-14T09:46:53.162Z"
-    },
-    {
-      "title": "Irán informa de tres petroleros incendiados por la explosión de minas marinas en el estrecho de Ormuz y renueva sus advertencias",
-      "normalizedTokens": [
-        "iran",
-        "informa",
-        "tres",
-        "petroleros",
-        "incendiados",
-        "explosion",
-        "minas",
-        "marinas",
-        "estrecho",
-        "ormuz",
-        "renueva",
-        "advertencias"
-      ],
-      "date": "2026-11-14T09:46:53.162Z"
     }
   ]
 }
