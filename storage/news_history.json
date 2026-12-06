@@ -319,9 +319,41 @@
     "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxORTJnc1gtWkhjLUN0WEp0SEl3VzNEdDVvMkF0MGdVYVRWYWZkeVFUWGVEYWZ5Z0pBMGZ6RTlmVlU5U2xNZVBnZjk2SS1IeHRndEhrd3hpOXEwcWo5YUctM29fN3RwY0YtNUQ1SURNb21Id1RwbTQ2bURzWHNGWmwtb3A2U09UVFN4eXNCNUNHeUhzdjlBcDlGeHYtbl9OZw?oc=5",
     "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJERGFtMkVESU1rUzBhSWJSU251NExlMVFXNGMzcTB4dVZHQWxjdTJhWWZLZk02NGliVVBIVDg5MTJ1T2NzMkNFWjMwdmREZjZkQzRrcTNsV05oTnBkWmR0bElXY0hPVFE0ZVRZRVlHNm5CX0NQUnJleTFJNmJDVlE5Qy1MNzhpZWdUWS04c3Z0QzhBUzQ3OWFlMm1lS0Vh?oc=5"
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJERGFtMkVESU1rUzBhSWJSU251NExlMVFXNGMzcTB4dVZHQWxjdTJhWWZLZk02NGliVVBIVDg5MTJ1T2NzMkNFWjMwdmREZjZkQzRrcTNsV05oTnBkWmR0bElXY0hPVFE0ZVRZRVlHNm5CX0NQUnJleTFJNmJDVlE5Qy1MNzhpZWdUWS04c3Z0QzhBUzQ3OWFlMm1lS0Vh?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaXJ2blZWamxoZVA0Qy14VF9ERTB2Q3l1ekdzRG5LZlpPUldrTGtRYXNQRWpEbUNBRkJOMHJScmt0SzFCMlJiVzZxdWtHZ3RtekpjT0R0Nk53TEpoajdzUmJPeXVua00tRzVtaHoyWVBjaFhYM3RMWW5wQ0JfLVFoOVFwYV8xSDZVR1ZpdVNSbFVwdGk4eTlkUlNGSQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "TRUMP NAMES MIKE WALTZ AS WHITE HOUSE PRESS SECRETARY",
+      "normalizedTokens": [
+        "trump",
+        "names",
+        "mike",
+        "waltz",
+        "white",
+        "house",
+        "press",
+        "secretary"
+      ],
+      "date": "2026-12-06T01:56:28.055Z"
+    },
+    {
+      "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
+      "normalizedTokens": [
+        "trump",
+        "picks",
+        "ambassador",
+        "mike",
+        "waltz",
+        "added",
+        "journalist",
+        "signal",
+        "chat",
+        "press",
+        "secretary"
+      ],
+      "date": "2026-12-06T01:56:28.053Z"
+    },
     {
       "title": "FEDERAL RESERVE HOLDS RATES STEADY AS INFLATION RISES",
       "normalizedTokens": [
@@ -7249,31 +7281,6 @@
         "espriella"
       ],
       "date": "2026-11-14T05:17:18.084Z"
-    },
-    {
-      "title": "TRUMP PIVOTS TO STATUS QUO AS IRAN WAR DRAGS ON",
-      "normalizedTokens": [
-        "trump",
-        "pivots",
-        "status",
-        "quo",
-        "iran",
-        "war",
-        "drags"
-      ],
-      "date": "2026-11-13T20:52:02.483Z"
-    },
-    {
-      "title": "What's Trump's strategy now with Iran? To keep things as they are",
-      "normalizedTokens": [
-        "trump",
-        "strategy",
-        "iran",
-        "keep",
-        "things",
-        "they"
-      ],
-      "date": "2026-11-13T20:52:02.482Z"
     }
   ]
 }
