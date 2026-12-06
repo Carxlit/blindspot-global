@@ -323,9 +323,40 @@
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaXJ2blZWamxoZVA0Qy14VF9ERTB2Q3l1ekdzRG5LZlpPUldrTGtRYXNQRWpEbUNBRkJOMHJScmt0SzFCMlJiVzZxdWtHZ3RtekpjT0R0Nk53TEpoajdzUmJPeXVua00tRzVtaHoyWVBjaFhYM3RMWW5wQ0JfLVFoOVFwYV8xSDZVR1ZpdVNSbFVwdGk4eTlkUlNGSQ?oc=5",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTdVTEszNHk5T2hzekZzWlFUMGhka2tncUFUeS1uUWI0UFdUSm1vYXE4cUZEc1E2Tk0wcVhFYkxZanFnVl80dW42NU83dWk5MzhtNGMtMmo1X1hCTzZ5SkJPRzJCRWV1Q1JtZnM1Q0FtR3paUUsya2dMakxKSzI1azg3QTFFa3dmdTA5S2FzZVZNUG9Wb3VkWUMyZ055NlhHa3c2TTVtcDZ6VjY1UGMwRG5QR3NVSXFCQ25j?oc=5",
     "https://www.france24.com/es/video/20261206-militantes-separatistas-del-baluchist%C3%A1n-reivindican-ataque-con-toma-de-rehenes-en-mina-en-pakist%C3%A1n",
-    "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "UPDATE: MILITANT ATTACK AT REKO DIQ MINE LEAVES EIGHT DEAD",
+      "normalizedTokens": [
+        "update",
+        "militant",
+        "attack",
+        "reko",
+        "diq",
+        "mine",
+        "leaves",
+        "eight",
+        "dead"
+      ],
+      "date": "2026-12-06T05:31:22.314Z"
+    },
+    {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "normalizedTokens": [
+        "three",
+        "foreigners",
+        "among",
+        "eight",
+        "killed",
+        "militant",
+        "attack",
+        "pakistan",
+        "mine"
+      ],
+      "date": "2026-12-06T05:31:22.312Z"
+    },
     {
       "title": "AUSTRALIAN COASTAL SAFETY FAILS AMID SURGING SHARK ATTACKS",
       "normalizedTokens": [
@@ -7252,33 +7283,6 @@
         "hours"
       ],
       "date": "2026-11-14T11:02:07.949Z"
-    },
-    {
-      "title": "SOUTH AMERICAN MEASLES OUTBREAK SURGES AS PAPAL MASSES GATHER",
-      "normalizedTokens": [
-        "south",
-        "american",
-        "measles",
-        "outbreak",
-        "surges",
-        "papal",
-        "masses",
-        "gather"
-      ],
-      "date": "2026-11-14T10:16:42.309Z"
-    },
-    {
-      "title": "El viaje del Papa a Sudamérica coincide con el aumento del sarampión: 81 muertos",
-      "normalizedTokens": [
-        "viaje",
-        "papa",
-        "sudamerica",
-        "coincide",
-        "aumento",
-        "sarampion",
-        "muertos"
-      ],
-      "date": "2026-11-14T10:16:42.308Z"
     }
   ]
 }

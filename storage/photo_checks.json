@@ -1913,5 +1913,10 @@
     "relevant": true,
     "reason": "The image depicts Handkerchief Beach in Narooma, Australia, the location of the coastal incident described in the story.",
     "at": "2026-12-06T05:19:47.615Z"
+  },
+  "ada2021202224c56:0ksc3mwi4": {
+    "relevant": true,
+    "reason": "The image depicts the Reko Diq mining project in Balochistan, which is the central location of the attack mentioned in the headline.",
+    "at": "2026-12-06T05:31:16.880Z"
   }
 }
