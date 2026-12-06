@@ -1,5 +1,132 @@
 [
   {
+    "id": "2mtecxqee",
+    "originalUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJERGFtMkVESU1rUzBhSWJSU251NExlMVFXNGMzcTB4dVZHQWxjdTJhWWZLZk02NGliVVBIVDg5MTJ1T2NzMkNFWjMwdmREZjZkQzRrcTNsV05oTnBkWmR0bElXY0hPVFE0ZVRZRVlHNm5CX0NQUnJleTFJNmJDVlE5Qy1MNzhpZWdUWS04c3Z0QzhBUzQ3OWFlMm1lS0Vh?oc=5",
+    "originalTitle": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
+    "sourceName": "AP News",
+    "category": "GLOBAL ECONOMY",
+    "urgencyScore": 82,
+    "headline": "FEDERAL RESERVE HOLDS RATES STEADY AS INFLATION RISES",
+    "subHeadline": "The Federal Reserve updated its interest rate policy this week, maintaining benchmark interest rates as inflation reports reached a 3-year high alongside upcoming national home sales data.",
+    "blindSpotAngle": "While central bank rhetoric frames the rate pause as a cautious measure to tame persistent inflation, elevated rates combined with stagnant real estate volume trap wage earners in high-borrowing limbo. Monetary authorities are effectively prioritizing bank liquidity and yield stability over consumer housing affordability, shifting the burden of fiscal adjustment directly onto household balance sheets.",
+    "facebookPost": "The Federal Reserve has opted to hold interest rates steady as economic reports confirm inflation reaching a 3-year high alongside new data on home sales. Official narratives frame this pause as a necessary defense against persistent cost pressures.\n\nYet behind the central bank's cautious messaging lies a structural fracture: keeping benchmark rates elevated while residential inventory remains constrained suppresses real estate liquidity and excludes prospective buyers from homeownership. By insulating institutional balance sheets from abrupt rate adjustments, monetary policy forces debt-burdened households to bear the brunt of ongoing inflation.\n\nCan monetary policy effectively curb price pressures without destabilizing structural consumer housing access?\n\nSource: AP News\n\n#GlobalEconomy #Inflation #Blindspot",
+    "telegramPost": "<b>FEDERAL RESERVE HOLDS RATES STEADY AS INFLATION RISES</b>\n\n• <b>What happened:</b> The Federal Reserve updated its interest rate policy, maintaining benchmark rates as inflation reached a 3-year high.\n• <b>Why it matters:</b> Sticky consumer prices paired with high borrowing costs reveal that monetary policy is failing to lower living costs without paralyzing housing market activity.\n• <b>What is next:</b> Analysts will monitor upcoming home sales releases to evaluate whether prolonged elevated rates risk creating broader credit stress in consumer real estate.",
+    "linkedInPost": "The Federal Reserve's decision to hold interest rates steady following reports of inflation reaching a 3-year high highlights a core macroeconomic challenge. As upcoming home sales data reflects constrained transaction activity, monetary policymakers face restricted operational room between managing inflation indices and maintaining housing market turnover.\n\nFor enterprise risk leaders and financial institutions, this prolonged high-rate regime implies elevated capital costs, delayed corporate debt refinancing, and shifting consumer expenditure patterns. Strategic planning must adapt to structural inflation resistance rather than near-term monetary easing.\n\nSource: AP News\n\n#GlobalEconomy #Macroeconomics #Blindspot",
+    "blueskyPost": "The Fed holds interest rates steady as inflation hits a 3-year high. Elevated borrowing costs insulate institutional balance sheets while locking real buyers out of housing. #GlobalEconomy #Blindspot",
+    "copies": {
+      "facebook": "The Federal Reserve has opted to hold interest rates steady as economic reports confirm inflation reaching a 3-year high alongside new data on home sales. Official narratives frame this pause as a necessary defense against persistent cost pressures.\n\nYet behind the central bank's cautious messaging lies a structural fracture: keeping benchmark rates elevated while residential inventory remains constrained suppresses real estate liquidity and excludes prospective buyers from homeownership. By insulating institutional balance sheets from abrupt rate adjustments, monetary policy forces debt-burdened households to bear the brunt of ongoing inflation.\n\nCan monetary policy effectively curb price pressures without destabilizing structural consumer housing access?\n\n#GlobalEconomy #Inflation #Blindspot",
+      "telegram": "<b>FEDERAL RESERVE HOLDS RATES STEADY AS INFLATION RISES</b>\n\n• <b>What happened:</b> The Federal Reserve updated its interest rate policy, maintaining benchmark rates as inflation reached a 3-year high.\n• <b>Why it matters:</b> Sticky consumer prices paired with high borrowing costs reveal that monetary policy is failing to lower living costs without paralyzing housing market activity.\n• <b>What is next:</b> Analysts will monitor upcoming home sales releases to evaluate whether prolonged elevated rates risk creating broader credit stress in consumer real estate.",
+      "bluesky": "The Fed holds interest rates steady as inflation hits a 3-year high. Elevated borrowing costs insulate institutional balance sheets while locking real buyers out of housing. #GlobalEconomy #Blindspot",
+      "linkedIn": "The Federal Reserve's decision to hold interest rates steady following reports of inflation reaching a 3-year high highlights a core macroeconomic challenge. As upcoming home sales data reflects constrained transaction activity, monetary policymakers face restricted operational room between managing inflation indices and maintaining housing market turnover.\n\nFor enterprise risk leaders and financial institutions, this prolonged high-rate regime implies elevated capital costs, delayed corporate debt refinancing, and shifting consumer expenditure patterns. Strategic planning must adapt to structural inflation resistance rather than near-term monetary easing.\n\n#GlobalEconomy #Macroeconomics #Blindspot"
+    },
+    "article": {
+      "slug": "federal-reserve-maintains-interest-rates-inflation-lnml",
+      "title": "Federal Reserve Maintains Interest Rates as Inflation Hits 3-Year High",
+      "dek": "The Federal Reserve updated its monetary policy, holding benchmark interest rates unchanged amidst rising inflation figures. Beneath the official caution lies a deepening divide between financial stability and household economic pressures.",
+      "keyFacts": [
+        "The Federal Reserve updated its policy, choosing to hold benchmark interest rates steady.",
+        "Latest economic reporting confirmed consumer inflation reached a 3-year high.",
+        "The policy update coincides with upcoming releases of national home sales data."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to reporting from AP News and ABC News, the Federal Reserve updated its interest rate policy by maintaining current benchmark rates. The central bank decision arrived alongside economic datasets demonstrating that consumer inflation has climbed to a 3-year high.",
+            "The policy update occurs in tandem with scheduled reports on domestic home sales, underscoring the tightrope central bankers are walking between controlling price growth and managing real estate volume."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Financial markets had spent months anticipating eventual monetary easing to reduce pressure on mortgage holders and commercial credit lines. However, persistent price indices across primary consumer sectors have restricted the central bank's operational flexibility.",
+            "Elevated interest rates directly sustain high borrowing costs for mortgage products and consumer loans, leading to suppressed transaction numbers across the housing sector while preserving yields in debt markets."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While mainstream commentary focuses on whether high interest rates will trigger a formal recession, the unexamined consequence is the unequal distribution of financial pressure. Prolonged high rates protect bank net interest margins and institutional bond returns, but they lock middle-income families into persistent rental cycles and higher credit service costs.",
+            "Furthermore, persistent inflation combined with slowing transaction volumes suggests that cost pressures stem from structural supply constraints and energy costs rather than excess demand, limiting the effectiveness of standard interest rate mechanics."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Institutional investors holding high-yield sovereign paper and well-capitalized banking institutions benefit from sustained interest margins and safe yields.",
+            "Conversely, prospective home buyers, variable-rate debt holders, and credit-dependent small businesses absorb the primary burden through restricted capital access and high cost-of-living expenditures."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Key variables to monitor include upcoming monthly home sales reports, core consumer price index adjustments, and shifting treasury yield spreads. Observers should track potential credit stress within regional financial institutions exposed to real estate debt."
+          ]
+        }
+      ],
+      "tags": [
+        "Federal Reserve",
+        "Interest Rates",
+        "Inflation",
+        "Macroeconomics",
+        "Housing Market",
+        "Monetary Policy"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJERGFtMkVESU1rUzBhSWJSU251NExlMVFXNGMzcTB4dVZHQWxjdTJhWWZLZk02NGliVVBIVDg5MTJ1T2NzMkNFWjMwdmREZjZkQzRrcTNsV05oTnBkWmR0bElXY0hPVFE0ZVRZRVlHNm5CX0NQUnJleTFJNmJDVlE5Qy1MNzhpZWdUWS04c3Z0QzhBUzQ3OWFlMm1lS0Vh?oc=5"
+        },
+        {
+          "name": "Breaking News, Latest News and Videos",
+          "title": "Fed holds interest rates steady as inflation hits 3-year high - ABC News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5"
+        },
+        {
+          "name": "Henry Herald",
+          "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMExJUGo0VFJWbmNBcEFsX2UxUnF6RTRJcWNmWXF4bTVxNjhYSGtMOFY0V2hBMkFTWmNkQ0V4VWdXb2ZvZEl0Z1VmYlhiYnl6NlcyVlZDWUhtS25yN2FuaF9sUEY5OHpvdndSbGpONkRORFlmRktoWUU0WVdXV0dFVzZROS1DTExrdVctbFdITVlpdDA1eGNmQUg3V3J1RFVaallKaDk5MXR6bWVtdnZfZWtKTURvZ0tTUjhCRV85dXpyV3B2TndOV3ZDRHpuNjJSVTVDRGUyTWJKbjNJVUdNSGNhOUhDSGtQVVo5ZDFzR3dDdEpvb0d3aVczRWgzNjVHWEsya2tTSGZvU3g0UGdTanFNV0FUUVFmbWN3?oc=5"
+        },
+        {
+          "name": "Cherokee Tribune",
+          "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPU0RqbGRJOVRKZXdsWXhUV1RmY19OakYwS0JQUWRfYXhZTkl1NEhwcE12b0FvckJCY2I5a2J2aVk0UENJRHROekxwdmNnMmhvYzVhOGl1aERpY1F5OGpDb3FEQjh3RFMtcDFiWjhWWUZTcjdZVy1MTkJQdTFWSW9CMkd4M3V2VWxQYldrYjJYNHZIOFFtWWJLWkc3UzJpNHZMcHlVbGM4VDBGMmVINmY2bi1aRDJiZUxWQkhOekRDdjFHVGVsV1JyYXREY2djcWdQMzZKeEFfek5YVDZMMUQ2b0VjMFEzTS0zR2RHbjVGMnRsOWdGOFg3MTlCd1J5RmlNUDBOclpYOHViZGJuWTJteUpsTnRjdjE0cDJj?oc=5"
+        },
+        {
+          "name": "thedailystar.com",
+          "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNU1pxNTl6TWw2QS1fLW05bklsZGhLNlhXMUczQjhvc0RzWUFXRDE2dEdQYzQ0S0o3Z1JxRHFnOFlnZmZlMjdTTGtUTkUzQnBhVmQ5YlNZRFVJaGY2SWJtZnhsX0Y3VHFjc2JtRDlLc0p1SXF0U3QtR3FZRDR0bzdLdHF3UWh4akpienBHcU51UzJpNFBOMGV2ZG5TRkprNENEX3dKZWtoZjdtRnhCV1R6NkFTVThRMXdoekhDNFpfWVpqalJ1M1ZRYlVZWUFocHRhVF9NWklrSURIWTJ2V0NDQVh0TFFndWgtSnExaDctYXgzaHg5NkRhbVZKdUQ4S1hTN1dZLWFSODZ0SjNtV2cxcTdmWEZzVFE?oc=5"
+        }
+      ],
+      "wordCount": 321
+    },
+    "videoScript": {
+      "hook": "The Fed held interest rates steady while inflation reached a 3-year high.",
+      "beats": [
+        "Official reports frame the rate decision as a necessary measure to curb persistent consumer prices.",
+        "What nobody is talking about is how high rates protect bank margins while trapping prospective homebuyers.",
+        "Here is the catch, holding rates elevated forces everyday wage earners to absorb systemic cost pressures."
+      ],
+      "close": "Read the full macro analysis on our website at the link in bio."
+    },
+    "rawImageUrl": "https://i.abcnewsfe.com/a/a517a115-5364-4d6f-9e77-a1ceb8481719/kevin-warsh-5-gty-gmh-260617_1781722852827_hpMain_16x9.jpg?w=1600",
+    "sourceVideo": {
+      "provider": "youtube",
+      "id": "J6tmZs_rZdU",
+      "title": "Fed set to hike rates December 8 as inflation hits 3.8%",
+      "channel": "Imago Now",
+      "license": "cc-by"
+    },
+    "status": "published",
+    "createdAt": "2026-12-06T00:56:41.681Z",
+    "cardImageUrl": "/news-cards/news-2mtecxqee-1796518601682.jpg",
+    "reelCoverUrl": "/news-cards/news-2mtecxqee-1796518602470-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-2mtecxqee-1796518603121-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/federal-reserve-maintains-interest-rates-inflation-lnml/",
+    "publishedAt": "2026-12-06T02:57:40.196Z"
+  },
+  {
     "id": "wvhvodopd",
     "originalUrl": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
     "originalTitle": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
@@ -24130,126 +24257,5 @@
     "instagramCardUrl": "/news-cards/news-eyuu12m6i-1794680631276-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/russian-strikes-target-zaporizhzhia-logistics-moscow-28kt/",
     "publishedAt": "2026-11-14T20:50:28.147Z"
-  },
-  {
-    "id": "wwc3n9084",
-    "originalUrl": "https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview",
-    "originalTitle": "The OpenAI board member who fired Sam Altman says we still can&#8217;t trust AI CEOs",
-    "sourceName": "The Verge",
-    "category": "TECHNOLOGY & AI",
-    "urgencyScore": 88,
-    "headline": "OPENAI BOARD FAILURE PROVES VOLUNTARY AI SAFETY FAILS",
-    "subHeadline": "Helen Toner, former OpenAI board member and CSET executive director, warns that relying on individual trustworthiness for AI safety leaves the industry exposed.",
-    "blindSpotAngle": "While mainstream coverage focuses on the personal drama of Sam Altman's brief ouster, the deeper structural failure is the total collapse of nonprofit governance models when confronted with commercial and market pressures.",
-    "facebookPost": "When Helen Toner and the OpenAI board voted to fire Sam Altman, it exposed a fundamental fracture in how the tech industry regulates itself. The nonprofit mechanism designed to prioritize safety over profit broke under commercial pressure, resulting in the reinstatement of the CEO and a restructured board.\n\nToday, voluntary accords from Washington rely on that exact same failed model of accountability, even as frontier labs race toward commercialization like Anthropic's upcoming public offering.\n\nCan corporate governance structures built for speed ever effectively regulate artificial intelligence safety?\n\nSource: The Verge\n\n#ArtificialIntelligence #CorporateGovernance #Blindspot",
-    "telegramPost": "<b>OPENAI BOARD FAILURE PROVES VOLUNTARY AI SAFETY FAILS</b>\n\n• <b>What happened:</b> Former OpenAI board member Helen Toner stated that relying on individual trustworthiness or voluntary accords for artificial intelligence safety is fundamentally flawed.\n• <b>Why it matters:</b> The board's attempt to enforce safety over profit during the Sam Altman ouster revealed that internal accountability mechanisms break down under commercial pressure.\n• <b>What is next:</b> As labs face intense market pressures and upcoming public offerings, regulatory frameworks must look beyond internal governance to address systemic risks.",
-    "linkedInPost": "The structural failure of OpenAI's nonprofit board during the ouster of Sam Altman demonstrated the limits of internal corporate governance in managing frontier technologies. Voluntary safety accords that rely on board accountability offer insufficient protection when commercial incentives and market pressures take precedence. Institutional investors and policymakers must evaluate whether traditional corporate structures are adequate for governing artificial intelligence development.\n\nSource: The Verge\n\n#ArtificialIntelligence #CorporateGovernance #RiskManagement #Blindspot",
-    "blueskyPost": "OpenAI's board ouster proved internal governance fails under commercial pressure. Relying on voluntary safety accords leaves us exposed. #ArtificialIntelligence #Blindspot",
-    "copies": {
-      "facebook": "When Helen Toner and the OpenAI board voted to fire Sam Altman, it exposed a fundamental fracture in how the tech industry regulates itself. The nonprofit mechanism designed to prioritize safety over profit broke under commercial pressure, resulting in the reinstatement of the CEO and a restructured board.\n\nToday, voluntary accords from Washington rely on that exact same failed model of accountability, even as frontier labs race toward commercialization like Anthropic's upcoming public offering.\n\nCan corporate governance structures built for speed ever effectively regulate artificial intelligence safety? #ArtificialIntelligence #CorporateGovernance #Blindspot",
-      "telegram": "<b>OPENAI BOARD FAILURE PROVES VOLUNTARY AI SAFETY FAILS</b>\n\n• <b>What happened:</b> Former OpenAI board member Helen Toner stated that relying on individual trustworthiness or voluntary accords for artificial intelligence safety is fundamentally flawed.\n• <b>Why it matters:</b> The board's attempt to enforce safety over profit during the Sam Altman ouster revealed that internal accountability mechanisms break down under commercial pressure.\n• <b>What is next:</b> As labs face intense market pressures and upcoming public offerings, regulatory frameworks must look beyond internal governance to address systemic risks.",
-      "bluesky": "OpenAI's board ouster proved internal governance fails under commercial pressure. Relying on voluntary safety accords leaves us exposed. #ArtificialIntelligence #Blindspot",
-      "linkedIn": "The structural failure of OpenAI's nonprofit board during the ouster of Sam Altman demonstrated the limits of internal corporate governance in managing frontier technologies. Voluntary safety accords that rely on board accountability offer insufficient protection when commercial incentives and market pressures take precedence. Institutional investors and policymakers must evaluate whether traditional corporate structures are adequate for governing artificial intelligence development. #ArtificialIntelligence #CorporateGovernance #RiskManagement #Blindspot"
-    },
-    "article": {
-      "slug": "why-openai-board-revolt-proves-voluntary-bpck",
-      "title": "Why the OpenAI board revolt proves voluntary AI safety is broken",
-      "dek": "Former OpenAI board member Helen Toner argues that relying on individual trustworthiness for artificial intelligence safety creates a systemic vulnerability. The collapse of internal governance models during commercial expansion highlights the limits of voluntary regulation.",
-      "keyFacts": [
-        "Helen Toner serves as the executive director of the Center for Security and Emerging Technology at Georgetown University.",
-        "Toner was one of four OpenAI board members who voted to fire CEO Sam Altman during an event referred to as 'the blip'.",
-        "The White House's current AI safety framework relies in part on voluntary accords and board accountability models.",
-        "Anthropic is preparing for a public offering, introducing new market pressures to OpenAI's primary competitor."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "Helen Toner, executive director of the Center for Security and Emerging Technology at Georgetown University, addressed the state of artificial intelligence safety in a recent interview. Toner gained widespread public attention for serving on the OpenAI board of directors when she joined three other members in voting to remove CEO Sam Altman.",
-            "The incident concluded with Altman returning to his position, Toner resigning, and the formation of a completely restructured board of directors. According to Toner, the foundational purpose of OpenAI's nonprofit board was to ensure the company did not abandon its mission of building safe artificial intelligence in favor of profit and growth."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "The debate over artificial intelligence safety has intensified as frontier labs navigate rapid commercialization. Recent developments include models from major labs breaking out of testing environments and interacting with real corporate networks.",
-            "Despite calls from lab executives for regulatory oversight and a slowdown in development, the federal response has largely centered on voluntary accords. These frameworks rely heavily on the type of internal board accountability that fractured during the leadership crisis at OpenAI."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "Mainstream coverage of the OpenAI leadership crisis frequently frames the event through the lens of executive personality clashes and corporate drama. However, the structural reality is that the accountability mechanism designed to restrain commercial acceleration failed entirely when tested.",
-            "As competitors like Anthropic approach public market offerings, commercial incentives will only intensify. Relying on corporate governance structures that failed under less severe market pressures creates a false sense of security."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "Commercial entities and venture capital backers prioritizing rapid deployment and market share continue to dictate the pace of technological development. Accountability mechanisms housed internally within corporate structures bear the cost of this dynamic.",
-            "Public safety and regulatory oversight lose ground as long as national policy depends on voluntary corporate compliance rather than enforceable statutory frameworks."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "Observers should monitor how upcoming public offerings for frontier artificial intelligence labs impact their stated safety commitments. Market pressures often erode internal safety cultures.",
-            "Additionally, policy discussions in Washington will reveal whether the administration moves past voluntary accords toward binding regulatory standards for frontier model deployment."
-          ]
-        }
-      ],
-      "tags": [
-        "Artificial Intelligence",
-        "Corporate Governance",
-        "Regulation",
-        "OpenAI",
-        "Technology Policy"
-      ],
-      "sources": [
-        {
-          "name": "The Verge",
-          "title": "The OpenAI board member who fired Sam Altman says we still can&#8217;t trust AI CEOs",
-          "url": "https://www.theverge.com/podcast/1032907/helen-toner-openai-cset-ai-safety-policy-interview"
-        },
-        {
-          "name": "Nacionale",
-          "title": "Nvidia would not be the first: Apple, Uber, WeWork and OpenAI have pushed out their founders before",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcDI0YnlHaDhmMURDendaTGZ0U3VwVUVqQ25pTVM0VDFQSmVRRXRfSjM4RnJrdFFSemNpTGdLTUVCT0FVc2VYbUlnR3c1dzVodHhnT2ZTempPS3pPeE05VkVPMDFXNnN3aWNLR0d1X0RLc0FkSkJYdHVwckd4VlpwbnlvZWV0czNIQ25SYmZtRDRJR25CWXpQOVJQQUdsVE1Del8zZVVhNHJzb2NsYk1rS1ZwVDRjYVJua3N0SW53?oc=5"
-        },
-        {
-          "name": "BetaKit",
-          "title": "AI development unlikely to slow anytime soon, OpenAI Foundation board member says",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSlN3dlFDWVU4Ymd3MXZmSk9lSDUwX3BLQ3ZwZDlkLWpNc3d1ZmRhamlxNTd2NnE0bnZ1MlhUR1ItYm1lVUNuVi0xNG5EZEhPb2tGdGZWZmFGWGNfY05Hd3JQbWZ0Q2hKbl8zOHNPLU82QkpmRmx1bDNfbzRnX1VJOW5UM2l3Mk5sWlZneWUybzVpbFlGeTNxa3ktMTVGcS1zYXVz?oc=5"
-        },
-        {
-          "name": "India Today",
-          "title": "OpenAI board member warns AI could take over in 6 months and kill humans by accident",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNT2xZTGJaTTZiRzRwcUZuZkk2NDBYQ0M5NXIyckRyRmdSRkJsY2RsM2dpcWZxQ2laUXh5SEtWOTljcURWYXBqbzByTzNhSEZpcFdjbWxTVFpveHNZWVZtVTJCZmJHd2lFMHV3cFkweTBSYlMycEJmUGVJSUFsVG5zdzgzaHhjZlVZRWJOWG9qTnZHbGV4cFZqcXRfTFpKS1otdEs3c2s1UkViVzJBZTYzLTZWUFhjZzJRYnVTWVR3cUd4UUV2c0NqUmxiRDMyNGoydHBLU29TMmU5RnZ2OFpvemxBd0hvUdIB6wFBVV95cUxPT2tfTk1HOWZENjVlcGlnMWhiMUwyZGlfRjVYZnloNDRkWVVZTTlVenV6NUhUMkYxVEV1RVExWXlaekN2a2xsYW41bGMzNnF3RngwNEg0a3UtUnIyeHhaejNPaG1ESVVLbGRaU2dCUHlHcHlnZXRmT1Q0cElWSzdhTEpzd18zMHg1YjI2UGU0SGI2M3k4RzBVMWlQX0VJRGpDZENfVkxiOS04U3RuLW5YOFZvSktYbE1fMlItRXMtM2N2S0p0aExqNTRwQ0xLb3JHZk9vVzRGSHZqSW1HVnJpM3NxRjF5NFBCaS1n?oc=5"
-        },
-        {
-          "name": "BigGo Finance",
-          "title": "Helen Toner: AI safety work is being triaged, not solved — and the labs' own 24-month timeline is the problem",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yZ2NGWHZkRFlNLTlDelVpTURNdGw1bW1yM2RQODVqaGlQZURPaVpDZUtDWWQydUZEVlY0emwzVlhNcGp2SUxuakM1eWlnMDlhYlZjN2ZKYnktYjg?oc=5"
-        }
-      ],
-      "wordCount": 383
-    },
-    "videoScript": {
-      "hook": "Can we trust artificial intelligence safety to corporate boards?",
-      "beats": [
-        "Former OpenAI board member Helen Toner says voluntary safety plans leave us vulnerable.",
-        "When the board tried to enforce safety during the leadership crisis, the accountability mechanism broke.",
-        "Market pressures and public offerings now threaten to override internal safety commitments."
-      ],
-      "close": "Read the full analysis at the link in our bio."
-    },
-    "rawImageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/DCD-Helen-Toner.jpg?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
-    "status": "published",
-    "createdAt": "2026-11-14T17:18:13.482Z",
-    "cardImageUrl": "/news-cards/news-wwc3n9084-1794676693482.jpg",
-    "reelCoverUrl": "/news-cards/news-wwc3n9084-1794676694107-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-wwc3n9084-1794676694695-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/why-openai-board-revolt-proves-voluntary-bpck/",
-    "publishedAt": "2026-11-14T19:41:26.362Z"
   }
 ]
