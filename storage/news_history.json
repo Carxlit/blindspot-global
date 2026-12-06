@@ -324,9 +324,37 @@
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTTdVTEszNHk5T2hzekZzWlFUMGhka2tncUFUeS1uUWI0UFdUSm1vYXE4cUZEc1E2Tk0wcVhFYkxZanFnVl80dW42NU83dWk5MzhtNGMtMmo1X1hCTzZ5SkJPRzJCRWV1Q1JtZnM1Q0FtR3paUUsya2dMakxKSzI1azg3QTFFa3dmdTA5S2FzZVZNUG9Wb3VkWUMyZ055NlhHa3c2TTVtcDZ6VjY1UGMwRG5QR3NVSXFCQ25j?oc=5",
     "https://www.france24.com/es/video/20261206-militantes-separatistas-del-baluchist%C3%A1n-reivindican-ataque-con-toma-de-rehenes-en-mina-en-pakist%C3%A1n",
     "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "https://www.dw.com/es/más-de-600-000-militares-rusos-han-muerto-en-ucrania/a-80151013?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "UK INTELLIGENCE ESTIMATES RUSSIAN CASUALTIES EXCEED 600,000 DEAD",
+      "normalizedTokens": [
+        "intelligence",
+        "estimates",
+        "russian",
+        "casualties",
+        "exceed",
+        "600",
+        "000",
+        "dead"
+      ],
+      "date": "2026-12-06T05:47:06.817Z"
+    },
+    {
+      "title": "Más de 600.000 militares rusos han muerto en Ucrania",
+      "normalizedTokens": [
+        "600",
+        "000",
+        "militares",
+        "rusos",
+        "han",
+        "muerto",
+        "ucrania"
+      ],
+      "date": "2026-12-06T05:47:06.815Z"
+    },
     {
       "title": "UPDATE: MILITANT ATTACK AT REKO DIQ MINE LEAVES EIGHT DEAD",
       "normalizedTokens": [
@@ -7255,34 +7283,6 @@
         "attack"
       ],
       "date": "2026-11-14T11:16:34.941Z"
-    },
-    {
-      "title": "FAA GROUND STOP EXPOSES CRITICAL INFRASTRUCTURE DEFICITS IN US AVIATION",
-      "normalizedTokens": [
-        "faa",
-        "ground",
-        "stop",
-        "exposes",
-        "critical",
-        "infrastructure",
-        "deficits",
-        "aviation"
-      ],
-      "date": "2026-11-14T11:02:07.955Z"
-    },
-    {
-      "title": "FAA lifts nationwide ground stop that blocked takeoffs for hours",
-      "normalizedTokens": [
-        "faa",
-        "lifts",
-        "nationwide",
-        "ground",
-        "stop",
-        "blocked",
-        "takeoffs",
-        "hours"
-      ],
-      "date": "2026-11-14T11:02:07.949Z"
     }
   ]
 }
