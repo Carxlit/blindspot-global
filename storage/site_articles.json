@@ -1,5 +1,107 @@
 [
   {
+    "slug": "federal-reserve-maintains-interest-rates-inflation-lnml",
+    "path": "news/federal-reserve-maintains-interest-rates-inflation-lnml/",
+    "title": "Federal Reserve Maintains Interest Rates as Inflation Hits 3-Year High",
+    "headline": "FEDERAL RESERVE HOLDS RATES STEADY AS INFLATION RISES",
+    "dek": "The Federal Reserve updated its monetary policy, holding benchmark interest rates unchanged amidst rising inflation figures. Beneath the official caution lies a deepening divide between financial stability and household economic pressures.",
+    "category": "GLOBAL ECONOMY",
+    "sourceName": "AP News",
+    "image": "img/federal-reserve-maintains-interest-rates-inflation-lnml.jpg",
+    "photo": "img/federal-reserve-maintains-interest-rates-inflation-lnml-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "J6tmZs_rZdU",
+      "title": "Fed set to hike rates December 8 as inflation hits 3.8%",
+      "channel": "Imago Now",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-06T00:56:44.145Z",
+    "article": {
+      "slug": "federal-reserve-maintains-interest-rates-inflation-lnml",
+      "title": "Federal Reserve Maintains Interest Rates as Inflation Hits 3-Year High",
+      "dek": "The Federal Reserve updated its monetary policy, holding benchmark interest rates unchanged amidst rising inflation figures. Beneath the official caution lies a deepening divide between financial stability and household economic pressures.",
+      "keyFacts": [
+        "The Federal Reserve updated its policy, choosing to hold benchmark interest rates steady.",
+        "Latest economic reporting confirmed consumer inflation reached a 3-year high.",
+        "The policy update coincides with upcoming releases of national home sales data."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to reporting from AP News and ABC News, the Federal Reserve updated its interest rate policy by maintaining current benchmark rates. The central bank decision arrived alongside economic datasets demonstrating that consumer inflation has climbed to a 3-year high.",
+            "The policy update occurs in tandem with scheduled reports on domestic home sales, underscoring the tightrope central bankers are walking between controlling price growth and managing real estate volume."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Financial markets had spent months anticipating eventual monetary easing to reduce pressure on mortgage holders and commercial credit lines. However, persistent price indices across primary consumer sectors have restricted the central bank's operational flexibility.",
+            "Elevated interest rates directly sustain high borrowing costs for mortgage products and consumer loans, leading to suppressed transaction numbers across the housing sector while preserving yields in debt markets."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While mainstream commentary focuses on whether high interest rates will trigger a formal recession, the unexamined consequence is the unequal distribution of financial pressure. Prolonged high rates protect bank net interest margins and institutional bond returns, but they lock middle-income families into persistent rental cycles and higher credit service costs.",
+            "Furthermore, persistent inflation combined with slowing transaction volumes suggests that cost pressures stem from structural supply constraints and energy costs rather than excess demand, limiting the effectiveness of standard interest rate mechanics."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Institutional investors holding high-yield sovereign paper and well-capitalized banking institutions benefit from sustained interest margins and safe yields.",
+            "Conversely, prospective home buyers, variable-rate debt holders, and credit-dependent small businesses absorb the primary burden through restricted capital access and high cost-of-living expenditures."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Key variables to monitor include upcoming monthly home sales reports, core consumer price index adjustments, and shifting treasury yield spreads. Observers should track potential credit stress within regional financial institutions exposed to real estate debt."
+          ]
+        }
+      ],
+      "tags": [
+        "Federal Reserve",
+        "Interest Rates",
+        "Inflation",
+        "Macroeconomics",
+        "Housing Market",
+        "Monetary Policy"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJERGFtMkVESU1rUzBhSWJSU251NExlMVFXNGMzcTB4dVZHQWxjdTJhWWZLZk02NGliVVBIVDg5MTJ1T2NzMkNFWjMwdmREZjZkQzRrcTNsV05oTnBkWmR0bElXY0hPVFE0ZVRZRVlHNm5CX0NQUnJleTFJNmJDVlE5Qy1MNzhpZWdUWS04c3Z0QzhBUzQ3OWFlMm1lS0Vh?oc=5"
+        },
+        {
+          "name": "Breaking News, Latest News and Videos",
+          "title": "Fed holds interest rates steady as inflation hits 3-year high - ABC News",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5"
+        },
+        {
+          "name": "Henry Herald",
+          "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMExJUGo0VFJWbmNBcEFsX2UxUnF6RTRJcWNmWXF4bTVxNjhYSGtMOFY0V2hBMkFTWmNkQ0V4VWdXb2ZvZEl0Z1VmYlhiYnl6NlcyVlZDWUhtS25yN2FuaF9sUEY5OHpvdndSbGpONkRORFlmRktoWUU0WVdXV0dFVzZROS1DTExrdVctbFdITVlpdDA1eGNmQUg3V3J1RFVaallKaDk5MXR6bWVtdnZfZWtKTURvZ0tTUjhCRV85dXpyV3B2TndOV3ZDRHpuNjJSVTVDRGUyTWJKbjNJVUdNSGNhOUhDSGtQVVo5ZDFzR3dDdEpvb0d3aVczRWgzNjVHWEsya2tTSGZvU3g0UGdTanFNV0FUUVFmbWN3?oc=5"
+        },
+        {
+          "name": "Cherokee Tribune",
+          "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPU0RqbGRJOVRKZXdsWXhUV1RmY19OakYwS0JQUWRfYXhZTkl1NEhwcE12b0FvckJCY2I5a2J2aVk0UENJRHROekxwdmNnMmhvYzVhOGl1aERpY1F5OGpDb3FEQjh3RFMtcDFiWjhWWUZTcjdZVy1MTkJQdTFWSW9CMkd4M3V2VWxQYldrYjJYNHZIOFFtWWJLWkc3UzJpNHZMcHlVbGM4VDBGMmVINmY2bi1aRDJiZUxWQkhOekRDdjFHVGVsV1JyYXREY2djcWdQMzZKeEFfek5YVDZMMUQ2b0VjMFEzTS0zR2RHbjVGMnRsOWdGOFg3MTlCd1J5RmlNUDBOclpYOHViZGJuWTJteUpsTnRjdjE0cDJj?oc=5"
+        },
+        {
+          "name": "thedailystar.com",
+          "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNU1pxNTl6TWw2QS1fLW05bklsZGhLNlhXMUczQjhvc0RzWUFXRDE2dEdQYzQ0S0o3Z1JxRHFnOFlnZmZlMjdTTGtUTkUzQnBhVmQ5YlNZRFVJaGY2SWJtZnhsX0Y3VHFjc2JtRDlLc0p1SXF0U3QtR3FZRDR0bzdLdHF3UWh4akpienBHcU51UzJpNFBOMGV2ZG5TRkprNENEX3dKZWtoZjdtRnhCV1R6NkFTVThRMXdoekhDNFpfWVpqalJ1M1ZRYlVZWUFocHRhVF9NWklrSURIWTJ2V0NDQVh0TFFndWgtSnExaDctYXgzaHg5NkRhbVZKdUQ4S1hTN1dZLWFSODZ0SjNtV2cxcTdmWEZzVFE?oc=5"
+        }
+      ],
+      "wordCount": 321
+    },
+    "blindSpot": "While central bank rhetoric frames the rate pause as a cautious measure to tame persistent inflation, elevated rates combined with stagnant real estate volume trap wage earners in high-borrowing limbo. Monetary authorities are effectively prioritizing bank liquidity and yield stability over consumer housing affordability, shifting the burden of fiscal adjustment directly onto household balance sheets."
+  },
+  {
     "slug": "mi6-chief-warns-catastrophic-ai-perils-0cgb",
     "path": "news/mi6-chief-warns-catastrophic-ai-perils-0cgb/",
     "title": "MI6 Chief Warns of Catastrophic AI Perils and Escalating Russian Cognitive Warfare",

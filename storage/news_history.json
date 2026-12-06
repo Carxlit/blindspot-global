@@ -318,9 +318,40 @@
     "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan",
     "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxORTJnc1gtWkhjLUN0WEp0SEl3VzNEdDVvMkF0MGdVYVRWYWZkeVFUWGVEYWZ5Z0pBMGZ6RTlmVlU5U2xNZVBnZjk2SS1IeHRndEhrd3hpOXEwcWo5YUctM29fN3RwY0YtNUQ1SURNb21Id1RwbTQ2bURzWHNGWmwtb3A2U09UVFN4eXNCNUNHeUhzdjlBcDlGeHYtbl9OZw?oc=5",
-    "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning"
+    "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJERGFtMkVESU1rUzBhSWJSU251NExlMVFXNGMzcTB4dVZHQWxjdTJhWWZLZk02NGliVVBIVDg5MTJ1T2NzMkNFWjMwdmREZjZkQzRrcTNsV05oTnBkWmR0bElXY0hPVFE0ZVRZRVlHNm5CX0NQUnJleTFJNmJDVlE5Qy1MNzhpZWdUWS04c3Z0QzhBUzQ3OWFlMm1lS0Vh?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "FEDERAL RESERVE HOLDS RATES STEADY AS INFLATION RISES",
+      "normalizedTokens": [
+        "federal",
+        "reserve",
+        "holds",
+        "rates",
+        "steady",
+        "inflation",
+        "rises"
+      ],
+      "date": "2026-12-06T00:56:44.260Z"
+    },
+    {
+      "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
+      "normalizedTokens": [
+        "federal",
+        "reserve",
+        "updates",
+        "interest",
+        "rate",
+        "policy",
+        "inflation",
+        "home",
+        "sales",
+        "reports",
+        "week"
+      ],
+      "date": "2026-12-06T00:56:44.259Z"
+    },
     {
       "title": "MI6 CHIEF WARNS AI ACCELERATES RUSSIAN COGNITIVE WARFARE",
       "normalizedTokens": [
@@ -7243,35 +7274,6 @@
         "they"
       ],
       "date": "2026-11-13T20:52:02.482Z"
-    },
-    {
-      "title": "BESSENT BLAMES COMMERCE DEPARTMENT FOR NVIDIA CHIP LEAKAGE TO CHINA",
-      "normalizedTokens": [
-        "bessent",
-        "blames",
-        "commerce",
-        "department",
-        "nvidia",
-        "chip",
-        "leakage",
-        "china"
-      ],
-      "date": "2026-11-13T19:32:39.183Z"
-    },
-    {
-      "title": "Bessent blames Lutnick’s Commerce as he slams Nvidia chip ‘leakage’ to China",
-      "normalizedTokens": [
-        "bessent",
-        "blames",
-        "lutnick",
-        "commerce",
-        "slams",
-        "nvidia",
-        "chip",
-        "leakage",
-        "china"
-      ],
-      "date": "2026-11-13T19:32:39.182Z"
     }
   ]
 }
