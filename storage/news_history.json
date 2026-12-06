@@ -325,9 +325,36 @@
     "https://www.france24.com/es/video/20261206-militantes-separatistas-del-baluchist%C3%A1n-reivindican-ataque-con-toma-de-rehenes-en-mina-en-pakist%C3%A1n",
     "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-    "https://www.dw.com/es/más-de-600-000-militares-rusos-han-muerto-en-ucrania/a-80151013?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/más-de-600-000-militares-rusos-han-muerto-en-ucrania/a-80151013?maca=spa-rss-sp-all-1122-rdf",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2I1RmFORFpmd0k1VlpNZGVJdHY2YzE3eGdNWV8wMjlibGVlQ3pQQWZHbEdLdVJJa0FCX19xT1Ffa2NtZHlOQUxISi1rS053MHNndVNETVJJTl8yUjI5X0ktS1NoT0p6ZEIxTVRnNEZsQVRUR1dLSkpTa3ZBaGlJNFd1amlTZ1NQdHlzSEx4ZTJUODVtcEFDZ3hYTHhqdXhjTG9BSm5nbm56b3NxT3c?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "ISRAEL TARGETS TOP HAMAS COMMANDER IN GAZA STRIKE",
+      "normalizedTokens": [
+        "israel",
+        "targets",
+        "top",
+        "hamas",
+        "commander",
+        "gaza",
+        "strike"
+      ],
+      "date": "2026-12-06T23:04:35.318Z"
+    },
+    {
+      "title": "Israel says it killed a top Hamas militant in Gaza strike",
+      "normalizedTokens": [
+        "israel",
+        "killed",
+        "top",
+        "hamas",
+        "militant",
+        "gaza",
+        "strike"
+      ],
+      "date": "2026-12-06T23:04:35.314Z"
+    },
     {
       "title": "US DEFENSE CHIEF PUSHES MASSIVE PENTAGON BUDGET EXPANSION",
       "normalizedTokens": [
@@ -7258,32 +7285,6 @@
         "tariffs"
       ],
       "date": "2026-11-14T14:02:15.689Z"
-    },
-    {
-      "title": "CALIFORNIA HOUSE RACES TEST CONGRESSIONAL POWER AND ELECTION MONITORING",
-      "normalizedTokens": [
-        "california",
-        "house",
-        "races",
-        "test",
-        "congressional",
-        "power",
-        "election",
-        "monitoring"
-      ],
-      "date": "2026-11-14T12:49:20.986Z"
-    },
-    {
-      "title": "California U.S. House Election Live Results 2026",
-      "normalizedTokens": [
-        "california",
-        "house",
-        "election",
-        "live",
-        "results",
-        "2026"
-      ],
-      "date": "2026-11-14T12:49:20.984Z"
     }
   ]
 }
