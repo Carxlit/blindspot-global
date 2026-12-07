@@ -330,9 +330,34 @@
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDlPNUh5eHpwQmVRSnBaSHIzUk5vVDRCNlZpQjZkUl9SRVpvSTlEaWl0UGdrWkxlQWRoZUxrRVNTbE91aXdGRzdMa3J6SzdHbDRWNnY4eTdRUlFUUi1TRzFYYmtRRVZWd1BSRllfSjNwcmlzZWJHZWFQWGlVWGVuUTdKYVN2ZGNWSkRlemJHY05aTDNVYmV0YkkyTWVSR2M3bmcyNnBsR1FpSHc?oc=5",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5"
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5",
+    "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "UPDATE: US MILITARY KILLS TWO IN CARIBBEAN BOAT STRIKE",
+      "normalizedTokens": [
+        "update",
+        "military",
+        "kills",
+        "two",
+        "caribbean",
+        "boat",
+        "strike"
+      ],
+      "date": "2026-12-07T05:02:36.268Z"
+    },
+    {
+      "title": "US military kills 2 in Caribbean boat strike",
+      "normalizedTokens": [
+        "military",
+        "kills",
+        "caribbean",
+        "boat",
+        "strike"
+      ],
+      "date": "2026-12-07T05:02:36.266Z"
+    },
     {
       "title": "TAIWAN AND UNITED STATES PROBE AI SERVER SHIPMENTS TO CHINA",
       "normalizedTokens": [
@@ -7250,37 +7275,6 @@
         "say"
       ],
       "date": "2026-11-14T19:42:55.729Z"
-    },
-    {
-      "title": "RUSSIA LAUNCHES COMBINED STRIKES ON UKRAINE TARGETING ZAPORIZHZHIA LOGISTICS",
-      "normalizedTokens": [
-        "russia",
-        "launches",
-        "combined",
-        "strikes",
-        "ukraine",
-        "targeting",
-        "zaporizhzhia",
-        "logistics"
-      ],
-      "date": "2026-11-14T18:23:52.411Z"
-    },
-    {
-      "title": "At least 7 killed, 80 injured in Russian attacks across Ukraine; Zaporizhzhia among worst hit",
-      "normalizedTokens": [
-        "least",
-        "killed",
-        "injured",
-        "russian",
-        "attacks",
-        "across",
-        "ukraine",
-        "zaporizhzhia",
-        "among",
-        "worst",
-        "hit"
-      ],
-      "date": "2026-11-14T18:23:52.410Z"
     }
   ]
 }
