@@ -327,9 +327,39 @@
     "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/es/más-de-600-000-militares-rusos-han-muerto-en-ucrania/a-80151013?maca=spa-rss-sp-all-1122-rdf",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2I1RmFORFpmd0k1VlpNZGVJdHY2YzE3eGdNWV8wMjlibGVlQ3pQQWZHbEdLdVJJa0FCX19xT1Ffa2NtZHlOQUxISi1rS053MHNndVNETVJJTl8yUjI5X0ktS1NoT0p6ZEIxTVRnNEZsQVRUR1dLSkpTa3ZBaGlJNFd1amlTZ1NQdHlzSEx4ZTJUODVtcEFDZ3hYTHhqdXhjTG9BSm5nbm56b3NxT3c?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDlPNUh5eHpwQmVRSnBaSHIzUk5vVDRCNlZpQjZkUl9SRVpvSTlEaWl0UGdrWkxlQWRoZUxrRVNTbE91aXdGRzdMa3J6SzdHbDRWNnY4eTdRUlFUUi1TRzFYYmtRRVZWd1BSRllfSjNwcmlzZWJHZWFQWGlVWGVuUTdKYVN2ZGNWSkRlemJHY05aTDNVYmV0YkkyTWVSR2M3bmcyNnBsR1FpSHc?oc=5"
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDlPNUh5eHpwQmVRSnBaSHIzUk5vVDRCNlZpQjZkUl9SRVpvSTlEaWl0UGdrWkxlQWRoZUxrRVNTbE91aXdGRzdMa3J6SzdHbDRWNnY4eTdRUlFUUi1TRzFYYmtRRVZWd1BSRllfSjNwcmlzZWJHZWFQWGlVWGVuUTdKYVN2ZGNWSkRlemJHY05aTDNVYmV0YkkyTWVSR2M3bmcyNnBsR1FpSHc?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "STANDARD CHARTERED RESTORES DIGITAL BANKING SERVICES AFTER WIDESPREAD OUTAGE",
+      "normalizedTokens": [
+        "standard",
+        "chartered",
+        "restores",
+        "digital",
+        "banking",
+        "services",
+        "widespread",
+        "outage"
+      ],
+      "date": "2026-12-07T01:19:30.799Z"
+    },
+    {
+      "title": "Standard Chartered restores digital banking services in some countries after outage",
+      "normalizedTokens": [
+        "standard",
+        "chartered",
+        "restores",
+        "digital",
+        "banking",
+        "services",
+        "some",
+        "countries",
+        "outage"
+      ],
+      "date": "2026-12-07T01:19:30.797Z"
+    },
     {
       "title": "US JUSTICE DEPARTMENT INVESTIGATES NVIDIA DESPITE NO EVIDENCE OF CRIME",
       "normalizedTokens": [
@@ -7257,33 +7287,6 @@
         "officials"
       ],
       "date": "2026-11-14T16:12:41.114Z"
-    },
-    {
-      "title": "TRUMP BYPASSES PRESS SECRETARY SYSTEM THROUGH DIRECT DIGITAL DISSEMINATION",
-      "normalizedTokens": [
-        "trump",
-        "bypasses",
-        "press",
-        "secretary",
-        "system",
-        "through",
-        "direct",
-        "digital",
-        "dissemination"
-      ],
-      "date": "2026-11-14T14:53:18.372Z"
-    },
-    {
-      "title": "Perspective: A new kind of White House press secretary",
-      "normalizedTokens": [
-        "perspective",
-        "kind",
-        "white",
-        "house",
-        "press",
-        "secretary"
-      ],
-      "date": "2026-11-14T14:53:18.369Z"
     }
   ]
 }
