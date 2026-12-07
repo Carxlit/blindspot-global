@@ -338,6 +338,31 @@
   ],
   "processedSignatures": [
     {
+      "title": "ISRAELI OPPOSITION LEADER EISENKOT CLAIMS NEW GOVERNMENT FORMED",
+      "normalizedTokens": [
+        "israeli",
+        "opposition",
+        "leader",
+        "eisenkot",
+        "claims",
+        "government",
+        "formed"
+      ],
+      "date": "2026-12-07T11:23:24.841Z"
+    },
+    {
+      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+      "normalizedTokens": [
+        "israel",
+        "eisenkot",
+        "formed",
+        "government",
+        "parliament",
+        "approval"
+      ],
+      "date": "2026-12-07T11:23:24.838Z"
+    },
+    {
       "title": "WOOLWORTHS DATA BREACH EXPOSES MILLIONS OF AUSTRALIAN CONSUMERS",
       "normalizedTokens": [
         "woolworths",
@@ -7248,32 +7273,6 @@
         "attack"
       ],
       "date": "2026-11-15T09:01:30.523Z"
-    },
-    {
-      "title": "ISRAEL KILLS SENIOR HAMAS COMMANDER IN SOUTHERN GAZA",
-      "normalizedTokens": [
-        "israel",
-        "kills",
-        "senior",
-        "hamas",
-        "commander",
-        "southern",
-        "gaza"
-      ],
-      "date": "2026-11-15T05:02:04.940Z"
-    },
-    {
-      "title": "Hamas says senior armed commander killed in Israeli strike",
-      "normalizedTokens": [
-        "hamas",
-        "senior",
-        "armed",
-        "commander",
-        "killed",
-        "israeli",
-        "strike"
-      ],
-      "date": "2026-11-15T05:02:04.939Z"
     }
   ]
 }
