@@ -338,6 +338,31 @@
   ],
   "processedSignatures": [
     {
+      "title": "TAIWAN AND UNITED STATES PROBE AI SERVER SHIPMENTS TO CHINA",
+      "normalizedTokens": [
+        "taiwan",
+        "united",
+        "states",
+        "probe",
+        "server",
+        "shipments",
+        "china"
+      ],
+      "date": "2026-12-07T12:25:27.415Z"
+    },
+    {
+      "title": "Taiwan working with US to investigate transshipment of AI servers to China",
+      "normalizedTokens": [
+        "taiwan",
+        "working",
+        "investigate",
+        "transshipment",
+        "servers",
+        "china"
+      ],
+      "date": "2026-12-07T12:25:27.412Z"
+    },
+    {
       "title": "ISRAELI OPPOSITION LEADER EISENKOT CLAIMS NEW GOVERNMENT FORMED",
       "normalizedTokens": [
         "israeli",
@@ -7249,30 +7274,6 @@
         "ortodoxa"
       ],
       "date": "2026-11-15T09:17:10.394Z"
-    },
-    {
-      "title": "JORDAN SENTENCES THREE TO DEATH OVER CHURCH ATTACK",
-      "normalizedTokens": [
-        "jordan",
-        "sentences",
-        "three",
-        "death",
-        "church",
-        "attack"
-      ],
-      "date": "2026-11-15T09:01:30.524Z"
-    },
-    {
-      "title": "Three sentenced to death over Jordan church attack",
-      "normalizedTokens": [
-        "three",
-        "sentenced",
-        "death",
-        "jordan",
-        "church",
-        "attack"
-      ],
-      "date": "2026-11-15T09:01:30.523Z"
     }
   ]
 }
