@@ -329,9 +329,35 @@
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2I1RmFORFpmd0k1VlpNZGVJdHY2YzE3eGdNWV8wMjlibGVlQ3pQQWZHbEdLdVJJa0FCX19xT1Ffa2NtZHlOQUxISi1rS053MHNndVNETVJJTl8yUjI5X0ktS1NoT0p6ZEIxTVRnNEZsQVRUR1dLSkpTa3ZBaGlJNFd1amlTZ1NQdHlzSEx4ZTJUODVtcEFDZ3hYTHhqdXhjTG9BSm5nbm56b3NxT3c?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDlPNUh5eHpwQmVRSnBaSHIzUk5vVDRCNlZpQjZkUl9SRVpvSTlEaWl0UGdrWkxlQWRoZUxrRVNTbE91aXdGRzdMa3J6SzdHbDRWNnY4eTdRUlFUUi1TRzFYYmtRRVZWd1BSRllfSjNwcmlzZWJHZWFQWGlVWGVuUTdKYVN2ZGNWSkRlemJHY05aTDNVYmV0YkkyTWVSR2M3bmcyNnBsR1FpSHc?oc=5",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5"
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "TAIWAN AND UNITED STATES PROBE AI SERVER SHIPMENTS TO CHINA",
+      "normalizedTokens": [
+        "taiwan",
+        "united",
+        "states",
+        "probe",
+        "server",
+        "shipments",
+        "china"
+      ],
+      "date": "2026-12-07T03:21:43.987Z"
+    },
+    {
+      "title": "Taiwan working with US to investigate transshipment of AI servers to China",
+      "normalizedTokens": [
+        "taiwan",
+        "working",
+        "investigate",
+        "transshipment",
+        "servers",
+        "china"
+      ],
+      "date": "2026-12-07T03:21:43.986Z"
+    },
     {
       "title": "ISRAELI OPPOSITION LEADER EISENKOT CLAIMS NEW GOVERNMENT FORMED",
       "normalizedTokens": [
@@ -7255,35 +7281,6 @@
         "hit"
       ],
       "date": "2026-11-14T18:23:52.410Z"
-    },
-    {
-      "title": "OPENAI BOARD FAILURE PROVES VOLUNTARY AI SAFETY FAILS",
-      "normalizedTokens": [
-        "openai",
-        "board",
-        "failure",
-        "proves",
-        "voluntary",
-        "safety",
-        "fails"
-      ],
-      "date": "2026-11-14T17:18:15.816Z"
-    },
-    {
-      "title": "The OpenAI board member who fired Sam Altman says we still can&#8217;t trust AI CEOs",
-      "normalizedTokens": [
-        "openai",
-        "board",
-        "member",
-        "fired",
-        "sam",
-        "altman",
-        "still",
-        "8217",
-        "trust",
-        "ceos"
-      ],
-      "date": "2026-11-14T17:18:15.814Z"
     }
   ]
 }

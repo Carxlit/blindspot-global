@@ -24437,5 +24437,144 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-07T02:16:54.621Z"
+  },
+  {
+    "id": "queue-1796613703976-u4xbh",
+    "news": {
+      "id": "wsaairy3o",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5",
+      "originalTitle": "Taiwan working with US to investigate transshipment of AI servers to China",
+      "sourceName": "Reuters",
+      "category": "GLOBAL ECONOMY",
+      "urgencyScore": 84,
+      "headline": "TAIWAN AND UNITED STATES PROBE AI SERVER SHIPMENTS TO CHINA",
+      "subHeadline": "Taiwanese authorities have launched a joint investigation with Washington into the illicit transshipment of advanced artificial intelligence servers to mainland China. The inquiry targets regulatory loopholes used to bypass American export controls.",
+      "blindSpotAngle": "While Western trade policy focuses on direct semiconductor export prohibitions, third-party logistics networks across East and Southeast Asia facilitate grey-market hardware diversion. The joint investigation highlights how complex supply chains undermine unilateral technology containment strategies without continuous, transpacific regulatory enforcement.",
+      "facebookPost": "Taiwanese authorities are collaborating directly with the United States to investigate the covert transshipment of advanced artificial intelligence servers into mainland China. Official announcements frame the probe as a compliance effort, but the move lays bare how restricted computing hardware continues to penetrate trade barriers through intermediate hubs.  The critical fracture lies in the structural limits of technological sanctions. While Washington continually expands export curbs on cutting-edge components, multi-tiered logistics networks throughout Asia enable rerouting through third-party entities. Taiwanese manufacturing powerhouses remain trapped between American regulatory demands and regional commercial integration.  Can Western containment policies remain effective when supply chain complexity offers endless workarounds for strategic hardware?\n\nSource: Reuters\n\n#GlobalEconomy #Semiconductors #Blindspot",
+      "telegramPost": "<b>TAIWAN AND UNITED STATES PROBE AI SERVER SHIPMENTS TO CHINA</b>  • <b>What happened:</b> Taiwan joined US authorities in an investigation targeting the illicit transshipment of restricted AI servers to mainland China.  • <b>Why it matters:</b> The probe reveals how high-performance hardware bypasses direct export restrictions through third-party intermediaries across East Asia.  • <b>What is next:</b> Expect stricter supply chain audits and targeted regulatory scrutiny on Asian logistics providers operating in grey-market channels.",
+      "linkedInPost": "Taiwanese regulatory authorities have initiated a joint investigation with the United States into unauthorized AI server transshipments to China. This probe highlights a growing structural vulnerability for multinational technology vendors and hardware manufacturers operating across global supply chains.  As export controls expand, third-party transshipment networks represent an escalating regulatory liability. Organizations operating in high-tech manufacturing must prepare for enhanced end-user auditing, stricter customs enforcement, and rising compliance overhead as Washington moves to seal dual-use technology leaks.\n\nSource: Reuters\n\n#GlobalEconomy #SupplyChain #Blindspot",
+      "blueskyPost": "Taiwan and the US are investigating illicit transshipment of AI servers to China, exposing enforcement gaps in tech export bans. #GlobalEconomy #Blindspot",
+      "copies": {
+        "facebook": "Taiwanese authorities are collaborating directly with the United States to investigate the covert transshipment of advanced artificial intelligence servers into mainland China. Official announcements frame the probe as a compliance effort, but the move lays bare how restricted computing hardware continues to penetrate trade barriers through intermediate hubs.  The critical fracture lies in the structural limits of technological sanctions. While Washington continually expands export curbs on cutting-edge components, multi-tiered logistics networks throughout Asia enable rerouting through third-party entities. Taiwanese manufacturing powerhouses remain trapped between American regulatory demands and regional commercial integration.  Can Western containment policies remain effective when supply chain complexity offers endless workarounds for strategic hardware? #GlobalEconomy #Semiconductors #Blindspot",
+        "telegram": "<b>TAIWAN AND UNITED STATES PROBE AI SERVER SHIPMENTS TO CHINA</b>  • <b>What happened:</b> Taiwan joined US authorities in an investigation targeting the illicit transshipment of restricted AI servers to mainland China.  • <b>Why it matters:</b> The probe reveals how high-performance hardware bypasses direct export restrictions through third-party intermediaries across East Asia.  • <b>What is next:</b> Expect stricter supply chain audits and targeted regulatory scrutiny on Asian logistics providers operating in grey-market channels.",
+        "bluesky": "Taiwan and the US are investigating illicit transshipment of AI servers to China, exposing enforcement gaps in tech export bans. #GlobalEconomy #Blindspot",
+        "linkedIn": "Taiwanese regulatory authorities have initiated a joint investigation with the United States into unauthorized AI server transshipments to China. This probe highlights a growing structural vulnerability for multinational technology vendors and hardware manufacturers operating across global supply chains.  As export controls expand, third-party transshipment networks represent an escalating regulatory liability. Organizations operating in high-tech manufacturing must prepare for enhanced end-user auditing, stricter customs enforcement, and rising compliance overhead as Washington moves to seal dual-use technology leaks.  #GlobalEconomy #SupplyChain #Blindspot"
+      },
+      "article": {
+        "slug": "taiwan-united-states-launch-joint-investigation-7khu",
+        "title": "Taiwan and United States Launch Joint Investigation into AI Server Transshipments to China",
+        "dek": "Taipei and Washington have initiated a joint probe targeting unauthorized server diversions into mainland China. The investigation highlights the growing enforcement challenge facing Western export controls on dual-use technology.",
+        "keyFacts": [
+          "Taiwanese authorities launched a formal investigation alongside the United States into AI server transshipments.",
+          "The inquiry targets illicit supply routes used to supply restricted computing hardware to mainland China.",
+          "Reporting from Reuters confirmed active regulatory coordination between agencies in Taipei and Washington."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "According to Reuters, Taiwanese authorities are working in coordination with officials from the United States to investigate the illicit transshipment of advanced artificial intelligence servers to mainland China.",
+              "The joint probe focuses on identifying intermediate corporate entities and trade channels that have allowed restricted high-performance server hardware to circumvent American export restrictions and reach Chinese buyers."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "Over the past two years, the United States Department of Commerce has imposed broad export controls designed to restrict China's access to advanced semiconductors and supercomputing infrastructure. Washington has justified these measures by citing national security risks linked to state-led artificial intelligence development.",
+              "Taiwan serves as the global hub for advanced semiconductor manufacturing and high-end server assembly. Consequently, local manufacturers and exporters occupy the frontline of enforcement for Western technological containment policies."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "Public coverage often treats unilateral export bans as decisive barriers to tech transfers. However, the blind spot in current geopolitical strategies is the operational resilience of global grey-market logistics. Intermediate traders across East Asia routinely obscure final destinations through multi-country transshipment schemes.",
+              "Because high-performance computing hardware yields significant profit margins, commercial incentives to bypass restrictions remain powerful. Regulatory agencies struggle to monitor thousands of container shipments moving through regional transit hubs daily, creating structural leaks in sanction regimes."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "The United States gains critical visibility into illicit trade channels, allowing its enforcement agencies to tighten restrictions on regional intermediaries. Taiwanese regulatory bodies also demonstrate compliance with Washington, safeguarding their strategic trade ties.",
+              "Conversely, hardware suppliers and logistics firms in Taiwan face rising compliance costs, severe legal liabilities, and regulatory friction. Chinese technology firms face immediate procurement bottlenecks, though secondary suppliers continue seeking alternate routing routes."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "In the coming months, regulatory bodies in both Taipei and Washington are expected to mandate stricter end-user certificates and expanded supply chain tracing for enterprise computing hardware.",
+              "Analysts will be monitoring whether this investigation results in direct administrative sanctions or trade blacklisting against regional logistics intermediaries suspected of facilitating hardware diversions."
+            ]
+          }
+        ],
+        "tags": [
+          "Taiwan",
+          "United States",
+          "China",
+          "AI Servers",
+          "Supply Chain",
+          "Export Controls"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "title": "Taiwan working with US to investigate transshipment of AI servers to China",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5"
+          },
+          {
+            "name": "Investing.com",
+            "title": "Taiwan working with US to investigate transshipment of AI servers to China By Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNM0U5c1d5M1J2aEx2VDlDVHRSajZXV2pIOTRxcmc4R0JFaTBkYkhrNTdXTEpPVjlCOGYxU3lBc2YzakNKcFV4bDRSSENDMTdabE5EbUN0RkRjUTd0Q2EwRWhfTnc0aVM2SUpFd2pBUm56bEpBZlUzN3RiTTd3VDF6SWMxSl9FNXlpOFJ2YzlCUzVuMHlCZ2lFZE9wVFBWNzdvR2IyYkJRTlZQWHp0SWMxcWlMXzl1WW1XNVFKZGY3NWJKYU10cDJ1d2R2dw?oc=5"
+          },
+          {
+            "name": "explainx.ai",
+            "title": "Taiwan and US Probe AI Server Transshipment: What We Know",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOX19XNWh4S0xxS09LaGhXeE0wWmJVVnZuNDRxUTRFRWRZNVRUQkh0ejB1SDRuaWNfcVl3bUFPcDhPaHV5UkJUUWktalJJcktMeU5FaHRZVERBUjFJTDNtZVNHSS1UMmZfSmxYdERGMkxhSks5WjI3a2RUSllQSWlYRUtJU045LTRUZGM4M3pPc1k1XzNnb0VKZUo0VThHazBSUXYtRnZxYUpWQ212TGEtYW13RGxZblkxNTdF?oc=5"
+          },
+          {
+            "name": "Crypto Briefing",
+            "title": "Taiwan joins US probe into AI servers allegedly rerouted to China",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1palBPdzFEREJLTWtRYkVmN1VrUDVjM2t1YXFyaGxPVXRvZDBFUVZxVFVPVHloc2VkYjJCRzdjbk16X0E4Zjlrc2JST0FRSHljVEdLT2RaM3FucVdGTEFMZ1d0c3NYN0VRakRsX1BnbS1SaHduakhfYmp3Um0tZw?oc=5"
+          },
+          {
+            "name": "TradingView",
+            "title": "Weekly Recap: Q3 revenue growth, income drop and J.P. Morgan downgrade",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPU05GeHhpTkl2YUF3WFhfQ1MxYmRlaFVkdVZaYTVKZ2VDSFhHTGpyU0lyUFVka0hrWmhQR2haOGlsQzNLaUNCOTFTck1kOUFzQU5MajN2S2xBR2dVVlNEMzFFZ1l3dXRuV0FxbHlBZEtKNVBqbmM4TV9MUjJPbWNEZ2hkWlA1R2tXY1VzNUVOa19OWHcyZW9JR1JtV2ViZm91Y29ydTdXaDdrcW5UM1pxck1xRGJJZjUyVGU5RXAzVERVeXZDZHdzZw?oc=5"
+          }
+        ],
+        "wordCount": 352
+      },
+      "videoScript": {
+        "hook": "Taiwan and the US are hunting down secret AI server shipments bound for China.",
+        "beats": [
+          "Washington banned advanced AI hardware exports to restrict rival technological growth.",
+          "Yet complex logistics networks in Asia created lucrative routes to bypass trade bans.",
+          "Here is the catch as Taiwan and American regulators unite to close those illicit channels."
+        ],
+        "close": "Read our complete geopolitical analysis at the link in bio."
+      },
+      "rawImageUrl": "https://static.cryptobriefing.com/wp-content/uploads/2026/12/06212423/library-taiwan-joins-us-probe-into-ai-servers-allegedly-rerouted-scaled.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-07T03:21:41.799Z",
+      "cardImageUrl": "/news-cards/news-wsaairy3o-1796613701799.jpg",
+      "reelCoverUrl": "/news-cards/news-wsaairy3o-1796613702344-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-wsaairy3o-1796613702869-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/taiwan-united-states-launch-joint-investigation-7khu/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-07T12:25:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-07T03:21:43.976Z"
   }
 ]
