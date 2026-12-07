@@ -1,5 +1,107 @@
 [
   {
+    "slug": "justice-department-pursues-nvidia-investigation-despite-0yrh",
+    "path": "news/justice-department-pursues-nvidia-investigation-despite-0yrh/",
+    "title": "Justice Department pursues Nvidia investigation despite total lack of criminal evidence",
+    "headline": "US JUSTICE DEPARTMENT INVESTIGATES NVIDIA DESPITE NO EVIDENCE OF CRIME",
+    "dek": "US Attorney General Todd Blanche admitted federal authorities have no evidence of criminal conduct by Nvidia or its chief executive. The admission reveals an enforcement strategy targeting market scale rather than proven statutory violations.",
+    "category": "TECHNOLOGY & AI",
+    "sourceName": "Reuters",
+    "image": "img/justice-department-pursues-nvidia-investigation-despite-0yrh.jpg",
+    "photo": "img/justice-department-pursues-nvidia-investigation-despite-0yrh-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "pz0sURD5s-U",
+      "title": "What we know about the Justice Department’s subpoena of Nvidia",
+      "channel": "ABC News"
+    },
+    "publishedAt": "2026-12-07T00:10:25.143Z",
+    "article": {
+      "slug": "justice-department-pursues-nvidia-investigation-despite-0yrh",
+      "title": "Justice Department pursues Nvidia investigation despite total lack of criminal evidence",
+      "dek": "US Attorney General Todd Blanche admitted federal authorities have no evidence of criminal conduct by Nvidia or its chief executive. The admission reveals an enforcement strategy targeting market scale rather than proven statutory violations.",
+      "keyFacts": [
+        "Attorney General Todd Blanche stated on CBS News' Face the Nation on Dec 6, 2026, that the Justice Department has no evidence of criminal acts by Nvidia or CEO Jensen Huang.",
+        "Blanche explicitly cited Nvidia's systemic market presence and corporate footprint as the rationale for ongoing federal oversight.",
+        "Nvidia remains the global market leader in advanced graphics processing units and specialized hardware for artificial intelligence applications.",
+        "Federal regulatory scrutiny across major technology firms has increasingly focused on structural market dominance rather than specific transaction violations."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "In an interview on CBS News' Face the Nation on Dec 6, 2026, US Attorney General Todd Blanche clarified the status of federal inquiries into semiconductor manufacturer Nvidia. Blanche confirmed that the Department of Justice possesses no evidence indicating that Nvidia or its Chief Executive Officer, Jensen Huang, committed any crime.",
+            "Despite acknowledging the absence of illegal conduct, Blanche stated that the government continues to investigate the enterprise. He explained that federal attention remains active due to the company's massive size and position within the global technology architecture."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Nvidia has emerged as the foundational hardware provider for the global artificial intelligence boom, holding a near-monopoly on high-performance accelerators. This dominance has placed the firm at the intersection of international trade policy, national security priorities, and domestic antitrust scrutiny.",
+            "Regulatory bodies in Washington have spent months assessing whether dominant technology providers exert excessive control over hardware distribution and cloud computing pipelines. However, official confirmation that an investigation proceeds without factual allegations of wrongdoing represents a distinct departure from standard prosecution procedures."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "The conventional narrative frames regulatory investigations as linear responses to suspected statutory breaches. The underlying reality in this case is the normalization of regulatory leverage as an administrative tool. By maintaining active inquiries without presenting formal charges, regulatory authorities establish constant oversight over systemic corporate decisions.",
+            "This posture allows government agencies to influence resource allocation and pricing strategies across the technology supply chain without incurring the legal burden of proving standard antitrust violations in court. The scrutiny itself acts as an unlegislated check on market leverage."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Federal regulatory agencies gain expanded discretionary influence over systemic private infrastructure, securing informal leverage without needing to win difficult legal cases.",
+            "Nvidia and its institutional shareholders face persistent regulatory uncertainty, while emerging competitors may see brief tactical opportunities as market leaders navigate administrative constraints."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Future congressional oversight hearings will likely demand explicit criteria for initiating state investigations in the absence of evidence. Observers must monitor whether this scale-based enforcement model expands to cover other critical nodes of the technological and financial sectors."
+          ]
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Department of Justice",
+        "Jensen Huang",
+        "Antitrust",
+        "Semiconductors",
+        "Regulatory Policy"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Blanche says US is investigating Nvidia 'because of who they are'",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDlPNUh5eHpwQmVRSnBaSHIzUk5vVDRCNlZpQjZkUl9SRVpvSTlEaWl0UGdrWkxlQWRoZUxrRVNTbE91aXdGRzdMa3J6SzdHbDRWNnY4eTdRUlFUUi1TRzFYYmtRRVZWd1BSRllfSjNwcmlzZWJHZWFQWGlVWGVuUTdKYVN2ZGNWSkRlemJHY05aTDNVYmV0YkkyTWVSR2M3bmcyNnBsR1FpSHc?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Attorney general says he’s seen no evidence Nvidia CEO Jensen Huang broke the law",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd1BnQU1WWlNZUkp1MWFvSUFSaExsQThDTjVaWjRZa1BtN20temp6ZDZkbU5OMDNzNG4zckRMMWZBVmxaTG5HLXRzbEY1ekE3SWFUOFpCelpPOUFIbndRNGVISDIydmNIVHluN2tYY3F4d2pEbXN5cV9kU0wxc0h2ZzVuU1l0WG4tUEdWbHJjaEFQN3hmTzRUaVpOLTdhbTY2d0hKdkswY1cxRFZNVkdBWjBHTkluNEUtLW5GRUl3X3Z2cm5uNElCVzlUbUg?oc=5"
+        },
+        {
+          "name": "CNBC",
+          "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWXJITkI5LW9FVXpMUWEyNGdJelFwM0gwblp4eTdJRUlyY0ktc2xManVtRkVPZl9QZF9XdVZ6WWdIbzF4al9qYXFVZ1JZbTZiOWZWVjNpTDFRY21QUG5PT3YyNzVfNGhPMDlGNVF6TE9UU3l5c2ZEUlRCemJ3YXBrX0pTeHdITWd2dzNYWEtIbTlnTC1ka2NOelNBN2pFbHNmUkgwZjJfdWXSAa4BQVVfeXFMT3FsMVROOTdzM1hsdXN4dlBnam5vQmYzdnUwa1BkVERzQTc5Y244amRGTVdnbVIzNlFWcXQ3YUJtUXhTa2lXYkVuaGptc1drTGNnRzNIYW9zQVlSNFVkYUVmaG50NEE4VVR1S0FwcDFhOWY3eVlZdVRxSUVZOXhJckkyNE5RYXdlaEg2WElVSElhX0R0WjQ3aXlUcTg1REp6SHZYUXJxNUNJZXBDU0ln?oc=5"
+        },
+        {
+          "name": "Breaking News, Latest News and Videos",
+          "title": "Blanche: Justice Department has 'absolutely' no evidence Huang, Nvidia committed crime - ABC News",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONHZVYmtlSFlKM216UlJ0XzFJdGpxcEV5VS0yNnNES2NpR0dTZHZMRm1HTWZ0REhiNjNMSERHRHNaZ0g1RlNBdGRRdERJZVFlbUNsSHdOemlzMGNLbDdzcHg2U281eEZlUU1JSkdqSmFXYnhBeXZmVDAzNEdJQzFTaS1rbUdXZnlzVTZ4TFd4dXNBVHQ2ajFyNFFXb2R1N05TYkNhLXc3czgxc2ZLYVdLb3hEUkxBaGR10gG-AUFVX3lxTFB3amJyU1VhTlg4bGhTX1h4SlQ3N2w4WnR6SmU3SWRDTDdYOW40RjhST0FsZ0V6RU95ZV9ISGtHeW1yTFBndm5WZF9UdldkUXZCdDdqUWU2OENBWUd0bGxCQl9xekNDRFk4OTl4NWloNGpHSnV3a3U2UUtiUnF5em1RRzdwaWdBNEI3OVNLX0MwTzRCRTNLWVY5eEIzRFhvZWFvbk1vd25tUlpHcFlodU1aUDh6RkpvNDl0TnlxeFE?oc=5"
+        },
+        {
+          "name": "CBS News",
+          "title": "Transcript: Attorney General Todd Blanche on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQVdTYTlfaUxSQ0NuRFNzV082emJzTEhIbTRUR0JZazROQ0gtUXF4eGdkWDZHeGphVUk0V3cySWlyeVdYSnRQSlZtYld2ZG5lclA0WFNDM2VzMEw1RkJBN18xcWZWWVlONHlycjY1WEduR1BnQkJIbmtMa3FGdnR1Z0hVS2U0b2tKMXpwSWZ1YXNKZkhKWHQxWjdPM1VxUQ?oc=5"
+        }
+      ],
+      "wordCount": 372
+    },
+    "blindSpot": "By publicly admitting an investigation exists without evidence of criminal wrongdoing, the Department of Justice signals a shift toward preemptive antitrust enforcement against systemic technology infrastructure. The strategy aims to leverage regulatory pressure to force supply allocation and operational concessions without the burden of proving actual statutory violations in court."
+  },
+  {
     "slug": "israeli-airstrike-kills-top-hamas-military-7nc4",
     "path": "news/israeli-airstrike-kills-top-hamas-military-7nc4/",
     "title": "Israeli Airstrike Kills Top Hamas Military Leader in Gaza City",

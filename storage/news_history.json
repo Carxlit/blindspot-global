@@ -326,9 +326,34 @@
     "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/es/más-de-600-000-militares-rusos-han-muerto-en-ucrania/a-80151013?maca=spa-rss-sp-all-1122-rdf",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2I1RmFORFpmd0k1VlpNZGVJdHY2YzE3eGdNWV8wMjlibGVlQ3pQQWZHbEdLdVJJa0FCX19xT1Ffa2NtZHlOQUxISi1rS053MHNndVNETVJJTl8yUjI5X0ktS1NoT0p6ZEIxTVRnNEZsQVRUR1dLSkpTa3ZBaGlJNFd1amlTZ1NQdHlzSEx4ZTJUODVtcEFDZ3hYTHhqdXhjTG9BSm5nbm56b3NxT3c?oc=5"
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2I1RmFORFpmd0k1VlpNZGVJdHY2YzE3eGdNWV8wMjlibGVlQ3pQQWZHbEdLdVJJa0FCX19xT1Ffa2NtZHlOQUxISi1rS053MHNndVNETVJJTl8yUjI5X0ktS1NoT0p6ZEIxTVRnNEZsQVRUR1dLSkpTa3ZBaGlJNFd1amlTZ1NQdHlzSEx4ZTJUODVtcEFDZ3hYTHhqdXhjTG9BSm5nbm56b3NxT3c?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDlPNUh5eHpwQmVRSnBaSHIzUk5vVDRCNlZpQjZkUl9SRVpvSTlEaWl0UGdrWkxlQWRoZUxrRVNTbE91aXdGRzdMa3J6SzdHbDRWNnY4eTdRUlFUUi1TRzFYYmtRRVZWd1BSRllfSjNwcmlzZWJHZWFQWGlVWGVuUTdKYVN2ZGNWSkRlemJHY05aTDNVYmV0YkkyTWVSR2M3bmcyNnBsR1FpSHc?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "US JUSTICE DEPARTMENT INVESTIGATES NVIDIA DESPITE NO EVIDENCE OF CRIME",
+      "normalizedTokens": [
+        "justice",
+        "department",
+        "investigates",
+        "nvidia",
+        "despite",
+        "evidence",
+        "crime"
+      ],
+      "date": "2026-12-07T00:10:25.270Z"
+    },
+    {
+      "title": "Blanche says US is investigating Nvidia 'because of who they are'",
+      "normalizedTokens": [
+        "blanche",
+        "investigating",
+        "nvidia",
+        "because",
+        "they"
+      ],
+      "date": "2026-12-07T00:10:25.268Z"
+    },
     {
       "title": "ISRAEL TARGETS TOP HAMAS COMMANDER IN GAZA STRIKE",
       "normalizedTokens": [
@@ -7259,32 +7284,6 @@
         "secretary"
       ],
       "date": "2026-11-14T14:53:18.369Z"
-    },
-    {
-      "title": "WASHINGTON MUST REJECT TARIFFS TO PRIORITIZE DOMESTIC AFFORDABILITY",
-      "normalizedTokens": [
-        "washington",
-        "must",
-        "reject",
-        "tariffs",
-        "prioritize",
-        "domestic",
-        "affordability"
-      ],
-      "date": "2026-11-14T14:02:15.690Z"
-    },
-    {
-      "title": "Washington can start delivering on affordability by rejecting Trump’s tariffs",
-      "normalizedTokens": [
-        "washington",
-        "start",
-        "delivering",
-        "affordability",
-        "rejecting",
-        "trump",
-        "tariffs"
-      ],
-      "date": "2026-11-14T14:02:15.689Z"
     }
   ]
 }
