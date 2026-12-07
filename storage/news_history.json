@@ -332,9 +332,35 @@
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5",
     "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239?maca=en-rss-en-all-1573-rdf",
-    "https://www.japantimes.co.jp/news/2026/12/07/japan/bear-shot-gunma/"
+    "https://www.japantimes.co.jp/news/2026/12/07/japan/bear-shot-gunma/",
+    "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "NIGERIA VILLAGE ATTACKS KILL 98 AHEAD OF ELECTIONS",
+      "normalizedTokens": [
+        "nigeria",
+        "village",
+        "attacks",
+        "kill",
+        "ahead",
+        "elections"
+      ],
+      "date": "2026-12-07T05:31:51.145Z"
+    },
+    {
+      "title": "Death toll in central Nigeria village attacks rises to 98",
+      "normalizedTokens": [
+        "death",
+        "toll",
+        "central",
+        "nigeria",
+        "village",
+        "attacks",
+        "rises"
+      ],
+      "date": "2026-12-07T05:31:51.142Z"
+    },
     {
       "title": "GUNMA AUTHORITIES EXECUTE EMERGENCY SHOOTING FOLLOWING URBAN BEAR ATTACKS",
       "normalizedTokens": [
@@ -7249,33 +7275,6 @@
         "earnings"
       ],
       "date": "2026-11-14T21:58:09.821Z"
-    },
-    {
-      "title": "INVESTORS FLOCK TO ANTHROPIC IPO AMID MODEL DURABILITY DOUBTS",
-      "normalizedTokens": [
-        "investors",
-        "flock",
-        "anthropic",
-        "ipo",
-        "model",
-        "durability",
-        "doubts"
-      ],
-      "date": "2026-11-14T20:52:37.575Z"
-    },
-    {
-      "title": "EXCLUSIVE: Investors flock to Anthropic IPO but question durability of AI lead",
-      "normalizedTokens": [
-        "exclusive",
-        "investors",
-        "flock",
-        "anthropic",
-        "ipo",
-        "question",
-        "durability",
-        "lead"
-      ],
-      "date": "2026-11-14T20:52:37.574Z"
     }
   ]
 }
