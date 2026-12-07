@@ -328,9 +328,35 @@
     "https://www.dw.com/es/más-de-600-000-militares-rusos-han-muerto-en-ucrania/a-80151013?maca=spa-rss-sp-all-1122-rdf",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2I1RmFORFpmd0k1VlpNZGVJdHY2YzE3eGdNWV8wMjlibGVlQ3pQQWZHbEdLdVJJa0FCX19xT1Ffa2NtZHlOQUxISi1rS053MHNndVNETVJJTl8yUjI5X0ktS1NoT0p6ZEIxTVRnNEZsQVRUR1dLSkpTa3ZBaGlJNFd1amlTZ1NQdHlzSEx4ZTJUODVtcEFDZ3hYTHhqdXhjTG9BSm5nbm56b3NxT3c?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbDlPNUh5eHpwQmVRSnBaSHIzUk5vVDRCNlZpQjZkUl9SRVpvSTlEaWl0UGdrWkxlQWRoZUxrRVNTbE91aXdGRzdMa3J6SzdHbDRWNnY4eTdRUlFUUi1TRzFYYmtRRVZWd1BSRllfSjNwcmlzZWJHZWFQWGlVWGVuUTdKYVN2ZGNWSkRlemJHY05aTDNVYmV0YkkyTWVSR2M3bmcyNnBsR1FpSHc?oc=5",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5"
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdENRT3pKN2RXUmxlRzFHaDN4WUU4SDRLekhZWkhpWUM0bGVMeXUyZnp3c0xGNGwyLXBxMUNLZWV1UzFlQnRCTmN5LTBUT1VMdUREbXFvdnJUdFNIY2pKVjNKbElMcHRZUWNaMXl6QW05bEN2NVd2N3NDVUl1YlN5Ym42dHRPMUlWdFRtRlFaRkx5b2xaMWdRZWY5LUtCU1dHYUZCX3pyRm94aUdvZzFtazlEakQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "ISRAELI OPPOSITION LEADER EISENKOT CLAIMS NEW GOVERNMENT FORMED",
+      "normalizedTokens": [
+        "israeli",
+        "opposition",
+        "leader",
+        "eisenkot",
+        "claims",
+        "government",
+        "formed"
+      ],
+      "date": "2026-12-07T02:16:54.641Z"
+    },
+    {
+      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+      "normalizedTokens": [
+        "israel",
+        "eisenkot",
+        "formed",
+        "government",
+        "parliament",
+        "approval"
+      ],
+      "date": "2026-12-07T02:16:54.638Z"
+    },
     {
       "title": "STANDARD CHARTERED RESTORES DIGITAL BANKING SERVICES AFTER WIDESPREAD OUTAGE",
       "normalizedTokens": [
@@ -7258,35 +7284,6 @@
         "ceos"
       ],
       "date": "2026-11-14T17:18:15.814Z"
-    },
-    {
-      "title": "TRUMP TO SIDESTEP NVIDIA AND SPY SCANDAL DURING CHINA SUMMIT",
-      "normalizedTokens": [
-        "trump",
-        "sidestep",
-        "nvidia",
-        "spy",
-        "scandal",
-        "china",
-        "summit"
-      ],
-      "date": "2026-11-14T16:12:41.115Z"
-    },
-    {
-      "title": "Trump doesn’t plan to raise Nvidia, spy issue during China trip: U.S. officials",
-      "normalizedTokens": [
-        "trump",
-        "doesn",
-        "plan",
-        "raise",
-        "nvidia",
-        "spy",
-        "issue",
-        "china",
-        "trip",
-        "officials"
-      ],
-      "date": "2026-11-14T16:12:41.114Z"
     }
   ]
 }
