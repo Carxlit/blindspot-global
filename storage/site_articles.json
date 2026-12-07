@@ -1,5 +1,106 @@
 [
   {
+    "slug": "woolworths-cyber-attack-exposes-millions-customers-ia5p",
+    "path": "news/woolworths-cyber-attack-exposes-millions-customers-ia5p/",
+    "title": "Woolworths cyber attack exposes millions of customers and systemic retail risks",
+    "headline": "WOOLWORTHS DATA BREACH EXPOSES MILLIONS OF AUSTRALIAN CONSUMERS",
+    "dek": "Australian supermarket giant Woolworths faces intense scrutiny after a cyber attack exposed customer data samples online. The incident lays bare the precarious state of digital security across critical retail infrastructure.",
+    "category": "GLOBAL ECONOMY",
+    "sourceName": "Reuters",
+    "image": "img/woolworths-cyber-attack-exposes-millions-customers-ia5p.jpg",
+    "photo": "img/woolworths-cyber-attack-exposes-millions-customers-ia5p-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "kzZKpoZbHq0",
+      "title": "Woolworths customers' data for sale on dark web; Ebola scare in NSW | 9 News Australia",
+      "channel": "9 News Australia"
+    },
+    "publishedAt": "2026-12-07T05:48:45.701Z",
+    "article": {
+      "slug": "woolworths-cyber-attack-exposes-millions-customers-ia5p",
+      "title": "Woolworths cyber attack exposes millions of customers and systemic retail risks",
+      "dek": "Australian supermarket giant Woolworths faces intense scrutiny after a cyber attack exposed customer data samples online. The incident lays bare the precarious state of digital security across critical retail infrastructure.",
+      "keyFacts": [
+        "Woolworths confirmed a customer data sample was published online following a cyber attack.",
+        "Reports from outlets including The Guardian indicate the personal data of 10 million customers was offered for sale on the dark web.",
+        "Coverage was corroborated across multiple major international news agencies including Reuters, Bloomberg, The Straits Times, and CNA."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Australian supermarket giant Woolworths confirmed that a sample of customer data was published online following a cyber attack. According to reports from major news outlets, the incident involved the alleged exposure of personal data belonging to 10 million customers, which was subsequently offered for sale on the dark web.",
+            "The confirmation followed initial investigative reporting across international news agencies, bringing immediate scrutiny to the supermarket chain's digital defenses and data handling practices."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Supermarket chains have evolved far beyond simple physical retail operations. Today, they function as massive data brokers, collecting granular information on consumer spending habits, supply chain logistics, and inventory management.",
+            "As these corporations digitize their operations to maximize efficiency, they simultaneously expand their attack surface. The Woolworths incident is part of a broader wave of targeted cyber intrusions hitting consumer-facing industries across the globe."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Mainstream coverage consistently frames such incidents as corporate PR crises or isolated security failures that require routine apologies and password resets. This narrative misses the structural reality that retail conglomerates are stewards of foundational economic infrastructure.",
+            "Treating cybersecurity as a peripheral IT expense rather than an existential operational risk leaves critical supply chains exposed to sophisticated extortion networks."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Cybersecurity firms and specialized insurance providers stand to gain as corporations frantically reallocate budgets toward defensive infrastructure and risk mitigation policies.",
+            "Conversely, consumers bear the long-term cost of identity exposure, while corporate leadership absorbs immediate hits to equity value and faces mounting regulatory pressure."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Monitor regulatory responses from Australian authorities regarding mandatory data protection penalties and potential class-action litigation against major retailers.",
+            "Observe whether institutional investors begin pricing cybersecurity resilience into retail valuations across global markets."
+          ]
+        }
+      ],
+      "tags": [
+        "Cybersecurity",
+        "Retail",
+        "Data Breach",
+        "Australia",
+        "Corporate Risk"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Australia's Woolworths says customer data sample published online after cyber attack",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "Woolworths Says Customer Data Sample Published Online After Hack",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa00ySkJOM2M3aHVxS3k1U3FLd2hoenZJbDdaVld5UDc0b0dyU1E5TkVJUUZpU3VRMjM1b1VxYk16dHdnbjY3YnBqUE5BVnhVM1NjREJrdlRndFB0ZVhlQ0FRZmc5ME50MVYtaXBYT2dmZkFWdWV1RzlrazlVWFhDd293VGN6bGw1NHVhR2Vpb3lNcVdDeDh2SUx2MEk2dTlrbk1LTkJ6N2VKejN4UzZMM3QwUmI2Zw?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Hacked personal data of 10m Woolworths customers offered for sale on dark web",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbk1ieG9fVG5FWXcyVFdseFlKUkJ4YlYtRktvejMteVdQaTRieEkwbV9KNExyaVFQSk9HZjdlRHVoakdCSDR2aUFkd3QzTDJNczBKeGJCRklfUWNvTUhaM196aWxfQU1GcHEtSzFlZVRvVk1RVTVJMnB4OXkwWTI0Sk5Ma2dCMG1yMzBPRlh0TndncFJIMzBhRHVRamFXOWpsZXN0ZWhFRWlhd2prY0dVWG01SjRTT3J6c1Q0U1JKd0N1TzZf?oc=5"
+        },
+        {
+          "name": "The Straits Times",
+          "title": "Australian supermarket chain Woolworths says customer data sample published online after cyberattack",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ21fZUtOY0huSkxDVTJ3RldaVnp1dUdGWU1MMnpRQ3JTVEowYXBJcDF5akRUV3N3clRkZWVYLUdIWjFRc3I5TTQyd0k5eEVlZWJZU1J2X1Zqb3h3YXR6dkZUWjFGSlZjYzgyWExmVkcwSUJMd3pHWTFIZXZyajk0Rk91SEE2d0lab1lGOVhNQVlVLW0wSmF5Tjg3Zkg1NGNsRXVLUDIzQW5ncy1aS3M2SThMNXdfc0xndnJZd3lWLVdMbnItbFNWbVgydVlHeUZyZV9tY3E4YkV5X0ROY1Zz?oc=5"
+        },
+        {
+          "name": "CNA",
+          "title": "Australia's Woolworths says customer data sample published online after cyber attack",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb1Q1UHkwZzVxUURjOU91dGRGLXE4Z3RZRENlbWlrYVFaZ2NTN2dybjBTWjdOa19KSmVvTWNGQnJQb2R3ZEJBa1FCbkVUa2syQmdNR0N5Ny1tZ2hqQjVrVW1abWYxNFlYMXNTRHB5RTc2M0M2bXVCU1VSWWlfM0RxN1Y4MU9zYUxubFhtV0xSTzVmemVfdmtvYjBRTFBOS2Uwc2p4dW04cEZwUU81Tk5haWhyOA?oc=5"
+        }
+      ],
+      "wordCount": 300
+    },
+    "blindSpot": "While public attention focuses on consumer privacy and corporate apologies, the underlying vulnerability highlights systemic digital decay in critical retail supply chains. Supermarkets function as foundational economic infrastructure, yet they routinely underinvest in hard cybersecurity resilience, treating data protection as a compliance cost rather than a national security imperative."
+  },
+  {
     "slug": "plateau-state-massacre-exposes-deepening-security-qbks",
     "path": "news/plateau-state-massacre-exposes-deepening-security-qbks/",
     "title": "Plateau State Massacre Exposes Deepening Security Vacuums Across Central Nigeria",

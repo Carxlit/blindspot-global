@@ -24612,5 +24612,150 @@
       }
     },
     "publishedAt": "2026-12-07T05:37:23.697Z"
+  },
+  {
+    "id": "queue-1796622525806-n2pxo",
+    "news": {
+      "id": "99j714zr2",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5",
+      "originalTitle": "Australia's Woolworths says customer data sample published online after cyber attack",
+      "sourceName": "Reuters",
+      "category": "GLOBAL ECONOMY",
+      "urgencyScore": 82,
+      "headline": "WOOLWORTHS DATA BREACH EXPOSES MILLIONS OF AUSTRALIAN CONSUMERS",
+      "subHeadline": "Australian supermarket giant Woolworths confirmed that a sample of customer data has been published online following a targeted cyber attack.",
+      "blindSpotAngle": "While public attention focuses on consumer privacy and corporate apologies, the underlying vulnerability highlights systemic digital decay in critical retail supply chains. Supermarkets function as foundational economic infrastructure, yet they routinely underinvest in hard cybersecurity resilience, treating data protection as a compliance cost rather than a national security imperative.",
+      "facebookPost": "Australian supermarket giant Woolworths has confirmed that a sample of customer data was published online following a sophisticated cyber attack. The official narrative centers on corporate containment and immediate technical remediation, portraying the incident as an isolated breach handled by internal security teams.\n\nYet this framing glosses over the systemic fragility of retail data architecture. Supermarkets like Woolworths hold vast troves of consumer intelligence that underpin national supply chain logistics and consumer spending habits, making them prime targets for state-backed actors and sophisticated cybercrime syndicates.\n\nHow long can critical retail infrastructure operate with minimal regulatory oversight on data security before a breach triggers broader economic instability?\n\nSource: Reuters\n\n#GlobalEconomy #Cybersecurity #Blindspot",
+      "telegramPost": "<b>WOOLWORTHS DATA BREACH EXPOSES MILLIONS OF AUSTRALIAN CONSUMERS</b>\n\n• <b>What happened:</b> Australian supermarket chain Woolworths confirmed that a sample of customer data has been published online following a cyber attack, with reports indicating personal data of 10 million customers was offered for sale on the dark web.\n• <b>Why it matters:</b> Major retail entities hold critical consumer and supply chain intelligence, turning corporate databases into systemic vulnerabilities that extend far beyond simple privacy violations.\n• <b>What is next:</b> Expect heightened regulatory scrutiny on retail cybersecurity standards and escalating demands for mandatory reporting frameworks across consumer-facing conglomerates.",
+      "linkedInPost": "The Woolworths cyber attack underscores a critical blind spot in modern corporate risk management: treating retail databases as mere commercial assets rather than vital infrastructure. With 10 million customer records reportedly compromised, the financial fallout extends beyond brand reputation to supply chain disruptions and insurance repricing. Corporations managing essential consumer goods must elevate cybersecurity from an IT compliance checklist to a core enterprise risk.\n\nSource: Reuters\n\n#GlobalEconomy #CorporateGovernance #Blindspot",
+      "blueskyPost": "Woolworths confirms customer data published online after a major cyber attack, exposing vulnerabilities in essential retail infrastructure. #Blindspot #GlobalEconomy",
+      "copies": {
+        "facebook": "Australian supermarket giant Woolworths has confirmed that a sample of customer data was published online following a sophisticated cyber attack. The official narrative centers on corporate containment and immediate technical remediation, portraying the incident as an isolated breach handled by internal security teams.\n\nYet this framing glosses over the systemic fragility of retail data architecture. Supermarkets like Woolworths hold vast troves of consumer intelligence that underpin national supply chain logistics and consumer spending habits, making them prime targets for state-backed actors and sophisticated cybercrime syndicates.\n\nHow long can critical retail infrastructure operate with minimal regulatory oversight on data security before a breach triggers broader economic instability? #GlobalEconomy #Cybersecurity #Blindspot",
+        "telegram": "<b>WOOLWORTHS DATA BREACH EXPOSES MILLIONS OF AUSTRALIAN CONSUMERS</b>\n\n• <b>What happened:</b> Australian supermarket chain Woolworths confirmed that a sample of customer data has been published online following a cyber attack, with reports indicating personal data of 10 million customers was offered for sale on the dark web.\n• <b>Why it matters:</b> Major retail entities hold critical consumer and supply chain intelligence, turning corporate databases into systemic vulnerabilities that extend far beyond simple privacy violations.\n• <b>What is next:</b> Expect heightened regulatory scrutiny on retail cybersecurity standards and escalating demands for mandatory reporting frameworks across consumer-facing conglomerates.",
+        "bluesky": "Woolworths confirms customer data published online after a major cyber attack, exposing vulnerabilities in essential retail infrastructure. #Blindspot #GlobalEconomy",
+        "linkedIn": "The Woolworths cyber attack underscores a critical blind spot in modern corporate risk management: treating retail databases as mere commercial assets rather than vital infrastructure. With 10 million customer records reportedly compromised, the financial fallout extends beyond brand reputation to supply chain disruptions and insurance repricing. Corporations managing essential consumer goods must elevate cybersecurity from an IT compliance checklist to a core enterprise risk. #GlobalEconomy #CorporateGovernance #Blindspot"
+      },
+      "article": {
+        "slug": "woolworths-cyber-attack-exposes-millions-customers-ia5p",
+        "title": "Woolworths cyber attack exposes millions of customers and systemic retail risks",
+        "dek": "Australian supermarket giant Woolworths faces intense scrutiny after a cyber attack exposed customer data samples online. The incident lays bare the precarious state of digital security across critical retail infrastructure.",
+        "keyFacts": [
+          "Woolworths confirmed a customer data sample was published online following a cyber attack.",
+          "Reports from outlets including The Guardian indicate the personal data of 10 million customers was offered for sale on the dark web.",
+          "Coverage was corroborated across multiple major international news agencies including Reuters, Bloomberg, The Straits Times, and CNA."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "Australian supermarket giant Woolworths confirmed that a sample of customer data was published online following a cyber attack. According to reports from major news outlets, the incident involved the alleged exposure of personal data belonging to 10 million customers, which was subsequently offered for sale on the dark web.",
+              "The confirmation followed initial investigative reporting across international news agencies, bringing immediate scrutiny to the supermarket chain's digital defenses and data handling practices."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "Supermarket chains have evolved far beyond simple physical retail operations. Today, they function as massive data brokers, collecting granular information on consumer spending habits, supply chain logistics, and inventory management.",
+              "As these corporations digitize their operations to maximize efficiency, they simultaneously expand their attack surface. The Woolworths incident is part of a broader wave of targeted cyber intrusions hitting consumer-facing industries across the globe."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "Mainstream coverage consistently frames such incidents as corporate PR crises or isolated security failures that require routine apologies and password resets. This narrative misses the structural reality that retail conglomerates are stewards of foundational economic infrastructure.",
+              "Treating cybersecurity as a peripheral IT expense rather than an existential operational risk leaves critical supply chains exposed to sophisticated extortion networks."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Cybersecurity firms and specialized insurance providers stand to gain as corporations frantically reallocate budgets toward defensive infrastructure and risk mitigation policies.",
+              "Conversely, consumers bear the long-term cost of identity exposure, while corporate leadership absorbs immediate hits to equity value and faces mounting regulatory pressure."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Monitor regulatory responses from Australian authorities regarding mandatory data protection penalties and potential class-action litigation against major retailers.",
+              "Observe whether institutional investors begin pricing cybersecurity resilience into retail valuations across global markets."
+            ]
+          }
+        ],
+        "tags": [
+          "Cybersecurity",
+          "Retail",
+          "Data Breach",
+          "Australia",
+          "Corporate Risk"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "title": "Australia's Woolworths says customer data sample published online after cyber attack",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5"
+          },
+          {
+            "name": "Bloomberg",
+            "title": "Woolworths Says Customer Data Sample Published Online After Hack",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOa00ySkJOM2M3aHVxS3k1U3FLd2hoenZJbDdaVld5UDc0b0dyU1E5TkVJUUZpU3VRMjM1b1VxYk16dHdnbjY3YnBqUE5BVnhVM1NjREJrdlRndFB0ZVhlQ0FRZmc5ME50MVYtaXBYT2dmZkFWdWV1RzlrazlVWFhDd293VGN6bGw1NHVhR2Vpb3lNcVdDeDh2SUx2MEk2dTlrbk1LTkJ6N2VKejN4UzZMM3QwUmI2Zw?oc=5"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Hacked personal data of 10m Woolworths customers offered for sale on dark web",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbk1ieG9fVG5FWXcyVFdseFlKUkJ4YlYtRktvejMteVdQaTRieEkwbV9KNExyaVFQSk9HZjdlRHVoakdCSDR2aUFkd3QzTDJNczBKeGJCRklfUWNvTUhaM196aWxfQU1GcHEtSzFlZVRvVk1RVTVJMnB4OXkwWTI0Sk5Ma2dCMG1yMzBPRlh0TndncFJIMzBhRHVRamFXOWpsZXN0ZWhFRWlhd2prY0dVWG01SjRTT3J6c1Q0U1JKd0N1TzZf?oc=5"
+          },
+          {
+            "name": "The Straits Times",
+            "title": "Australian supermarket chain Woolworths says customer data sample published online after cyberattack",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ21fZUtOY0huSkxDVTJ3RldaVnp1dUdGWU1MMnpRQ3JTVEowYXBJcDF5akRUV3N3clRkZWVYLUdIWjFRc3I5TTQyd0k5eEVlZWJZU1J2X1Zqb3h3YXR6dkZUWjFGSlZjYzgyWExmVkcwSUJMd3pHWTFIZXZyajk0Rk91SEE2d0lab1lGOVhNQVlVLW0wSmF5Tjg3Zkg1NGNsRXVLUDIzQW5ncy1aS3M2SThMNXdfc0xndnJZd3lWLVdMbnItbFNWbVgydVlHeUZyZV9tY3E4YkV5X0ROY1Zz?oc=5"
+          },
+          {
+            "name": "CNA",
+            "title": "Australia's Woolworths says customer data sample published online after cyber attack",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb1Q1UHkwZzVxUURjOU91dGRGLXE4Z3RZRENlbWlrYVFaZ2NTN2dybjBTWjdOa19KSmVvTWNGQnJQb2R3ZEJBa1FCbkVUa2syQmdNR0N5Ny1tZ2hqQjVrVW1abWYxNFlYMXNTRHB5RTc2M0M2bXVCU1VSWWlfM0RxN1Y4MU9zYUxubFhtV0xSTzVmemVfdmtvYjBRTFBOS2Uwc2p4dW04cEZwUU81Tk5haWhyOA?oc=5"
+          }
+        ],
+        "wordCount": 300
+      },
+      "videoScript": {
+        "hook": "Woolworths confirms a cyber attack published customer data online.",
+        "beats": [
+          "Reports indicate personal data belonging to 10 million customers was offered for sale on the dark web.",
+          "Mainstream coverage frames this as a simple corporate privacy breach.",
+          "The real story is how retail giants treat critical economic infrastructure like a digital afterthought."
+        ],
+        "close": "Read the full analysis at the link in bio."
+      },
+      "rawImageUrl": "https://cassette.sphdigital.com.sg/image/straitstimes/7dc02094e305ff766fae266351bcf878c8a81fd412ffaaeebbb8ff181b6c2cc0?t=og",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "kzZKpoZbHq0",
+        "title": "Woolworths customers' data for sale on dark web; Ebola scare in NSW | 9 News Australia",
+        "channel": "9 News Australia"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-07T05:48:43.630Z",
+      "cardImageUrl": "/news-cards/news-99j714zr2-1796622523631.jpg",
+      "reelCoverUrl": "/news-cards/news-99j714zr2-1796622524201-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-99j714zr2-1796622524757-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/woolworths-cyber-attack-exposes-millions-customers-ia5p/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-07T05:48:45.806Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-07T05:48:45.806Z",
+    "isBreaking": true
   }
 ]

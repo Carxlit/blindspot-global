@@ -333,9 +333,38 @@
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQklkZ19QaF9FaWVsMmdRdlMwUkh4dUdDSFFxb1hIZkVVUVN0YzNLTGZSWldZSVhEcGhKbmVjakYwcU1NRUpxem1iOHFhSkg0czI1TzNQTEdqWTZtZ3Z4anQ3ZnR2Qk5nTkJJNU1zRmZ2RVVsbzZGd2Y0YkFTY2hqbURDSHZKQjVlXzdQRmdMNXFJNVFwMVBTamRvRVF4ekVOMVZWcE9nRTk2SHNwYkJadFJJcw?oc=5",
     "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239?maca=en-rss-en-all-1573-rdf",
     "https://www.japantimes.co.jp/news/2026/12/07/japan/bear-shot-gunma/",
-    "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "WOOLWORTHS DATA BREACH EXPOSES MILLIONS OF AUSTRALIAN CONSUMERS",
+      "normalizedTokens": [
+        "woolworths",
+        "data",
+        "breach",
+        "exposes",
+        "millions",
+        "australian",
+        "consumers"
+      ],
+      "date": "2026-12-07T05:48:45.818Z"
+    },
+    {
+      "title": "Australia's Woolworths says customer data sample published online after cyber attack",
+      "normalizedTokens": [
+        "australia",
+        "woolworths",
+        "customer",
+        "data",
+        "sample",
+        "published",
+        "online",
+        "cyber",
+        "attack"
+      ],
+      "date": "2026-12-07T05:48:45.816Z"
+    },
     {
       "title": "NIGERIA VILLAGE ATTACKS KILL 98 AHEAD OF ELECTIONS",
       "normalizedTokens": [
@@ -7245,36 +7274,6 @@
         "strike"
       ],
       "date": "2026-11-15T05:02:04.939Z"
-    },
-    {
-      "title": "NVIDIA LEADERSHIP CRISIS RATTLES MARKETS AMID AI BUBBLE FEARS",
-      "normalizedTokens": [
-        "nvidia",
-        "leadership",
-        "crisis",
-        "rattles",
-        "markets",
-        "bubble",
-        "fears"
-      ],
-      "date": "2026-11-14T21:58:09.823Z"
-    },
-    {
-      "title": "Investor Focus: Nvidia CEO Crisis, Anthropic IPO Valuation, and Undervalued UK Stocks After Earnings",
-      "normalizedTokens": [
-        "investor",
-        "focus",
-        "nvidia",
-        "ceo",
-        "crisis",
-        "anthropic",
-        "ipo",
-        "valuation",
-        "undervalued",
-        "stocks",
-        "earnings"
-      ],
-      "date": "2026-11-14T21:58:09.821Z"
     }
   ]
 }
