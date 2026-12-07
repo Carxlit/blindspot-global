@@ -334,9 +334,35 @@
     "https://www.dw.com/en/us-military-kills-2-in-caribbean-boat-strike/a-80154239?maca=en-rss-en-all-1573-rdf",
     "https://www.japantimes.co.jp/news/2026/12/07/japan/bear-shot-gunma/",
     "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
-    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5"
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5",
+    "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
   ],
   "processedSignatures": [
+    {
+      "title": "OPENAI CHIEF SCIENTIST FLOATS PLAN TO ENFORCE AI SLOWDOWN",
+      "normalizedTokens": [
+        "openai",
+        "chief",
+        "scientist",
+        "floats",
+        "plan",
+        "enforce",
+        "slowdown"
+      ],
+      "date": "2026-12-07T23:05:40.504Z"
+    },
+    {
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "normalizedTokens": [
+        "download",
+        "openai",
+        "chief",
+        "scientist",
+        "slowdown",
+        "plan"
+      ],
+      "date": "2026-12-07T23:05:40.502Z"
+    },
     {
       "title": "TAIWAN AND UNITED STATES PROBE AI SERVER SHIPMENTS TO CHINA",
       "normalizedTokens": [
@@ -7248,32 +7274,6 @@
         "base"
       ],
       "date": "2026-11-15T09:31:36.626Z"
-    },
-    {
-      "title": "JORDAN SENTENCES THREE TO DEATH OVER CHURCH TERROR ATTACK",
-      "normalizedTokens": [
-        "jordan",
-        "sentences",
-        "three",
-        "death",
-        "church",
-        "terror",
-        "attack"
-      ],
-      "date": "2026-11-15T09:17:10.396Z"
-    },
-    {
-      "title": "Jordania condena a muerte a los autores del atentado contra una iglesia ortodoxa",
-      "normalizedTokens": [
-        "jordania",
-        "condena",
-        "muerte",
-        "autores",
-        "atentado",
-        "iglesia",
-        "ortodoxa"
-      ],
-      "date": "2026-11-15T09:17:10.394Z"
     }
   ]
 }
