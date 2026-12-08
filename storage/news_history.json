@@ -347,6 +347,35 @@
   ],
   "processedSignatures": [
     {
+      "title": "UNITED KINGDOM COMMITS NEW STORM SHADOW MISSILES TO UKRAINE",
+      "normalizedTokens": [
+        "united",
+        "kingdom",
+        "commits",
+        "storm",
+        "shadow",
+        "missiles",
+        "ukraine"
+      ],
+      "date": "2026-12-08T11:10:24.058Z"
+    },
+    {
+      "title": "Ukraine war latest: UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
+      "normalizedTokens": [
+        "ukraine",
+        "war",
+        "latest",
+        "supply",
+        "ukraine",
+        "storm",
+        "shadow",
+        "missiles",
+        "january",
+        "burnham"
+      ],
+      "date": "2026-12-08T11:10:24.056Z"
+    },
+    {
       "title": "PAKISTANI AIR STRIKE KILLS AFGHAN SOLDIERS IN NIMROZ",
       "normalizedTokens": [
         "pakistani",
@@ -7242,36 +7271,6 @@
         "attack"
       ],
       "date": "2026-11-16T05:01:50.226Z"
-    },
-    {
-      "title": "FED RATE HIKE BETS CRUSH CANADIAN DOLLAR",
-      "normalizedTokens": [
-        "fed",
-        "rate",
-        "hike",
-        "bets",
-        "crush",
-        "canadian",
-        "dollar"
-      ],
-      "date": "2026-11-16T03:06:24.174Z"
-    },
-    {
-      "title": "Fed rate hike bets and falling oil prices weigh on Canadian Dollar against US Dollar",
-      "normalizedTokens": [
-        "fed",
-        "rate",
-        "hike",
-        "bets",
-        "falling",
-        "oil",
-        "prices",
-        "weigh",
-        "canadian",
-        "dollar",
-        "dollar"
-      ],
-      "date": "2026-11-16T03:06:24.173Z"
     }
   ]
 }
