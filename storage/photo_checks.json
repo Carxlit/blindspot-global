@@ -2008,5 +2008,10 @@
     "relevant": true,
     "reason": "The image depicts mourners at a memorial outside the Tops Friendly Market in Buffalo, New York, where the racist mass shooting occurred, directly illustrating the context of the ne",
     "at": "2026-12-08T05:32:05.502Z"
+  },
+  "950cdbc7ceb934b8:k5u6fr688": {
+    "relevant": false,
+    "reason": "The image depicts a traditional funeral procession in a rural area, whereas the headline and context concern a military airstrike killing Afghan soldiers, making it conceptually un",
+    "at": "2026-12-08T06:31:59.213Z"
   }
 }

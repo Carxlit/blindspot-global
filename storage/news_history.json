@@ -342,9 +342,38 @@
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMktteFJWcTgyODRtdHhyRFJaYTFSVWszUVNGNmI0U3BXN1Q0V01ZWWlFRXQ4czZPeVo5Z2EzSWNXTk5OMnplMW9idlVMaEhLdVQyRXpMYUs0ME5vNlk2eC1VYWpUalVkV0tkMEphYU1jN2tVY2lXT0dSWDdOTDhOZ2s5Rkh4cjczRzFqWGNvTUJGT0VHbjVWTEY2NjBzNUF5a2Rsck5NSGkxaVVicW83c1paQnNsMUJvc015ck4zSUdUajFBd3l1X2lB?oc=5",
     "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
     "https://www.politico.eu/article/david-lisnard-french-election-race-upstart-week-of-truth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDhKN05xVXZvSHhFRUdJOHBSd0I5MW92cGdOU09YZUliMnk2cUphVGZld3VJRXRjdDF1eEVneFNxRFp0azNadGoyUWhVX3hhZ0s3WThndnljbVliR0VpdWt6X3ZNOTRPY3dWTTRXVjg0bDI5NEVyQktDWnZ2NWdPMDRvTjZ1WFNCMzUxQ1UxWUUweEp3eXZDSUhLV1doamVXU1VhMFlHeE9sUnQ1R1Fr?oc=5"
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDhKN05xVXZvSHhFRUdJOHBSd0I5MW92cGdOU09YZUliMnk2cUphVGZld3VJRXRjdDF1eEVneFNxRFp0azNadGoyUWhVX3hhZ0s3WThndnljbVliR0VpdWt6X3ZNOTRPY3dWTTRXVjg0bDI5NEVyQktDWnZ2NWdPMDRvTjZ1WFNCMzUxQ1UxWUUweEp3eXZDSUhLV1doamVXU1VhMFlHeE9sUnQ1R1Fr?oc=5",
+    "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "PAKISTANI AIR STRIKE KILLS AFGHAN SOLDIERS IN NIMROZ",
+      "normalizedTokens": [
+        "pakistani",
+        "air",
+        "strike",
+        "kills",
+        "afghan",
+        "soldiers",
+        "nimroz"
+      ],
+      "date": "2026-12-08T06:32:08.510Z"
+    },
+    {
+      "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+      "normalizedTokens": [
+        "pakistani",
+        "air",
+        "strike",
+        "kills",
+        "three",
+        "afghan",
+        "soldiers",
+        "nimroz",
+        "official"
+      ],
+      "date": "2026-12-08T06:32:08.508Z"
+    },
     {
       "title": "UPDATE: PROSECUTOR DEMANDS DEATH PENALTY IN BUFFALO RACIST MASSACRE",
       "normalizedTokens": [
@@ -7243,35 +7272,6 @@
         "dollar"
       ],
       "date": "2026-11-16T03:06:24.173Z"
-    },
-    {
-      "title": "WAR AND CURRENCY COLLAPSE SPARK PARALYZING FUEL CRISIS IN SUDAN",
-      "normalizedTokens": [
-        "war",
-        "currency",
-        "collapse",
-        "spark",
-        "paralyzing",
-        "fuel",
-        "crisis",
-        "sudan"
-      ],
-      "date": "2026-11-16T01:59:13.372Z"
-    },
-    {
-      "title": "Daily life in Sudan paralysed by deepening fuel crisis and rising costs",
-      "normalizedTokens": [
-        "daily",
-        "life",
-        "sudan",
-        "paralysed",
-        "deepening",
-        "fuel",
-        "crisis",
-        "rising",
-        "costs"
-      ],
-      "date": "2026-11-16T01:59:13.370Z"
     }
   ]
 }
