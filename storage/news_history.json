@@ -340,9 +340,39 @@
     "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmtVMm0tZU1iak5ta0I1Z19iaUpxSk5PN1ZYTDM5cjNsX3lyM2twWXJoWTF5WEMxSVU5R2lSMUpnOXdZR1MxX1k3NE5HcU55SDdsZzRGX00xVUdYdWVTWW53WERkXzhsNmtJRWw1RTdUQnBRZXE4bGlmbGZ0amN6QTRKWFVLbENKU2VOZlZhajctOFEyejVWcVpMamc1MGQ1TGhMSnVSdWlXRUItWWgyS19ucmpvOFpUc2M0ZVRwc0ZOSFE?oc=5",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMktteFJWcTgyODRtdHhyRFJaYTFSVWszUVNGNmI0U3BXN1Q0V01ZWWlFRXQ4czZPeVo5Z2EzSWNXTk5OMnplMW9idlVMaEhLdVQyRXpMYUs0ME5vNlk2eC1VYWpUalVkV0tkMEphYU1jN2tVY2lXT0dSWDdOTDhOZ2s5Rkh4cjczRzFqWGNvTUJGT0VHbjVWTEY2NjBzNUF5a2Rsck5NSGkxaVVicW83c1paQnNsMUJvc015ck4zSUdUajFBd3l1X2lB?oc=5",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss"
+    "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
+    "https://www.politico.eu/article/david-lisnard-french-election-race-upstart-week-of-truth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
   ],
   "processedSignatures": [
+    {
+      "title": "CANNES MAYOR DISRUPTS FRENCH PRESIDENTIAL RACE WITH ANTI-BUREAUCRACY PLATFORM",
+      "normalizedTokens": [
+        "cannes",
+        "mayor",
+        "disrupts",
+        "french",
+        "presidential",
+        "race",
+        "anti",
+        "bureaucracy",
+        "platform"
+      ],
+      "date": "2026-12-08T05:16:54.140Z"
+    },
+    {
+      "title": "David Lisnard’s week of truth as he crashes the French election race",
+      "normalizedTokens": [
+        "david",
+        "lisnard",
+        "week",
+        "truth",
+        "crashes",
+        "french",
+        "election",
+        "race"
+      ],
+      "date": "2026-12-08T05:16:54.138Z"
+    },
     {
       "title": "SOMALI GOVERNMENT CLASHES WITH OUSTED REGIONAL LEADER IN BAIDOA",
       "normalizedTokens": [
@@ -7241,32 +7271,6 @@
         "fallout"
       ],
       "date": "2026-11-16T01:07:42.073Z"
-    },
-    {
-      "title": "JENSEN HUANG RESIGNS FROM NVIDIA AMID CHINA SPY ALLEGATIONS",
-      "normalizedTokens": [
-        "jensen",
-        "huang",
-        "resigns",
-        "nvidia",
-        "china",
-        "spy",
-        "allegations"
-      ],
-      "date": "2026-11-16T00:07:11.264Z"
-    },
-    {
-      "title": "Is bad news for Jensen Huang also bad news for the AI industry?",
-      "normalizedTokens": [
-        "bad",
-        "news",
-        "jensen",
-        "huang",
-        "bad",
-        "news",
-        "industry"
-      ],
-      "date": "2026-11-16T00:07:11.262Z"
     }
   ]
 }
