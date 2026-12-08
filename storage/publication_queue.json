@@ -24467,12 +24467,20 @@
       "threads": false,
       "youtube": false
     },
-    "scheduledFor": "2026-12-08T23:00:00.000Z",
+    "scheduledFor": "2026-12-08T23:08:00.281Z",
     "status": "queued",
-    "attempts": 0,
+    "attempts": 1,
     "maxAttempts": 3,
     "createdAt": "2026-12-08T11:10:24.043Z",
-    "igDeferred": true
+    "igDeferred": true,
+    "lastAttemptAt": "2026-12-08T23:00:15.318Z",
+    "results": {
+      "instagram": {
+        "success": false,
+        "error": "Reel de Instagram: subida: Request processing failed (se reintenta como Reel)"
+      }
+    },
+    "error": "Reintento 1/3: instagram: Reel de Instagram: subida: Request processing failed (se reintenta como Reel)"
   },
   {
     "id": "queue-1796731884730-85oz5",
@@ -24615,7 +24623,7 @@
       "threads": false,
       "youtube": false
     },
-    "scheduledFor": "2026-12-08T23:53:00.000Z",
+    "scheduledFor": "2026-12-08T23:58:00.281Z",
     "status": "queued",
     "attempts": 0,
     "maxAttempts": 3,
