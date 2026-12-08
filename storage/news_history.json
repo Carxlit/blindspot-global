@@ -335,9 +335,38 @@
     "https://www.japantimes.co.jp/news/2026/12/07/japan/bear-shot-gunma/",
     "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss",
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5",
-    "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/"
+    "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+    "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "US F-16 DOWNED BY FRIENDLY FIRE NEAR STRAIT OF HORMUZ",
+      "normalizedTokens": [
+        "downed",
+        "friendly",
+        "fire",
+        "near",
+        "strait",
+        "hormuz"
+      ],
+      "date": "2026-12-08T00:04:08.458Z"
+    },
+    {
+      "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
+      "normalizedTokens": [
+        "another",
+        "american",
+        "aircraft",
+        "brought",
+        "down",
+        "jet",
+        "near",
+        "strait",
+        "hormuz",
+        "military"
+      ],
+      "date": "2026-12-08T00:04:08.455Z"
+    },
     {
       "title": "OPENAI CHIEF SCIENTIST FLOATS PLAN TO ENFORCE AI SLOWDOWN",
       "normalizedTokens": [
@@ -7244,36 +7273,6 @@
         "huang"
       ],
       "date": "2026-11-15T11:02:35.742Z"
-    },
-    {
-      "title": "FIFTH CANADIAN SOLDIER DIES FOLLOWING ALBERTA TRAINING FIRE",
-      "normalizedTokens": [
-        "fifth",
-        "canadian",
-        "soldier",
-        "dies",
-        "following",
-        "alberta",
-        "training",
-        "fire"
-      ],
-      "date": "2026-11-15T09:31:36.631Z"
-    },
-    {
-      "title": "Fifth Canadian soldier dies from injuries caused by large fire at military base",
-      "normalizedTokens": [
-        "fifth",
-        "canadian",
-        "soldier",
-        "dies",
-        "injuries",
-        "caused",
-        "large",
-        "fire",
-        "military",
-        "base"
-      ],
-      "date": "2026-11-15T09:31:36.626Z"
     }
   ]
 }

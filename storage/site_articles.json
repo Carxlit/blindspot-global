@@ -1,5 +1,108 @@
 [
   {
+    "slug": "friendly-fire-downs-u-s-f-16-k1qz",
+    "path": "news/friendly-fire-downs-u-s-f-16-k1qz/",
+    "title": "Friendly Fire Downs U.S. F-16 Fighter Jet Near Strait of Hormuz",
+    "headline": "US F-16 DOWNED BY FRIENDLY FIRE NEAR STRAIT OF HORMUZ",
+    "dek": "An American fighter jet was brought down by another U.S. aircraft near Iranian airspace, according to defense officials. The incident highlights critical command-and-control vulnerabilities within congested maritime corridors.",
+    "category": "SECURITY & DEFENSE",
+    "sourceName": "Reuters",
+    "image": "img/friendly-fire-downs-u-s-f-16-k1qz.jpg",
+    "photo": "img/friendly-fire-downs-u-s-f-16-k1qz-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "oBHi1-fkGLQ",
+      "title": "Pilot Rescued After U.S. F-16 Goes Down Near Strait of Hormuz",
+      "channel": "US Gazette",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-08T00:04:08.236Z",
+    "article": {
+      "slug": "friendly-fire-downs-u-s-f-16-k1qz",
+      "title": "Friendly Fire Downs U.S. F-16 Fighter Jet Near Strait of Hormuz",
+      "dek": "An American fighter jet was brought down by another U.S. aircraft near Iranian airspace, according to defense officials. The incident highlights critical command-and-control vulnerabilities within congested maritime corridors.",
+      "keyFacts": [
+        "U.S. Central Command confirmed an American F-16 fighter jet was brought down near the Strait of Hormuz.",
+        "The aircraft was downed due to incorrect targeting by another U.S. military aircraft.",
+        "The friendly fire incident occurred in high-density airspace adjacent to Iranian territory.",
+        "Military authorities have launched an investigation into the misidentification error."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "U.S. Central Command confirmed that an American F-16 fighter jet was brought down near the Strait of Hormuz following an engagement with another U.S. military aircraft. According to official statements reported by Reuters, BBC, and DW, the incident was caused by incorrect targeting by friendly forces during operations near the Persian Gulf.",
+            "Military authorities stated that the downing was strictly the result of a friendly fire error rather than hostile action by regional forces. A military inquiry has been opened to evaluate the technical failures and human factors that led to the misidentification."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The Strait of Hormuz remains one of the world's most heavily monitored strategic choke points, accommodating vital commercial shipping alongside heavy military deployments. U.S. forces conduct routine combat air patrols throughout the corridor to maintain regional maritime security and counter potential threat vectors.",
+            "Operating in close proximity to foreign air defense radars requires aircrews to operate under heightened readiness postures. In such high-stress environments, modern combat aircraft rely on automated target recognition, tactical data links, and identification friend-or-foe systems to manage congested airspace."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While official reports focus on individual operational errors, the incident reveals broader structural stress within joint air operations maintaining continuous alert status. In dense sensor environments with tight decision windows, automated tracking networks can experience data corruption or target ambiguity, creating tactical blind spots.",
+            "The loss of an advanced fighter jet to friendly fire demonstrates that prolonged high-tempo deterrence strategies can induce self-inflicted friction. If target identification protocols fail during standard containment patrols, their robustness under actual saturation attacks remains an unaddressed risk for military planners."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Regional adversaries gain valuable operational insights into the tactical friction points and target-verification limits of forward-deployed U.S. forces without engaging in direct conflict.",
+            "U.S. Central Command faces immediate operational constraints, as procedural reviews and added verification checks may slow tactical response times during future intercepts in the Gulf."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Subsequent updates will depend on the findings of the CENTCOM investigation, particularly whether the misidentification stemmed from pilot error, sensor malfunction, or tactical data network latency. Analysts will monitor whether updated rules of engagement are implemented for air operations across the Persian Gulf."
+          ]
+        }
+      ],
+      "tags": [
+        "Security & Defense",
+        "US Military",
+        "Strait of Hormuz",
+        "Persian Gulf",
+        "CENTCOM",
+        "Aviation"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5"
+        },
+        {
+          "name": "アラブニュース",
+          "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb2wzcHFYN01Jd2g4T0QwLWI0U0J2ckRVNmNBQlNWaHZITlljZzFLVk9lV211ck9XbzdTOXJxQnp0OU1uVDVuWlBSN3N6YXRBVi1ORVphbmo2R0R4WFNRRXBVV0gxTlh6NFBWWnV3WGdyTHZMeU00TFZELWYzVWRwdXM5ME95X2h5WlZ4UTN5a1dXeVlhVERPeDNaVTczU3dNVFVYdm5hc0NYTVFxdzlST0FkN2NIbmxGLUZuTEtnSzRjZnI1X2FsdjRNUmZMOHhZQnc?oc=5"
+        },
+        {
+          "name": "DW.com",
+          "title": "US F-16 jet downed near Iran was due to 'incorrect targeting' by another US aircraft, CENTCOM says",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUXIwU2w4UUk5aUNVMXgza3diUDVRVHNYbnRyWUdVNUZ4SG5YMEZHTjdIWHhuakh6d0RmWWRDTXI0c2pscWZyVngxaFRscjV0Ulc3WlQyRUNMOWlEMDItLXpCRmtqLVR4YkIzbDVhVW9qelgtLXpzV3NxSkEwQndYMFRwbWZjTWlidzNNTlFWV2xvV2RQX2Q4NTZCZnNKUdIBngFBVV95cUxNcm8wUEN3MkJUSzRTYmN3WWZRWDFtbnZ3aUxnRFh0VHRlelp0a0pHRi1MNko3U1FJTENHcGFnSVlOYXFsTktrSmduY2lEWXlhb2lKaFhsOGVTQ29ydUpEXzlyRy0tdGhYV3lPTDFUdXpHamZhSWE2Z3d1MVJwVzIzMmhvQ2ZNSjhzSVJUVXBxZjVQOHY5Y1FSbFd5N1pvUQ?oc=5"
+        },
+        {
+          "name": "BBC",
+          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWDlMeUNTNlhEMnFTRFpadTIxdDBTamdTSlUzck5UQWNJTnU1cUVReXhXdG4zR1l5c1FTS0ZiQnY5STFLSGwtdDdjUlIyRWh0a2lQS3ROX1Q4blk?oc=5"
+        },
+        {
+          "name": "WBKB11.com",
+          "title": "Another American aircraft brought down F-16",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMjl2OWotaWs2SllzM2dmal9FQnFVaUwyazdpbE40Qm15dFdFbl8wSUNka0ItLWw2ZFRTb0xGU2hHZ25aUUxBZEIzUUJXQjV1OGo1b3lmU1dseVNzY1Y4cVl5cjhGZW0yZW85ZE1IMGZOdWNpdzR3cWtxNzFBZlRiTlJrY1hCZmZxd3FPMVN0MzBRQm45XzlIQWgxaFpuOVNQRGdCVHlDWm1jQm9PUWRkejhrR2YzWHJQMVRRenNlNU5ZNlczYXVkRUlR?oc=5"
+        }
+      ],
+      "wordCount": 381
+    },
+    "blindSpot": "While military authorities frame the incident as an operational error during routine patrols, the downing highlights critical tactical friction within congested airspace near Iranian territory. The failure of identification friend-or-foe systems during high-readiness deployments reveals structural command-and-control vulnerabilities that adversaries could exploit through saturation tactics or electronic warfare."
+  },
+  {
     "slug": "openai-chief-scientist-proposes-cross-lab-limits-72m3",
     "path": "news/openai-chief-scientist-proposes-cross-lab-limits-72m3/",
     "title": "OpenAI chief scientist proposes cross-lab limits to prevent an artificial intelligence arms race",
