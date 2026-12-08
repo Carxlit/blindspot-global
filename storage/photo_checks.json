@@ -1978,5 +1978,10 @@
     "relevant": true,
     "reason": "The image clearly depicts an F-16 fighter jet in flight, which is the central subject of the headline regarding the downed U.S. F-16.",
     "at": "2026-12-08T00:04:05.730Z"
+  },
+  "f6796a2d8c6d3125:gplubr7qe": {
+    "relevant": true,
+    "reason": "The image shows a bomb detonation test from the BBC investigation into AI-generated bomb-making instructions.",
+    "at": "2026-12-08T01:08:21.318Z"
   }
 }
