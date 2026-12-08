@@ -341,9 +341,41 @@
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmtVMm0tZU1iak5ta0I1Z19iaUpxSk5PN1ZYTDM5cjNsX3lyM2twWXJoWTF5WEMxSVU5R2lSMUpnOXdZR1MxX1k3NE5HcU55SDdsZzRGX00xVUdYdWVTWW53WERkXzhsNmtJRWw1RTdUQnBRZXE4bGlmbGZ0amN6QTRKWFVLbENKU2VOZlZhajctOFEyejVWcVpMamc1MGQ1TGhMSnVSdWlXRUItWWgyS19ucmpvOFpUc2M0ZVRwc0ZOSFE?oc=5",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMktteFJWcTgyODRtdHhyRFJaYTFSVWszUVNGNmI0U3BXN1Q0V01ZWWlFRXQ4czZPeVo5Z2EzSWNXTk5OMnplMW9idlVMaEhLdVQyRXpMYUs0ME5vNlk2eC1VYWpUalVkV0tkMEphYU1jN2tVY2lXT0dSWDdOTDhOZ2s5Rkh4cjczRzFqWGNvTUJGT0VHbjVWTEY2NjBzNUF5a2Rsck5NSGkxaVVicW83c1paQnNsMUJvc015ck4zSUdUajFBd3l1X2lB?oc=5",
     "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
-    "https://www.politico.eu/article/david-lisnard-french-election-race-upstart-week-of-truth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication"
+    "https://www.politico.eu/article/david-lisnard-french-election-race-upstart-week-of-truth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDhKN05xVXZvSHhFRUdJOHBSd0I5MW92cGdOU09YZUliMnk2cUphVGZld3VJRXRjdDF1eEVneFNxRFp0azNadGoyUWhVX3hhZ0s3WThndnljbVliR0VpdWt6X3ZNOTRPY3dWTTRXVjg0bDI5NEVyQktDWnZ2NWdPMDRvTjZ1WFNCMzUxQ1UxWUUweEp3eXZDSUhLV1doamVXU1VhMFlHeE9sUnQ1R1Fr?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "UPDATE: PROSECUTOR DEMANDS DEATH PENALTY IN BUFFALO RACIST MASSACRE",
+      "normalizedTokens": [
+        "update",
+        "prosecutor",
+        "demands",
+        "death",
+        "penalty",
+        "buffalo",
+        "racist",
+        "massacre"
+      ],
+      "date": "2026-12-08T05:32:09.794Z"
+    },
+    {
+      "title": "New York gunman showed 'no mercy' in killing 10 Black people, prosecutor says in death penalty case",
+      "normalizedTokens": [
+        "york",
+        "gunman",
+        "showed",
+        "mercy",
+        "killing",
+        "black",
+        "people",
+        "prosecutor",
+        "death",
+        "penalty",
+        "case"
+      ],
+      "date": "2026-12-08T05:32:09.792Z"
+    },
     {
       "title": "CANNES MAYOR DISRUPTS FRENCH PRESIDENTIAL RACE WITH ANTI-BUREAUCRACY PLATFORM",
       "normalizedTokens": [
@@ -7240,37 +7272,6 @@
         "costs"
       ],
       "date": "2026-11-16T01:59:13.370Z"
-    },
-    {
-      "title": "MEGASPEED LAUNCHES INTERNAL PROBE FOLLOWING NVIDIA SCANDAL FALLOUT",
-      "normalizedTokens": [
-        "megaspeed",
-        "launches",
-        "internal",
-        "probe",
-        "following",
-        "nvidia",
-        "scandal",
-        "fallout"
-      ],
-      "date": "2026-11-16T01:07:42.075Z"
-    },
-    {
-      "title": "Megaspeed says Alice Huang left in 2025 as company conducts internal probe over Nvidia fallout",
-      "normalizedTokens": [
-        "megaspeed",
-        "alice",
-        "huang",
-        "left",
-        "2025",
-        "company",
-        "conducts",
-        "internal",
-        "probe",
-        "nvidia",
-        "fallout"
-      ],
-      "date": "2026-11-16T01:07:42.073Z"
     }
   ]
 }
