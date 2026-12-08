@@ -1,5 +1,88 @@
 [
   {
+    "slug": "internal-political-fractures-trigger-deadly-clashes-ixq8",
+    "path": "news/internal-political-fractures-trigger-deadly-clashes-ixq8/",
+    "title": "Internal Political Fractures Trigger Deadly Clashes in Southwestern Somalia Strategic Hub",
+    "headline": "SOMALI GOVERNMENT CLASHES WITH OUSTED REGIONAL LEADER IN BAIDOA",
+    "dek": "Heavy fighting between Somali federal forces and an ousted regional leader has left up to 100 dead in Baidoa. The escalation jeopardizes counter-terrorism efforts and humanitarian aid distribution in southwestern Somalia.",
+    "category": "GEOPOLITICS",
+    "sourceName": "Al Jazeera",
+    "image": "img/internal-political-fractures-trigger-deadly-clashes-ixq8.jpg",
+    "photo": "img/internal-political-fractures-trigger-deadly-clashes-ixq8-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "9ZYaDfSjXTk",
+      "title": "Reports of up to 100 killed in southern Somalia  | #AJ shorts",
+      "channel": "Al Jazeera English"
+    },
+    "publishedAt": "2026-12-08T05:01:59.509Z",
+    "article": {
+      "slug": "internal-political-fractures-trigger-deadly-clashes-ixq8",
+      "title": "Internal Political Fractures Trigger Deadly Clashes in Southwestern Somalia Strategic Hub",
+      "dek": "Heavy fighting between Somali federal forces and an ousted regional leader has left up to 100 dead in Baidoa. The escalation jeopardizes counter-terrorism efforts and humanitarian aid distribution in southwestern Somalia.",
+      "keyFacts": [
+        "Up to 100 people were killed in heavy fighting in the southwestern Somali city of Baidoa.",
+        "The clashes involved Somali central government forces fighting against militia aligned with an ousted state leader.",
+        "Baidoa serves as a key logistical hub for counter-terrorism campaigns against al-Shabab fighters.",
+        "The city acts as an essential staging center for international humanitarian relief efforts in the region."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Heavy fighting erupted in the city of Baidoa in southwestern Somalia as forces loyal to the central government engaged in direct combat with militia aligned with an ousted regional state leader. According to reports cited by Al Jazeera, the violent escalation has resulted in up to 100 fatalities, transforming parts of the city into active battlegrounds.",
+            "The military engagement marks a severe escalation in the ongoing political friction between Somalia's central administration in Mogadishu and regional leadership structures contesting federal authority over state governance."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Baidoa holds immense strategic importance within Somalia's security architecture. Located in southwestern Somalia, the city serves as a crucial staging point for joint offensive operations conducted by Somali security forces and African Union partners against al-Shabab fighters who control surrounding rural territories.",
+            "Beyond its military utility, Baidoa functions as a primary logistics hub for international humanitarian organizations delivering aid to hundreds of thousands of displaced persons across southwestern Somalia."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While international security assistance remains focused on suppressing al-Shabab insurgents, the core vulnerability of the Somali state lies in its unresolved constitutional and federal disputes. Centralized efforts by Mogadishu to assert control over regional leadership create immediate domestic security vacuums.",
+            "When federal troops and local forces clash over regional power, resources and manpower are diverted away from counter-insurgency front lines. Al-Shabab consistently uses these periods of political fragmentation to re-establish supply lines, recruit, and launch counter-offensives against weakened positions."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Al-Shabab emerges as the primary strategic beneficiary of the conflict in Baidoa. Political division between federal and regional security structures undermines intelligence sharing and tactical cohesion essential for holding territory.",
+            "The federal government in Mogadishu faces diminished credibility among regional state leaders, while civilian populations in southwestern Somalia bear the immediate cost through disrupted aid supply chains and heightened physical insecurity."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Key developments will depend on whether international diplomatic pressure can secure a ceasefire between central government forces and regional militia leaders in Baidoa. Any prolonged instability in the city will likely prompt al-Shabab to increase pressure on surrounding rural corridors.",
+            "Observers must monitor whether African Union transition forces are forced to intervene as neutral buffers to safeguard humanitarian transit routes and prevent further institutional breakdown."
+          ]
+        }
+      ],
+      "tags": [
+        "Somalia",
+        "Baidoa",
+        "Geopolitics",
+        "Security",
+        "Al-Shabab",
+        "Horn of Africa"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "title": "Reports of up to 100 killed in southern Somalia",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss"
+        }
+      ],
+      "wordCount": 389
+    },
+    "blindSpot": "While international partners remain focused on the campaign against al-Shabab, internal power struggles between Mogadishu and regional state leaders threaten to dismantle Somalia's federal security framework. The armed confrontation in Baidoa shifts vital government resources away from the front lines, opening territorial vacuums that jihadist insurgents can readily exploit."
+  },
+  {
     "slug": "tesla-spacex-terminate-landmark-merger-talks-wpa8",
     "path": "news/tesla-spacex-terminate-landmark-merger-talks-wpa8/",
     "title": "Tesla and SpaceX Terminate Landmark Merger Talks Following Valuation Impasse",
