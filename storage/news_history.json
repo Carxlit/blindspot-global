@@ -347,6 +347,36 @@
   ],
   "processedSignatures": [
     {
+      "title": "TESLA AND SPACEX ABANDON RECORD BREAKING MERGER TALKS OVER VALUATION",
+      "normalizedTokens": [
+        "tesla",
+        "spacex",
+        "abandon",
+        "record",
+        "breaking",
+        "merger",
+        "talks",
+        "valuation"
+      ],
+      "date": "2026-12-08T12:11:24.748Z"
+    },
+    {
+      "title": "Tesla, SpaceX end merger talks: mapping Musk's vast business empire",
+      "normalizedTokens": [
+        "tesla",
+        "spacex",
+        "end",
+        "merger",
+        "talks",
+        "mapping",
+        "musk",
+        "vast",
+        "business",
+        "empire"
+      ],
+      "date": "2026-12-08T12:11:24.746Z"
+    },
+    {
       "title": "UNITED KINGDOM COMMITS NEW STORM SHADOW MISSILES TO UKRAINE",
       "normalizedTokens": [
         "united",
@@ -7243,34 +7273,6 @@
         "shophouse"
       ],
       "date": "2026-11-16T05:17:14.354Z"
-    },
-    {
-      "title": "AUSTRALIAN MP HELEN HAINES DISCHARGED FOLLOWING VEHICULAR ATTACK",
-      "normalizedTokens": [
-        "australian",
-        "helen",
-        "haines",
-        "discharged",
-        "following",
-        "vehicular",
-        "attack"
-      ],
-      "date": "2026-11-16T05:01:50.229Z"
-    },
-    {
-      "title": "Australian MP 'full of gratitude' upon leaving hospital after alleged car attack",
-      "normalizedTokens": [
-        "australian",
-        "full",
-        "gratitude",
-        "upon",
-        "leaving",
-        "hospital",
-        "alleged",
-        "car",
-        "attack"
-      ],
-      "date": "2026-11-16T05:01:50.226Z"
     }
   ]
 }
