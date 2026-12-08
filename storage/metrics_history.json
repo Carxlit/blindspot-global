@@ -628,5 +628,26 @@
       "type": "REELS",
       "at": "2026-12-04T08:21:17+0000"
     }
+  },
+  {
+    "date": "2026-12-07",
+    "at": "2026-12-08T02:02:38.040Z",
+    "facebook": {
+      "followers": 0
+    },
+    "instagram": {
+      "followers": 26,
+      "posts": 231,
+      "likes": 67,
+      "comments": 0,
+      "reels": 50
+    },
+    "topPost": {
+      "url": "https://www.instagram.com/reel/DgoqhWKJkNx/",
+      "likes": 1,
+      "comments": 0,
+      "type": "REELS",
+      "at": "2026-12-07T05:20:54+0000"
+    }
   }
 ]

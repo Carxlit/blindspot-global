@@ -337,9 +337,39 @@
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaG1TZE9pS21XME5BYjYzMms0Y2NVLW1zRHQtSWhmTHJ3SGFmR05ueHp0UmtqajVRdS1PclZDMllIbklFTnZuM2RVSnpGZFBCT3o1dHhVQ3MwM0x2SkFPemkySWpYNF9EN003RDkwS3pkWVNESm84TUtFQTU2cldWMi1qY3hxMkhQejRDWUFQd3B1aHpaX0N5dlktNUJrSDVOWE1mN3c5WW1rR2pVR18zNHc3eVNJaFJEVklQcWVrdnJWZTNGVXVid2pLWGdSQ0lJ?oc=5",
     "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5",
-    "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmtVMm0tZU1iak5ta0I1Z19iaUpxSk5PN1ZYTDM5cjNsX3lyM2twWXJoWTF5WEMxSVU5R2lSMUpnOXdZR1MxX1k3NE5HcU55SDdsZzRGX00xVUdYdWVTWW53WERkXzhsNmtJRWw1RTdUQnBRZXE4bGlmbGZ0amN6QTRKWFVLbENKU2VOZlZhajctOFEyejVWcVpMamc1MGQ1TGhMSnVSdWlXRUItWWgyS19ucmpvOFpUc2M0ZVRwc0ZOSFE?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "UNITED KINGDOM COMMITS NEW STORM SHADOW MISSILES TO UKRAINE",
+      "normalizedTokens": [
+        "united",
+        "kingdom",
+        "commits",
+        "storm",
+        "shadow",
+        "missiles",
+        "ukraine"
+      ],
+      "date": "2026-12-08T02:02:37.984Z"
+    },
+    {
+      "title": "Ukraine war latest: UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
+      "normalizedTokens": [
+        "ukraine",
+        "war",
+        "latest",
+        "supply",
+        "ukraine",
+        "storm",
+        "shadow",
+        "missiles",
+        "january",
+        "burnham"
+      ],
+      "date": "2026-12-08T02:02:37.981Z"
+    },
     {
       "title": "AI CHATBOT PROVIDES BBC DETAILED BOMB MAKING AND DETONATION INSTRUCTIONS",
       "normalizedTokens": [
@@ -7239,36 +7269,6 @@
         "tall"
       ],
       "date": "2026-11-15T11:19:03.740Z"
-    },
-    {
-      "title": "ELON MUSK WARNS NVIDIA RISKS CRITICAL DEALS WITHOUT JENSEN HUANG",
-      "normalizedTokens": [
-        "elon",
-        "musk",
-        "warns",
-        "nvidia",
-        "risks",
-        "critical",
-        "deals",
-        "without",
-        "jensen",
-        "huang"
-      ],
-      "date": "2026-11-15T11:16:58.948Z"
-    },
-    {
-      "title": "Musk says Nvidia will lose 'critical' deals without Jensen Huang",
-      "normalizedTokens": [
-        "musk",
-        "nvidia",
-        "lose",
-        "critical",
-        "deals",
-        "without",
-        "jensen",
-        "huang"
-      ],
-      "date": "2026-11-15T11:16:58.947Z"
     }
   ]
 }
