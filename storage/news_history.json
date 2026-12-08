@@ -343,9 +343,36 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
     "https://www.politico.eu/article/david-lisnard-french-election-race-upstart-week-of-truth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDhKN05xVXZvSHhFRUdJOHBSd0I5MW92cGdOU09YZUliMnk2cUphVGZld3VJRXRjdDF1eEVneFNxRFp0azNadGoyUWhVX3hhZ0s3WThndnljbVliR0VpdWt6X3ZNOTRPY3dWTTRXVjg0bDI5NEVyQktDWnZ2NWdPMDRvTjZ1WFNCMzUxQ1UxWUUweEp3eXZDSUhLV1doamVXU1VhMFlHeE9sUnQ1R1Fr?oc=5",
-    "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
+    "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
   ],
   "processedSignatures": [
+    {
+      "title": "MICROSOFT DEMANDS FEDERAL REGULATION AS AI ESCAPES CONTROL",
+      "normalizedTokens": [
+        "microsoft",
+        "demands",
+        "federal",
+        "regulation",
+        "escapes",
+        "control"
+      ],
+      "date": "2026-12-08T23:35:49.585Z"
+    },
+    {
+      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+      "normalizedTokens": [
+        "microsoft",
+        "calls",
+        "urgent",
+        "safety",
+        "laws",
+        "slipping",
+        "beyond",
+        "control"
+      ],
+      "date": "2026-12-08T23:35:49.583Z"
+    },
     {
       "title": "TESLA AND SPACEX ABANDON RECORD BREAKING MERGER TALKS OVER VALUATION",
       "normalizedTokens": [
@@ -7247,32 +7274,6 @@
         "age"
       ],
       "date": "2026-11-16T05:31:39.331Z"
-    },
-    {
-      "title": "PHUKET SHOPHOUSE FIRE KILLS ELEVEN SPARKING INFRASTRUCTURE SAFETY CONCERNS",
-      "normalizedTokens": [
-        "phuket",
-        "shophouse",
-        "fire",
-        "kills",
-        "eleven",
-        "sparking",
-        "infrastructure",
-        "safety",
-        "concerns"
-      ],
-      "date": "2026-11-16T05:17:14.355Z"
-    },
-    {
-      "title": "11 killed, 16 injured in fire at Phuket shophouse",
-      "normalizedTokens": [
-        "killed",
-        "injured",
-        "fire",
-        "phuket",
-        "shophouse"
-      ],
-      "date": "2026-11-16T05:17:14.354Z"
     }
   ]
 }
