@@ -338,9 +338,40 @@
     "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
     "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5",
     "https://www.bbc.co.uk/news/videos/ck4gnx52g7ewo?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmtVMm0tZU1iak5ta0I1Z19iaUpxSk5PN1ZYTDM5cjNsX3lyM2twWXJoWTF5WEMxSVU5R2lSMUpnOXdZR1MxX1k3NE5HcU55SDdsZzRGX00xVUdYdWVTWW53WERkXzhsNmtJRWw1RTdUQnBRZXE4bGlmbGZ0amN6QTRKWFVLbENKU2VOZlZhajctOFEyejVWcVpMamc1MGQ1TGhMSnVSdWlXRUItWWgyS19ucmpvOFpUc2M0ZVRwc0ZOSFE?oc=5"
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcmtVMm0tZU1iak5ta0I1Z19iaUpxSk5PN1ZYTDM5cjNsX3lyM2twWXJoWTF5WEMxSVU5R2lSMUpnOXdZR1MxX1k3NE5HcU55SDdsZzRGX00xVUdYdWVTWW53WERkXzhsNmtJRWw1RTdUQnBRZXE4bGlmbGZ0amN6QTRKWFVLbENKU2VOZlZhajctOFEyejVWcVpMamc1MGQ1TGhMSnVSdWlXRUItWWgyS19ucmpvOFpUc2M0ZVRwc0ZOSFE?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMktteFJWcTgyODRtdHhyRFJaYTFSVWszUVNGNmI0U3BXN1Q0V01ZWWlFRXQ4czZPeVo5Z2EzSWNXTk5OMnplMW9idlVMaEhLdVQyRXpMYUs0ME5vNlk2eC1VYWpUalVkV0tkMEphYU1jN2tVY2lXT0dSWDdOTDhOZ2s5Rkh4cjczRzFqWGNvTUJGT0VHbjVWTEY2NjBzNUF5a2Rsck5NSGkxaVVicW83c1paQnNsMUJvc015ck4zSUdUajFBd3l1X2lB?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "TESLA AND SPACEX ABANDON RECORD BREAKING MERGER TALKS OVER VALUATION",
+      "normalizedTokens": [
+        "tesla",
+        "spacex",
+        "abandon",
+        "record",
+        "breaking",
+        "merger",
+        "talks",
+        "valuation"
+      ],
+      "date": "2026-12-08T03:08:16.811Z"
+    },
+    {
+      "title": "Tesla, SpaceX end merger talks: mapping Musk's vast business empire",
+      "normalizedTokens": [
+        "tesla",
+        "spacex",
+        "end",
+        "merger",
+        "talks",
+        "mapping",
+        "musk",
+        "vast",
+        "business",
+        "empire"
+      ],
+      "date": "2026-12-08T03:08:16.809Z"
+    },
     {
       "title": "UNITED KINGDOM COMMITS NEW STORM SHADOW MISSILES TO UKRAINE",
       "normalizedTokens": [
@@ -7240,35 +7271,6 @@
         "amazon"
       ],
       "date": "2026-11-15T23:16:58.379Z"
-    },
-    {
-      "title": "CHINESE SCIENTISTS UNCOVER ANCIENT GIANT FUNGUS WITH UNUSUAL GENOMIC STRUCTURE",
-      "normalizedTokens": [
-        "chinese",
-        "scientists",
-        "uncover",
-        "ancient",
-        "giant",
-        "fungus",
-        "unusual",
-        "genomic",
-        "structure"
-      ],
-      "date": "2026-11-15T11:19:03.741Z"
-    },
-    {
-      "title": "New Species of Giant Fungus Discovered in China Grows up to 20 Inches Tall",
-      "normalizedTokens": [
-        "species",
-        "giant",
-        "fungus",
-        "discovered",
-        "china",
-        "grows",
-        "inches",
-        "tall"
-      ],
-      "date": "2026-11-15T11:19:03.740Z"
     }
   ]
 }
