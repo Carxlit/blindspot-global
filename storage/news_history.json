@@ -349,9 +349,37 @@
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5",
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
     "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
-    "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv"
+    "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
+    "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "HOUTHI MISSILE STRIKE HITS RIYADH LANDMARK",
+      "normalizedTokens": [
+        "houthi",
+        "missile",
+        "strike",
+        "hits",
+        "riyadh",
+        "landmark"
+      ],
+      "date": "2026-12-09T05:16:26.174Z"
+    },
+    {
+      "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+      "normalizedTokens": [
+        "houthi",
+        "missile",
+        "attack",
+        "riyadh",
+        "kingdom",
+        "tower",
+        "saudi",
+        "arabia",
+        "injures"
+      ],
+      "date": "2026-12-09T05:16:26.171Z"
+    },
     {
       "title": "NEW RUSSIAN STRIKE TACTICS TRANSFORM KYIV DAILY LIFE",
       "normalizedTokens": [
@@ -7247,38 +7275,6 @@
         "stop"
       ],
       "date": "2026-11-17T01:05:33.549Z"
-    },
-    {
-      "title": "UKRAINE LAUNCHES RECORD 1,300 DRONE BARRAGE AGAINST RUSSIA",
-      "normalizedTokens": [
-        "ukraine",
-        "launches",
-        "record",
-        "300",
-        "drone",
-        "barrage",
-        "russia"
-      ],
-      "date": "2026-11-17T00:13:05.603Z"
-    },
-    {
-      "title": "Ukraine launches biggest drone attack on Russia since war began, defence ministry data shows",
-      "normalizedTokens": [
-        "ukraine",
-        "launches",
-        "biggest",
-        "drone",
-        "attack",
-        "russia",
-        "since",
-        "war",
-        "began",
-        "defence",
-        "ministry",
-        "data",
-        "shows"
-      ],
-      "date": "2026-11-17T00:13:05.602Z"
     }
   ]
 }
