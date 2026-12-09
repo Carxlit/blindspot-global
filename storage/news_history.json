@@ -352,9 +352,37 @@
     "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
     "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
     "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help",
-    "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting"
+    "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "US FEDERAL RESERVE RAISES INTEREST RATES IN FINAL MOVE",
+      "normalizedTokens": [
+        "federal",
+        "reserve",
+        "raises",
+        "interest",
+        "rates",
+        "final",
+        "move"
+      ],
+      "date": "2026-12-09T23:05:50.164Z"
+    },
+    {
+      "title": "US Federal Reserve raises interest rates in final meeting of the year",
+      "normalizedTokens": [
+        "federal",
+        "reserve",
+        "raises",
+        "interest",
+        "rates",
+        "final",
+        "meeting",
+        "year"
+      ],
+      "date": "2026-12-09T23:05:50.162Z"
+    },
     {
       "title": "MICROSOFT DEMANDS CONGRESS BAN HAZARDOUS ARTIFICIAL INTELLIGENCE CAPABILITIES",
       "normalizedTokens": [
@@ -7247,34 +7275,6 @@
         "attack"
       ],
       "date": "2026-11-17T06:18:57.713Z"
-    },
-    {
-      "title": "UPDATE: RUSSIA STRIKES KYIV BRIDGES FOLLOWING CRIMEA BARRAGE",
-      "normalizedTokens": [
-        "update",
-        "russia",
-        "strikes",
-        "kyiv",
-        "bridges",
-        "following",
-        "crimea",
-        "barrage"
-      ],
-      "date": "2026-11-17T05:46:31.803Z"
-    },
-    {
-      "title": "Two major Kyiv bridges hit in Russian attack, mayor says",
-      "normalizedTokens": [
-        "two",
-        "major",
-        "kyiv",
-        "bridges",
-        "hit",
-        "russian",
-        "attack",
-        "mayor"
-      ],
-      "date": "2026-11-17T05:46:31.799Z"
     }
   ]
 }
