@@ -351,9 +351,38 @@
     "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
     "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
     "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
-    "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help"
+    "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help",
+    "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting"
   ],
   "processedSignatures": [
+    {
+      "title": "OPENAI FACES FEDERAL LAWSUIT OVER CANADIAN SCHOOL SHOOTING",
+      "normalizedTokens": [
+        "openai",
+        "faces",
+        "federal",
+        "lawsuit",
+        "canadian",
+        "school",
+        "shooting"
+      ],
+      "date": "2026-12-09T05:46:37.058Z"
+    },
+    {
+      "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
+      "normalizedTokens": [
+        "chatgpt",
+        "helped",
+        "canadian",
+        "school",
+        "shooter",
+        "plan",
+        "attack",
+        "avoid",
+        "detection"
+      ],
+      "date": "2026-12-09T05:46:37.056Z"
+    },
     {
       "title": "NIGERIAN SECURITY FORCES ACCUSED OF INACTION IN PLATEAU MASSACRE",
       "normalizedTokens": [
@@ -7244,36 +7273,6 @@
         "outage"
       ],
       "date": "2026-11-17T03:04:01.718Z"
-    },
-    {
-      "title": "RUSSIAN STRIKES HIT KYIV BRIDGES AMID WIDER ESCALATION",
-      "normalizedTokens": [
-        "russian",
-        "strikes",
-        "hit",
-        "kyiv",
-        "bridges",
-        "wider",
-        "escalation"
-      ],
-      "date": "2026-11-17T02:02:46.974Z"
-    },
-    {
-      "title": "Russian strikes hit two key bridges in Kyiv, disrupting water and power supplies",
-      "normalizedTokens": [
-        "russian",
-        "strikes",
-        "hit",
-        "two",
-        "key",
-        "bridges",
-        "kyiv",
-        "disrupting",
-        "water",
-        "power",
-        "supplies"
-      ],
-      "date": "2026-11-17T02:02:46.973Z"
     }
   ]
 }
