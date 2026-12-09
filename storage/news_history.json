@@ -350,9 +350,37 @@
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
     "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
     "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv",
-    "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
+    "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help"
   ],
   "processedSignatures": [
+    {
+      "title": "NIGERIAN SECURITY FORCES ACCUSED OF INACTION IN PLATEAU MASSACRE",
+      "normalizedTokens": [
+        "nigerian",
+        "security",
+        "forces",
+        "accused",
+        "inaction",
+        "plateau",
+        "massacre"
+      ],
+      "date": "2026-12-09T05:32:03.412Z"
+    },
+    {
+      "title": "Plateau attack victims say security forces didn't help",
+      "normalizedTokens": [
+        "plateau",
+        "attack",
+        "victims",
+        "say",
+        "security",
+        "forces",
+        "didn",
+        "help"
+      ],
+      "date": "2026-12-09T05:32:03.410Z"
+    },
     {
       "title": "HOUTHI MISSILE STRIKE HITS RIYADH LANDMARK",
       "normalizedTokens": [
@@ -7246,35 +7274,6 @@
         "supplies"
       ],
       "date": "2026-11-17T02:02:46.973Z"
-    },
-    {
-      "title": "UNITED AIRLINES OUTAGE EXPOSES CRITICAL INFRASTRUCTURE FRAGILITY",
-      "normalizedTokens": [
-        "united",
-        "airlines",
-        "outage",
-        "exposes",
-        "critical",
-        "infrastructure",
-        "fragility"
-      ],
-      "date": "2026-11-17T01:05:33.551Z"
-    },
-    {
-      "title": "United Airlines system outage disrupts departures just days after the big ground stop",
-      "normalizedTokens": [
-        "united",
-        "airlines",
-        "system",
-        "outage",
-        "disrupts",
-        "departures",
-        "days",
-        "big",
-        "ground",
-        "stop"
-      ],
-      "date": "2026-11-17T01:05:33.549Z"
     }
   ]
 }
