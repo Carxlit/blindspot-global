@@ -347,9 +347,40 @@
     "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
     "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5",
-    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5"
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
+    "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis"
   ],
   "processedSignatures": [
+    {
+      "title": "MICROSOFT DEMANDS CONGRESS BAN HAZARDOUS ARTIFICIAL INTELLIGENCE CAPABILITIES",
+      "normalizedTokens": [
+        "microsoft",
+        "demands",
+        "congress",
+        "ban",
+        "hazardous",
+        "artificial",
+        "intelligence",
+        "capabilities"
+      ],
+      "date": "2026-12-09T03:36:57.107Z"
+    },
+    {
+      "title": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
+      "normalizedTokens": [
+        "microsoft",
+        "pide",
+        "prohibir",
+        "ley",
+        "usos",
+        "peligrosos",
+        "alerta",
+        "riesgo",
+        "esperar",
+        "crisis"
+      ],
+      "date": "2026-12-09T03:36:57.104Z"
+    },
     {
       "title": "UPDATE: AFGHAN RETALIATORY STRIKES HIT PAKISTAN INTELLIGENCE",
       "normalizedTokens": [
@@ -7246,36 +7277,6 @@
         "ram"
       ],
       "date": "2026-11-16T23:05:02.025Z"
-    },
-    {
-      "title": "FED RATE HIKE BETS CRUSH CANADIAN DOLLAR",
-      "normalizedTokens": [
-        "fed",
-        "rate",
-        "hike",
-        "bets",
-        "crush",
-        "canadian",
-        "dollar"
-      ],
-      "date": "2026-11-16T12:25:39.231Z"
-    },
-    {
-      "title": "Fed rate hike bets and falling oil prices weigh on Canadian Dollar against US Dollar",
-      "normalizedTokens": [
-        "fed",
-        "rate",
-        "hike",
-        "bets",
-        "falling",
-        "oil",
-        "prices",
-        "weigh",
-        "canadian",
-        "dollar",
-        "dollar"
-      ],
-      "date": "2026-11-16T12:25:39.229Z"
     }
   ]
 }
