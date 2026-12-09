@@ -344,9 +344,34 @@
     "https://www.politico.eu/article/david-lisnard-french-election-race-upstart-week-of-truth/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDhKN05xVXZvSHhFRUdJOHBSd0I5MW92cGdOU09YZUliMnk2cUphVGZld3VJRXRjdDF1eEVneFNxRFp0azNadGoyUWhVX3hhZ0s3WThndnljbVliR0VpdWt6X3ZNOTRPY3dWTTRXVjg0bDI5NEVyQktDWnZ2NWdPMDRvTjZ1WFNCMzUxQ1UxWUUweEp3eXZDSUhLV1doamVXU1VhMFlHeE9sUnQ1R1Fr?oc=5",
     "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
-    "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
+    "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+    "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "INDIAN SOAPNUT EXPORTS SURGE AS EUROPEAN CHEMICAL REGULATIONS TIGHTEN",
+      "normalizedTokens": [
+        "indian",
+        "soapnut",
+        "exports",
+        "surge",
+        "european",
+        "chemical",
+        "regulations",
+        "tighten"
+      ],
+      "date": "2026-12-09T00:25:17.998Z"
+    },
+    {
+      "title": "A resurgence for the soap that grows on trees",
+      "normalizedTokens": [
+        "resurgence",
+        "soap",
+        "grows",
+        "trees"
+      ],
+      "date": "2026-12-09T00:25:17.994Z"
+    },
     {
       "title": "MICROSOFT DEMANDS FEDERAL REGULATION AS AI ESCAPES CONTROL",
       "normalizedTokens": [
@@ -7247,33 +7272,6 @@
         "tailandia"
       ],
       "date": "2026-11-16T07:34:04.635Z"
-    },
-    {
-      "title": "ARCHITECT OF THE MEXICAN CARTEL SYSTEM DIES AT EIGHTY",
-      "normalizedTokens": [
-        "architect",
-        "mexican",
-        "cartel",
-        "system",
-        "dies",
-        "eighty"
-      ],
-      "date": "2026-11-16T05:31:39.332Z"
-    },
-    {
-      "title": "Mexican drug lord Miguel Angel Felix Gallardo dies age 80",
-      "normalizedTokens": [
-        "mexican",
-        "drug",
-        "lord",
-        "miguel",
-        "angel",
-        "felix",
-        "gallardo",
-        "dies",
-        "age"
-      ],
-      "date": "2026-11-16T05:31:39.331Z"
     }
   ]
 }
