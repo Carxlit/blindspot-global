@@ -2043,5 +2043,15 @@
     "relevant": true,
     "reason": "The image shows Brad Smith, President of Microsoft, who presented the legislative proposal mentioned in the headline and context.",
     "at": "2026-12-09T03:36:53.061Z"
+  },
+  "2f01c4f2d9b33134:te20fycwn": {
+    "relevant": false,
+    "reason": "The image is a generic NPR podcast logo and does not visually represent Russian strikes or daily life in Kyiv.",
+    "at": "2026-12-09T05:01:33.650Z"
+  },
+  "fd1caf09398ecd84:te20fycwn": {
+    "relevant": true,
+    "reason": "The maps directly show the dramatic increase in attacks on Kyiv and other Ukrainian cities between April and May 2023, illustrating the shift to round-the-clock strikes mentioned i",
+    "at": "2026-12-09T05:02:03.472Z"
   }
 }

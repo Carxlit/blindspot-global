@@ -348,9 +348,38 @@
     "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5",
     "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5",
-    "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis"
+    "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
+    "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv"
   ],
   "processedSignatures": [
+    {
+      "title": "NEW RUSSIAN STRIKE TACTICS TRANSFORM KYIV DAILY LIFE",
+      "normalizedTokens": [
+        "russian",
+        "strike",
+        "tactics",
+        "transform",
+        "kyiv",
+        "daily",
+        "life"
+      ],
+      "date": "2026-12-09T05:02:05.605Z"
+    },
+    {
+      "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
+      "normalizedTokens": [
+        "russian",
+        "tactics",
+        "killed",
+        "ukrainians",
+        "damaged",
+        "buildings",
+        "changed",
+        "life",
+        "kyiv"
+      ],
+      "date": "2026-12-09T05:02:05.603Z"
+    },
     {
       "title": "MICROSOFT DEMANDS CONGRESS BAN HAZARDOUS ARTIFICIAL INTELLIGENCE CAPABILITIES",
       "normalizedTokens": [
@@ -7250,33 +7279,6 @@
         "shows"
       ],
       "date": "2026-11-17T00:13:05.602Z"
-    },
-    {
-      "title": "OPENAI CHIEF DOWNPLAYS RAM SHORTAGE BLAME AS HARDWARE COSTS SOAR",
-      "normalizedTokens": [
-        "openai",
-        "chief",
-        "downplays",
-        "ram",
-        "shortage",
-        "blame",
-        "hardware",
-        "costs",
-        "soar"
-      ],
-      "date": "2026-11-16T23:05:02.026Z"
-    },
-    {
-      "title": "Sam Altman says he wants everyone ‘to have a lot of RAM’",
-      "normalizedTokens": [
-        "sam",
-        "altman",
-        "wants",
-        "everyone",
-        "lot",
-        "ram"
-      ],
-      "date": "2026-11-16T23:05:02.025Z"
     }
   ]
 }
