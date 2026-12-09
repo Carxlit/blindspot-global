@@ -346,9 +346,37 @@
     "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
     "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
     "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5"
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5",
+    "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMUEtLTJBZ213eHZEa1FIRmdKeXRpZlF0TG9SSmxZN0xkb1hRWmVnTG1ibnJXdE1UOGVfNWtfNWpwV1d3T3B6d29XTGpWa3hVeDhnWTBaRUxTUmFVNXZhbDlrMXNkclh6a0VkUzB3VUtDVG9zQnQ5UUNmVzFTRFdxSWZaUzF2Tk9lc2x3NFpvZkFla1oyN0doWTFkN3JoNVgzeURYR21SQ25yYy02MUI3czB3aURYdnEzTTVTRUZ6dnN4eFVCTWlVTmszT3c4LVk?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "UPDATE: AFGHAN RETALIATORY STRIKES HIT PAKISTAN INTELLIGENCE",
+      "normalizedTokens": [
+        "update",
+        "afghan",
+        "retaliatory",
+        "strikes",
+        "hit",
+        "pakistan",
+        "intelligence"
+      ],
+      "date": "2026-12-09T02:24:47.855Z"
+    },
+    {
+      "title": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24",
+      "normalizedTokens": [
+        "afghanistan",
+        "retaliatory",
+        "strikes",
+        "pakistan",
+        "intelligence",
+        "site",
+        "killed",
+        "wounded"
+      ],
+      "date": "2026-12-09T02:24:47.852Z"
+    },
     {
       "title": "OCASIO CORTEZ LAUNCHES 2028 SENATE BID TO REPLACE SCHUMER",
       "normalizedTokens": [
@@ -7248,35 +7276,6 @@
         "dollar"
       ],
       "date": "2026-11-16T12:25:39.229Z"
-    },
-    {
-      "title": "WAR AND CURRENCY COLLAPSE SPARK PARALYZING FUEL CRISIS IN SUDAN",
-      "normalizedTokens": [
-        "war",
-        "currency",
-        "collapse",
-        "spark",
-        "paralyzing",
-        "fuel",
-        "crisis",
-        "sudan"
-      ],
-      "date": "2026-11-16T11:26:23.759Z"
-    },
-    {
-      "title": "Daily life in Sudan paralysed by deepening fuel crisis and rising costs",
-      "normalizedTokens": [
-        "daily",
-        "life",
-        "sudan",
-        "paralysed",
-        "deepening",
-        "fuel",
-        "crisis",
-        "rising",
-        "costs"
-      ],
-      "date": "2026-11-16T11:26:23.758Z"
     }
   ]
 }

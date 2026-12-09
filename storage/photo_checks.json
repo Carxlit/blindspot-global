@@ -2028,5 +2028,15 @@
     "relevant": true,
     "reason": "The image clearly depicts Representative Alexandria Ocasio-Cortez, who is the central subject of the news headline about her Senate bid.",
     "at": "2026-12-09T01:31:57.572Z"
+  },
+  "3801762154fca07f:ibj79wiis": {
+    "relevant": false,
+    "reason": "The image depicts an armed Afghan fighter, but it does not specifically illustrate the targeted Pakistan intelligence site or the retaliatory strikes mentioned in the headline.",
+    "at": "2026-12-09T02:24:13.053Z"
+  },
+  "cfef598b37e40653:ibj79wiis": {
+    "relevant": true,
+    "reason": "The image displays a thermal or targeting view of a military-style intelligence compound or strike target, fitting the context of retaliatory airstrikes.",
+    "at": "2026-12-09T02:24:44.637Z"
   }
 }
