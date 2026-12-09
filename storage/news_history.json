@@ -345,9 +345,41 @@
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdDhKN05xVXZvSHhFRUdJOHBSd0I5MW92cGdOU09YZUliMnk2cUphVGZld3VJRXRjdDF1eEVneFNxRFp0azNadGoyUWhVX3hhZ0s3WThndnljbVliR0VpdWt6X3ZNOTRPY3dWTTRXVjg0bDI5NEVyQktDWnZ2NWdPMDRvTjZ1WFNCMzUxQ1UxWUUweEp3eXZDSUhLV1doamVXU1VhMFlHeE9sUnQ1R1Fr?oc=5",
     "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
     "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
-    "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cmx29j2918xro?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOS1keEJkR3lrMzAtWEFLMkZDUlZ3VDBSZTVSV3E5Vy1aV0tlbWZ3MTVraXhWbXBXRnBpdjgwS3VJdVBUMk83Y2NRYklvcnY2YjJFclBsTGR3LWxweHJkMVR1dTJPdmUxWTBQZ2xTVEpxQ1dhRHBnb0M2LUhMS3QyQkU0eGFFZnJmTW9nM3dZYnV1Y20tWTlWdGVkY01oeEJ4VzNuNDBkQklCbUtiQ1hvUk4yc1l5N2ZmVElv?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "OCASIO CORTEZ LAUNCHES 2028 SENATE BID TO REPLACE SCHUMER",
+      "normalizedTokens": [
+        "ocasio",
+        "cortez",
+        "launches",
+        "2028",
+        "senate",
+        "bid",
+        "replace",
+        "schumer"
+      ],
+      "date": "2026-12-09T01:32:00.256Z"
+    },
+    {
+      "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
+      "normalizedTokens": [
+        "ocasio",
+        "cortez",
+        "announces",
+        "2028",
+        "senate",
+        "campaign",
+        "replace",
+        "schumer",
+        "passing",
+        "presidential",
+        "run"
+      ],
+      "date": "2026-12-09T01:32:00.247Z"
+    },
     {
       "title": "INDIAN SOAPNUT EXPORTS SURGE AS EUROPEAN CHEMICAL REGULATIONS TIGHTEN",
       "normalizedTokens": [
@@ -7245,33 +7277,6 @@
         "costs"
       ],
       "date": "2026-11-16T11:26:23.758Z"
-    },
-    {
-      "title": "PHUKET BUILDING FIRE EXPOSES CHRONIC THAI SAFETY REGULATION FAILURES",
-      "normalizedTokens": [
-        "phuket",
-        "building",
-        "fire",
-        "exposes",
-        "chronic",
-        "thai",
-        "safety",
-        "regulation",
-        "failures"
-      ],
-      "date": "2026-11-16T07:34:04.636Z"
-    },
-    {
-      "title": "Once muertos en un incendio en isla turística en Tailandia",
-      "normalizedTokens": [
-        "once",
-        "muertos",
-        "incendio",
-        "isla",
-        "turistica",
-        "tailandia"
-      ],
-      "date": "2026-11-16T07:34:04.635Z"
     }
   ]
 }
