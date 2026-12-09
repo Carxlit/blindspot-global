@@ -356,6 +356,36 @@
   ],
   "processedSignatures": [
     {
+      "title": "MICROSOFT DEMANDS CONGRESS BAN HAZARDOUS ARTIFICIAL INTELLIGENCE CAPABILITIES",
+      "normalizedTokens": [
+        "microsoft",
+        "demands",
+        "congress",
+        "ban",
+        "hazardous",
+        "artificial",
+        "intelligence",
+        "capabilities"
+      ],
+      "date": "2026-12-09T12:16:25.063Z"
+    },
+    {
+      "title": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
+      "normalizedTokens": [
+        "microsoft",
+        "pide",
+        "prohibir",
+        "ley",
+        "usos",
+        "peligrosos",
+        "alerta",
+        "riesgo",
+        "esperar",
+        "crisis"
+      ],
+      "date": "2026-12-09T12:16:25.060Z"
+    },
+    {
       "title": "UPDATE: AFGHAN RETALIATORY STRIKES HIT PAKISTAN INTELLIGENCE",
       "normalizedTokens": [
         "update",
@@ -7245,33 +7275,6 @@
         "mayor"
       ],
       "date": "2026-11-17T05:46:31.799Z"
-    },
-    {
-      "title": "ISRAELI SETTLERS OPEN FIRE IN WEST BANK NEAR JERICHO",
-      "normalizedTokens": [
-        "israeli",
-        "settlers",
-        "open",
-        "fire",
-        "west",
-        "bank",
-        "near",
-        "jericho"
-      ],
-      "date": "2026-11-17T05:32:16.208Z"
-    },
-    {
-      "title": "Gunfire erupts in occupied West Bank settler attack",
-      "normalizedTokens": [
-        "gunfire",
-        "erupts",
-        "occupied",
-        "west",
-        "bank",
-        "settler",
-        "attack"
-      ],
-      "date": "2026-11-17T05:32:16.207Z"
     }
   ]
 }
