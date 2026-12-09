@@ -356,6 +356,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "UPDATE: AFGHAN RETALIATORY STRIKES HIT PAKISTAN INTELLIGENCE",
+      "normalizedTokens": [
+        "update",
+        "afghan",
+        "retaliatory",
+        "strikes",
+        "hit",
+        "pakistan",
+        "intelligence"
+      ],
+      "date": "2026-12-09T11:00:20.972Z"
+    },
+    {
+      "title": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24",
+      "normalizedTokens": [
+        "afghanistan",
+        "retaliatory",
+        "strikes",
+        "pakistan",
+        "intelligence",
+        "site",
+        "killed",
+        "wounded"
+      ],
+      "date": "2026-12-09T11:00:20.970Z"
+    },
+    {
       "title": "OPENAI FACES FEDERAL LAWSUIT OVER CANADIAN SCHOOL SHOOTING",
       "normalizedTokens": [
         "openai",
@@ -7245,34 +7272,6 @@
         "attack"
       ],
       "date": "2026-11-17T05:32:16.207Z"
-    },
-    {
-      "title": "MICROSOFT OUTAGE EXPOSES FRAGILITY OF GLOBAL CLOUD INFRASTRUCTURE",
-      "normalizedTokens": [
-        "microsoft",
-        "outage",
-        "exposes",
-        "fragility",
-        "global",
-        "cloud",
-        "infrastructure"
-      ],
-      "date": "2026-11-17T03:04:01.720Z"
-    },
-    {
-      "title": "Microsoft identifies months-old bug as a root cause of global outage",
-      "normalizedTokens": [
-        "microsoft",
-        "identifies",
-        "months",
-        "old",
-        "bug",
-        "root",
-        "cause",
-        "global",
-        "outage"
-      ],
-      "date": "2026-11-17T03:04:01.718Z"
     }
   ]
 }
