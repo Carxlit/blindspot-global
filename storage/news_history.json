@@ -360,9 +360,39 @@
     "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
     "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
     "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
-    "https://www.europapress.es/internacional/noticia-menos-tres-muertos-incluido-menor-doce-heridos-ataque-drones-noreste-colombia-20261210044217.html"
+    "https://www.europapress.es/internacional/noticia-menos-tres-muertos-incluido-menor-doce-heridos-ataque-drones-noreste-colombia-20261210044217.html",
+    "https://www.euronews.com/video/2026/12/10/ukraine-woman-found-dead-under-rubble-of-chernihiv-shopping-centre"
   ],
   "processedSignatures": [
+    {
+      "title": "RUSSIAN STRIKE HITS CHERNIHIV SHOPPING CENTRE LEAVING ONE DEAD",
+      "normalizedTokens": [
+        "russian",
+        "strike",
+        "hits",
+        "chernihiv",
+        "shopping",
+        "centre",
+        "leaving",
+        "one",
+        "dead"
+      ],
+      "date": "2026-12-10T09:32:10.582Z"
+    },
+    {
+      "title": "Ukraine: Woman found dead under rubble of Chernihiv shopping centre",
+      "normalizedTokens": [
+        "ukraine",
+        "woman",
+        "found",
+        "dead",
+        "rubble",
+        "chernihiv",
+        "shopping",
+        "centre"
+      ],
+      "date": "2026-12-10T09:32:10.580Z"
+    },
     {
       "title": "DRONE STRIKE KILLS THREE IN NORTHEASTERN COLOMBIA",
       "normalizedTokens": [
@@ -7268,33 +7298,6 @@
         "financing"
       ],
       "date": "2026-11-18T03:05:25.898Z"
-    },
-    {
-      "title": "NVIDIA BOARD RULES OUT JENSEN HUANG RETURN AMID RECORD REVENUE",
-      "normalizedTokens": [
-        "nvidia",
-        "board",
-        "rules",
-        "jensen",
-        "huang",
-        "return",
-        "record",
-        "revenue"
-      ],
-      "date": "2026-11-18T02:12:07.819Z"
-    },
-    {
-      "title": "Nvidia’s Board Has No Plans to Bring Back Jensen Huang",
-      "normalizedTokens": [
-        "nvidia",
-        "board",
-        "plans",
-        "bring",
-        "back",
-        "jensen",
-        "huang"
-      ],
-      "date": "2026-11-18T02:12:07.818Z"
     }
   ]
 }
