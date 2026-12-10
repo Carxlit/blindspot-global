@@ -365,6 +365,35 @@
   ],
   "processedSignatures": [
     {
+      "title": "US HOUSE PASSES SHORT TERM BILL TO AVERT SHUTDOWN",
+      "normalizedTokens": [
+        "house",
+        "passes",
+        "short",
+        "term",
+        "bill",
+        "avert",
+        "shutdown"
+      ],
+      "date": "2026-12-10T11:06:22.856Z"
+    },
+    {
+      "title": "The House passes a short-term government funding bill to avoid a looming shutdown",
+      "normalizedTokens": [
+        "house",
+        "passes",
+        "short",
+        "term",
+        "government",
+        "funding",
+        "bill",
+        "avoid",
+        "looming",
+        "shutdown"
+      ],
+      "date": "2026-12-10T11:06:22.854Z"
+    },
+    {
       "title": "RUSSIAN STRIKE HITS CHERNIHIV SHOPPING CENTRE LEAVING ONE DEAD",
       "normalizedTokens": [
         "russian",
@@ -7271,33 +7300,6 @@
         "facility"
       ],
       "date": "2026-11-18T05:01:28.864Z"
-    },
-    {
-      "title": "COREWAVE GAINS DESPITE NVIDIA FINANCING CAUTION",
-      "normalizedTokens": [
-        "corewave",
-        "gains",
-        "despite",
-        "nvidia",
-        "financing",
-        "caution"
-      ],
-      "date": "2026-11-18T03:05:25.900Z"
-    },
-    {
-      "title": "CoreWeave’s stock pops — even as Nvidia talks up a ‘disciplined’ approach to financing",
-      "normalizedTokens": [
-        "coreweave",
-        "stock",
-        "pops",
-        "even",
-        "nvidia",
-        "talks",
-        "disciplined",
-        "approach",
-        "financing"
-      ],
-      "date": "2026-11-18T03:05:25.898Z"
     }
   ]
 }

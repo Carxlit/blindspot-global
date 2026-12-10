@@ -1,149 +1,5 @@
 [
   {
-    "id": "queue-1795744108156-t505h",
-    "news": {
-      "id": "w4ojgddb3",
-      "originalUrl": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
-      "originalTitle": "Asia made a big AI bet on Nvidia. What happens now?",
-      "sourceName": "BBC Business",
-      "category": "GLOBAL ECONOMY",
-      "urgencyScore": 84,
-      "headline": "ASIA MACRO EXPOSURE SWINGS ON NVIDIA AI DOMINANCE",
-      "subHeadline": "Supply chain concentration in Taiwan, South Korea, and Japan has tied Asian sovereign growth to Nvidia's equity performance and regulatory hurdles in Washington.",
-      "blindSpotAngle": "While Asian markets treat Nvidia's demand as a broad tech boom, national economies are quietly surrendering their sovereign export stability to a single U.S. fabless firm. Because Nvidia finances hardware vendors and outsources physical fabrication to TSMC, any political or regulatory action against Santa Clara reverberates as a macroeconomic shock across East Asia.",
-      "facebookPost": "Stock markets across Japan, South Korea, and Taiwan swung dramatically following recent volatility in Nvidia equity, underscoring how deeply East Asian economies have integrated into a single corporate supply chain. From TSMC's advanced semiconductor fabrication in Taiwan to memory chip manufacturing by Samsung and SK Hynix, regional industrial output is increasingly pegged to U.S. artificial intelligence demand.\n\nWhile corporate leaders celebrate surging export numbers and foreign direct investment, the underlying structural risk remains unaddressed. By relying on Nvidia not only as an exclusive customer but also as a primary financier across hardware supply lines, East Asian tech hubs have tethered their national economic performance to regulatory decisions in Washington and equity swings on Wall Street.\n\nCan Asian export economies maintain long-term stability when their primary growth driver is controlled by a single silicon designer?\n\nSource: BBC Business\n\n#GlobalEconomy #Semiconductors #Blindspot",
-      "telegramPost": "<b>ASIA MACRO EXPOSURE SWINGS ON NVIDIA AI DOMINANCE</b>\n\n• <b>What happened:</b> Stock benchmarks in Japan, South Korea, and Taiwan experienced severe volatility following fluctuations in Nvidia shares and political scrutiny.\n• <b>Why it matters:</b> East Asian economies are heavily reliant on Nvidia through TSMC fabrication and memory chip suppliers like Samsung and SK Hynix, making national economic growth dependent on one U.S. firm.\n• <b>What is next:</b> Heightened regulatory scrutiny in Washington and potential shifts in AI capital expenditure could destabilize regional export performance across East Asia.",
-      "linkedInPost": "The volatility surrounding Nvidia stock has exposed a critical macroeconomic vulnerability across East Asia. Economic growth in Taiwan, South Korea, and Japan is increasingly concentrated around artificial intelligence hardware exports. With Taiwan's TSMC handling advanced fabrication and South Korea's Samsung and SK Hynix supplying essential memory components, regional industrial health is directly correlated with U.S. chip design orders.\n\nNvidia's dual role as market catalyst and key credit backstop in the AI ecosystem creates systemic risk. As Jensen Huang targets a planned $150bn annual investment footprint in Taiwan, national policymakers must balance short-term foreign capital inflows against the long-term cost of single-firm dependency.\n\nSource: BBC Business\n\n#GlobalEconomy #Semiconductors #Blindspot",
-      "blueskyPost": "East Asian markets face unprecedented risk as economic growth in Taiwan and South Korea tethers to Nvidia demand and U.S. trade policy. #Blindspot #GlobalEconomy",
-      "copies": {
-        "facebook": "Stock markets across Japan, South Korea, and Taiwan swung dramatically following recent volatility in Nvidia equity, underscoring how deeply East Asian economies have integrated into a single corporate supply chain. From TSMC's advanced semiconductor fabrication in Taiwan to memory chip manufacturing by Samsung and SK Hynix, regional industrial output is increasingly pegged to U.S. artificial intelligence demand.\n\nWhile corporate leaders celebrate surging export numbers and foreign direct investment, the underlying structural risk remains unaddressed. By relying on Nvidia not only as an exclusive customer but also as a primary financier across hardware supply lines, East Asian tech hubs have tethered their national economic performance to regulatory decisions in Washington and equity swings on Wall Street.\n\nCan Asian export economies maintain long-term stability when their primary growth driver is controlled by a single silicon designer? #GlobalEconomy #Semiconductors #Blindspot",
-        "telegram": "<b>ASIA MACRO EXPOSURE SWINGS ON NVIDIA AI DOMINANCE</b>\n\n• <b>What happened:</b> Stock benchmarks in Japan, South Korea, and Taiwan experienced severe volatility following fluctuations in Nvidia shares and political scrutiny.\n• <b>Why it matters:</b> East Asian economies are heavily reliant on Nvidia through TSMC fabrication and memory chip suppliers like Samsung and SK Hynix, making national economic growth dependent on one U.S. firm.\n• <b>What is next:</b> Heightened regulatory scrutiny in Washington and potential shifts in AI capital expenditure could destabilize regional export performance across East Asia.",
-        "bluesky": "East Asian markets face unprecedented risk as economic growth in Taiwan and South Korea tethers to Nvidia demand and U.S. trade policy. #Blindspot #GlobalEconomy",
-        "linkedIn": "The volatility surrounding Nvidia stock has exposed a critical macroeconomic vulnerability across East Asia. Economic growth in Taiwan, South Korea, and Japan is increasingly concentrated around artificial intelligence hardware exports. With Taiwan's TSMC handling advanced fabrication and South Korea's Samsung and SK Hynix supplying essential memory components, regional industrial health is directly correlated with U.S. chip design orders.\n\nNvidia's dual role as market catalyst and key credit backstop in the AI ecosystem creates systemic risk. As Jensen Huang targets a planned $150bn annual investment footprint in Taiwan, national policymakers must balance short-term foreign capital inflows against the long-term cost of single-firm dependency.\n\n#GlobalEconomy #Semiconductors #Blindspot"
-      },
-      "article": {
-        "slug": "asian-growth-models-face-systemic-risk-zbpb",
-        "title": "Asian Growth Models Face Systemic Risk from Nvidia AI Dominance",
-        "dek": "East Asian tech hubs have tied their macroeconomic fortunes to a single U.S. chip designer. As market volatility hits semiconductor stocks, structural exposure across Taiwan, South Korea, and Japan comes into sharp focus.",
-        "keyFacts": [
-          "Nvidia contracts out most of its chip production to Taiwanese manufacturing giant TSMC.",
-          "Jensen Huang announced plans for Nvidia to invest around $150bn annually in Taiwan.",
-          "South Korean suppliers Samsung and SK Hynix produce key memory chips and testing equipment for Nvidia processors.",
-          "Stock indices in Japan, South Korea, and Taiwan experienced volatile swings linked to Nvidia valuation shifts."
-        ],
-        "sections": [
-          {
-            "heading": "What Happened",
-            "paragraphs": [
-              "Major stock indices across Japan, South Korea, and Taiwan experienced heightened volatility following erratic trading in Nvidia equity and growing political scrutiny surrounding the U.S. chip designer. Market rallies spurred by massive capital inflows into AI hardware quickly gave way to pullbacks as investors evaluated regulatory risks in Washington.",
-              "According to BBC Business, the fluctuations demonstrated the extreme sensitivity of East Asian financial markets to Nvidia's corporate trajectory. The firm has emerged as the central economic engine for regional tech exports, dictating valuations across hardware suppliers, component makers, and assembly partners."
-            ]
-          },
-          {
-            "heading": "The Context",
-            "paragraphs": [
-              "The expansion of artificial intelligence infrastructure has transformed East Asia's economic strategy. Taiwan's real economic growth surge since 2024 has been propelled almost entirely by AI-related hardware exports. Central to this dynamic is Taiwan Semiconductor Manufacturing Company (TSMC), which fabricates Nvidia's most advanced processor designs.",
-              "Beyond Taiwan, South Korea and Japan supply essential components to the ecosystem. According to East Asia Econ founder Paul Cavey, South Korean giants Samsung and SK Hynix manufacture key memory chips and testing equipment integral to Nvidia processors. This interconnected network has made semiconductor exports the primary driver of regional GDP growth."
-            ]
-          },
-          {
-            "heading": "The Blind Spot",
-            "paragraphs": [
-              "Mainstream financial commentary treats Nvidia's growth as a rising tide lifting all East Asian technology sectors. However, the blind spot lies in the extreme concentration of macroeconomic risk. Nvidia operates as a fabless entity, outsourcing physical production while acting as a financial lender and backstop across its supply chain. This structure concentrates systemic leverage within a single corporation.",
-              "Because East Asian national export strategies are deeply intertwined with Nvidia's operational roadmap—including Jensen Huang's stated plan to invest approximately $150bn annually in Taiwan—these sovereign economies have surrendered critical leverage. Any regulatory crackdown, antitrust action, or hardware demand correction in the United States directly threatens the fiscal stability of East Asian export nations."
-            ]
-          },
-          {
-            "heading": "Winners and Losers",
-            "paragraphs": [
-              "In the short term, advanced chip fabricators and specialized memory suppliers gain massive revenues and foreign capital investments. TSMC, SK Hynix, and Samsung remain irreplaceable anchors of the global technology supply chain, ensuring steady cash flows while demand holds.",
-              "Conversely, Asian economies bear elevated macroeconomic exposure. National budgets and currency stability become hostage to equity shifts in Silicon Valley and political decisions in Washington. Smaller regional players like Singapore and Malaysia, which are expanding data center capacity, face vulnerability if global AI infrastructure expenditure slows."
-            ]
-          },
-          {
-            "heading": "What to Watch",
-            "paragraphs": [
-              "Key indicators include incoming U.S. regulatory filings and potential antitrust actions targeting Nvidia's dominance across software and hardware stacks. Analysts will also monitor whether Jensen Huang fulfills the planned $150bn annual investment commitments in Taiwan amidst tightening geopolitical constraints.",
-              "Furthermore, quarterly export totals from Taiwan and South Korea will serve as a barometer for regional resilience. Any deceleration in Nvidia chip orders will immediately manifest in broader trade deficits across East Asian markets."
-            ]
-          }
-        ],
-        "tags": [
-          "Global Economy",
-          "Semiconductors",
-          "Nvidia",
-          "East Asia",
-          "Supply Chains"
-        ],
-        "sources": [
-          {
-            "name": "BBC Business",
-            "title": "Asia made a big AI bet on Nvidia. What happens now?",
-            "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "wordCount": 490
-      },
-      "videoScript": {
-        "hook": "Asian stock markets are riding a financial coaster driven by one single company.",
-        "beats": [
-          "Nvidia outsources its manufacturing to Taiwan's TSMC while pledging $150bn in annual investments.",
-          "South Korean giants Samsung and SK Hynix provide the memory components powering these advanced AI chips.",
-          "What nobody is talking about is how East Asian national economies have tied their growth entirely to Nvidia."
-        ],
-        "close": "Read our full macroeconomic analysis at the link in our bio."
-      },
-      "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/2c76/live/9f54a560-e956-11f1-a629-63e812fa871f.jpg",
-      "status": "published",
-      "createdAt": "2026-11-27T01:48:23.475Z",
-      "cardImageUrl": "/news-cards/news-w4ojgddb3-1795744103475.jpg",
-      "reelCoverUrl": "/news-cards/news-w4ojgddb3-1795744106721-cover.jpg",
-      "instagramCardUrl": "/news-cards/news-w4ojgddb3-1795744107181-ig.jpg",
-      "articleUrl": "https://blindspotglobal.pages.dev/news/asian-growth-models-face-systemic-risk-zbpb/",
-      "publishedAt": "2026-11-27T03:57:23.868Z"
-    },
-    "channels": {
-      "facebook": true,
-      "telegram": false,
-      "bluesky": false,
-      "linkedIn": false,
-      "instagram": true,
-      "facebookReel": true,
-      "mastodon": false,
-      "threads": false,
-      "youtube": true
-    },
-    "scheduledFor": "2026-11-27T03:57:00.000Z",
-    "status": "published",
-    "attempts": 1,
-    "maxAttempts": 3,
-    "createdAt": "2026-11-27T01:48:28.156Z",
-    "lastAttemptAt": "2026-11-27T03:57:15.370Z",
-    "results": {
-      "facebook": {
-        "success": true,
-        "postId": "122114158893539825",
-        "simulated": false
-      },
-      "instagram": {
-        "success": false,
-        "skipped": true,
-        "error": "Estrategia IG: límite diario de 5 Reels alcanzado"
-      },
-      "facebookReel": {
-        "success": false,
-        "skipped": true,
-        "error": "Noticia sin video libre: solo post con imagen"
-      },
-      "youtube": {
-        "success": false,
-        "skipped": true,
-        "error": "YouTube: tope diario de 3 Shorts alcanzado"
-      }
-    },
-    "publishedAt": "2026-11-27T03:57:23.868Z"
-  },
-  {
     "id": "queue-1795747385913-wmkkc",
     "news": {
       "id": "beespgyl9",
@@ -23831,12 +23687,13 @@
         "channel": "US Gazette",
         "license": "cc-by"
       },
-      "status": "pending",
+      "status": "published",
       "createdAt": "2026-12-10T02:26:37.312Z",
       "cardImageUrl": "/news-cards/news-1rmdlwj2u-1796869597312.jpg",
       "reelCoverUrl": "/news-cards/news-1rmdlwj2u-1796869597881-cover.jpg",
       "instagramCardUrl": "/news-cards/news-1rmdlwj2u-1796869598384-ig.jpg",
-      "articleUrl": "https://blindspotglobal.pages.dev/news/house-passes-temporary-funding-resolution-senate-y8ck/"
+      "articleUrl": "https://blindspotglobal.pages.dev/news/house-passes-temporary-funding-resolution-senate-y8ck/",
+      "publishedAt": "2026-12-10T11:06:24.510Z"
     },
     "channels": {
       "facebook": true,
@@ -23850,10 +23707,34 @@
       "youtube": true
     },
     "scheduledFor": "2026-12-10T11:06:00.000Z",
-    "status": "queued",
-    "attempts": 0,
+    "status": "published",
+    "attempts": 1,
     "maxAttempts": 3,
-    "createdAt": "2026-12-10T02:26:39.549Z"
+    "createdAt": "2026-12-10T02:26:39.549Z",
+    "lastAttemptAt": "2026-12-10T11:06:15.346Z",
+    "results": {
+      "facebook": {
+        "success": true,
+        "postId": "122118951243539825",
+        "simulated": false
+      },
+      "instagram": {
+        "success": false,
+        "skipped": true,
+        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Reel no generado: no se pudo descargar el video libre: from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      "youtube": {
+        "success": false,
+        "skipped": true,
+        "error": "YouTube: tope diario de 3 Shorts alcanzado"
+      }
+    },
+    "publishedAt": "2026-12-10T11:06:24.510Z"
   },
   {
     "id": "queue-1796873117533-xzzt1",
@@ -24675,5 +24556,152 @@
       }
     },
     "publishedAt": "2026-12-10T09:35:10.868Z"
+  },
+  {
+    "id": "queue-1796900782842-9kooi",
+    "news": {
+      "id": "1rmdlwj2u",
+      "originalUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcV9JUFhkY3pxSVJKWGN4cjJFcEpkQm9fMGZYQ25JdkFRU1o4cXRvSkc3c0JLaE8zLXFWUk80eVlLdXFpTHZ3LXRSZk5XWEZfbEZLaFlRSlFhb1hXb0hhVElMdklnQm9kSm5jdGhVTVNlMkVlVFo0UWxEZFRwYmY4VXhVREdUeG1ORWJCTjhfQkc3SlotRGVKMk5WZTlNalRzUnpoc2R0elYxRE1kZXc?oc=5",
+      "originalTitle": "The House passes a short-term government funding bill to avoid a looming shutdown",
+      "sourceName": "AP News",
+      "category": "POWER & SOCIETY",
+      "urgencyScore": 78,
+      "headline": "US HOUSE PASSES SHORT TERM BILL TO AVERT SHUTDOWN",
+      "subHeadline": "The U.S. House of Representatives approved a stopgap spending measure to keep federal agencies open, temporarily forestalling a partial government shutdown as long-term budget negotiations remain stalled in the Senate.",
+      "blindSpotAngle": "While mainstream coverage framing celebrates the immediate avoidance of a shutdown, the continuous reliance on short-term funding resolutions reveals institutional paralysis. Repeated stopgap measures freeze multi-billion dollar long-term federal contracts, restrict strategic defense planning, and defer fiscal governance, effectively delegating statutory budget authority to perpetual crisis deadlines.",
+      "facebookPost": "The U.S. House of Representatives has passed a short-term funding measure to avoid an immediate federal government shutdown. Official commentary frames the vote as a pragmatic compromise that keeps federal operations running and preserves basic services for millions of citizens.\n\nYet beneath the procedural relief lies a governance model operating on permanent emergency footings. By repeatedly relying on temporary stopgap extensions rather than passing full annual appropriations, Congress paralyzes long-term infrastructure, defense planning, and agency programming while broader fiscal deals stall in the Senate.\n\nDoes continuous governance by stopgap resolution signal functional political compromise, or is it a structural failure that corrodes national stability?\n\nSource: AP News\n\n📖 Full analysis & sources in the first comment 👇\n\n#PowerAndSociety #USPolitics #Blindspot",
+      "telegramPost": "<b>US HOUSE PASSES SHORT TERM BILL TO AVERT SHUTDOWN</b>\n\n• <b>What happened:</b> The U.S. House passed a short-term spending bill to avoid a looming government shutdown, bridging funding while broader Senate negotiation deals remain stalled.\n• <b>Why it matters:</b> Governance by recurring stopgap measures creates operational paralysis across federal agencies, disrupting multi-year capital projects and strategic planning.\n• <b>What is next:</b> The spending bill moves to the Senate, where lawmakers face a tight deadline to enact the measure before current funding expires.",
+      "linkedInPost": "The passage of a short-term funding bill by the U.S. House of Representatives temporarily averts a costly government shutdown, but underscores ongoing structural friction in federal budget governance. For defense contractors, capital project managers, and public sector stakeholders, governing through brief stopgap extensions creates substantial policy uncertainty and administrative inefficiencies.\n\nWhile market disruption is managed in the immediate term, persistent delays in passing full-year spending bills hinder strategic capital allocation, public sector procurement, and long-term regulatory planning. As broader agreements stall in the Senate, sovereign operational stability remains contingent on repeated short-term compromises.\n\nSource: AP News\n\nFull analysis: https://blindspotglobal.pages.dev/news/house-passes-temporary-funding-resolution-senate-y8ck/\n\n#FiscalPolicy #USCongress #Blindspot",
+      "blueskyPost": "The US House passed a short-term bill to avert a shutdown. Stopgap funding keeps agencies open, but perpetual temporary spending freezes strategic planning and delegitimizes governance. #Blindspot #PowerAndSociety",
+      "copies": {
+        "facebook": "The U.S. House of Representatives has passed a short-term funding measure to avoid an immediate federal government shutdown. Official commentary frames the vote as a pragmatic compromise that keeps federal operations running and preserves basic services for millions of citizens.\n\nYet beneath the procedural relief lies a governance model operating on permanent emergency footings. By repeatedly relying on temporary stopgap extensions rather than passing full annual appropriations, Congress paralyzes long-term infrastructure, defense planning, and agency programming while broader fiscal deals stall in the Senate.\n\nDoes continuous governance by stopgap resolution signal functional political compromise, or is it a structural failure that corrodes national stability? #PowerAndSociety #USPolitics #Blindspot",
+        "telegram": "<b>US HOUSE PASSES SHORT TERM BILL TO AVERT SHUTDOWN</b>\n\n• <b>What happened:</b> The U.S. House passed a short-term spending bill to avoid a looming government shutdown, bridging funding while broader Senate negotiation deals remain stalled.\n• <b>Why it matters:</b> Governance by recurring stopgap measures creates operational paralysis across federal agencies, disrupting multi-year capital projects and strategic planning.\n• <b>What is next:</b> The spending bill moves to the Senate, where lawmakers face a tight deadline to enact the measure before current funding expires.",
+        "bluesky": "The US House passed a short-term bill to avert a shutdown. Stopgap funding keeps agencies open, but perpetual temporary spending freezes strategic planning and delegitimizes governance. #Blindspot #PowerAndSociety",
+        "linkedIn": "The passage of a short-term funding bill by the U.S. House of Representatives temporarily averts a costly government shutdown, but underscores ongoing structural friction in federal budget governance. For defense contractors, capital project managers, and public sector stakeholders, governing through brief stopgap extensions creates substantial policy uncertainty and administrative inefficiencies.\n\nWhile market disruption is managed in the immediate term, persistent delays in passing full-year spending bills hinder strategic capital allocation, public sector procurement, and long-term regulatory planning. As broader agreements stall in the Senate, sovereign operational stability remains contingent on repeated short-term compromises.\n\n#FiscalPolicy #USCongress #Blindspot"
+      },
+      "article": {
+        "slug": "house-passes-temporary-funding-resolution-senate-y8ck",
+        "title": "House Passes Temporary Funding Resolution as Senate Negotiations Stall on Broader Deal",
+        "dek": "Lawmakers approved a short-term spending bill to prevent an immediate federal shutdown. Behind the temporary compromise lies a structural reliance on stopgap funding that threatens long-term governance.",
+        "keyFacts": [
+          "The House of Representatives passed a short-term spending bill to maintain government operations.",
+          "The measure was passed to avert an imminent partial government shutdown.",
+          "Broader, full-year spending legislation remains stalled due to ongoing disagreements in the Senate.",
+          "The short-term bill extends federal agency funding at current operational levels."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "The U.S. House of Representatives passed a short-term funding measure designed to keep federal agencies open and avoid a looming government shutdown, according to reporting from AP News and C-SPAN. The decision provides temporary funding to sustain critical federal operations while lawmakers attempt to resolve broader budget disagreements.",
+              "The short-term resolution was introduced following days of heightened political uncertainty on Capitol Hill. According to CBS News, the legislation moves forward even as comprehensive, full-year appropriations deals remain stalled in the Senate due to ideological fractures over federal spending priorities."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "Federal funding mechanisms require Congress to pass 12 distinct appropriations bills each fiscal year to fund discretionary government spending. In recent years, deep institutional division has routinely prevented the timely passage of these comprehensive measures.",
+              "To prevent full government shutdowns, Congress has increasingly turned to continuing resolutions—temporary extensions that fund federal departments at previous spending levels. While continuing resolutions keep the lights on, they block agencies from starting new initiatives or reallocating capital to emerging national priorities."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While media coverage focuses on the dramatic countdown to potential government closures, the systemic damage caused by constant stopgap management is rarely scrutinized. Operating under temporary extensions systematically degrades administrative efficiency across the federal civil service.",
+              "Defense analysts and budget experts emphasize that stopgap funding prevents multi-year procurement, delays capital investment in technology, and creates operational friction for government contractors. By prioritizing immediate crisis mitigation over functional fiscal management, legislative leaders have normalized a model of institutional governance defined by perpetual short-term survival."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "In the short term, federal workers and public services avoid immediate disruption, preserving operations for regulatory bodies and public institutions. Congressional leadership also secures brief political breathing room to negotiate broader legislative compromises.",
+              "Conversely, state-level governments, military program managers, and private contractors lose financial predictability. Long-term strategic planning is postponed, administrative costs rise, and systemic confidence in fiscal institutions continues to erode under recurring budget brinkmanship."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "The short-term bill now requires Senate consideration and passage before current funding lapses. Observers will monitor whether Senate leaders can broker a broader deal on full-year appropriations or if additional short-term extensions will be necessary.",
+              "Key metrics to track include legislative amendments attached to final appropriations, the timeline for full-year budget approvals, and whether fiscal debates trigger further disruptions to essential administrative agencies."
+            ]
+          }
+        ],
+        "tags": [
+          "US Governance",
+          "Congress",
+          "Fiscal Policy",
+          "Budget Crisis",
+          "Power and Society"
+        ],
+        "sources": [
+          {
+            "name": "AP News",
+            "title": "The House passes a short-term government funding bill to avoid a looming shutdown",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcV9JUFhkY3pxSVJKWGN4cjJFcEpkQm9fMGZYQ25JdkFRU1o4cXRvSkc3c0JLaE8zLXFWUk80eVlLdXFpTHZ3LXRSZk5XWEZfbEZLaFlRSlFhb1hXb0hhVElMdklnQm9kSm5jdGhVTVNlMkVlVFo0UWxEZFRwYmY4VXhVREdUeG1ORWJCTjhfQkc3SlotRGVKMk5WZTlNalRzUnpoc2R0elYxRE1kZXc?oc=5"
+          },
+          {
+            "name": "PBS",
+            "title": "WATCH LIVE: House passes short-term government funding bill in bid to avoid shutdown",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVWRzMDFWaU5OVFBQbzc4d1VCYk1TSDR3Qm5nc0JYTE4tZjVpbVdIOGtrN1VsRGVGRHpucnBlclpnQk91TUgyZnYwMEo0ZVo1V2oxVldNZkJrMVN0XzdZbzN4Ul9KZDgzV19IQVpLcllnMUphenQ5M202N2s4SDNmazNEc05KRGNtTGl4Wk1FbkgwZUo4WVV6RU44MThLQlh5Nlk5VzZVUXZYUWxOZ0x2NlBweHdoZm1yMzhQcGZ3?oc=5"
+          },
+          {
+            "name": "C-SPAN",
+            "title": "House Passes Short-Term Spending Bill to Fund Government and Avert Shutdown",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObVJLWGtySGMzT3NSSVB4TnRwVG9qcW9yNTJZangxUEdQSGtvaElzZjVuc19ucHRscG8yU2dHNm4wOGFjcGY1dEdXT1FaSU84N2VTcWl1WlBOa3pvY21JRFB5cElBcVJHOF85RHhna1FrOU13ekc4LU9OaU5HUXMxV1d5czZFYUw2bkVyand0dUxtamc5Z2gtZ3VtbHJwbVU1YzVGSjhJcTRRdWtpRHpJR014RjhpcG5VSU9SRTFncFNOb3p5YU93aERhS1EtRWNYaVpuZDNR?oc=5"
+          },
+          {
+            "name": "CBS News",
+            "title": "House passes short-term funding bill to avoid shutdown as broader Senate deal stalls",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVdHRjZ4eTA3NzU2WldjQVpwa1ZnX181c1Jsd1RBSVlkZ0l1SVAwVEtnd1hoNENHNFNhNlB6SnQ4NnhjSVROVnY2dGN2ZDF5VzVUaExoVnRjWl8wZ0x3NVF5a0lFblgwc09MQUlDa2g3Y21DTEtad05ZUkt3ckdyR19mZXhUZlJKWFhKWHRyN0pDamZycHc?oc=5"
+          },
+          {
+            "name": "NBC10 Philadelphia",
+            "title": "House passes short-term government funding bill to avoid looming shutdown",
+            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVHdhRF81MGloamtucHM5WUU5eVpzTjZQajU3WGo5akZMd2Q3Sjl3bHRfTFd0RFlvWGR2SmtsRE13WkpsWThHTnFsenMwLVBlOFo0enh3YmNjaUhZdGYzUHJvMlF5a3duWWo1cThtY1ZzS1FSaERNZVJId25oNHc4RmQyMEpUWXUxOEdwdFBtZ0xYbHVEeF93bkZYdjlocXd3WE5rc21RQUxwOVdWM2dNRUFrU21WYVhMMWYxaG9Xb3U2UzVfWFcwWWlOb0YtZ9IB1gFBVV95cUxQQ05VZzd6cUREdG5PNjg5YmFmQzNadXc3aHk4VkVYdVpBb2s1NGgtbHhnR2U3VnMtNmlQVThXMk9mU0QtNUZJX2gzRTNjQ1dVbnBkc0VzclFZTnNkVXJfc0pYT1lzbFJLM0NFaS1VRFZlRFIwRjBEc3RBTTZ1Um80OW9vQzc2bVlvUXhKbDRkV2hTMnV5TWZZQlQ4Y1FCdUdoMnQzX3pXbmNGWi11dWtCUDZWMGVEVnE2bE9JQ29TZE1vV0ViREc5b2JLZUREc2NsLU9iYWlB?oc=5"
+          }
+        ],
+        "wordCount": 405
+      },
+      "videoScript": {
+        "hook": "The US House just passed a stopgap bill to prevent a government shutdown.",
+        "beats": [
+          "Congress averted an immediate shutdown by approving a short-term government spending resolution.",
+          "Broader, full-year budget negotiations remain completely stalled in the Senate due to partisan disagreement.",
+          "The catch is that relying on stopgap spending freezes long-term contracts and degrades government planning."
+        ],
+        "close": "Read the complete intelligence analysis on our website via the link in bio."
+      },
+      "rawImageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/09/5603b75e-f88b-4f3f-9330-ddbdcc244c7c/thumbnail/1200x630/be43185ab45923aaa481462f4fe79223/gettyimages-2308440685.jpg",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "W_SD5rGadFg",
+        "title": "House Passes Stopgap Funding Bill 344–74 Ahead of Friday Deadline",
+        "channel": "US Gazette",
+        "license": "cc-by"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-10T02:26:37.312Z",
+      "cardImageUrl": "/news-cards/news-1rmdlwj2u-1796869597312.jpg",
+      "reelCoverUrl": "/news-cards/news-1rmdlwj2u-1796869597881-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-1rmdlwj2u-1796869598384-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/house-passes-temporary-funding-resolution-senate-y8ck/"
+    },
+    "channels": {
+      "facebook": false,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": false,
+      "mastodon": false,
+      "threads": false,
+      "youtube": false
+    },
+    "scheduledFor": "2026-12-10T23:00:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-10T11:06:22.842Z",
+    "igDeferred": true
   }
 ]
