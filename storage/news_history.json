@@ -362,9 +362,43 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
     "https://www.europapress.es/internacional/noticia-menos-tres-muertos-incluido-menor-doce-heridos-ataque-drones-noreste-colombia-20261210044217.html",
     "https://www.euronews.com/video/2026/12/10/ukraine-woman-found-dead-under-rubble-of-chernihiv-shopping-centre",
-    "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+    "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "RUSSIAN NUCLEAR PLANT BLAST KILLED EXPERIMENTAL MILITARY SCIENTISTS",
+      "normalizedTokens": [
+        "russian",
+        "nuclear",
+        "plant",
+        "blast",
+        "killed",
+        "experimental",
+        "military",
+        "scientists"
+      ],
+      "date": "2026-12-10T23:57:18.241Z"
+    },
+    {
+      "title": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project, documents show",
+      "normalizedTokens": [
+        "exclusive",
+        "russian",
+        "nuclear",
+        "plant",
+        "blast",
+        "killed",
+        "scientists",
+        "behind",
+        "experimental",
+        "military",
+        "project",
+        "documents",
+        "show"
+      ],
+      "date": "2026-12-10T23:57:18.240Z"
+    },
     {
       "title": "NVIDIA OVERHAULS GLOBAL CHIP DISTRIBUTION TO HALT CHINA SMUGGLING",
       "normalizedTokens": [
@@ -7277,32 +7311,6 @@
         "bridge"
       ],
       "date": "2026-11-18T10:04:06.716Z"
-    },
-    {
-      "title": "RUBIO INSISTS RECENT US TECH OUTAGES LACK SYSTEMIC THREAT",
-      "normalizedTokens": [
-        "rubio",
-        "insists",
-        "recent",
-        "tech",
-        "outages",
-        "lack",
-        "systemic",
-        "threat"
-      ],
-      "date": "2026-11-18T08:09:20.168Z"
-    },
-    {
-      "title": "Rubio says US not 'under systemic attack' after series of tech outages",
-      "normalizedTokens": [
-        "rubio",
-        "systemic",
-        "attack",
-        "series",
-        "tech",
-        "outages"
-      ],
-      "date": "2026-11-18T08:09:20.167Z"
     }
   ]
 }
