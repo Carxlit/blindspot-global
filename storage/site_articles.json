@@ -1,5 +1,107 @@
 [
   {
+    "slug": "drone-attack-targeting-colombian-presidential-helicopter-ljzb",
+    "path": "news/drone-attack-targeting-colombian-presidential-helicopter-ljzb/",
+    "title": "Drone attack targeting Colombian presidential helicopter leaves one dead in Nariño",
+    "headline": "COLOMBIAN PRESIDENT CLAIMS DRONE ATTACK TARGETED HIS HELICOPTER",
+    "dek": "President Abelardo de la Espriella reported an aerial strike in Pasto near the Ecuadorean border that left one person dead. The deployment of military forces underscores expanding asymmetric security threats across South America.",
+    "category": "SECURITY & DEFENSE",
+    "sourceName": "The Guardian",
+    "image": "img/drone-attack-targeting-colombian-presidential-helicopter-ljzb.jpg",
+    "photo": "img/drone-attack-targeting-colombian-presidential-helicopter-ljzb-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "ThBm0lIxjig",
+      "title": "Colombia's President Escapes Drone Assassination Attempt — 1 Killed in Pasto | USA News",
+      "channel": "Music Nishu"
+    },
+    "publishedAt": "2026-12-10T05:02:43.594Z",
+    "article": {
+      "slug": "drone-attack-targeting-colombian-presidential-helicopter-ljzb",
+      "title": "Drone attack targeting Colombian presidential helicopter leaves one dead in Nariño",
+      "dek": "President Abelardo de la Espriella reported an aerial strike in Pasto near the Ecuadorean border that left one person dead. The deployment of military forces underscores expanding asymmetric security threats across South America.",
+      "keyFacts": [
+        "President Abelardo de la Espriella stated his helicopter was targeted by a drone strike in Pasto, Nariño.",
+        "The attack killed one woman and left another person seriously injured, according to official statements.",
+        "Colombian troops were deployed to Nariño immediately following the announcement.",
+        "The department of Nariño borders Ecuador and maintains a heavy concentration of criminal armed groups."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to official announcements and video statements published by the presidency, Colombian President Abelardo de la Espriella claimed on Wednesday that his helicopter was targeted by a drone attack in Pasto, the capital of Nariño department. De la Espriella publicly described the incident as a terrorist attack directed against his aircraft.",
+            "Reporting from Reuters and CBS News confirmed that the strike killed one woman and left another individual seriously injured. In immediate response to the presidential declaration, Colombian defense officials ordered the deployment of military troops to Nariño to secure the corridor and initiate counter-intelligence operations."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Nariño has long served as a key transit zone for illicit trade networks due to its dense terrain and location bordering Ecuador. The region experiences constant friction between state security forces and organized criminal factions competing for territorial dominance over smuggling routes leading to the Pacific coast.",
+            "As detailed by coverage from Al Jazeera and the South China Morning Post, the Colombian government reacted to the Pasto incident by escalating troop presence in southwestern Colombia. While governmental air assets have previously faced ground-based fire in high-risk zones, the explicit use of uncrewed aerial vehicles to target a presidential flight marks a distinct operational shift in regional conflict dynamics."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While political commentary focuses primarily on executive physical safety, the structural blind spot lies in the tactical democratization of drone technology among non-state entities across South America. Low-cost commercial drone platforms equipped with improvised explosives allow non-state syndicates to contest state control over low-altitude airspace without requiring sophisticated military infrastructure.",
+            "This shift undermines conventional counter-insurgency doctrine. By deploying aerial strike assets along border corridors, non-state groups force state militaries to invest heavily in expensive counter-UAV defense systems, raising the operational cost of maintaining territorial sovereignty along rural border zones."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Criminal syndicates operating along the Colombia-Ecuador border gain tactical leverage by demonstrating functional asymmetric air capabilities, creating psychological deterrence against low-altitude state patrols. Defense technology contractors specializing in counter-drone detection and electronic warfare systems also stand to gain as regional defense budgets adapt to new procurement priorities.",
+            "Conversely, local governance and regional economic stability suffer. The deployment of additional combat troops to Nariño signals prolonged territorial instability, increasing risk premiums for agricultural transport, local commerce, and cross-border trade along southwestern transportation routes."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "crucial variables moving forward include the technical findings regarding the origin and modification of the drone recovered at the Pasto site. Intelligence agencies will assess whether the hardware originated from commercial civilian channels or advanced international supply lines.",
+            "Additionally, analysts will monitor prospective bilateral coordination between Colombia and Ecuador to execute joint air defense surveillance along their shared border corridor, alongside potential executive legislative pushes to accelerate counter-UAV defense funding."
+          ]
+        }
+      ],
+      "tags": [
+        "Colombia",
+        "Narino",
+        "DroneAttacks",
+        "Security",
+        "AbelardoDeLaEspriella"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Colombia president says his helicopter targeted in drone attack",
+          "url": "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
+        },
+        {
+          "name": "Courthouse News Service",
+          "title": "Colombian president says his helicopter targeted by drone strike, one dead",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbzcxTi0xVVJEeTE2SFVRam9IXzFoMWo1VS1abVdnVFFucDNzLVltQ3VYeFVkOWxpM2VSeEZodDRpaTFQR2JFVGVGektEVTQ4STZnTEk3b1YyLVZLcXhoMURQVEZ1cGEtRkZWc0FNa2pDN0xwRHdKZEFXUDFDd3dzWENaVElaOHVKZHQwVVBGcTRrbkdYbVpFU3JKemM3YW8yWjJyc0NQTzc?oc=5"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Colombia’s president says drone attack targeting his helicopter killed one",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVk04ZnQ0OExKcVRqUDF2VTg5U1R2WjFFX2JjdWpkN1BXa3Y5ZXhyTldSd2tzbWJfUGREYk9TODV2X0Rsck9ZeE5SQzAwLXI3YU04bGlWQkVJOVdBbFF2ejNSajdIQmVmTXphaEFlUTlwRS13MnRieVdDdklaZ2dtZElBUTdaMWZTRGZFNjhGZjZ0STFCWlFveDRibk5PTjRIMG5pVmtBaGM2Y1BWbWtv0gG0AUFVX3lxTE5tdDJaX05vVkpEMTdoY3hWZWNaTWFpejRuSWJIV1prczYwalBpOWZVcU1EbXVIbC1sbmdRaGoxdFNUWE9qUEtPclIyYjdBQk5ZV0FDUm80X1pCM29OUGk2TWNHXzRuUkZ4MkZyU2RUVnJvRzQ4RXJyY3BCbXZySnQ5Qm1ETEt1RXpfM1JlN0FlRFJ3RjA3ODMtYmtMMnZOeUZtaHlpUndFRmJzN3FJT3NpZ01SUQ?oc=5"
+        },
+        {
+          "name": "South China Morning Post",
+          "title": "Colombia deploys troops after president says drone targeted his helicopter",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOaUZkck1tbU5tRG1IQnFPeUJOSGQzbmhZR2dnbURjMFZGMUJjUUV5U1NLSXR1dl9GeF9tczhoS0VIckZ3M3RyVjhxbGlia0w4d2tUY2tPUG1kcFFzbGpQSEdTYk9neXFuYklPcHBkLWRuaHk0Ymc3VGQtam9qcXhCRDNTdldkbDhFWWJKcUZCdVR1cTBtYkM3U1IyeDJzZWpFZDB1ZFRBZkFuMXdHdnI5aGo5YWZPcmpkampOM0JVQVVNTXliejRQOFN3TQ?oc=5"
+        },
+        {
+          "name": "CBS News",
+          "title": "Colombian president says his chopper was targeted by drone strike",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSllBNGJfTUc5RUg0ZVVUcm1uSERDLV9lTnZfZzJuNTRub1BLd2ptMnR4TldPMDNiLWlRdEJjOFRpbkpmSHhDeFpndXhCMW8zX3hHaUloMzdSNm9vaHJmdWcydEl1NzlYVG9obzNfYl9HRHJhejMxbW5qU0NCZGFFS1phWllscURZRENKaEs5aDdfYjVYN2N3X0oydzMxRVdDQ0dITjQyRQ?oc=5"
+        }
+      ],
+      "wordCount": 478
+    },
+    "blindSpot": "The targeted attack in southwestern Nariño highlights the operational integration of commercial drone warfare by non-state armed groups along drug trafficking corridors. Mainstream focus centers on political rhetoric, ignoring the rapid erosion of state aerial dominance in strategic border zones."
+  },
+  {
     "slug": "federal-reserve-defies-executive-pressure-rate-j3hc",
     "path": "news/federal-reserve-defies-executive-pressure-rate-j3hc/",
     "title": "Federal Reserve Defies Executive Pressure With Rate Hike to Four Point Two Five Percent",

@@ -2093,5 +2093,15 @@
     "relevant": true,
     "reason": "The image shows a financial trading floor with stock exchange screens, which visually represents interest rate decisions and financial market reactions related to the Federal Reser",
     "at": "2026-12-10T03:25:13.372Z"
+  },
+  "583db4e3c6cfe43a:2owskvaw6": {
+    "relevant": false,
+    "reason": "The image shows a residential street with police officers, but does not visually depict the president, a helicopter, a drone, or the scene of the attack.",
+    "at": "2026-12-10T05:02:31.852Z"
+  },
+  "ecef9549d2d7b7a5:2owskvaw6": {
+    "relevant": true,
+    "reason": "The image shows the Colombian president speaking at an official podium, representing the key person making the statement in the headline.",
+    "at": "2026-12-10T05:02:39.939Z"
   }
 }

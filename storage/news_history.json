@@ -357,9 +357,35 @@
     "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcV9JUFhkY3pxSVJKWGN4cjJFcEpkQm9fMGZYQ25JdkFRU1o4cXRvSkc3c0JLaE8zLXFWUk80eVlLdXFpTHZ3LXRSZk5XWEZfbEZLaFlRSlFhb1hXb0hhVElMdklnQm9kSm5jdGhVTVNlMkVlVFo0UWxEZFRwYmY4VXhVREdUeG1ORWJCTjhfQkc3SlotRGVKMk5WZTlNalRzUnpoc2R0elYxRE1kZXc?oc=5",
-    "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+    "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack"
   ],
   "processedSignatures": [
+    {
+      "title": "COLOMBIAN PRESIDENT CLAIMS DRONE ATTACK TARGETED HIS HELICOPTER",
+      "normalizedTokens": [
+        "colombian",
+        "president",
+        "claims",
+        "drone",
+        "attack",
+        "targeted",
+        "helicopter"
+      ],
+      "date": "2026-12-10T05:02:43.710Z"
+    },
+    {
+      "title": "Colombia president says his helicopter targeted in drone attack",
+      "normalizedTokens": [
+        "colombia",
+        "president",
+        "helicopter",
+        "targeted",
+        "drone",
+        "attack"
+      ],
+      "date": "2026-12-10T05:02:43.708Z"
+    },
     {
       "title": "FEDERAL RESERVE RAISES RATES DESPITE TRUMP PRESSURE",
       "normalizedTokens": [
@@ -7261,33 +7287,6 @@
         "cow"
       ],
       "date": "2026-11-17T23:59:28.365Z"
-    },
-    {
-      "title": "RUSSIAN MILITARY TRANSPORT AIRCRAFT CRASHES IN SIBERIA",
-      "normalizedTokens": [
-        "russian",
-        "military",
-        "transport",
-        "aircraft",
-        "crashes",
-        "siberia"
-      ],
-      "date": "2026-11-17T23:03:41.346Z"
-    },
-    {
-      "title": "Russian military transport aircraft crashes in Siberia, 19 dead, defence ministry says",
-      "normalizedTokens": [
-        "russian",
-        "military",
-        "transport",
-        "aircraft",
-        "crashes",
-        "siberia",
-        "dead",
-        "defence",
-        "ministry"
-      ],
-      "date": "2026-11-17T23:03:41.345Z"
     }
   ]
 }
