@@ -359,9 +359,39 @@
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcV9JUFhkY3pxSVJKWGN4cjJFcEpkQm9fMGZYQ25JdkFRU1o4cXRvSkc3c0JLaE8zLXFWUk80eVlLdXFpTHZ3LXRSZk5XWEZfbEZLaFlRSlFhb1hXb0hhVElMdklnQm9kSm5jdGhVTVNlMkVlVFo0UWxEZFRwYmY4VXhVREdUeG1ORWJCTjhfQkc3SlotRGVKMk5WZTlNalRzUnpoc2R0elYxRE1kZXc?oc=5",
     "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
     "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss"
+    "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
+    "https://www.europapress.es/internacional/noticia-menos-tres-muertos-incluido-menor-doce-heridos-ataque-drones-noreste-colombia-20261210044217.html"
   ],
   "processedSignatures": [
+    {
+      "title": "DRONE STRIKE KILLS THREE IN NORTHEASTERN COLOMBIA",
+      "normalizedTokens": [
+        "drone",
+        "strike",
+        "kills",
+        "three",
+        "northeastern",
+        "colombia"
+      ],
+      "date": "2026-12-10T09:02:43.893Z"
+    },
+    {
+      "title": "Al menos tres muertos, incluido un menor, y doce heridos en un ataque con drones en el noreste de Colombia",
+      "normalizedTokens": [
+        "menos",
+        "tres",
+        "muertos",
+        "incluido",
+        "menor",
+        "doce",
+        "heridos",
+        "ataque",
+        "drones",
+        "noreste",
+        "colombia"
+      ],
+      "date": "2026-12-10T09:02:43.891Z"
+    },
     {
       "title": "PARAGUAY STORM KILLS TWELVE AND SEVERS CAPITAL POWER GRID",
       "normalizedTokens": [
@@ -7265,32 +7295,6 @@
         "huang"
       ],
       "date": "2026-11-18T02:12:07.818Z"
-    },
-    {
-      "title": "RUSSIA STRUGGLES TO SECURE CRIMEAN BRIDGE AGAINST UKRAINIAN STRIKES",
-      "normalizedTokens": [
-        "russia",
-        "struggles",
-        "secure",
-        "crimean",
-        "bridge",
-        "ukrainian",
-        "strikes"
-      ],
-      "date": "2026-11-18T01:04:31.562Z"
-    },
-    {
-      "title": "What is the Crimean Bridge and why does it matter in the Russia-Ukraine war?",
-      "normalizedTokens": [
-        "crimean",
-        "bridge",
-        "does",
-        "matter",
-        "russia",
-        "ukraine",
-        "war"
-      ],
-      "date": "2026-11-18T01:04:31.561Z"
     }
   ]
 }
