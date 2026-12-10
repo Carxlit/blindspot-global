@@ -1,5 +1,102 @@
 [
   {
+    "slug": "nvidia-cuts-ceo-pay-one-dollar-xahi",
+    "path": "news/nvidia-cuts-ceo-pay-one-dollar-xahi/",
+    "title": "Nvidia Cuts CEO Pay to One Dollar Amid Export Sanctions Investigation",
+    "headline": "NVIDIA CUTS HUANG SALARY TO ONE DOLLAR AMID CHINA SPY PROBE",
+    "dek": "Nvidia reinstated chief executive Jensen Huang on a symbolic single-dollar salary while warning investors of potential federal fines. US prosecutors are probing alleged illicit semiconductor diversions to China via a Singaporean intermediary linked to a foreign intelligence operation.",
+    "category": "GLOBAL ECONOMY",
+    "sourceName": "BBC Business",
+    "image": "img/nvidia-cuts-ceo-pay-one-dollar-xahi.jpg",
+    "photo": "img/nvidia-cuts-ceo-pay-one-dollar-xahi-foto.jpg",
+    "publishedAt": "2026-12-10T00:10:50.693Z",
+    "article": {
+      "slug": "nvidia-cuts-ceo-pay-one-dollar-xahi",
+      "title": "Nvidia Cuts CEO Pay to One Dollar Amid Export Sanctions Investigation",
+      "dek": "Nvidia reinstated chief executive Jensen Huang on a symbolic single-dollar salary while warning investors of potential federal fines. US prosecutors are probing alleged illicit semiconductor diversions to China via a Singaporean intermediary linked to a foreign intelligence operation.",
+      "keyFacts": [
+        "Nvidia cut CEO Jensen Huang's base salary from $1.5m to $1 and eliminated bonuses through 2028.",
+        "Huang forfeited $189m in stock awards following his resignation over conduct involving a suspected intelligence asset.",
+        "A US grand jury in California issued a subpoena in December 2025 regarding shipments to Singapore-based Megaspeed.",
+        "Nvidia granted $15m retention bonuses to interim leadership, including financial chief Nicole Kress and lawyer Tim Teter."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to filings released by Nvidia and reporting by the BBC, the semiconductor giant reinstated chief executive Jensen Huang on a base salary of just $1, eliminating all bonuses through 2028. The board overhaul follows Huang's temporary resignation after disclosure of extramarital relationships, including one with an executive at Singapore-based firm Megaspeed. In tandem with the salary restructuring, Nvidia disclosed that Huang forfeited $189m in stock awards and warned shareholders that the company faces potential financial fines and mandatory accounting restatements tied to its overseas distribution network.",
+            "Federal prosecutors from the Department of Justice issued a grand jury subpoena in December 2025 seeking records regarding shipments sent to Megaspeed and affiliated entities. US authorities allege Megaspeed acted as a conduit to bypass federal export controls, illegally routing advanced AI processors into mainland China. During recent congressional testimony, Huang denied knowing of any regulatory diversion, asserting that Nvidia strictly monitors customer compliance and maintains no record of willful export violations."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The federal inquiry marks a dramatic escalation in Washington's crackdown on advanced technology transfers to Beijing. Under export control guidelines administered by the Department of Commerce, high-performance graphics processing units capable of training artificial intelligence models are strictly barred from direct or indirect sale to Chinese entities. To maintain compliance while serving Asian markets, Nvidia established specialized distribution channels across Southeast Asia, with Singapore serving as a primary regional trading hub.",
+            "According to court documents and regulatory filings, federal investigators focused on Megaspeed after identifying patterns consistent with illicit transshipment schemes. The involvement of an executive alleged to be working as a foreign intelligence asset raised the stakes from routine trade compliance to a critical national security investigation. To maintain leadership stability during the federal review, Nvidia granted $15m retention packages to financial chief Nicole Kress and top corporate attorney Tim Teter, both of whom have been questioned by US law enforcement officials."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While mainstream reporting emphasizes the personal scandal surrounding Huang's conduct, the true institutional blind spot lies in the structural vulnerability of global semiconductor supply chains under strict sanction regimes. Multi-tier distribution networks in jurisdictions like Singapore create deliberate opacity, allowing third-party intermediaries to re-export sensitive hardware despite corporate end-user certifications. The scandal exposes how easily national security restrictions can be circumvented when private commercial incentives align with foreign intelligence procurement strategies.",
+            "Furthermore, Nvidia's regulatory filing underscores a broader systemic risk for American technology firms operating under tightening technological containment policies. By signaling possible prior-period financial restatements, Nvidia acknowledges that revenues previously booked from Southeast Asian distributors may have been derived from unauthorized transshipments. This legal exposure creates a dangerous precedent, opening major semiconductor manufacturers to corporate criminal liability and shareholder litigation if third-party distributors breach trade compliance laws."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The primary beneficiaries of this enforcement action are federal trade regulators and rival chip manufacturers seeking to curtail Nvidia's dominant market share in artificial intelligence hardware. Strict enforcement reinforces the authority of the Department of Justice and the Commerce Department, setting a clear boundary for corporate oversight across the tech sector.",
+            "Conversely, Nvidia's shareholders and executive leadership bear the immediate financial burden. Beyond the severe reduction in Huang's compensation and his $189m stock forfeiture, the company faces potential regulatory penalties, reputational damage, and operational constraints across its Asian supply routes. Furthermore, Chinese technology firms face even tighter restrictions as Western authorities close intermediary loopholes in third-party jurisdictions."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "In the coming months, attention will center on the Department of Justice grand jury investigation in California and potential enforcement actions by the Securities and Exchange Commission. Analysts will monitor whether federal authorities seek civil penalties or pursue formal criminal indictments against intermediary firms and individuals involved in the Megaspeed network.",
+            "Markets will also scrutinize Nvidia's upcoming quarterly financial reports for potential restatements of historical revenue generated in Asia. Any structural changes to Nvidia's international compliance architecture or supply chain auditing mechanisms will serve as an industry benchmark for how technology multinationals navigate the growing friction between commercial expansion and national security mandates."
+          ]
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Semiconductors",
+        "Export Controls",
+        "China",
+        "Jensen Huang",
+        "Supply Chain"
+      ],
+      "sources": [
+        {
+          "name": "BBC Business",
+          "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NBC News",
+          "title": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM0d3OHY5SGZlTExCNXNpZWxmbXlqcGkwR3BHWmhCMzZRc0dBTUVDZC1pX3NiaUhZSzFYMDBiSXdFRFdGdmNDMDFXUUMxSUZzd1FjQzN4V1hKSEhuMWVON0lqcGVnbHZLLXk4aDdVSFh0cUVKaTBOd0hQZmdJblhaZy1kNmxrMzl3MkktZkNvZkl6U19FT0JfT0RyY2Y2eFF1cGNfamhfZVA4Zi10SC1SOQ?oc=5"
+        },
+        {
+          "name": "BBC",
+          "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81c2w4VzlBSWdPWWVkT1pjTUtqaWpVODlnd2lOeU11dUlhbnJiU3hfZy1DSVdkZ0RaQU1PcmlvMVJuOVJ6V1cwRGhvby1lR2RSNWRGUm9nVFIzczQ?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44dnVLMG9IS2k0a2J4X1dTM0tNc1lybXhsZ0xwSmo1OVJGYlNlMWF3bDBOcWpIMjNvS3FwWTVleGtOR3hfdnRLeFdCVDl1MVRpVWZ5ME1qczQwTXljTmhZR3JlZXFrNXlnWE1HX3I0bEQxeWhhTi1Ub1MyMA?oc=5"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "Nvidia Cuts Huang’s Salary to $1 With No Awards Through 2028",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEhfQXRuMkxFTnpsVUcwd1ZtVDBuSllLbFZKZmprY2luRm5seTZidzVUVVFCbklwNDJXbTZmZWN1cGlTamx3WTR3d0Z0ejdMYklGRGwwNDUxeXlYOUlTSDJlaVJ1SHgwajI1b2JDRmx5NFRjU3p0Mzh3S3pPcGZ3WmQ2aU9KS293em1fWVNPcFQzRi1ha3FmdG93blJSWEFhZUJXQ0oxVGk2YWtlanVz?oc=5"
+        }
+      ],
+      "wordCount": 698
+    },
+    "blindSpot": "Mainstream reporting focuses heavily on Huang's personal conduct, but the critical issue is the systemic vulnerability of advanced chip export controls across neutral Asian trade hubs. The investigation reveals how foreign intelligence operations leverage third-party distributors to systematically bypass US technology blockades."
+  },
+  {
     "slug": "inside-federal-reserve-s-final-rate-xhok",
     "path": "news/inside-federal-reserve-s-final-rate-xhok/",
     "title": "Inside the Federal Reserve's final rate hike and the hidden economic strain of artificial intelligence",

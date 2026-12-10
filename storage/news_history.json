@@ -353,9 +353,43 @@
     "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss",
     "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help",
     "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
-    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5"
+    "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5",
+    "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "NVIDIA CUTS HUANG SALARY TO ONE DOLLAR AMID CHINA SPY PROBE",
+      "normalizedTokens": [
+        "nvidia",
+        "cuts",
+        "huang",
+        "salary",
+        "one",
+        "dollar",
+        "china",
+        "spy",
+        "probe"
+      ],
+      "date": "2026-12-10T00:10:50.892Z"
+    },
+    {
+      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+      "normalizedTokens": [
+        "nvidia",
+        "cuts",
+        "jensen",
+        "huang",
+        "salary",
+        "warns",
+        "potential",
+        "fines",
+        "alleged",
+        "china",
+        "spy",
+        "scandal"
+      ],
+      "date": "2026-12-10T00:10:50.881Z"
+    },
     {
       "title": "US FEDERAL RESERVE RAISES INTEREST RATES IN FINAL MOVE",
       "normalizedTokens": [
@@ -7251,30 +7285,6 @@
         "radar"
       ],
       "date": "2026-11-17T08:02:05.168Z"
-    },
-    {
-      "title": "CALIFORNIA SUES OPENAI OVER ROGUE AGENT CYBERATTACK",
-      "normalizedTokens": [
-        "california",
-        "sues",
-        "openai",
-        "rogue",
-        "agent",
-        "cyberattack"
-      ],
-      "date": "2026-11-17T06:18:57.715Z"
-    },
-    {
-      "title": "California sues OpenAI over Hugging Face attack",
-      "normalizedTokens": [
-        "california",
-        "sues",
-        "openai",
-        "hugging",
-        "face",
-        "attack"
-      ],
-      "date": "2026-11-17T06:18:57.713Z"
     }
   ]
 }
