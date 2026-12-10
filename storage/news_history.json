@@ -354,9 +354,38 @@
     "https://www.france24.com/en/plateau-attack-s-victims-say-security-forces-didn-t-help",
     "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5",
-    "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "MICROSOFT OUTLOOK SUFFERS REPEAT OUTAGE FOLLOWING CODE RED",
+      "normalizedTokens": [
+        "microsoft",
+        "outlook",
+        "suffers",
+        "repeat",
+        "outage",
+        "following",
+        "code",
+        "red"
+      ],
+      "date": "2026-12-10T01:18:48.416Z"
+    },
+    {
+      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
+      "normalizedTokens": [
+        "outlook",
+        "down",
+        "microsoft",
+        "reports",
+        "outlook",
+        "outage",
+        "email",
+        "errors"
+      ],
+      "date": "2026-12-10T01:18:48.413Z"
+    },
     {
       "title": "NVIDIA CUTS HUANG SALARY TO ONE DOLLAR AMID CHINA SPY PROBE",
       "normalizedTokens": [
@@ -7257,34 +7286,6 @@
         "supplies"
       ],
       "date": "2026-11-17T11:06:26.572Z"
-    },
-    {
-      "title": "IRANIAN DRONE BARRAGE TARGETS US RADAR SYSTEMS IN BAHRAIN",
-      "normalizedTokens": [
-        "iranian",
-        "drone",
-        "barrage",
-        "targets",
-        "radar",
-        "systems",
-        "bahrain"
-      ],
-      "date": "2026-11-17T08:02:05.169Z"
-    },
-    {
-      "title": "Bahrain thwarts drone attack, Iran claims targeting US military radar",
-      "normalizedTokens": [
-        "bahrain",
-        "thwarts",
-        "drone",
-        "attack",
-        "iran",
-        "claims",
-        "targeting",
-        "military",
-        "radar"
-      ],
-      "date": "2026-11-17T08:02:05.168Z"
     }
   ]
 }

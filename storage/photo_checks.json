@@ -2078,5 +2078,10 @@
     "relevant": true,
     "reason": "The photo shows Nvidia CEO Jensen Huang, who is the central subject of the headline.",
     "at": "2026-12-10T00:10:41.391Z"
+  },
+  "7995c21bca491391:fek4bt2i7": {
+    "relevant": true,
+    "reason": "The image displays the Microsoft Outlook logo on a screen alongside a system outage alert, directly representing the headline's topic.",
+    "at": "2026-12-10T01:18:44.179Z"
   }
 }
