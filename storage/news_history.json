@@ -355,9 +355,39 @@
     "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting",
     "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5",
     "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5"
+    "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcV9JUFhkY3pxSVJKWGN4cjJFcEpkQm9fMGZYQ25JdkFRU1o4cXRvSkc3c0JLaE8zLXFWUk80eVlLdXFpTHZ3LXRSZk5XWEZfbEZLaFlRSlFhb1hXb0hhVElMdklnQm9kSm5jdGhVTVNlMkVlVFo0UWxEZFRwYmY4VXhVREdUeG1ORWJCTjhfQkc3SlotRGVKMk5WZTlNalRzUnpoc2R0elYxRE1kZXc?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "US HOUSE PASSES SHORT TERM BILL TO AVERT SHUTDOWN",
+      "normalizedTokens": [
+        "house",
+        "passes",
+        "short",
+        "term",
+        "bill",
+        "avert",
+        "shutdown"
+      ],
+      "date": "2026-12-10T02:26:39.569Z"
+    },
+    {
+      "title": "The House passes a short-term government funding bill to avoid a looming shutdown",
+      "normalizedTokens": [
+        "house",
+        "passes",
+        "short",
+        "term",
+        "government",
+        "funding",
+        "bill",
+        "avoid",
+        "looming",
+        "shutdown"
+      ],
+      "date": "2026-12-10T02:26:39.567Z"
+    },
     {
       "title": "MICROSOFT OUTLOOK SUFFERS REPEAT OUTAGE FOLLOWING CODE RED",
       "normalizedTokens": [
@@ -7256,36 +7286,6 @@
         "outage"
       ],
       "date": "2026-11-17T12:10:23.858Z"
-    },
-    {
-      "title": "RUSSIAN STRIKES HIT KYIV BRIDGES AMID WIDER ESCALATION",
-      "normalizedTokens": [
-        "russian",
-        "strikes",
-        "hit",
-        "kyiv",
-        "bridges",
-        "wider",
-        "escalation"
-      ],
-      "date": "2026-11-17T11:06:26.574Z"
-    },
-    {
-      "title": "Russian strikes hit two key bridges in Kyiv, disrupting water and power supplies",
-      "normalizedTokens": [
-        "russian",
-        "strikes",
-        "hit",
-        "two",
-        "key",
-        "bridges",
-        "kyiv",
-        "disrupting",
-        "water",
-        "power",
-        "supplies"
-      ],
-      "date": "2026-11-17T11:06:26.572Z"
     }
   ]
 }

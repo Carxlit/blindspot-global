@@ -1,5 +1,108 @@
 [
   {
+    "slug": "house-passes-temporary-funding-resolution-senate-y8ck",
+    "path": "news/house-passes-temporary-funding-resolution-senate-y8ck/",
+    "title": "House Passes Temporary Funding Resolution as Senate Negotiations Stall on Broader Deal",
+    "headline": "US HOUSE PASSES SHORT TERM BILL TO AVERT SHUTDOWN",
+    "dek": "Lawmakers approved a short-term spending bill to prevent an immediate federal shutdown. Behind the temporary compromise lies a structural reliance on stopgap funding that threatens long-term governance.",
+    "category": "POWER & SOCIETY",
+    "sourceName": "AP News",
+    "image": "img/house-passes-temporary-funding-resolution-senate-y8ck.jpg",
+    "photo": "img/house-passes-temporary-funding-resolution-senate-y8ck-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "W_SD5rGadFg",
+      "title": "House Passes Stopgap Funding Bill 344–74 Ahead of Friday Deadline",
+      "channel": "US Gazette",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-10T02:26:39.364Z",
+    "article": {
+      "slug": "house-passes-temporary-funding-resolution-senate-y8ck",
+      "title": "House Passes Temporary Funding Resolution as Senate Negotiations Stall on Broader Deal",
+      "dek": "Lawmakers approved a short-term spending bill to prevent an immediate federal shutdown. Behind the temporary compromise lies a structural reliance on stopgap funding that threatens long-term governance.",
+      "keyFacts": [
+        "The House of Representatives passed a short-term spending bill to maintain government operations.",
+        "The measure was passed to avert an imminent partial government shutdown.",
+        "Broader, full-year spending legislation remains stalled due to ongoing disagreements in the Senate.",
+        "The short-term bill extends federal agency funding at current operational levels."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "The U.S. House of Representatives passed a short-term funding measure designed to keep federal agencies open and avoid a looming government shutdown, according to reporting from AP News and C-SPAN. The decision provides temporary funding to sustain critical federal operations while lawmakers attempt to resolve broader budget disagreements.",
+            "The short-term resolution was introduced following days of heightened political uncertainty on Capitol Hill. According to CBS News, the legislation moves forward even as comprehensive, full-year appropriations deals remain stalled in the Senate due to ideological fractures over federal spending priorities."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Federal funding mechanisms require Congress to pass 12 distinct appropriations bills each fiscal year to fund discretionary government spending. In recent years, deep institutional division has routinely prevented the timely passage of these comprehensive measures.",
+            "To prevent full government shutdowns, Congress has increasingly turned to continuing resolutions—temporary extensions that fund federal departments at previous spending levels. While continuing resolutions keep the lights on, they block agencies from starting new initiatives or reallocating capital to emerging national priorities."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While media coverage focuses on the dramatic countdown to potential government closures, the systemic damage caused by constant stopgap management is rarely scrutinized. Operating under temporary extensions systematically degrades administrative efficiency across the federal civil service.",
+            "Defense analysts and budget experts emphasize that stopgap funding prevents multi-year procurement, delays capital investment in technology, and creates operational friction for government contractors. By prioritizing immediate crisis mitigation over functional fiscal management, legislative leaders have normalized a model of institutional governance defined by perpetual short-term survival."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "In the short term, federal workers and public services avoid immediate disruption, preserving operations for regulatory bodies and public institutions. Congressional leadership also secures brief political breathing room to negotiate broader legislative compromises.",
+            "Conversely, state-level governments, military program managers, and private contractors lose financial predictability. Long-term strategic planning is postponed, administrative costs rise, and systemic confidence in fiscal institutions continues to erode under recurring budget brinkmanship."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "The short-term bill now requires Senate consideration and passage before current funding lapses. Observers will monitor whether Senate leaders can broker a broader deal on full-year appropriations or if additional short-term extensions will be necessary.",
+            "Key metrics to track include legislative amendments attached to final appropriations, the timeline for full-year budget approvals, and whether fiscal debates trigger further disruptions to essential administrative agencies."
+          ]
+        }
+      ],
+      "tags": [
+        "US Governance",
+        "Congress",
+        "Fiscal Policy",
+        "Budget Crisis",
+        "Power and Society"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "title": "The House passes a short-term government funding bill to avoid a looming shutdown",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcV9JUFhkY3pxSVJKWGN4cjJFcEpkQm9fMGZYQ25JdkFRU1o4cXRvSkc3c0JLaE8zLXFWUk80eVlLdXFpTHZ3LXRSZk5XWEZfbEZLaFlRSlFhb1hXb0hhVElMdklnQm9kSm5jdGhVTVNlMkVlVFo0UWxEZFRwYmY4VXhVREdUeG1ORWJCTjhfQkc3SlotRGVKMk5WZTlNalRzUnpoc2R0elYxRE1kZXc?oc=5"
+        },
+        {
+          "name": "PBS",
+          "title": "WATCH LIVE: House passes short-term government funding bill in bid to avoid shutdown",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVWRzMDFWaU5OVFBQbzc4d1VCYk1TSDR3Qm5nc0JYTE4tZjVpbVdIOGtrN1VsRGVGRHpucnBlclpnQk91TUgyZnYwMEo0ZVo1V2oxVldNZkJrMVN0XzdZbzN4Ul9KZDgzV19IQVpLcllnMUphenQ5M202N2s4SDNmazNEc05KRGNtTGl4Wk1FbkgwZUo4WVV6RU44MThLQlh5Nlk5VzZVUXZYUWxOZ0x2NlBweHdoZm1yMzhQcGZ3?oc=5"
+        },
+        {
+          "name": "C-SPAN",
+          "title": "House Passes Short-Term Spending Bill to Fund Government and Avert Shutdown",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObVJLWGtySGMzT3NSSVB4TnRwVG9qcW9yNTJZangxUEdQSGtvaElzZjVuc19ucHRscG8yU2dHNm4wOGFjcGY1dEdXT1FaSU84N2VTcWl1WlBOa3pvY21JRFB5cElBcVJHOF85RHhna1FrOU13ekc4LU9OaU5HUXMxV1d5czZFYUw2bkVyand0dUxtamc5Z2gtZ3VtbHJwbVU1YzVGSjhJcTRRdWtpRHpJR014RjhpcG5VSU9SRTFncFNOb3p5YU93aERhS1EtRWNYaVpuZDNR?oc=5"
+        },
+        {
+          "name": "CBS News",
+          "title": "House passes short-term funding bill to avoid shutdown as broader Senate deal stalls",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVdHRjZ4eTA3NzU2WldjQVpwa1ZnX181c1Jsd1RBSVlkZ0l1SVAwVEtnd1hoNENHNFNhNlB6SnQ4NnhjSVROVnY2dGN2ZDF5VzVUaExoVnRjWl8wZ0x3NVF5a0lFblgwc09MQUlDa2g3Y21DTEtad05ZUkt3ckdyR19mZXhUZlJKWFhKWHRyN0pDamZycHc?oc=5"
+        },
+        {
+          "name": "NBC10 Philadelphia",
+          "title": "House passes short-term government funding bill to avoid looming shutdown",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVHdhRF81MGloamtucHM5WUU5eVpzTjZQajU3WGo5akZMd2Q3Sjl3bHRfTFd0RFlvWGR2SmtsRE13WkpsWThHTnFsenMwLVBlOFo0enh3YmNjaUhZdGYzUHJvMlF5a3duWWo1cThtY1ZzS1FSaERNZVJId25oNHc4RmQyMEpUWXUxOEdwdFBtZ0xYbHVEeF93bkZYdjlocXd3WE5rc21RQUxwOVdWM2dNRUFrU21WYVhMMWYxaG9Xb3U2UzVfWFcwWWlOb0YtZ9IB1gFBVV95cUxQQ05VZzd6cUREdG5PNjg5YmFmQzNadXc3aHk4VkVYdVpBb2s1NGgtbHhnR2U3VnMtNmlQVThXMk9mU0QtNUZJX2gzRTNjQ1dVbnBkc0VzclFZTnNkVXJfc0pYT1lzbFJLM0NFaS1VRFZlRFIwRjBEc3RBTTZ1Um80OW9vQzc2bVlvUXhKbDRkV2hTMnV5TWZZQlQ4Y1FCdUdoMnQzX3pXbmNGWi11dWtCUDZWMGVEVnE2bE9JQ29TZE1vV0ViREc5b2JLZUREc2NsLU9iYWlB?oc=5"
+        }
+      ],
+      "wordCount": 405
+    },
+    "blindSpot": "While mainstream coverage framing celebrates the immediate avoidance of a shutdown, the continuous reliance on short-term funding resolutions reveals institutional paralysis. Repeated stopgap measures freeze multi-billion dollar long-term federal contracts, restrict strategic defense planning, and defer fiscal governance, effectively delegating statutory budget authority to perpetual crisis deadlines."
+  },
+  {
     "slug": "microsoft-outlook-outage-exposes-operational-fragility-lpij",
     "path": "news/microsoft-outlook-outage-exposes-operational-fragility-lpij/",
     "title": "Microsoft Outlook Outage Exposes Operational Fragility After Promising Code Red Reforms",
