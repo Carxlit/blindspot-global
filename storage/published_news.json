@@ -1,5 +1,127 @@
 [
   {
+    "id": "03wrgtgsc",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
+    "originalTitle": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+    "sourceName": "BBC Business",
+    "category": "GLOBAL ECONOMY",
+    "urgencyScore": 88,
+    "headline": "NVIDIA CUTS HUANG SALARY TO ONE DOLLAR AMID CHINA SPY PROBE",
+    "subHeadline": "Nvidia reinstated CEO Jensen Huang on a symbolic $1 salary while warning of potential regulatory fines linked to illegal chip shipments to China via Singapore.",
+    "blindSpotAngle": "Mainstream reporting focuses heavily on Huang's personal conduct, but the critical issue is the systemic vulnerability of advanced chip export controls across neutral Asian trade hubs. The investigation reveals how foreign intelligence operations leverage third-party distributors to systematically bypass US technology blockades.",
+    "facebookPost": "Nvidia has officially reinstated chief executive Jensen Huang on a base salary of just $1, following his temporary departure over extramarital relationships and an alleged Chinese espionage operation. Behind the corporate drama lies a far more significant exposure: federal prosecutors have subpoenaed the company over illegal chip diversions to China through a Singaporean intermediary named Megaspeed.\n\nWhile Nvidia claims strict adherence to export control rules, the Department of Justice probe highlights how third-party distributors in Southeast Asia can act as illicit conduits for prohibited dual-use technology. Nvidia has already warned shareholders that it may owe substantial fines and could be required to restate past financial statements as regulatory scrutiny intensifies.\n\nCan Western tech giants realistically audit complex multi-tier supply chains when foreign intelligence services actively exploit regional trade hubs?\n\nSource: BBC Business\n\n#GlobalEconomy #Semiconductors #Blindspot",
+    "telegramPost": "<b>NVIDIA CUTS HUANG SALARY TO ONE DOLLAR AMID CHINA SPY PROBE</b>\n\n• <b>What happened:</b> Nvidia reinstated CEO Jensen Huang on a $1 salary while disclosing federal grand jury subpoenas regarding illicit chip diversions to China through Singaporean entity Megaspeed.\n• <b>Why it matters:</b> The case illustrates how executive personal conduct intersects with national security enforcement, threatening Nvidia with substantial fines and financial restatements under US export restrictions.\n• <b>What is next:</b> US prosecutors in California and internal investigators will determine whether Nvidia executives ignored supply chain diversion red flags or face corporate criminal liability.",
+    "linkedInPost": "The governance and regulatory challenge facing Nvidia underscores a critical vector of country risk for the semiconductor industry. Following an internal probe involving an executive linked to Singapore-based Megaspeed, Nvidia has restructured Jensen Huang's compensation to $1 while allocating $15m retention bonuses to key legal and financial officers.\n\nBeyond corporate governance, the federal grand jury subpoena issued in December 2025 signals a structural tightening of US export controls. Third-party transshipment points in neutral trade jurisdictions like Singapore are now primary targets for federal law enforcement. Enterprise leaders must recognize that reliance on end-user certificates from foreign distributors no longer shields tech vendors from liability under trade sanction frameworks.\n\nSource: BBC Business\n\n#SupplyChainRisk #ExportControls #Blindspot",
+    "blueskyPost": "Nvidia cut CEO Jensen Huang's pay to $1 following probes into chip diversions to China through Singapore's Megaspeed. Corporate governance meets strict export enforcement. #Blindspot #GlobalEconomy",
+    "copies": {
+      "facebook": "Nvidia has officially reinstated chief executive Jensen Huang on a base salary of just $1, following his temporary departure over extramarital relationships and an alleged Chinese espionage operation. Behind the corporate drama lies a far more significant exposure: federal prosecutors have subpoenaed the company over illegal chip diversions to China through a Singaporean intermediary named Megaspeed.\n\nWhile Nvidia claims strict adherence to export control rules, the Department of Justice probe highlights how third-party distributors in Southeast Asia can act as illicit conduits for prohibited dual-use technology. Nvidia has already warned shareholders that it may owe substantial fines and could be required to restate past financial statements as regulatory scrutiny intensifies.\n\nCan Western tech giants realistically audit complex multi-tier supply chains when foreign intelligence services actively exploit regional trade hubs?\n\n#GlobalEconomy #Semiconductors #Blindspot",
+      "telegram": "<b>NVIDIA CUTS HUANG SALARY TO ONE DOLLAR AMID CHINA SPY PROBE</b>\n\n• <b>What happened:</b> Nvidia reinstated CEO Jensen Huang on a $1 salary while disclosing federal grand jury subpoenas regarding illicit chip diversions to China through Singaporean entity Megaspeed.\n• <b>Why it matters:</b> The case illustrates how executive personal conduct intersects with national security enforcement, threatening Nvidia with substantial fines and financial restatements under US export restrictions.\n• <b>What is next:</b> US prosecutors in California and internal investigators will determine whether Nvidia executives ignored supply chain diversion red flags or face corporate criminal liability.",
+      "bluesky": "Nvidia cut CEO Jensen Huang's pay to $1 following probes into chip diversions to China through Singapore's Megaspeed. Corporate governance meets strict export enforcement. #Blindspot #GlobalEconomy",
+      "linkedIn": "The governance and regulatory challenge facing Nvidia underscores a critical vector of country risk for the semiconductor industry. Following an internal probe involving an executive linked to Singapore-based Megaspeed, Nvidia has restructured Jensen Huang's compensation to $1 while allocating $15m retention bonuses to key legal and financial officers.\n\nBeyond corporate governance, the federal grand jury subpoena issued in December 2025 signals a structural tightening of US export controls. Third-party transshipment points in neutral trade jurisdictions like Singapore are now primary targets for federal law enforcement. Enterprise leaders must recognize that reliance on end-user certificates from foreign distributors no longer shields tech vendors from liability under trade sanction frameworks.\n\n#SupplyChainRisk #ExportControls #Blindspot"
+    },
+    "article": {
+      "slug": "nvidia-cuts-ceo-pay-one-dollar-xahi",
+      "title": "Nvidia Cuts CEO Pay to One Dollar Amid Export Sanctions Investigation",
+      "dek": "Nvidia reinstated chief executive Jensen Huang on a symbolic single-dollar salary while warning investors of potential federal fines. US prosecutors are probing alleged illicit semiconductor diversions to China via a Singaporean intermediary linked to a foreign intelligence operation.",
+      "keyFacts": [
+        "Nvidia cut CEO Jensen Huang's base salary from $1.5m to $1 and eliminated bonuses through 2028.",
+        "Huang forfeited $189m in stock awards following his resignation over conduct involving a suspected intelligence asset.",
+        "A US grand jury in California issued a subpoena in December 2025 regarding shipments to Singapore-based Megaspeed.",
+        "Nvidia granted $15m retention bonuses to interim leadership, including financial chief Nicole Kress and lawyer Tim Teter."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to filings released by Nvidia and reporting by the BBC, the semiconductor giant reinstated chief executive Jensen Huang on a base salary of just $1, eliminating all bonuses through 2028. The board overhaul follows Huang's temporary resignation after disclosure of extramarital relationships, including one with an executive at Singapore-based firm Megaspeed. In tandem with the salary restructuring, Nvidia disclosed that Huang forfeited $189m in stock awards and warned shareholders that the company faces potential financial fines and mandatory accounting restatements tied to its overseas distribution network.",
+            "Federal prosecutors from the Department of Justice issued a grand jury subpoena in December 2025 seeking records regarding shipments sent to Megaspeed and affiliated entities. US authorities allege Megaspeed acted as a conduit to bypass federal export controls, illegally routing advanced AI processors into mainland China. During recent congressional testimony, Huang denied knowing of any regulatory diversion, asserting that Nvidia strictly monitors customer compliance and maintains no record of willful export violations."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The federal inquiry marks a dramatic escalation in Washington's crackdown on advanced technology transfers to Beijing. Under export control guidelines administered by the Department of Commerce, high-performance graphics processing units capable of training artificial intelligence models are strictly barred from direct or indirect sale to Chinese entities. To maintain compliance while serving Asian markets, Nvidia established specialized distribution channels across Southeast Asia, with Singapore serving as a primary regional trading hub.",
+            "According to court documents and regulatory filings, federal investigators focused on Megaspeed after identifying patterns consistent with illicit transshipment schemes. The involvement of an executive alleged to be working as a foreign intelligence asset raised the stakes from routine trade compliance to a critical national security investigation. To maintain leadership stability during the federal review, Nvidia granted $15m retention packages to financial chief Nicole Kress and top corporate attorney Tim Teter, both of whom have been questioned by US law enforcement officials."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While mainstream reporting emphasizes the personal scandal surrounding Huang's conduct, the true institutional blind spot lies in the structural vulnerability of global semiconductor supply chains under strict sanction regimes. Multi-tier distribution networks in jurisdictions like Singapore create deliberate opacity, allowing third-party intermediaries to re-export sensitive hardware despite corporate end-user certifications. The scandal exposes how easily national security restrictions can be circumvented when private commercial incentives align with foreign intelligence procurement strategies.",
+            "Furthermore, Nvidia's regulatory filing underscores a broader systemic risk for American technology firms operating under tightening technological containment policies. By signaling possible prior-period financial restatements, Nvidia acknowledges that revenues previously booked from Southeast Asian distributors may have been derived from unauthorized transshipments. This legal exposure creates a dangerous precedent, opening major semiconductor manufacturers to corporate criminal liability and shareholder litigation if third-party distributors breach trade compliance laws."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The primary beneficiaries of this enforcement action are federal trade regulators and rival chip manufacturers seeking to curtail Nvidia's dominant market share in artificial intelligence hardware. Strict enforcement reinforces the authority of the Department of Justice and the Commerce Department, setting a clear boundary for corporate oversight across the tech sector.",
+            "Conversely, Nvidia's shareholders and executive leadership bear the immediate financial burden. Beyond the severe reduction in Huang's compensation and his $189m stock forfeiture, the company faces potential regulatory penalties, reputational damage, and operational constraints across its Asian supply routes. Furthermore, Chinese technology firms face even tighter restrictions as Western authorities close intermediary loopholes in third-party jurisdictions."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "In the coming months, attention will center on the Department of Justice grand jury investigation in California and potential enforcement actions by the Securities and Exchange Commission. Analysts will monitor whether federal authorities seek civil penalties or pursue formal criminal indictments against intermediary firms and individuals involved in the Megaspeed network.",
+            "Markets will also scrutinize Nvidia's upcoming quarterly financial reports for potential restatements of historical revenue generated in Asia. Any structural changes to Nvidia's international compliance architecture or supply chain auditing mechanisms will serve as an industry benchmark for how technology multinationals navigate the growing friction between commercial expansion and national security mandates."
+          ]
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Semiconductors",
+        "Export Controls",
+        "China",
+        "Jensen Huang",
+        "Supply Chain"
+      ],
+      "sources": [
+        {
+          "name": "BBC Business",
+          "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "NBC News",
+          "title": "Nvidia cuts Jensen Huang’s salary to $1 as it acknowledges broader probes",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPM0d3OHY5SGZlTExCNXNpZWxmbXlqcGkwR3BHWmhCMzZRc0dBTUVDZC1pX3NiaUhZSzFYMDBiSXdFRFdGdmNDMDFXUUMxSUZzd1FjQzN4V1hKSEhuMWVON0lqcGVnbHZLLXk4aDdVSFh0cUVKaTBOd0hQZmdJblhaZy1kNmxrMzl3MkktZkNvZkl6U19FT0JfT0RyY2Y2eFF1cGNfamhfZVA4Zi10SC1SOQ?oc=5"
+        },
+        {
+          "name": "BBC",
+          "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81c2w4VzlBSWdPWWVkT1pjTUtqaWpVODlnd2lOeU11dUlhbnJiU3hfZy1DSVdkZ0RaQU1PcmlvMVJuOVJ6V1cwRGhvby1lR2RSNWRGUm9nVFIzczQ?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44dnVLMG9IS2k0a2J4X1dTM0tNc1lybXhsZ0xwSmo1OVJGYlNlMWF3bDBOcWpIMjNvS3FwWTVleGtOR3hfdnRLeFdCVDl1MVRpVWZ5ME1qczQwTXljTmhZR3JlZXFrNXlnWE1HX3I0bEQxeWhhTi1Ub1MyMA?oc=5"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "Nvidia Cuts Huang’s Salary to $1 With No Awards Through 2028",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVEhfQXRuMkxFTnpsVUcwd1ZtVDBuSllLbFZKZmprY2luRm5seTZidzVUVVFCbklwNDJXbTZmZWN1cGlTamx3WTR3d0Z0ejdMYklGRGwwNDUxeXlYOUlTSDJlaVJ1SHgwajI1b2JDRmx5NFRjU3p0Mzh3S3pPcGZ3WmQ2aU9KS293em1fWVNPcFQzRi1ha3FmdG93blJSWEFhZUJXQ0oxVGk2YWtlanVz?oc=5"
+        }
+      ],
+      "wordCount": 698
+    },
+    "videoScript": {
+      "hook": "What happens when the chief architect of AI faces export control investigations?",
+      "beats": [
+        "Nvidia reduced CEO Jensen Huang's base pay to $1 after his resignation and reinstatement.",
+        "He forfeited $189m in stock as US prosecutors investigate illegal chip diversions to China.",
+        "The real issue is whether tech supply chains can survive shifting geopolitical sanctions."
+      ],
+      "close": "Read the full analysis on our website at the link in bio."
+    },
+    "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/45e8/live/76fd2e60-f424-11f1-a177-cdd300155b36.jpg",
+    "status": "published",
+    "createdAt": "2026-12-10T00:10:43.520Z",
+    "cardImageUrl": "/news-cards/news-03wrgtgsc-1796861443520.jpg",
+    "reelCoverUrl": "/news-cards/news-03wrgtgsc-1796861449094-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-03wrgtgsc-1796861449678-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/nvidia-cuts-ceo-pay-one-dollar-xahi/",
+    "publishedAt": "2026-12-10T02:24:53.895Z"
+  },
+  {
     "id": "1vjyyox8q",
     "originalUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNFpzM1FSZW9pRkdTZFYyVHVOMklHdGM1bkJIZ1pSWlRULWtSdTJhWmtUWmgyMDZ0MmRIcXd5V20wRzVfWWdRbjFoYkZVZnN6bW1JcFZxUlc4dFVKVjAwV1M0eHNTQmpMMmNKTHhjZ0ZiVC03ODFsZEZIRDV0aXlJNkppM2QxTFJwSFoyWTJhbHh0Z2cwS1ZpUEtlZ1p1c01FM2dGb1NZY0VQU0NxS192WVVpd9IBuAFBVV95cUxPSmF5TWpfTEczR3hBaFAyZmdDc0hkQjB0bHJsa19jYkJmbGc2ajNRS1BKbmJLV2R6OUtjampCZlIzTjJzckRjQzBYSzBmbjR3N1dNU3BZc2t0eWtCelBrZ2RjN1lrZ3NXT3lreHRaVF9nNEczcEpYWm1HSnZxLUhoMmtrTHp2aUlfWWJ0MUowSXFTYS1pbGVUVGlqYzd0a3Eya29zYTJFc2ZLSVlXWXUwdmkya0N4R3d5?oc=5",
     "originalTitle": "US Federal Reserve raises interest rates in final meeting of the year",
@@ -24150,133 +24272,5 @@
     "instagramCardUrl": "/news-cards/news-wyqlra4r5-1794967926702-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/nvidia-rules-out-jensen-huang-return-h1ql/",
     "publishedAt": "2026-11-18T11:17:27.206Z"
-  },
-  {
-    "id": "t3l24mofb",
-    "originalUrl": "https://www.npr.org/2026/11/18/nx-s1-6044242/putin-to-meet-with-trump-and-xi-after-ukrainian-attack-on-russian-bridge",
-    "originalTitle": "Putin to meet with Trump and Xi after Ukrainian attack on Russian bridge",
-    "sourceName": "NPR World",
-    "category": "GEOPOLITICS",
-    "urgencyScore": 92,
-    "headline": "PUTIN TO MEET TRUMP AND XI AFTER BRIDGE ATTACK",
-    "subHeadline": "Russian President Vladimir Putin is set to meet with U.S. President Trump and Chinese President Xi following a Ukrainian drone and missile attack that partially collapsed a prized Russian bridge.",
-    "blindSpotAngle": "While mainstream coverage focuses on the diplomatic summit optics and the tactical damage to the Kerch Bridge, the timing reveals a calculated pressure campaign by Kyiv to disrupt back-channel bargaining. By striking infrastructure right before leaders convene, Ukraine forces external actors to recalibrate security guarantees in real time.",
-    "facebookPost": "Russian President Vladimir Putin is scheduled to meet Wednesday with President Trump and Chinese President Xi, following a Ukrainian drone and missile strike that partially collapsed a prized Russian bridge. While the official narrative frames the summit around diplomatic negotiations and regional stability, the timing exposes an aggressive effort by Kyiv to derail back-channel arrangements before they crystallize.\n\nMainstream reports emphasize the physical damage to the Kerch Bridge and President Zelensky hailing the strike as unprecedented. Yet the blind spot lies in how this kinetic escalation alters the bargaining posture of external powers who thought they could bypass frontline realities.\n\nHow can major powers negotiate lasting security frameworks when kinetic actions on the ground systematically outpace diplomatic timelines?\n\nSource: NPR World\n\n#Geopolitics #Ukraine #Blindspot",
-    "telegramPost": "<b>PUTIN TO MEET TRUMP AND XI AFTER BRIDGE ATTACK</b>\n\n• <b>What happened:</b> Russian President Vladimir Putin will meet Wednesday with President Trump and Chinese President Xi following a Ukrainian drone and missile attack that partially collapsed a prized Russian bridge.\n• <b>Why it matters:</b> The timing of the strike, hailed by President Zelensky as unprecedented, injects kinetic reality directly into high-level diplomatic planning.\n• <b>What is next:</b> External actors must now navigate the wreckage of both the bridge and prior diplomatic assumptions as the summit proceeds.",
-    "linkedInPost": "The convergence of high-level diplomatic talks between Vladimir Putin, Donald Trump, and Xi Jinping, immediately following a strategic Ukrainian strike on the Kerch Bridge, underscores the intersection of kinetic warfare and macro-level statecraft. Supply chains, regional security architecture, and sovereign risk are being repriced in real time as Kyiv forces the hand of international mediators. Institutional stability in the region hangs on whether major powers can isolate their diplomatic agendas from frontline escalation.\n\nSource: NPR World\n\n#Geopolitics #GlobalEconomy #Blindspot",
-    "blueskyPost": "Kyiv's strike on the Kerch Bridge right before Putin, Trump, and Xi meet isn't just tactical damage; it's a direct intervention in high-level diplomacy. #Blindspot #Geopolitics",
-    "copies": {
-      "facebook": "Russian President Vladimir Putin is scheduled to meet Wednesday with President Trump and Chinese President Xi, following a Ukrainian drone and missile strike that partially collapsed a prized Russian bridge. While the official narrative frames the summit around diplomatic negotiations and regional stability, the timing exposes an aggressive effort by Kyiv to derail back-channel arrangements before they crystallize.\n\nMainstream reports emphasize the physical damage to the Kerch Bridge and President Zelensky hailing the strike as unprecedented. Yet the blind spot lies in how this kinetic escalation alters the bargaining posture of external powers who thought they could bypass frontline realities.\n\nHow can major powers negotiate lasting security frameworks when kinetic actions on the ground systematically outpace diplomatic timelines?\n\n#Geopolitics #Ukraine #Blindspot",
-      "telegram": "<b>PUTIN TO MEET TRUMP AND XI AFTER BRIDGE ATTACK</b>\n\n• <b>What happened:</b> Russian President Vladimir Putin will meet Wednesday with President Trump and Chinese President Xi following a Ukrainian drone and missile attack that partially collapsed a prized Russian bridge.\n• <b>Why it matters:</b> The timing of the strike, hailed by President Zelensky as unprecedented, injects kinetic reality directly into high-level diplomatic planning.\n• <b>What is next:</b> External actors must now navigate the wreckage of both the bridge and prior diplomatic assumptions as the summit proceeds.",
-      "bluesky": "Kyiv's strike on the Kerch Bridge right before Putin, Trump, and Xi meet isn't just tactical damage; it's a direct intervention in high-level diplomacy. #Blindspot #Geopolitics",
-      "linkedIn": "The convergence of high-level diplomatic talks between Vladimir Putin, Donald Trump, and Xi Jinping, immediately following a strategic Ukrainian strike on the Kerch Bridge, underscores the intersection of kinetic warfare and macro-level statecraft. Supply chains, regional security architecture, and sovereign risk are being repriced in real time as Kyiv forces the hand of international mediators. Institutional stability in the region hangs on whether major powers can isolate their diplomatic agendas from frontline escalation. #Geopolitics #GlobalEconomy #Blindspot"
-    },
-    "article": {
-      "slug": "putin-meet-trump-xi-after-ukrainian-p54d",
-      "title": "Putin to meet Trump and Xi after Ukrainian strike collapses Russian bridge",
-      "dek": "Russian President Vladimir Putin is set to hold high-level talks with President Trump and Chinese President Xi following a Ukrainian attack that partially collapsed a strategic bridge. The timing reveals an aggressive attempt to disrupt diplomatic calculus through frontline escalation.",
-      "keyFacts": [
-        "Russian President Vladimir Putin is scheduled to meet Wednesday with President Trump and Chinese President Xi.",
-        "The meeting follows a Ukrainian drone and missile attack that partially collapsed a Russian bridge.",
-        "President Zelensky hailed the strike as unprecedented.",
-        "Bloomberg and Military.com confirmed the targeted infrastructure was Russia's Crimean or Kerch Bridge."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "According to reports from NPR, Bloomberg, and Military.com, Russian President Vladimir Putin will meet Wednesday with U.S. President Trump and Chinese President Xi. The high-level diplomatic gathering comes in the immediate aftermath of a Ukrainian drone and missile attack that partially collapsed a prized Russian bridge.",
-            "The infrastructure targeted is the Crimean or Kerch Bridge, a vital logistical link and symbolic asset for Moscow. President Volodymyr Zelensky hailed the operation as an unprecedented strike by Ukraine."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "The timing of the bridge collapse is notable given the imminent meeting between Putin, Trump, and Xi. Major power summits of this nature typically require months of quiet preparation and fragile consensus-building.",
-            "By launching a successful drone and missile barrage that compromised the road span of the bridge just days before the talks, Kyiv injected hard military reality into what Moscow and other capitals hoped would be a controlled diplomatic environment."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "While global media outlets focus on the physical imagery of the collapsed bridge and the diplomatic choreography between Washington, Beijing, and Moscow, the deeper subtext is often overlooked.",
-            "This kinetic action serves as a message to external mediators that Ukraine will not passively await outcomes decided behind closed doors. The strike disrupts any narrative of a frozen conflict ripe for swift, top-down partitioning by outside powers."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "Kyiv emerges as the primary tactical disruptor, successfully imposing its operational cadence onto international diplomacy. Conversely, the summit hosts and participants face acute embarrassment and a tougher path toward any mediated settlement.",
-            "Moscow absorbs both a material logistical blow and a propaganda setback, as its primary transit link to Crimea suffers structural failure while leadership prepares for a summit intended to project strength."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "Observer focus must now shift to how Trump and Xi respond to the attack during their discussions with Putin. Whether the summit proceeds with hardened positions or altered security demands will signal the true resilience of current diplomatic channels.",
-            "Further monitoring should focus on repair timelines for the Kerch Bridge and potential retaliatory measures by Russian forces against Ukrainian logistical networks."
-          ]
-        }
-      ],
-      "tags": [
-        "Geopolitics",
-        "Ukraine",
-        "Russia",
-        "Diplomacy",
-        "Defense"
-      ],
-      "sources": [
-        {
-          "name": "NPR World",
-          "title": "Putin to meet with Trump and Xi after Ukrainian attack on Russian bridge",
-          "url": "https://www.npr.org/2026/11/18/nx-s1-6044242/putin-to-meet-with-trump-and-xi-after-ukrainian-attack-on-russian-bridge"
-        },
-        {
-          "name": "NPR",
-          "title": "Putin to meet with Trump and Xi after Ukrainian attack on Russian bridge",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQakRuLU5xa3p6QWliclJGMEsyWmZqcDY1cnduMUdKM1dMaFVhMlp5NU94aE9obnItQl9mMGV2MmpCWWwtMFF3SWRpUGppWUlRRDVUa0NOWUpUbU5yWlNuaWJUODFRbUVmN254UGhnQ1ZTQVpKWTNWV2liaklVMWdUblV2b0hGMnQza19nYl8wY2tzckNFSDVWZmJjUjBROWZEcHlNNk5fSDlLMVcyWEphWEZyS19CZlNG?oc=5"
-        },
-        {
-          "name": "Bloomberg",
-          "title": "Ukraine Hits Russia’s Crimean Bridge Before Trump and Putin Meet",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd0Fxc3dRM1dhVUp2aEZoREJidXJJbjFzdkFxTmh5M0o2d1pwanFUTlBXOG1KSFdEUkN4NThXYVAzSjJwc3MySy13eWFRSk9DbFpnMHo1anNlYzdYYjRtekF5ZUROX21LbF9OUk9YaV9vZEFmTjQwUDQ1NEZtZVBfcDBJdTZ0bkxHenFXNUZDRnlnbDZqRkhwclF0ZkM5UVNVVDJvWGp0bkdQTFk2bjdkbg?oc=5"
-        },
-        {
-          "name": "Military.com",
-          "title": "Ukraine Drones and Missiles Collapse Russia's Kerch Bridge Road Span Days Before Putin, Trump and Xi Meet",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQThKOU9DeFZJUHZpUHlUa3lxVHpUTjZ2VkNTNXJkazNMUUVtTEVVZW4tOWpPdEFrdklyU1RJWGdMekZxdngtelZpNVQ2c2pXdDllb1BfaktSMDhoX3RyMmlkODM0bkdDd01iemRMWDNSM3UyN3FzenFqcHBBRm54VVFFNjRfNXM0WkNWQzBrTUpfamNiSHhjY0piYlY5NndaWmlwNVRUNEZhbzlnNmpQdA?oc=5"
-        },
-        {
-          "name": "BBC",
-          "title": "Putin's Crimean Bridge partly collapses as Zelensky hails 'unprecedented' attack by Ukraine",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBSRU00UVItWVBVOXhnT1ozc2E0NXk5V3VNTlN4eERVeGVRRlJKc3dHLUMxbTRISm5RbEhoeEJUdEhCbldiU0txRExramJVWF9OcVdIV3dBOEo3czA?oc=5"
-        }
-      ],
-      "wordCount": 377
-    },
-    "videoScript": {
-      "hook": "Putin, Trump, and Xi are meeting after a stunning bridge attack.",
-      "beats": [
-        "Ukrainian drones and missiles targeted and partially collapsed Russia is prized Kerch Bridge.",
-        "President Zelensky hailed the operation as an unprecedented strike just days before the high-level summit.",
-        "The blind spot is that Kyiv is actively forcing its way into back-channel negotiations through kinetic escalation."
-      ],
-      "close": "Read the full analysis at the link in bio."
-    },
-    "rawImageUrl": "https://static0.mltimages.com/wordpress/wp-content/uploads/2026/11/kerchbridgecollapse.jpg?w=1600&h=900&fit=crop",
-    "sourceVideo": {
-      "provider": "youtube",
-      "id": "2d3-2cRrP28",
-      "title": "Trump, Xi and Putin to Meet in China on Thursday",
-      "channel": "Daily News Explained",
-      "license": "cc-by"
-    },
-    "status": "published",
-    "createdAt": "2026-11-18T10:04:04.474Z",
-    "cardImageUrl": "/news-cards/news-t3l24mofb-1794996244475.jpg",
-    "reelCoverUrl": "/news-cards/news-t3l24mofb-1794996245079-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-t3l24mofb-1794996245643-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/putin-meet-trump-xi-after-ukrainian-p54d/",
-    "publishedAt": "2026-11-18T10:07:38.604Z"
   }
 ]
