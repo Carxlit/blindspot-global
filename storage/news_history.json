@@ -361,9 +361,40 @@
     "https://www.theguardian.com/world/2026/dec/10/colombia-president-says-his-helicopter-targeted-in-drone-attack",
     "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss",
     "https://www.europapress.es/internacional/noticia-menos-tres-muertos-incluido-menor-doce-heridos-ataque-drones-noreste-colombia-20261210044217.html",
-    "https://www.euronews.com/video/2026/12/10/ukraine-woman-found-dead-under-rubble-of-chernihiv-shopping-centre"
+    "https://www.euronews.com/video/2026/12/10/ukraine-woman-found-dead-under-rubble-of-chernihiv-shopping-centre",
+    "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
   ],
   "processedSignatures": [
+    {
+      "title": "NVIDIA OVERHAULS GLOBAL CHIP DISTRIBUTION TO HALT CHINA SMUGGLING",
+      "normalizedTokens": [
+        "nvidia",
+        "overhauls",
+        "global",
+        "chip",
+        "distribution",
+        "halt",
+        "china",
+        "smuggling"
+      ],
+      "date": "2026-12-10T23:05:29.468Z"
+    },
+    {
+      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+      "normalizedTokens": [
+        "jensen",
+        "huang",
+        "nvidia",
+        "retain",
+        "ownership",
+        "cloud",
+        "systems",
+        "combat",
+        "chip",
+        "smuggling"
+      ],
+      "date": "2026-12-10T23:05:29.466Z"
+    },
     {
       "title": "FEDERAL RESERVE RAISES RATES DESPITE TRUMP PRESSURE",
       "normalizedTokens": [
@@ -7272,35 +7303,6 @@
         "outages"
       ],
       "date": "2026-11-18T08:09:20.167Z"
-    },
-    {
-      "title": "UPDATE: UKRAINIAN DRONES TARGET TWO KRASNODAR REFINERIES",
-      "normalizedTokens": [
-        "update",
-        "ukrainian",
-        "drones",
-        "target",
-        "two",
-        "krasnodar",
-        "refineries"
-      ],
-      "date": "2026-11-18T06:50:38.633Z"
-    },
-    {
-      "title": "2 Russian oil refineries reportedly targeted in overnight drone attack on Krasnodar Krai",
-      "normalizedTokens": [
-        "russian",
-        "oil",
-        "refineries",
-        "reportedly",
-        "targeted",
-        "overnight",
-        "drone",
-        "attack",
-        "krasnodar",
-        "krai"
-      ],
-      "date": "2026-11-18T06:50:38.632Z"
     }
   ]
 }

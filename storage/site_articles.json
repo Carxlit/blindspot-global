@@ -1,5 +1,110 @@
 [
   {
+    "slug": "nvidia-retains-hardware-ownership-plug-advanced-fmtl",
+    "path": "news/nvidia-retains-hardware-ownership-plug-advanced-fmtl/",
+    "title": "Nvidia Retains Hardware Ownership to Plug Advanced AI Chip Smuggling to China",
+    "headline": "NVIDIA OVERHAULS GLOBAL CHIP DISTRIBUTION TO HALT CHINA SMUGGLING",
+    "dek": "Following congressional scrutiny over illicit chip diversions, Nvidia CEO Jensen Huang revealed plans to retain ownership of server systems deployed to regional cloud providers. The move shifts the semiconductor giant from an equipment vendor into an active manager of global compute infrastructure.",
+    "category": "TECHNOLOGY & AI",
+    "sourceName": "The Verge",
+    "image": "img/nvidia-retains-hardware-ownership-plug-advanced-fmtl.jpg",
+    "photo": "img/nvidia-retains-hardware-ownership-plug-advanced-fmtl-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "tvuTjLRulUc",
+      "title": "'It's Not My Fault\": Jensen Huang's Senate Defense #nvidia #senate #jensenhuang",
+      "channel": "OCmodshop",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-10T23:05:29.325Z",
+    "article": {
+      "slug": "nvidia-retains-hardware-ownership-plug-advanced-fmtl",
+      "title": "Nvidia Retains Hardware Ownership to Plug Advanced AI Chip Smuggling to China",
+      "dek": "Following congressional scrutiny over illicit chip diversions, Nvidia CEO Jensen Huang revealed plans to retain ownership of server systems deployed to regional cloud providers. The move shifts the semiconductor giant from an equipment vendor into an active manager of global compute infrastructure.",
+      "keyFacts": [
+        "Nvidia CEO Jensen Huang submitted prepared remarks for a closed-door hearing before the US House Intelligence Committee.",
+        "Nvidia will retain ownership of computer systems supplied to regional cloud providers to prevent unauthorized reselling.",
+        "Federal prosecutors linked regional cloud firm Megaspeed to an alleged scheme funneling Nvidia AI chips into China.",
+        "Nvidia will restrict access to its upcoming Vera Rubin chip under the new compliance policy.",
+        "The corporate overhaul includes physical equipment inspections and elevating the Chief Security Officer to an executive role."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Nvidia CEO Jensen Huang presented a new compliance strategy during a closed-door hearing before the US House Intelligence Committee, chaired by Representative Crawford alongside Vice Chairman Kelly and Ranking Member Himes. The strategy directly addresses federal investigations into illegal chip diversion to China.",
+            "Under the plan, Nvidia will retain physical ownership of hardware systems supplied to regional cloud providers. According to Huang's prepared remarks, the ownership retention model prevents third-party providers from reselling hardware, directly addressing diversion mechanisms identified in recent federal actions involving intermediary company Megaspeed."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The policy rollout comes after federal prosecutors tied regional provider Megaspeed to an alleged illicit network that funneled high-performance Nvidia AI chips into Chinese entities. The hearing marked Huang's third appearance before lawmakers facing scrutiny over supply chain vulnerabilities and executive oversight.",
+            "In his testimony, Huang acknowledged that Nvidia chips had been diverted to China through complex international distribution channels. To mitigate these vulnerabilities, Nvidia is elevating its Chief Security Officer to an executive position and launching a Global Intelligence and National Security Team staffed by former members of the intelligence community."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Mainstream coverage has focused primarily on the corporate compliance aspect of Huang's testimony. However, the structural implication of Nvidia retaining ownership of hardware in foreign data centers shifts the company's core business model. Nvidia is transitioning from a component vendor into an active hardware sovereign.",
+            "By remaining the legal owner of server systems and conditioning access to its next-generation Vera Rubin chips on physical audits, Nvidia embeds itself directly into the operational fabric of international cloud hosts. This framework grants Washington expanded visibility into global compute distribution without relying solely on traditional export license enforcement."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The primary beneficiary of this policy shift is the US national security establishment, which gains operational visibility over secondary market compute allocation. Nvidia also preserves its ability to export high-margin technology globally without exposing itself to direct corporate criminal liability for third-party smuggling.",
+            "The principal losers are regional cloud service providers. Deprived of asset ownership, these foreign operators are reduced to mere facility managers vulnerable to sudden access revocation by a single corporate entity acting under US regulatory pressure."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Attention now turns to how non-US data center hosters respond to Nvidia's non-negotiable ownership framework. The industry will monitor whether regional providers comply with physical inspection protocols or accelerate efforts to procure alternative, non-US silicon architectures.",
+            "Furthermore, market watchers will track the commercial rollout of the Vera Rubin chip architecture to evaluate whether Nvidia's restrictive cloud tenancy model impacts overall international sales volume."
+          ]
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "Semiconductors",
+        "China",
+        "Artificial Intelligence",
+        "Supply Chain"
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+        },
+        {
+          "name": "Axios",
+          "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHEtUm95bzl1dDVzaTd1eEVsYjctdF9hcGo5bTdrLWlnWWt1VEwwOFNrWS1WR2lzdlUtM0Q3Q2JkLTk3MWdSWkFqUGFGXzIwekFMY2t2NFdPSTFyUzlDMHlFTS1aVlJzNHhaMXdLcFQ0SnR2T1FtUEdKNmpWNUcxWHVB?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "title": "Nvidia CEO unveils plans to keep ownership of some chips in smuggling crackdown",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWU1WYVZOaENsbTJEN1FkMy1fbjNXVk9JY2hnUmkyaGc4UTB4OWF3MnVMeXI0RnBEU0JET0w5dExOM2QzNHo0UWoyRlV2UXFxdUlrSFhkVFpFRU9iS3JTTmcwSDFOOGkxNVMzbHZNREtaRTA1NnNvZE1hcWVpYVlVQWJQc2hoQXliX1ZRSjRPbUN0RHFUTnc?oc=5"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "Nvidia Says It Will Control Where Chips Are Used, Keep Ownership",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUVfS2p5a2gxS3BfNjFlUFlNVVY0RUdfVEZqR1dFT1lSWS1YNDdPMXNNazJ6MkpHeHdwd0VLYlV1T2NVQzluLTRWUlQzdGQtcGl2OWJuQzlsMU5pLU1SWV9UOHh5WlFFdDg3XzlGNGlCek5zM3JjYnVQVGoybFhWVGRWTXIxcVJjQnVrUDdpMU5pbmJIaHhGbmJ3RDM5dEN2a3dWYmRjVXlFRUR1R2lYQ1NNa00?oc=5"
+        }
+      ],
+      "wordCount": 458
+    },
+    "blindSpot": "Under the guise of sanction compliance, Nvidia is transitioning from a hardware vendor into a permanent hardware landlord over third-party data centers. By retaining ownership and conditioning access to its Vera Rubin architecture on physical inspections, Nvidia effectively integrates its commercial operations into the US security state while disintermediating regional infrastructure providers."
+  },
+  {
     "slug": "russian-strike-chernihiv-shopping-centre-kills-ymb6",
     "path": "news/russian-strike-chernihiv-shopping-centre-kills-ymb6/",
     "title": "Russian Strike on Chernihiv Shopping Centre Kills One as Winter Pressure Mounts",
