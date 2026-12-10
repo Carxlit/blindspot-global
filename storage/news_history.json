@@ -365,6 +365,35 @@
   ],
   "processedSignatures": [
     {
+      "title": "FEDERAL RESERVE RAISES RATES DESPITE TRUMP PRESSURE",
+      "normalizedTokens": [
+        "federal",
+        "reserve",
+        "raises",
+        "rates",
+        "despite",
+        "trump",
+        "pressure"
+      ],
+      "date": "2026-12-10T12:14:25.269Z"
+    },
+    {
+      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+      "normalizedTokens": [
+        "federal",
+        "reserve",
+        "hikes",
+        "interest",
+        "rate",
+        "signals",
+        "further",
+        "rises",
+        "likely",
+        "2027"
+      ],
+      "date": "2026-12-10T12:14:25.267Z"
+    },
+    {
       "title": "US HOUSE PASSES SHORT TERM BILL TO AVERT SHUTDOWN",
       "normalizedTokens": [
         "house",
@@ -7272,34 +7301,6 @@
         "krai"
       ],
       "date": "2026-11-18T06:50:38.632Z"
-    },
-    {
-      "title": "MELBOURNE CUP THOROUGHBRED FOUND DUMPED IN SYDNEY LANDFILL",
-      "normalizedTokens": [
-        "melbourne",
-        "cup",
-        "thoroughbred",
-        "found",
-        "dumped",
-        "sydney",
-        "landfill"
-      ],
-      "date": "2026-11-18T05:01:28.865Z"
-    },
-    {
-      "title": "Dead Melbourne Cup racehorse found dumped in Sydney waste facility",
-      "normalizedTokens": [
-        "dead",
-        "melbourne",
-        "cup",
-        "racehorse",
-        "found",
-        "dumped",
-        "sydney",
-        "waste",
-        "facility"
-      ],
-      "date": "2026-11-18T05:01:28.864Z"
     }
   ]
 }
