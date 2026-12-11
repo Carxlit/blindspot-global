@@ -1,5 +1,111 @@
 [
   {
+    "id": "xjlvctcwv",
+    "originalUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
+    "originalTitle": "Microsoft issues emergency fix for critical flaw under active attack",
+    "sourceName": "Reuters",
+    "category": "TECHNOLOGY & AI",
+    "urgencyScore": 85,
+    "headline": "MICROSOFT ISSUES EMERGENCY PATCH FOR CRITICAL ZERO DAY VULNERABILITY",
+    "subHeadline": "Microsoft has released an out-of-band security update addressing a critical vulnerability currently undergoing active exploitation across live enterprise environments.",
+    "blindSpotAngle": "While emergency security releases focus on immediate containment, active zero-day exploits typically indicate prior nation-state or sophisticated threat actor access long before public disclosure. The delay between target discovery and enterprise patch deployment leaves legacy networks systematically exposed.",
+    "facebookPost": "Microsoft has released an emergency out-of-band security patch to remediate a critical flaw undergoing active exploitation in the wild. Tech vendors routinely frame emergency updates as rapid responses, yet live attacks confirm adversaries were already exploiting the vulnerability prior to public disclosure.\n\nThe broader exposure lies in the deployment lag. While cloud environments update automatically, thousands of enterprise networks, government systems, and critical infrastructure operators face days or weeks of internal testing before applying fixes. This operational delay grants attackers a predictable window to maximize intrusion depth across targeted systems.\n\nWhich operational sectors remain most vulnerable when enterprise software providers are forced into reactive security patching?\n\nSource: Reuters\n\n#Cybersecurity #Technology #Blindspot",
+    "telegramPost": "<b>MICROSOFT ISSUES EMERGENCY PATCH FOR CRITICAL ZERO DAY VULNERABILITY</b>\n\n• <b>What happened:</b> Microsoft released an emergency security patch to fix a critical vulnerability currently under active exploitation in live enterprise systems.\n• <b>Why it matters:</b> Active exploitation before patch availability indicates threat actors held undisclosed access to software dependencies well before public disclosure.\n• <b>What is next:</b> Organizations face a high-risk window as adversaries race to exploit unpatched infrastructure before defensive updates are applied globally.",
+    "linkedInPost": "Microsoft's emergency release of a security patch for an actively exploited zero-day flaw highlights structural fragility across software dependency chains. When core enterprise platforms require immediate out-of-band remediation, organizational risk shifts from perimeter defense to operational deployment velocity.\n\nFor executive leadership, the primary concern is the window of exposure between vulnerability weaponization and systemic patching. Critical infrastructure operators and regulated sectors must balance rapid deployment against internal testing protocols during live cyber incidents.\n\nEnterprise risk management requires shifting focus from reactive perimeter controls to rapid patch orchestration and threat hunting capabilities.\n\nSource: Reuters\n\n#Cybersecurity #EnterpriseTech #Blindspot",
+    "blueskyPost": "Microsoft rushed an emergency patch for a critical flaw already under active attack. The real danger is the gap before enterprises apply it. #Technology #Blindspot",
+    "copies": {
+      "facebook": "Microsoft has released an emergency out-of-band security patch to remediate a critical flaw undergoing active exploitation in the wild. Tech vendors routinely frame emergency updates as rapid responses, yet live attacks confirm adversaries were already exploiting the vulnerability prior to public disclosure.\n\nThe broader exposure lies in the deployment lag. While cloud environments update automatically, thousands of enterprise networks, government systems, and critical infrastructure operators face days or weeks of internal testing before applying fixes. This operational delay grants attackers a predictable window to maximize intrusion depth across targeted systems.\n\nWhich operational sectors remain most vulnerable when enterprise software providers are forced into reactive security patching? #Cybersecurity #Technology #Blindspot",
+      "telegram": "<b>MICROSOFT ISSUES EMERGENCY PATCH FOR CRITICAL ZERO DAY VULNERABILITY</b>\n\n• <b>What happened:</b> Microsoft released an emergency security patch to fix a critical vulnerability currently under active exploitation in live enterprise systems.\n• <b>Why it matters:</b> Active exploitation before patch availability indicates threat actors held undisclosed access to software dependencies well before public disclosure.\n• <b>What is next:</b> Organizations face a high-risk window as adversaries race to exploit unpatched infrastructure before defensive updates are applied globally.",
+      "bluesky": "Microsoft rushed an emergency patch for a critical flaw already under active attack. The real danger is the gap before enterprises apply it. #Technology #Blindspot",
+      "linkedIn": "Microsoft's emergency release of a security patch for an actively exploited zero-day flaw highlights structural fragility across software dependency chains. When core enterprise platforms require immediate out-of-band remediation, organizational risk shifts from perimeter defense to operational deployment velocity.\n\nFor executive leadership, the primary concern is the window of exposure between vulnerability weaponization and systemic patching. Critical infrastructure operators and regulated sectors must balance rapid deployment against internal testing protocols during live cyber incidents.\n\nEnterprise risk management requires shifting focus from reactive perimeter controls to rapid patch orchestration and threat hunting capabilities. #Cybersecurity #EnterpriseTech #Blindspot"
+    },
+    "article": {
+      "slug": "microsoft-deploys-emergency-security-fix-contain-lplq",
+      "title": "Microsoft Deploys Emergency Security Fix to Contain Active Zero-Day Exploitation",
+      "dek": "Tech giant Microsoft has released an out-of-band security update to address a severe software vulnerability being actively targeted in live attacks. The emergency intervention underscores growing systemic risks across global enterprise software supply chains.",
+      "keyFacts": [
+        "Microsoft released an emergency out-of-band security fix for a critical vulnerability.",
+        "The flaw is undergoing active exploitation in live corporate and enterprise environments, according to Reuters.",
+        "Threat actors weaponized the security gap prior to public disclosure and patch release."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to Reuters, Microsoft has issued an emergency security update to resolve a critical vulnerability that threat actors are actively exploiting in the wild. The software developer took the uncommon step of releasing an out-of-band patch outside its regular monthly update schedule.",
+            "Security operations teams were alerted to live attacks targeting the flaw across enterprise networks. Microsoft urged system administrators to apply the remediation immediately to prevent unauthorized administrative access and potential network compromise."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Unscheduled security releases are reserved for critical flaws where active exploitation poses an immediate risk to enterprise integrity. Standard maintenance windows align with scheduled monthly updates, making unscheduled interventions a clear indicator of severity.",
+            "Software vulnerabilities exploited prior to vendor awareness represent high-value intelligence assets for criminal cartels and state-sponsored threat groups. The discovery of live targeting often follows prolonged periods of undetected reconnaissance across high-value targets."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "The strategic blind spot in emergency patch deployment lies in operational lag within institutional IT environments. While vendors issue updates rapidly, corporate and public sector networks must test patches against legacy software configurations, creating a window of exposure.",
+            "During this post-disclosure window, threat actors execute automated scans to identify unpatched systems globally. Public confirmation of a active vulnerability effectively provides a targeted roadmap for secondary threat actors to exploit organizations before defenses update."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Sophisticated cyber actors benefit from the operational delay that hinders corporate patching, using public disclosures to scan and compromise secondary targets. Specialized managed security service providers also experience demand spikes as firms seek immediate threat hunting support.",
+            "Conversely, enterprise IT operators and critical infrastructure managers bear the operational burden, facing elevated breach risks and immediate resource strain while rushing emergency updates into production systems."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Security researchers will track whether adversary groups reverse-engineer the emergency fix to create broader exploit payloads targeting unpatched servers.",
+            "Government cybersecurity agencies are expected to issue mandatory directives requiring public sector infrastructure to implement the update within shortened compliance windows to limit exposure."
+          ]
+        }
+      ],
+      "tags": [
+        "Cybersecurity",
+        "Microsoft",
+        "Software Vulnerability",
+        "Zero-Day",
+        "Technology Policy"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Microsoft issues emergency fix for critical flaw under active attack",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5"
+        }
+      ],
+      "wordCount": 355
+    },
+    "videoScript": {
+      "hook": "Microsoft just issued an emergency fix for a flaw already under attack.",
+      "beats": [
+        "Threat actors were actively exploiting the vulnerability before Microsoft released a patch.",
+        "The main danger is the operational delay as companies test updates before installation.",
+        "Adversaries now race to compromise unpatched enterprise systems during this exposure window."
+      ],
+      "close": "Read our complete geopolitical and security analysis at the link in bio."
+    },
+    "rawImageUrl": "https://www.wattlecorp.com/wp-content/uploads/2025/07/Microsoft-SharePoint-vulnerability.jpg",
+    "sourceVideo": {
+      "provider": "youtube",
+      "id": "xFARHkLlA3E",
+      "title": "CRITICAL Microsoft Exchange Zero-Day! How to Mitigate CVE-2026-145693 Now",
+      "channel": "Cybergon Cybersecurity "
+    },
+    "status": "published",
+    "createdAt": "2026-12-11T02:10:55.327Z",
+    "cardImageUrl": "/news-cards/news-xjlvctcwv-1796955055328.jpg",
+    "reelCoverUrl": "/news-cards/news-xjlvctcwv-1796955055952-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-xjlvctcwv-1796955056544-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/microsoft-deploys-emergency-security-fix-contain-lplq/",
+    "publishedAt": "2026-12-11T11:04:23.263Z"
+  },
+  {
     "id": "k14j97988",
     "originalUrl": "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf",
     "originalTitle": "'American Pie' singer-songwriter Don McLean dies at 81",
@@ -24219,131 +24325,5 @@
     "instagramCardUrl": "/news-cards/news-yzagt5ued-1795153626097-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/death-fiona-hippo-exposes-vulnerabilities-zoo-2s2k/",
     "publishedAt": "2026-11-20T05:52:08.722Z"
-  },
-  {
-    "id": "49ul5kqhf",
-    "originalUrl": "https://www.france24.com/en/americas/20261119-major-anti-gang-offensive-in-haiti-kills-34-suspected-gang-members",
-    "originalTitle": "Major anti-gang offensive in Haiti kills 34 suspected gang members",
-    "sourceName": "France 24",
-    "category": "SECURITY & DEFENSE",
-    "urgencyScore": 84,
-    "headline": "UPDATE: HAITIAN FORCES KILL 34 IN MARTISSANT OFFENSIVE",
-    "subHeadline": "Haitian police forces backed by a private security task force killed at least 34 suspected gang members in an offensive to retake the Martissant corridor.",
-    "blindSpotAngle": "Tactical clearance operations mask a critical lack of sovereign holding power. Reclaiming key transit routes using private security vendors creates a temporary operational success, but without permanent state infrastructure, surrounding criminal syndicates will easily reoccupy the vacuum.",
-    "facebookPost": "Haitian security forces launched a major offensive on Thursday to retake Martissant, a vital arterial corridor connecting Port-au-Prince to the western and southern regions. Controlled by criminal syndicates for five years, the area saw intense clashes that resulted in the deaths of at least 34 suspected gang members during an operation involving a private security task force.\n\nWhile official statements emphasize the liberation of critical transport infrastructure, the broader tactical reality remains fragile. Dislodging entrenched criminal networks requires continuous territorial presence—a capacity the Haitian state currently lacks, making private security contractors the primary enforcers of state authority.\n\nCan targeted military offensives restore governance in regions where private contractors replace state institutions?\n\nSource: France 24\n\n#Haiti #SecurityAndDefense #Blindspot",
-    "telegramPost": "<b>UPDATE: HAITIAN FORCES KILL 34 IN MARTISSANT OFFENSIVE</b>\n\n• <b>What happened:</b> Haitian police and a private security task force killed at least 34 suspected gang members during a major operation to retake the Martissant corridor.\n• <b>Why it matters:</b> Martissant connects Port-au-Prince to the south and west, but gang control for five years demonstrates how criminal groups severed state connectivity and paralyzed trade.\n• <b>What is next:</b> Tactical clearance will fail to stabilize the corridor unless security forces transition from kinetic raids to permanent holding operations.",
-    "linkedInPost": "Haitian national police and private security contractors executed a major offensive in Martissant, killing at least 34 suspected gang members to open a transit corridor blockaded for five years.\n\nFrom a logistics and country-risk perspective, Martissant is pivotal: it serves as the main terrestrial link between Port-au-Prince and the southern and western departments. Its five-year capture paralyzed domestic supply chains and isolated essential regional economies.\n\nHowever, corporate risk analysts must look beyond kinetic gains. The deployment of private task forces to clear critical infrastructure highlights sovereign operational deficits. Without institutional holding power and sustained governance, commercial routes remain exposed to re-interdiction by reorganized criminal groups.\n\nSource: France 24\n\n#Haiti #SupplyChain #Blindspot",
-    "blueskyPost": "Haitian security forces killed 34 gang members to retake Martissant after 5 years of blockage. Tactical clears mean little without permanent state holding power. #Blindspot #SecurityAndDefense",
-    "copies": {
-      "facebook": "Haitian security forces launched a major offensive on Thursday to retake Martissant, a vital arterial corridor connecting Port-au-Prince to the western and southern regions. Controlled by criminal syndicates for five years, the area saw intense clashes that resulted in the deaths of at least 34 suspected gang members during an operation involving a private security task force.\n\nWhile official statements emphasize the liberation of critical transport infrastructure, the broader tactical reality remains fragile. Dislodging entrenched criminal networks requires continuous territorial presence—a capacity the Haitian state currently lacks, making private security contractors the primary enforcers of state authority.\n\nCan targeted military offensives restore governance in regions where private contractors replace state institutions? #Haiti #SecurityAndDefense #Blindspot",
-      "telegram": "<b>UPDATE: HAITIAN FORCES KILL 34 IN MARTISSANT OFFENSIVE</b>\n\n• <b>What happened:</b> Haitian police and a private security task force killed at least 34 suspected gang members during a major operation to retake the Martissant corridor.\n• <b>Why it matters:</b> Martissant connects Port-au-Prince to the south and west, but gang control for five years demonstrates how criminal groups severed state connectivity and paralyzed trade.\n• <b>What is next:</b> Tactical clearance will fail to stabilize the corridor unless security forces transition from kinetic raids to permanent holding operations.",
-      "bluesky": "Haitian security forces killed 34 gang members to retake Martissant after 5 years of blockage. Tactical clears mean little without permanent state holding power. #Blindspot #SecurityAndDefense",
-      "linkedIn": "Haitian national police and private security contractors executed a major offensive in Martissant, killing at least 34 suspected gang members to open a transit corridor blockaded for five years.\n\nFrom a logistics and country-risk perspective, Martissant is pivotal: it serves as the main terrestrial link between Port-au-Prince and the southern and western departments. Its five-year capture paralyzed domestic supply chains and isolated essential regional economies.\n\nHowever, corporate risk analysts must look beyond kinetic gains. The deployment of private task forces to clear critical infrastructure highlights sovereign operational deficits. Without institutional holding power and sustained governance, commercial routes remain exposed to re-interdiction by reorganized criminal groups.\n\n#Haiti #SupplyChain #Blindspot"
-    },
-    "article": {
-      "slug": "haitian-security-forces-retake-vital-corridor-ov0w",
-      "title": "Haitian Security Forces Retake Vital Corridor in Major Anti-Gang Offensive",
-      "dek": "A joint push by police and private security contractors killed 34 suspected gang members in Martissant. Long-term stabilization remains uncertain without institutional holding power.",
-      "keyFacts": [
-        "At least 34 suspected gang members were killed in clashes during a security offensive on Thursday.",
-        "The operation targeted Martissant, a strategic corridor linking Port-au-Prince to western and southern regions.",
-        "Armed gangs had maintained control over the Martissant corridor for five years.",
-        "The offensive was executed by Haitian national police alongside a private security task force."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "Haitian security forces launched a large-scale operation on Thursday aiming to reclaim Martissant, a critical sector south of Port-au-Prince. According to police reports cited by France 24, at least 34 suspected gang members were killed during high-intensity engagements.",
-            "The operation marks the first major concerted push to clear Martissant since criminal alliances established firm control over the district, disrupting trade and vehicular movement across the capital's perimeter."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "Martissant has functioned as an un-governed enclave for five years, effectively bisecting national transport infrastructure. Its capture by armed groups severed direct access between Port-au-Prince and Haiti's southern peninsula, paralyzing regional commerce and forcing supply chains to rely on costly maritime or informal routes.",
-            "The participation of a private security task force alongside national police underscores the severe operational constraints facing state security services after half a decade of structural degradation."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "While public messaging highlights high body counts and immediate territorial clearing, kinetic operations address only the surface of Haiti's security crisis. The core issue remains holding power: clearing an urban corridor yields short-term tactical momentum, but holding it requires permanent administrative and police infrastructure.",
-            "Furthermore, contracting private task forces to execute state-level clearance operations creates dynamic dependencies. Once contractor engagement ends, security vacuums tend to emerge quickly, allowing armed syndicates to regroup and reassert control over key choke points."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "Commercial transport operators and local supply networks stand to gain short-term mobility if the highway remains open. Private security vendors also consolidate their position as indispensable operational partners to the Haitian state.",
-            "Conversely, local communities bear the risk of retaliatory violence if state forces fail to establish permanent outposts, while criminal leadership retains structural leverage elsewhere across the capital."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "The critical variable is whether national authorities establish permanent defensive positions inside Martissant or withdraw following the kinetic phase. Observers should track whether transport operators resume regular transit along the corridor and if private task forces maintain an operational presence in surrounding sectors."
-          ]
-        }
-      ],
-      "tags": [
-        "Haiti",
-        "Martissant",
-        "Port-au-Prince",
-        "Security",
-        "Gang Violence"
-      ],
-      "sources": [
-        {
-          "name": "France 24",
-          "title": "Major anti-gang offensive in Haiti kills 34 suspected gang members",
-          "url": "https://www.france24.com/en/americas/20261119-major-anti-gang-offensive-in-haiti-kills-34-suspected-gang-members"
-        },
-        {
-          "name": "Facebook",
-          "title": "DW News. . Haitian forces have carried out an offensive seeking to remove violent gangs from control of a key corridor connecting the capital Port-au-Prince with the east and south of the country. It is the first large operation targeting the area since it was seize",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY1dMMm80MmZmaGhRaDVlal92TlExVDZ5UTVhaDdCQ1VBS0sxR0N2dVFib2lpSWhYazNWUGZmdW5iRUNudlNDLTFiMlhvUUIxTjkxYnI4QzNaQXZseEdBZl9PM1FWUW5jOHJkQ2RhejQ5eGxkSU9DWE8xMWZqVlZBYlNvQUJkejNZMkw5bmtHQW55X2NkVWNBeG5WQjRCUnBvOHRiQ3lsaEI0WEJtWU96bzJqendvSVJlZHRwc25Ecw?oc=5"
-        },
-        {
-          "name": "India Today",
-          "title": "Haiti police operation kills 34 gang members in major anti-gang offensive",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONFVUbkFaUldXZG9leldiVF9jSlJBcExjSW52cDdQd2lLcFJpUjE4SnRXbTdFNjBpS1BjZkhkd2dDOTNGMXowTUppaTgtcUtLSHRNakpsM2pWRTBGaENJdGJWamZSSHNvTldralhPQnZYRlF2YkJDMGQ0b2pfRXFOMnA2Z3F0MUtZMmxxRW9xVXA1T1poWHU3SlZxYy1HdVdPTUZZdGRXQ3Z3MDhjWlB3bzJKZkJmT2NDVkNqU1JHM2lOUm1QS0l6RUFxclJTZS1HdXF4X1dR0gHbAUFVX3lxTFBvUjQ2eTRkdkNTY0phdGs0QnhQMjFyR2lwZWlOZU5wSHJBWmQ1N2kwMGowYWRJTXV6QlVtYnk2MWRRZlRDTjJlX1hCV0ptMlkxVVBOUTJzYjNfeTVHeGhOaktTekttMEUtMFAxTEUtRElGV05BZnJnbk15dUFrYk4tem5WeWZkczV3dGNoVF9DZFo0LUlIWXZSbG53RWg4X25vVTRyX2FUOHZqUC16UEpDcklJNzZFV0xmY0VoYWRzeFQ2b0p2bGNpV0tEdHJNMmRtbEFaeXVDMHBMaw?oc=5"
-        },
-        {
-          "name": "Hungarian Conservative",
-          "title": "American Girl, 6, Freed from Haiti Gangs as Bukele’s Offensive Advances",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeFAwWk1TUUFiOUs1OHdmQWZoSXZYcnZxSmlxUUNQLUFSc2U4OTNzYXJtcUcxUm8yUWRudjRYR3k0eGhQZUtpZkhvMUtMZGphWXhUekhFVm9tb3hkQktTSDdNUlo2UkpTeDRVbkFYTnI0R3lvZjdPXzBSS0dkYTFFR2FjdFZ6WkhSdTBpWmQxWkVlZG1aMHVyY1hPaWkyR08yTG1FQmVKWnUtU2s?oc=5"
-        },
-        {
-          "name": "ИФЗ РАН",
-          "title": "Why Haiti's Anti-gang Offensive Could Backfire Without Real Holding Power",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWlZfdGJmZGVCc2I3eWNsSm9BRDd2V3lCdmktbUgxc1JhVDZmN2tnU19sQ05zd2tLS09oaXhFZXdGeEQ2cy16dGF0ZWVYUHdfV1RTdy10MWY2Yjl1MEo5aF9JeFd4V21tYnM5UFcxU2p0eFVoMHVOT1FXQ0IwcEFtWjVnZGREdw?oc=5"
-        }
-      ],
-      "wordCount": 343
-    },
-    "videoScript": {
-      "hook": "Haitian forces just launched a major offensive to retake a key corridor.",
-      "beats": [
-        "Police and private task forces killed 34 gang members in Martissant on Thursday.",
-        "Gang syndicates had blockaded the critical supply route to Port-au-Prince for five years.",
-        "What nobody is talking about is that clearing territory without permanent state presence creates a dangerous vacuum."
-      ],
-      "close": "Read the complete geopolitical analysis on our website via the link in bio."
-    },
-    "sourceVideo": {
-      "provider": "youtube",
-      "id": "58xHJbgkr1w",
-      "title": "Haiti: Police Say at Least 34 Suspected Gang Members Killed in Martissant Operation",
-      "channel": "World News Checked"
-    },
-    "updateOf": "florida-pastor-convicted-miami-over-2021-c8sh",
-    "status": "published",
-    "createdAt": "2026-11-20T05:02:22.115Z",
-    "cardImageUrl": "/news-cards/news-49ul5kqhf-1795150942115.jpg",
-    "reelCoverUrl": "/news-cards/news-49ul5kqhf-1795150942663-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-49ul5kqhf-1795150943170-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/haitian-security-forces-retake-vital-corridor-ov0w/",
-    "publishedAt": "2026-11-20T05:07:04.875Z"
   }
 ]

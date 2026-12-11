@@ -374,6 +374,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "MICROSOFT ISSUES EMERGENCY PATCH FOR CRITICAL ZERO DAY VULNERABILITY",
+      "normalizedTokens": [
+        "microsoft",
+        "issues",
+        "emergency",
+        "patch",
+        "critical",
+        "zero",
+        "day",
+        "vulnerability"
+      ],
+      "date": "2026-12-11T11:04:23.222Z"
+    },
+    {
+      "title": "Microsoft issues emergency fix for critical flaw under active attack",
+      "normalizedTokens": [
+        "microsoft",
+        "issues",
+        "emergency",
+        "fix",
+        "critical",
+        "flaw",
+        "active",
+        "attack"
+      ],
+      "date": "2026-12-11T11:04:23.220Z"
+    },
+    {
       "title": "DON MCLEAN SINGER OF AMERICAN PIE DIES AT 81",
       "normalizedTokens": [
         "don",
@@ -7290,32 +7318,6 @@
         "president"
       ],
       "date": "2026-11-19T05:01:50.954Z"
-    },
-    {
-      "title": "ANTHROPIC TARGETS $1.5 TRILLION VALUATION IN HISTORIC IPO",
-      "normalizedTokens": [
-        "anthropic",
-        "targets",
-        "trillion",
-        "valuation",
-        "historic",
-        "ipo"
-      ],
-      "date": "2026-11-19T03:08:16.704Z"
-    },
-    {
-      "title": "AI giant Anthropic valued at up to $1.5tn ahead of stock market debut",
-      "normalizedTokens": [
-        "giant",
-        "anthropic",
-        "valued",
-        "5tn",
-        "ahead",
-        "stock",
-        "market",
-        "debut"
-      ],
-      "date": "2026-11-19T03:08:16.702Z"
     }
   ]
 }
