@@ -24632,5 +24632,144 @@
     "maxAttempts": 3,
     "createdAt": "2026-12-11T11:04:23.192Z",
     "igDeferred": true
+  },
+  {
+    "id": "queue-1796991365349-f52i8",
+    "news": {
+      "id": "0y9gqke2a",
+      "originalUrl": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
+      "originalTitle": "UK economy stagnated in October despite AI growth boost; oil price hits lowest since August – business live",
+      "sourceName": "The Guardian Business",
+      "category": "GLOBAL ECONOMY",
+      "urgencyScore": 78,
+      "headline": "UK ECONOMY STALLS IN OCTOBER AMID FALLING OIL PRICES",
+      "subHeadline": "Gross domestic product showed zero growth in October as UK consumers absorbed higher energy bills. Meanwhile, Brent crude fell to $87 a barrel following political shifts in Israel and peace initiatives in Washington.",
+      "blindSpotAngle": "While official commentary attributes the pause to temporary consumer caution, the deeper friction lies in capital misallocation: heavy expenditure in artificial intelligence has failed to generate immediate broader productivity gains, while falling crude prices reflect geopolitical realignments in the Middle East rather than organic demand strength.",
+      "facebookPost": "The UK economy recorded zero growth in October as households struggled against persistent energy costs. Concurrently, global oil benchmarks retreated, with Brent crude reaching $87 a barrel following leadership changes in Israel and renewed diplomatic pushes from Washington.\n\nBehind the headlines of temporary stagnation sits a wider structural problem. Despite strong performance earlier in 2026 driven by technology investments, real-economy consumption is faltering under elevated interest rates. Softening crude prices offer short-term relief, but they signal shifts in Middle Eastern power dynamics rather than robust macroeconomic health.\n\nCan Western markets sustain momentum through speculative technology spending while household purchasing power shrinks?\n\nSource: The Guardian Business\n\n#GlobalEconomy #UKEconomy #Blindspot",
+      "telegramPost": "<b>UK ECONOMY STALLS IN OCTOBER AMID FALLING OIL PRICES</b>\n\n• <b>What happened:</b> UK gross domestic product registered zero growth in October as consumer spending slowed, while Brent crude dropped to $87 a barrel.\n• <b>Why it matters:</b> The growth freeze exposes the limit of tech-driven expansion when core household demand remains suppressed by interest rates and utility costs.\n• <b>What is next:</b> Central bankers must evaluate whether disinflation from cheaper oil will offset broader structural inertia across European markets.",
+      "linkedInPost": "Data for October indicates a complete pause in UK economic expansion, contrasting with earlier performance in 2026. While energy market tensions eased—bringing Brent crude down to $87 per barrel following political changes in Tel Aviv—domestic consumption across Britain remains heavily constrained.\n\nFrom a strategic perspective, this divergence highlights two critical vulnerabilities. First, high corporate capital expenditure in advanced technologies has yet to yield measurable total factor productivity growth in the broader economy. Second, sovereign vulnerability to persistent living costs continues to suppress retail and service sector demand regardless of global headline inflation drops.\n\nFor enterprise risk planners and institutional investors, the primary threat is not acute shock but prolonged low-growth friction within major European economies.\n\nSource: The Guardian Business\n\n#GlobalEconomy #Macroeconomics #Blindspot",
+      "blueskyPost": "UK GDP flatlined in October despite earlier tech gains, while Brent crude dropped to $87. Stagnation exposes the gap between AI capital spending and real household demand. #GlobalEconomy #Blindspot",
+      "copies": {
+        "facebook": "The UK economy recorded zero growth in October as households struggled against persistent energy costs. Concurrently, global oil benchmarks retreated, with Brent crude reaching $87 a barrel following leadership changes in Israel and renewed diplomatic pushes from Washington.\n\nBehind the headlines of temporary stagnation sits a wider structural problem. Despite strong performance earlier in 2026 driven by technology investments, real-economy consumption is faltering under elevated interest rates. Softening crude prices offer short-term relief, but they signal shifts in Middle Eastern power dynamics rather than robust macroeconomic health.\n\nCan Western markets sustain momentum through speculative technology spending while household purchasing power shrinks? #GlobalEconomy #UKEconomy #Blindspot",
+        "telegram": "<b>UK ECONOMY STALLS IN OCTOBER AMID FALLING OIL PRICES</b>\n\n• <b>What happened:</b> UK gross domestic product registered zero growth in October as consumer spending slowed, while Brent crude dropped to $87 a barrel.\n• <b>Why it matters:</b> The growth freeze exposes the limit of tech-driven expansion when core household demand remains suppressed by interest rates and utility costs.\n• <b>What is next:</b> Central bankers must evaluate whether disinflation from cheaper oil will offset broader structural inertia across European markets.",
+        "bluesky": "UK GDP flatlined in October despite earlier tech gains, while Brent crude dropped to $87. Stagnation exposes the gap between AI capital spending and real household demand. #GlobalEconomy #Blindspot",
+        "linkedIn": "Data for October indicates a complete pause in UK economic expansion, contrasting with earlier performance in 2026. While energy market tensions eased—bringing Brent crude down to $87 per barrel following political changes in Tel Aviv—domestic consumption across Britain remains heavily constrained.\n\nFrom a strategic perspective, this divergence highlights two critical vulnerabilities. First, high corporate capital expenditure in advanced technologies has yet to yield measurable total factor productivity growth in the broader economy. Second, sovereign vulnerability to persistent living costs continues to suppress retail and service sector demand regardless of global headline inflation drops.\n\nFor enterprise risk planners and institutional investors, the primary threat is not acute shock but prolonged low-growth friction within major European economies.\n\n#GlobalEconomy #Macroeconomics #Blindspot"
+      },
+      "article": {
+        "slug": "uk-gdp-stagnates-october-brent-crude-3dev",
+        "title": "UK GDP Stagnates in October as Brent Crude Slips to 87 Dollars",
+        "dek": "Britain’s economic growth halted in October under the weight of sustained living costs. Meanwhile, global energy markets adjusted to major political changes in the Middle East.",
+        "keyFacts": [
+          "UK gross domestic product recorded zero growth in October 2026 according to official economic reporting.",
+          "Brent crude oil declined to $87 per barrel, reaching its lowest price level since late August.",
+          "The oil price drop coincided with the ousting of Israeli Prime Minister Benjamin Netanyahu and new peace initiatives in Washington.",
+          "US equity markets declined over investor concerns regarding AI sector overspending and persistent interest rates."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "The UK economy stalled in October, recording zero gross domestic product expansion as high energy bills weighed heavily on household budgets. The pause interrupted a period of solid growth registered earlier in 2026, according to reporting by Reuters and The Guardian Business.",
+              "Simultaneously, international energy markets experienced a notable drop in crude pricing. Brent crude fell to $87 per barrel, marking its lowest valuation since late August. Market analysts linked the decline directly to changing diplomatic dynamics surrounding the Iran conflict and internal political shifts in Israel."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The October slowdown follows months of mixed signals across major Western economies. While capital allocation into technology and artificial intelligence infrastructure fueled optimism on Wall Street and in European financial centers, broader domestic activity remained subdued under tight monetary conditions.",
+              "In the Middle East, two key developments shifted energy projections: the removal of Benjamin Netanyahu as prime minister of Israel and a renewed push by American lawmakers to negotiate an end to regional warfare. These factors rapidly diminished the geopolitical risk premium previously embedded in global oil prices."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "Mainstream economic coverage treats the UK's flat growth rate as a routine bump in consumer sentiment. However, the blind spot lies in the underlying structural disconnect between financialized tech investment and consumer reality. Capital spending on artificial intelligence has concentrated equity market gains without delivering measurable output improvements to standard economic sectors.",
+              "Furthermore, while falling oil prices typically act as an economic stimulus for import-dependent nations like the UK, the current decline is driven by geopolitical realignments rather than expanding production efficiency. Reduced energy costs may lower headline disinflation rates, but they do not immediately repair damaged household balance sheets."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Net energy importers across Europe gain marginal relief from Brent crude settling at $87 a barrel, easing immediate baseline input costs for transportation and manufacturing sectors.",
+              "Conversely, technology firms and capital markets face growing pressure. US stocks pulled back sharply as institutional investors questioned the timeline for returns on massive AI infrastructure outlays amid sustained high borrowing rates."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Key indicators over the next quarter include whether lower oil prices translate into restored UK consumer spending or if high interest rates continue to suppress service-sector expansion.",
+              "Observers must also track whether diplomatic progress in Washington and post-Netanyahu leadership in Israel yields lasting stability in energy supply chains or temporary price fluctuations."
+            ]
+          }
+        ],
+        "tags": [
+          "UK Economy",
+          "Global Markets",
+          "Energy Prices",
+          "Oil",
+          "Geopolitics"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian Business",
+            "title": "UK economy stagnated in October despite AI growth boost; oil price hits lowest since August – business live",
+            "url": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates"
+          },
+          {
+            "name": "BBC",
+            "title": "UK economy stalls in October but overall growth robust",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuWmpxeW9fR0pBem9SM0dFdndQYlVfZ0hPb1ZXTmdFUGppQVlpMnFydU45NkhGM1UwbF9fM1R3VWhaZ0VjeWRDRGVTYjhMUFNIejRTdDZKVnJFcnM?oc=5"
+          },
+          {
+            "name": "WSJ",
+            "title": "U.K. Economy Stalled in October",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HdkFLV2NSUFpNeV9USjNPYmRwSENyaTVzN1UzczF3akw3TlZzZ1dEWlhCam0ydXRRbk5tX3ZzUzQwMExOc3ZReHdyRXk2Zmk5cUpoaktlRjVaQmYzZ0RqenZSaWRqRHU2SWF6ZE5DNEpzbXo5dkE?oc=5"
+          },
+          {
+            "name": "Morningstar",
+            "title": "UK Economy Unexpectedly Stalls in October",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNDhBRDZ6eE1rb0N4SlFWMFVManRjRUJ2N2xJcTExYkd0RUhIT3B4b1l1V3BzMGlvdlVkYlB3RkZ0TmJvMEhIbTdtSW5yRm5qamJPYnNFYXd2dmJUeVZZdWt5QkNDRWpXSy1iRWdsaEhoMWNhUzg4ZTY3MWJ4V1VWSnNmM2czRlMwWmdJ?oc=5"
+          },
+          {
+            "name": "Seeking Alpha",
+            "title": "U.K. Economy Stagnates In October After Remarkable Growth In 2026",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRkt2ZnhIb1YzOFdsb09Mdl80YmVwZVU2UEJ5ZkppTmRCSEoxcFlONUVvNWFpSVNKcmdYVktneWMzZkJ1WTVMVl9ra0xlbXR6LXJCdW45SGhabmh2NkxuX1dPRmlPUWNIeEZuVVEzWFc0NnRKWHptVXM2WEZsbkt4d29MRHhMbUZJNnZYUXM3WHlMSGFoeDVpNlNQMUhiSFA5cGhfN0poaw?oc=5"
+          }
+        ],
+        "wordCount": 411
+      },
+      "videoScript": {
+        "hook": "Why did the UK economy just stall despite massive investments in technology?",
+        "beats": [
+          "UK GDP registered zero growth in October as consumers absorbed persistent household costs.",
+          "At the same time, Brent crude dropped to $87 a barrel following political shifts in Israel.",
+          "What nobody is talking about is how tech investments are failing to offset real economic friction."
+        ],
+        "close": "Read our full geopolitical analysis at the link in bio."
+      },
+      "rawImageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:16:02.126Z",
+      "cardImageUrl": "/news-cards/news-0y9gqke2a-1796991362127.jpg",
+      "reelCoverUrl": "/news-cards/news-0y9gqke2a-1796991363076-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-0y9gqke2a-1796991363798-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/uk-gdp-stagnates-october-brent-crude-3dev/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-12T00:01:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-11T12:16:05.349Z"
   }
 ]

@@ -370,9 +370,42 @@
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYUNlb1dYc19LdGlSS2NZbFNVQVZRaHk0V0hKN0prUlcxQkhzZDZManFxWDVDbkJ5M3paZ05rMy1TV09DeVF0bEo0aTJvMG5CSGVySl8zN3B4RlJHRVVSRGI3WEtBRjJ6clVhSGpoakVYTDNtMU1QYXU3bkhnTjVXQjg1NVNBY1BOOF94RjIxLWRNbWc?oc=5",
     "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/es/suman-20-los-muertos-en-bombardeo-a-disidentes-de-las-farc-en-colombia/a-80195801?maca=spa-rss-sp-all-1122-rdf",
-    "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf"
+    "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf",
+    "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates"
   ],
   "processedSignatures": [
+    {
+      "title": "UK ECONOMY STALLS IN OCTOBER AMID FALLING OIL PRICES",
+      "normalizedTokens": [
+        "economy",
+        "stalls",
+        "october",
+        "falling",
+        "oil",
+        "prices"
+      ],
+      "date": "2026-12-11T12:16:05.374Z"
+    },
+    {
+      "title": "UK economy stagnated in October despite AI growth boost; oil price hits lowest since August – business live",
+      "normalizedTokens": [
+        "economy",
+        "stagnated",
+        "october",
+        "despite",
+        "growth",
+        "boost",
+        "oil",
+        "price",
+        "hits",
+        "lowest",
+        "since",
+        "august",
+        "business",
+        "live"
+      ],
+      "date": "2026-12-11T12:16:05.365Z"
+    },
     {
       "title": "MICROSOFT ISSUES EMERGENCY PATCH FOR CRITICAL ZERO DAY VULNERABILITY",
       "normalizedTokens": [
@@ -7292,32 +7325,6 @@
         "attack"
       ],
       "date": "2026-11-19T05:18:26.873Z"
-    },
-    {
-      "title": "FLORIDA PASTOR CONVICTED OVER HAITIAN PRESIDENT ASSASSINATION",
-      "normalizedTokens": [
-        "florida",
-        "pastor",
-        "convicted",
-        "haitian",
-        "president",
-        "assassination"
-      ],
-      "date": "2026-11-19T05:01:50.955Z"
-    },
-    {
-      "title": "Florida pastor found guilty over 2021 assassination of Haitian president",
-      "normalizedTokens": [
-        "florida",
-        "pastor",
-        "found",
-        "guilty",
-        "2021",
-        "assassination",
-        "haitian",
-        "president"
-      ],
-      "date": "2026-11-19T05:01:50.954Z"
     }
   ]
 }
