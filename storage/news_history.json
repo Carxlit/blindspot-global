@@ -366,9 +366,39 @@
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB?oc=5",
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdW1jWEtwRldyQ01rM1B4bmROa216SFkyZHdGMHUtbkhGZmRfQVhyWm05SWNGUU1ad2lHYWFmUlVwbFZXTXFUd3dSNnd2dGhOSnI4UmZmWnhzQ25jRkFGQlVvYkhZUV9Db0gzVEJXWm5WYVZDdnJpdTlUR1lMY3c3YTF4MXJQbmNJS0ROczZRMTJmZmZJeWdjUjdKNkhFSm1vQmF4alR3Unc1REMtWVQ0bXJ4QTRzbjE0U1Q2NFpXajdxLXNFajltbE5BTQ?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR1JuWmd4WHBZMUkyT2JFQTEyeFRtVFpVMVhnVk9rOFkyMlNMb3JYUDlWZzVWSTVSZ1F3azU0c2VhSUlQT0NyWHBDQjd4Si01dnFBMUFFQmhtandnMk45SXlhTFpPczRqQUxBZTE0VWNpZlR0dXlrVUtKSFp3RkZUOW5zczdqN2I4clYxaXdBNUNKaHZNMXVKWFA2MA?oc=5"
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR1JuWmd4WHBZMUkyT2JFQTEyeFRtVFpVMVhnVk9rOFkyMlNMb3JYUDlWZzVWSTVSZ1F3azU0c2VhSUlQT0NyWHBDQjd4Si01dnFBMUFFQmhtandnMk45SXlhTFpPczRqQUxBZTE0VWNpZlR0dXlrVUtKSFp3RkZUOW5zczdqN2I4clYxaXdBNUNKaHZNMXVKWFA2MA?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYUNlb1dYc19LdGlSS2NZbFNVQVZRaHk0V0hKN0prUlcxQkhzZDZManFxWDVDbkJ5M3paZ05rMy1TV09DeVF0bEo0aTJvMG5CSGVySl8zN3B4RlJHRVVSRGI3WEtBRjJ6clVhSGpoakVYTDNtMU1QYXU3bkhnTjVXQjg1NVNBY1BOOF94RjIxLWRNbWc?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "MODERATE EARTHQUAKE STRIKES VENEZUELA SPARKING FRESH PUBLIC PANIC",
+      "normalizedTokens": [
+        "moderate",
+        "earthquake",
+        "strikes",
+        "venezuela",
+        "sparking",
+        "fresh",
+        "public",
+        "panic"
+      ],
+      "date": "2026-12-11T05:02:43.494Z"
+    },
+    {
+      "title": "Moderate earthquake in Venezuela sends residents reeling from June quakes into the streets",
+      "normalizedTokens": [
+        "moderate",
+        "earthquake",
+        "venezuela",
+        "sends",
+        "residents",
+        "reeling",
+        "june",
+        "quakes",
+        "streets"
+      ],
+      "date": "2026-12-11T05:02:43.492Z"
+    },
     {
       "title": "SENATE POISED TO PASS BILL TO AVOID SHUTDOWN",
       "normalizedTokens": [
@@ -7291,37 +7321,6 @@
         "qeshm"
       ],
       "date": "2026-11-19T00:09:45.259Z"
-    },
-    {
-      "title": "ETHIOPIA AND ERITREA AMASS TROOPS ALONG BORDER AS TENSIONS ESCALATE",
-      "normalizedTokens": [
-        "ethiopia",
-        "eritrea",
-        "amass",
-        "troops",
-        "along",
-        "border",
-        "tensions",
-        "escalate"
-      ],
-      "date": "2026-11-18T23:05:19.364Z"
-    },
-    {
-      "title": "Ethiopia and Eritrea amass forces along border, heightening war fears, sources say",
-      "normalizedTokens": [
-        "ethiopia",
-        "eritrea",
-        "amass",
-        "forces",
-        "along",
-        "border",
-        "heightening",
-        "war",
-        "fears",
-        "sources",
-        "say"
-      ],
-      "date": "2026-11-18T23:05:19.362Z"
     }
   ]
 }
