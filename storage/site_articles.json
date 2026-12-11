@@ -1,5 +1,87 @@
 [
   {
+    "slug": "two-dead-following-fatal-shooting-milwaukee-y91h",
+    "path": "news/two-dead-following-fatal-shooting-milwaukee-y91h/",
+    "title": "Two Dead Following Fatal Shooting at Milwaukee Islamic Dawa Center",
+    "headline": "TWO DEAD IN SHOOTING AT MILWAUKEE ISLAMIC CENTER",
+    "dek": "A shooting at a Milwaukee place of worship has left two dead, including the gunman. The incident reopens critical debates on community safety and infrastructure protection.",
+    "category": "POWER & SOCIETY",
+    "sourceName": "France 24",
+    "image": "img/two-dead-following-fatal-shooting-milwaukee-y91h.jpg",
+    "photo": "img/two-dead-following-fatal-shooting-milwaukee-y91h-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "2_fxV41K9OM",
+      "title": "One Killed in Milwaukee Islamic Center Shooting, Suspect Also Dead, AP Reports",
+      "channel": "US Gazette",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-11T23:04:58.496Z",
+    "article": {
+      "slug": "two-dead-following-fatal-shooting-milwaukee-y91h",
+      "title": "Two Dead Following Fatal Shooting at Milwaukee Islamic Dawa Center",
+      "dek": "A shooting at a Milwaukee place of worship has left two dead, including the gunman. The incident reopens critical debates on community safety and infrastructure protection.",
+      "keyFacts": [
+        "Two people were reported dead, including the suspected shooter, at the Islamic Dawa Center in Milwaukee.",
+        "A third person sustained injuries during the shooting incident on Friday.",
+        "The Milwaukee mayor's office initially confirmed police were responding to reports of multiple victims."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Police responded on Friday to an active shooting incident at the Islamic Dawa Center in Milwaukee, Wisconsin, where early reports from the mayor's office indicated multiple casualties. According to local authorities and media reporting, two people were confirmed dead at the scene, including the individual believed to be the shooter. A third person sustained injuries and received medical treatment.",
+            "Law enforcement personnel established a secure perimeter around the facility as investigators began processing evidence and interviewing witnesses. Further details regarding the identities of the deceased and injured were withheld pending family notification and initial investigative findings."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Houses of worship across the United States have increasingly become flashpoints for security concerns, prompting many religious institutions to upgrade physical security hardware, install surveillance systems, and coordinate closely with local law enforcement agencies. Municipal public safety departments frequently face operational challenges in balancing routine community policing with targeted protection for vulnerable sites.",
+            "The Islamic Dawa Center serves as a key community hub in Milwaukee. Incidents of gun violence at religious centers routinely draw national attention, activating domestic counterterrorism divisions and federal oversight agencies to evaluate potential civil rights or bias-motivated implications."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While media coverage focuses on immediate police presence and casualty counts, the broader institutional fallout receives less attention. Incidents such as the Milwaukee shooting trigger rapid recalculations in risk modeling for insurance providers, private security contractors, and municipal planners.",
+            "Places of worship are increasingly forced to divert limited operational funds from community programs toward active-shooter training, physical barriers, and private security personnel. This shift transforms open community institutions into fortified spaces, fundamentally altering civic interaction and neighborhood cohesion without addressing broader systemic drivers of violence."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Private security firms and physical access-control vendors stand to see increased demand as religious organizations seek specialized security assessments and hardware upgrades following high-profile incidents.",
+            "Conversely, local communities bear both the psychological burden and the direct financial cost of hardened security measures. Municipalities face budgetary pressures as police departments reallocate patrol shifts to provide static security details at high-risk locations."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Investigators will focus on establishing the gunman's motive, background, and whether the attack was targeted or opportunistic. Statements from federal law enforcement will indicate whether the case will be handled under domestic terrorism or hate crime statutes.",
+            "Observers should monitor local municipal council discussions regarding public safety grants for non-profit and religious facilities, as well as potential state-level legislation addressing soft-target security standards."
+          ]
+        }
+      ],
+      "tags": [
+        "Milwaukee",
+        "Security",
+        "Public Safety",
+        "Law Enforcement",
+        "Domestic Policy"
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "Two people, including suspected shooter, reported dead at Milwaukee Islamic Center",
+          "url": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office"
+        }
+      ],
+      "wordCount": 422
+    },
+    "blindSpot": "Beyond immediate law enforcement responses to active shooter incidents at places of worship, mainstream coverage frequently overlooks how localized violence against minority religious infrastructure triggers broader shifts in municipal security budgets, private physical security deployments, and community surveillance frameworks. As federal and local authorities investigate motives, institutional security protocols across urban religious centers face immediate operational escalation."
+  },
+  {
     "slug": "uk-gdp-stagnates-october-brent-crude-3dev",
     "path": "news/uk-gdp-stagnates-october-brent-crude-3dev/",
     "title": "UK GDP Stagnates in October as Brent Crude Slips to 87 Dollars",

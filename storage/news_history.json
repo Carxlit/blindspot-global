@@ -371,9 +371,38 @@
     "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/es/suman-20-los-muertos-en-bombardeo-a-disidentes-de-las-farc-en-colombia/a-80195801?maca=spa-rss-sp-all-1122-rdf",
     "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf",
-    "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates"
+    "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
+    "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office"
   ],
   "processedSignatures": [
+    {
+      "title": "TWO DEAD IN SHOOTING AT MILWAUKEE ISLAMIC CENTER",
+      "normalizedTokens": [
+        "two",
+        "dead",
+        "shooting",
+        "milwaukee",
+        "islamic",
+        "center"
+      ],
+      "date": "2026-12-11T23:04:58.636Z"
+    },
+    {
+      "title": "Two people, including suspected shooter, reported dead at Milwaukee Islamic Center",
+      "normalizedTokens": [
+        "two",
+        "people",
+        "including",
+        "suspected",
+        "shooter",
+        "reported",
+        "dead",
+        "milwaukee",
+        "islamic",
+        "center"
+      ],
+      "date": "2026-12-11T23:04:58.634Z"
+    },
     {
       "title": "UK ECONOMY STALLS IN OCTOBER AMID FALLING OIL PRICES",
       "normalizedTokens": [
@@ -7299,32 +7328,6 @@
         "mansion"
       ],
       "date": "2026-11-19T05:32:22.710Z"
-    },
-    {
-      "title": "RECONSTRUCTION BEGINS AFTER ARSON ATTACK AT LIMOGES CITY HALL",
-      "normalizedTokens": [
-        "reconstruction",
-        "begins",
-        "arson",
-        "attack",
-        "limoges",
-        "city",
-        "hall"
-      ],
-      "date": "2026-11-19T05:18:26.875Z"
-    },
-    {
-      "title": "Inside Limoges City Hall devastated by arson attack",
-      "normalizedTokens": [
-        "inside",
-        "limoges",
-        "city",
-        "hall",
-        "devastated",
-        "arson",
-        "attack"
-      ],
-      "date": "2026-11-19T05:18:26.873Z"
     }
   ]
 }
