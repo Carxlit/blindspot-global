@@ -24589,5 +24589,144 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-10T23:57:18.232Z"
+  },
+  {
+    "id": "queue-1796951069601-4xuf7",
+    "news": {
+      "id": "8wjo80j82",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdW1jWEtwRldyQ01rM1B4bmROa216SFkyZHdGMHUtbkhGZmRfQVhyWm05SWNGUU1ad2lHYWFmUlVwbFZXTXFUd3dSNnd2dGhOSnI4UmZmWnhzQ25jRkFGQlVvYkhZUV9Db0gzVEJXWm5WYVZDdnJpdTlUR1lMY3c3YTF4MXJQbmNJS0ROczZRMTJmZmZJeWdjUjdKNkhFSm1vQmF4alR3Unc1REMtWVQ0bXJ4QTRzbjE0U1Q2NFpXajdxLXNFajltbE5BTQ?oc=5",
+      "originalTitle": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
+      "sourceName": "PBS",
+      "category": "GLOBAL ECONOMY",
+      "urgencyScore": 82,
+      "headline": "US INFLATION LINGERS AT 3.7 PERCENT DESPITE FALLING GAS",
+      "subHeadline": "Consumer prices remained sticky in November as persistent service and shelter expenses offset energy price relief, keeping monetary policy constrained.",
+      "blindSpotAngle": "Mainstream coverage frame falling pump prices as widespread consumer relief, ignoring how sticky service and shelter costs lock the Federal Reserve into elevated interest rates. Prolonged monetary tightness threatens to strain corporate debt refinancing and trigger capital flight from emerging markets tied to the U.S. dollar.",
+      "facebookPost": "U.S. consumer inflation remained elevated at an annual rate of 3.7% in November, defying expectations of a rapid slowdown as cheaper fuel failed to neutralize price increases across the service sector. Official commentary emphasizes energy relief as a sign of progress, yet headline dips conceal underlying price rigidity.\n\nThe structural blind spot lies within non-energy components. Housing, healthcare, and labor-intensive services continue to experience persistent upward pressure. By focusing on pump prices, public discourse misses how deeply embedded borrowing costs have become across housing markets and corporate balance sheets.\n\nWill central banks be forced to maintain restrictive rates far longer than capital markets currently anticipate?\n\nSource: PBS\n\n#Inflation #FederalReserve #GlobalEconomy",
+      "telegramPost": "<b>US INFLATION LINGERS AT 3.7 PERCENT DESPITE FALLING GAS</b>\n\n• <b>What happened:</b> U.S. inflation held at an annual rate of 3.7% in November as dropping gas prices failed to lower broader living costs.\n• <b>Why it matters:</b> Persistent service and shelter inflation prevents the Federal Reserve from pivoting to interest rate cuts, prolonging tight financial conditions worldwide.\n• <b>What is next:</b> Central bankers will maintain a restrictive policy stance, forcing commercial real estate and corporate borrowers to adapt to high capital costs.",
+      "linkedInPost": "Sustained U.S. inflation at 3.7% in November highlights a critical divergence between volatile energy prices and sticky core expenditures. For corporate strategists and financial institutions, the implication is clear: monetary easing remains distant.\n\nWhile lower fuel costs temporarily ease top-line consumer indices, structural inflation in services and shelter keeps borrowing costs elevated. Supply chains, treasury operations, and debt-refinancing schedules must be calibrated for persistent rate pressure throughout the upcoming fiscal year.\n\nSource: PBS\n\n#FederalReserve #Macroeconomics #Blindspot",
+      "blueskyPost": "U.S. inflation held at 3.7% in November despite lower gas prices. Persistent service costs mean the Fed won't ease rates soon, keeping global debt relief out of reach. #Blindspot #GlobalEconomy",
+      "copies": {
+        "facebook": "U.S. consumer inflation remained elevated at an annual rate of 3.7% in November, defying expectations of a rapid slowdown as cheaper fuel failed to neutralize price increases across the service sector. Official commentary emphasizes energy relief as a sign of progress, yet headline dips conceal underlying price rigidity.\n\nThe structural blind spot lies within non-energy components. Housing, healthcare, and labor-intensive services continue to experience persistent upward pressure. By focusing on pump prices, public discourse misses how deeply embedded borrowing costs have become across housing markets and corporate balance sheets.\n\nWill central banks be forced to maintain restrictive rates far longer than capital markets currently anticipate? #Inflation #FederalReserve #GlobalEconomy",
+        "telegram": "<b>US INFLATION LINGERS AT 3.7 PERCENT DESPITE FALLING GAS</b>\n\n• <b>What happened:</b> U.S. inflation held at an annual rate of 3.7% in November as dropping gas prices failed to lower broader living costs.\n• <b>Why it matters:</b> Persistent service and shelter inflation prevents the Federal Reserve from pivoting to interest rate cuts, prolonging tight financial conditions worldwide.\n• <b>What is next:</b> Central bankers will maintain a restrictive policy stance, forcing commercial real estate and corporate borrowers to adapt to high capital costs.",
+        "bluesky": "U.S. inflation held at 3.7% in November despite lower gas prices. Persistent service costs mean the Fed won't ease rates soon, keeping global debt relief out of reach. #Blindspot #GlobalEconomy",
+        "linkedIn": "Sustained U.S. inflation at 3.7% in November highlights a critical divergence between volatile energy prices and sticky core expenditures. For corporate strategists and financial institutions, the implication is clear: monetary easing remains distant.\n\nWhile lower fuel costs temporarily ease top-line consumer indices, structural inflation in services and shelter keeps borrowing costs elevated. Supply chains, treasury operations, and debt-refinancing schedules must be calibrated for persistent rate pressure throughout the upcoming fiscal year. #FederalReserve #Macroeconomics #Blindspot"
+      },
+      "article": {
+        "slug": "sticky-inflation-3-7-percent-exposes-cf6j",
+        "title": "Sticky Inflation at 3.7 Percent Exposes Federal Reserve Policy Dilemma",
+        "dek": "Falling gas prices offered superficial headline relief in November, but stubborn core service costs leave monetary policymakers with little room to ease. Elevated interest rates look set to persist, reshaping borrowing conditions across global markets.",
+        "keyFacts": [
+          "U.S. consumer price inflation held at an annual rate of 3.7% in November, according to reporting by NPR.",
+          "Gasoline prices recorded notable declines, offering short-term relief to drivers while masking broader cost stickiness.",
+          "Core expenditures, particularly shelter and service sector costs, continued their upward trajectory.",
+          "Major reporting outlets including PBS, AP News, and NewsNation confirmed the Fed remains on alert due to persistent underlying inflation."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "According to data reported by PBS and NPR, U.S. consumer price inflation stood at an annual rate of 3.7% in November. Declining crude oil and gasoline prices provided temporary relief to household energy budgets, yet failed to pull overall price growth down to target levels.",
+              "The persistent inflation figure keeps the Federal Reserve on high alert. Policymakers face an environment where superficial disinflation in raw commodities masks stubborn price pressure across essential everyday consumer services."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "Over recent months, declining energy prices generated optimism that inflation would rapidly converge toward the central bank's target. AP News noted that dropping fuel costs provided immediate breathing room for retail spending.",
+              "However, energy components are historically volatile and sensitive to exogenous geopolitical shocks. Relying on fuel price drops to tame headline figures exposes the broader economy to rapid inflationary reversals if oil production shifts."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "The primary blind spot in current coverage is the structural nature of core inflation components. While falling pump prices dominate news cycles, non-energy expenses—such as rent, insurance, and service sector wages—remain difficult to bring down quickly through interest rate hikes alone.",
+              "By focusing on headline energy drops, public debate overlooks how higher federal funds rates are becoming structurally entrenched. As long as inflation stays near 3.7%, central bankers cannot pivot to rate cuts without risking renewed price acceleration. This reality locks elevated borrowing costs into housing and corporate credit markets for longer than financial markets expect."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Cash-rich corporate balance sheets and fixed-income investors stand to profit as sustained high yields yield reliable returns without excess risk exposure. Consumers experience temporary savings at the pump.",
+              "Conversely, low-income households, real estate developers, and heavily indebted businesses face escalating refinancing costs. Internationally, developing economies face severe currency devaluation against a strong U.S. dollar, raising the cost of dollar-denominated import bills."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Market participants should monitor upcoming Federal Reserve policy statements for adjustments to forward guidance regarding terminal interest rates. Core inflation metrics excluding shelter will serve as the primary indicator for true policy trajectory.",
+              "Furthermore, corporate bond maturity schedules over the next two quarters will reveal how effectively major industries absorb higher debt-servicing burdens under persistent 3.7% inflation levels."
+            ]
+          }
+        ],
+        "tags": [
+          "Inflation",
+          "Federal Reserve",
+          "Macroeconomics",
+          "Interest Rates",
+          "Global Economy"
+        ],
+        "sources": [
+          {
+            "name": "PBS",
+            "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdW1jWEtwRldyQ01rM1B4bmROa216SFkyZHdGMHUtbkhGZmRfQVhyWm05SWNGUU1ad2lHYWFmUlVwbFZXTXFUd3dSNnd2dGhOSnI4UmZmWnhzQ25jRkFGQlVvYkhZUV9Db0gzVEJXWm5WYVZDdnJpdTlUR1lMY3c3YTF4MXJQbmNJS0ROczZRMTJmZmZJeWdjUjdKNkhFSm1vQmF4alR3Unc1REMtWVQ0bXJ4QTRzbjE0U1Q2NFpXajdxLXNFajltbE5BTQ?oc=5"
+          },
+          {
+            "name": "AP News",
+            "title": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONjhmWERzQkI3VXp0NFJCNlZxUHI0bEpEenZqYXFZTFBROUdRTW1TRmUxRnRYajVCTHJYdVVQYnhDUklEZEZnY0VKVmJEOWtnY1kzZ2RCamE3UmtEQVN6U2dqUkh4V0tXcnpRYnNfNU42LTc4bUVuUExrNGhYYjNGTnM5U29lUm1PVVNWM2ZEdWhXbnA0R0d1dXZyMlZnSS1YNWc?oc=5"
+          },
+          {
+            "name": "NPR",
+            "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTDI0Q1pUMjBxWmZScWxrUTJyR25INWZsTUQ2aXE4ZHhVMTJZNWpVV24tZmZTNW1xZXNmbkFNOXVReGpvbHk2VkdWblVQVG15Qlpfa3FLTEdSZVF4UXJoTmptQ1ZPS3NQVHctbGFTMlRIVV9RLUg3Z1JpTlBNVWc5UzVTOWtocnRTX1JzSk1tMEQyeFB2SnB2WC1n?oc=5"
+          },
+          {
+            "name": "NBC4 Washington",
+            "title": "Inflation stayed high in November even as gas prices fell",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObUdiUDloMWpkc0p1OHQ2M09EeGNiS0xwRTh0eGl3MU5fS1ZvQ1JTOTg1Q2o0RjdLZnY5RVRFbExmQ243U2pjaTZJNGE5VmUwdEQxQjZLN1ZkTmNZM0tSaFZhSFhRcXgtTHVtWWdRSnFaTmdjUk9DSUxwU1dIYmhQVTVIZzlPZXQyUzc4M3JIUkxGbm1sMXdsX29nSVk2d2xfM0J0YlcwS3Q3cVREZXRTbDRxTdIBuwFBVV95cUxPeHlaV3BvWlZHRm1jSzY5U3ptVGc1MnNUUUZJczJGWTNxeGJZYzN5czZxcEo3YXZnOUNYTld2bkFkSGRDdWIwX0pSaEhNVXd2eWVRbjJRSFFHV29JaWRwRWp3TkJZRm9RZmdYVnBqLTZlemRlUDVGazN1MVNPMms5WmM3MzB5NWhEaWF5N25xY29lc2g1elROZDllUl9tcnRaTnJFWDhMd3U0TUhRQXRJdUo0U1poQUNkcHg0?oc=5"
+          },
+          {
+            "name": "NewsNation",
+            "title": "Inflation stayed high last month even as gas prices fell, presenting a challenge for Fed",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSHN3RTNYN2lyQ28yejVHdTRnRmJwekg5TWYyaXJxQWhBTC1obUptNUt1cTJwdDJBU3k1bmd6c0h6dlNzakhGeFpqWUhQMng4ejZxTUpvRnl0dDNWRk8tdko5WEJkQklSQ0IzMHI2WERjNFVKUjdnaGxjalpkeDNkM2VPc1c3V2RNYzVPeTN4YWdpa2lLb1FOeHlnTDV5dFJYVUFVeEdUSlFkY0FDVEM0ZVRJTTZiV3Nu0gG-AUFVX3lxTFBrRmdhVWlUWll4UzFUdEJqbEhCRHdwbXJualdxMUctV283UElSR1ZGOElndUhmbUlQcUFmVm12Vlk2U21yOUZFNk1Bc1J5Sl9ERU9BaGpwWVVGbENQSFpPeG1MUG5iV2s4a3RrNnRSTG1MZG5VZmVNWnNKSHAwdWdYWUwzNVFxOXZHaFdjNUExMkx4VUlnd01RQldqTE9vT0ZoUjdsSlVmMVVOdnpTOV8wV1d6c19wUk5xUlB2LWc?oc=5"
+          }
+        ],
+        "wordCount": 390
+      },
+      "videoScript": {
+        "hook": "Gas prices are dropping, but your cost of living is not.",
+        "beats": [
+          "U.S. inflation stayed stuck at 3.7% in November despite cheaper fuel.",
+          "Service and housing costs remain stubborn, keeping the Federal Reserve from lowering interest rates.",
+          "What nobody is talking about is how cheap gas masks underlying inflation that locks in high borrowing costs."
+        ],
+        "close": "Read our complete analysis at the link in our bio."
+      },
+      "rawImageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T165816Z_1264385886_RC2IYJAJZEDF_RTRMADP_3_USA-OIL-REFINING-RESTARTS-1024x684.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-11T01:04:26.967Z",
+      "cardImageUrl": "/news-cards/news-8wjo80j82-1796951066967.jpg",
+      "reelCoverUrl": "/news-cards/news-8wjo80j82-1796951067627-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-8wjo80j82-1796951068226-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/sticky-inflation-3-7-percent-exposes-cf6j/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-11T03:17:15.393Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-11T01:04:29.601Z"
   }
 ]

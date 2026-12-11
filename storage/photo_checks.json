@@ -2128,5 +2128,10 @@
     "relevant": true,
     "reason": "The satellite image shows an aerial view of the Russian nuclear facility central to the news story.",
     "at": "2026-12-10T23:57:15.619Z"
+  },
+  "f35f212c3c58315a:8wjo80j82": {
+    "relevant": true,
+    "reason": "The image shows a US gas station pump and price sign, directly illustrating the reference to gas prices in the headline.",
+    "at": "2026-12-11T01:04:25.319Z"
   }
 }

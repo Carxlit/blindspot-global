@@ -1,5 +1,101 @@
 [
   {
+    "slug": "sticky-inflation-3-7-percent-exposes-cf6j",
+    "path": "news/sticky-inflation-3-7-percent-exposes-cf6j/",
+    "title": "Sticky Inflation at 3.7 Percent Exposes Federal Reserve Policy Dilemma",
+    "headline": "US INFLATION LINGERS AT 3.7 PERCENT DESPITE FALLING GAS",
+    "dek": "Falling gas prices offered superficial headline relief in November, but stubborn core service costs leave monetary policymakers with little room to ease. Elevated interest rates look set to persist, reshaping borrowing conditions across global markets.",
+    "category": "GLOBAL ECONOMY",
+    "sourceName": "PBS",
+    "image": "img/sticky-inflation-3-7-percent-exposes-cf6j.jpg",
+    "photo": "img/sticky-inflation-3-7-percent-exposes-cf6j-foto.jpg",
+    "publishedAt": "2026-12-11T01:04:29.409Z",
+    "article": {
+      "slug": "sticky-inflation-3-7-percent-exposes-cf6j",
+      "title": "Sticky Inflation at 3.7 Percent Exposes Federal Reserve Policy Dilemma",
+      "dek": "Falling gas prices offered superficial headline relief in November, but stubborn core service costs leave monetary policymakers with little room to ease. Elevated interest rates look set to persist, reshaping borrowing conditions across global markets.",
+      "keyFacts": [
+        "U.S. consumer price inflation held at an annual rate of 3.7% in November, according to reporting by NPR.",
+        "Gasoline prices recorded notable declines, offering short-term relief to drivers while masking broader cost stickiness.",
+        "Core expenditures, particularly shelter and service sector costs, continued their upward trajectory.",
+        "Major reporting outlets including PBS, AP News, and NewsNation confirmed the Fed remains on alert due to persistent underlying inflation."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to data reported by PBS and NPR, U.S. consumer price inflation stood at an annual rate of 3.7% in November. Declining crude oil and gasoline prices provided temporary relief to household energy budgets, yet failed to pull overall price growth down to target levels.",
+            "The persistent inflation figure keeps the Federal Reserve on high alert. Policymakers face an environment where superficial disinflation in raw commodities masks stubborn price pressure across essential everyday consumer services."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Over recent months, declining energy prices generated optimism that inflation would rapidly converge toward the central bank's target. AP News noted that dropping fuel costs provided immediate breathing room for retail spending.",
+            "However, energy components are historically volatile and sensitive to exogenous geopolitical shocks. Relying on fuel price drops to tame headline figures exposes the broader economy to rapid inflationary reversals if oil production shifts."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "The primary blind spot in current coverage is the structural nature of core inflation components. While falling pump prices dominate news cycles, non-energy expenses—such as rent, insurance, and service sector wages—remain difficult to bring down quickly through interest rate hikes alone.",
+            "By focusing on headline energy drops, public debate overlooks how higher federal funds rates are becoming structurally entrenched. As long as inflation stays near 3.7%, central bankers cannot pivot to rate cuts without risking renewed price acceleration. This reality locks elevated borrowing costs into housing and corporate credit markets for longer than financial markets expect."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Cash-rich corporate balance sheets and fixed-income investors stand to profit as sustained high yields yield reliable returns without excess risk exposure. Consumers experience temporary savings at the pump.",
+            "Conversely, low-income households, real estate developers, and heavily indebted businesses face escalating refinancing costs. Internationally, developing economies face severe currency devaluation against a strong U.S. dollar, raising the cost of dollar-denominated import bills."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Market participants should monitor upcoming Federal Reserve policy statements for adjustments to forward guidance regarding terminal interest rates. Core inflation metrics excluding shelter will serve as the primary indicator for true policy trajectory.",
+            "Furthermore, corporate bond maturity schedules over the next two quarters will reveal how effectively major industries absorb higher debt-servicing burdens under persistent 3.7% inflation levels."
+          ]
+        }
+      ],
+      "tags": [
+        "Inflation",
+        "Federal Reserve",
+        "Macroeconomics",
+        "Interest Rates",
+        "Global Economy"
+      ],
+      "sources": [
+        {
+          "name": "PBS",
+          "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdW1jWEtwRldyQ01rM1B4bmROa216SFkyZHdGMHUtbkhGZmRfQVhyWm05SWNGUU1ad2lHYWFmUlVwbFZXTXFUd3dSNnd2dGhOSnI4UmZmWnhzQ25jRkFGQlVvYkhZUV9Db0gzVEJXWm5WYVZDdnJpdTlUR1lMY3c3YTF4MXJQbmNJS0ROczZRMTJmZmZJeWdjUjdKNkhFSm1vQmF4alR3Unc1REMtWVQ0bXJ4QTRzbjE0U1Q2NFpXajdxLXNFajltbE5BTQ?oc=5"
+        },
+        {
+          "name": "AP News",
+          "title": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONjhmWERzQkI3VXp0NFJCNlZxUHI0bEpEenZqYXFZTFBROUdRTW1TRmUxRnRYajVCTHJYdVVQYnhDUklEZEZnY0VKVmJEOWtnY1kzZ2RCamE3UmtEQVN6U2dqUkh4V0tXcnpRYnNfNU42LTc4bUVuUExrNGhYYjNGTnM5U29lUm1PVVNWM2ZEdWhXbnA0R0d1dXZyMlZnSS1YNWc?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Inflation stays high at 3.7% in November even as gas prices fall",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTDI0Q1pUMjBxWmZScWxrUTJyR25INWZsTUQ2aXE4ZHhVMTJZNWpVV24tZmZTNW1xZXNmbkFNOXVReGpvbHk2VkdWblVQVG15Qlpfa3FLTEdSZVF4UXJoTmptQ1ZPS3NQVHctbGFTMlRIVV9RLUg3Z1JpTlBNVWc5UzVTOWtocnRTX1JzSk1tMEQyeFB2SnB2WC1n?oc=5"
+        },
+        {
+          "name": "NBC4 Washington",
+          "title": "Inflation stayed high in November even as gas prices fell",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObUdiUDloMWpkc0p1OHQ2M09EeGNiS0xwRTh0eGl3MU5fS1ZvQ1JTOTg1Q2o0RjdLZnY5RVRFbExmQ243U2pjaTZJNGE5VmUwdEQxQjZLN1ZkTmNZM0tSaFZhSFhRcXgtTHVtWWdRSnFaTmdjUk9DSUxwU1dIYmhQVTVIZzlPZXQyUzc4M3JIUkxGbm1sMXdsX29nSVk2d2xfM0J0YlcwS3Q3cVREZXRTbDRxTdIBuwFBVV95cUxPeHlaV3BvWlZHRm1jSzY5U3ptVGc1MnNUUUZJczJGWTNxeGJZYzN5czZxcEo3YXZnOUNYTld2bkFkSGRDdWIwX0pSaEhNVXd2eWVRbjJRSFFHV29JaWRwRWp3TkJZRm9RZmdYVnBqLTZlemRlUDVGazN1MVNPMms5WmM3MzB5NWhEaWF5N25xY29lc2g1elROZDllUl9tcnRaTnJFWDhMd3U0TUhRQXRJdUo0U1poQUNkcHg0?oc=5"
+        },
+        {
+          "name": "NewsNation",
+          "title": "Inflation stayed high last month even as gas prices fell, presenting a challenge for Fed",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSHN3RTNYN2lyQ28yejVHdTRnRmJwekg5TWYyaXJxQWhBTC1obUptNUt1cTJwdDJBU3k1bmd6c0h6dlNzakhGeFpqWUhQMng4ejZxTUpvRnl0dDNWRk8tdko5WEJkQklSQ0IzMHI2WERjNFVKUjdnaGxjalpkeDNkM2VPc1c3V2RNYzVPeTN4YWdpa2lLb1FOeHlnTDV5dFJYVUFVeEdUSlFkY0FDVEM0ZVRJTTZiV3Nu0gG-AUFVX3lxTFBrRmdhVWlUWll4UzFUdEJqbEhCRHdwbXJualdxMUctV283UElSR1ZGOElndUhmbUlQcUFmVm12Vlk2U21yOUZFNk1Bc1J5Sl9ERU9BaGpwWVVGbENQSFpPeG1MUG5iV2s4a3RrNnRSTG1MZG5VZmVNWnNKSHAwdWdYWUwzNVFxOXZHaFdjNUExMkx4VUlnd01RQldqTE9vT0ZoUjdsSlVmMVVOdnpTOV8wV1d6c19wUk5xUlB2LWc?oc=5"
+        }
+      ],
+      "wordCount": 390
+    },
+    "blindSpot": "Mainstream coverage frame falling pump prices as widespread consumer relief, ignoring how sticky service and shelter costs lock the Federal Reserve into elevated interest rates. Prolonged monetary tightness threatens to strain corporate debt refinancing and trigger capital flight from emerging markets tied to the U.S. dollar."
+  },
+  {
     "slug": "fatal-russian-nuclear-plant-blast-exposed-sqo5",
     "path": "news/fatal-russian-nuclear-plant-blast-exposed-sqo5/",
     "title": "Fatal Russian Nuclear Plant Blast Exposed Classified Military Project and Elite Personnel Loss",
