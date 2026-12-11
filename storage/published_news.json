@@ -1,5 +1,135 @@
 [
   {
+    "id": "ij9iwtdmr",
+    "originalUrl": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+    "originalTitle": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+    "sourceName": "The Verge",
+    "category": "TECHNOLOGY & AI",
+    "urgencyScore": 86,
+    "headline": "NVIDIA OVERHAULS GLOBAL CHIP DISTRIBUTION TO HALT CHINA SMUGGLING",
+    "subHeadline": "Nvidia CEO Jensen Huang informed the US House Intelligence Committee that the company will retain physical ownership of server systems supplied to regional cloud providers to stop hardware diversion to China.",
+    "blindSpotAngle": "Under the guise of sanction compliance, Nvidia is transitioning from a hardware vendor into a permanent hardware landlord over third-party data centers. By retaining ownership and conditioning access to its Vera Rubin architecture on physical inspections, Nvidia effectively integrates its commercial operations into the US security state while disintermediating regional infrastructure providers.",
+    "facebookPost": "Nvidia CEO Jensen Huang has presented a new national security compliance framework to the US House Intelligence Committee. Under the proposed model, the semiconductor manufacturer will retain ownership of high-performance compute systems supplied to regional cloud providers. The decision follows federal proceedings linking intermediary firm Megaspeed to smuggling schemes that funneled restricted Nvidia silicon into China.\n\nWhile corporate communications frame the move as an effort to curb illicit hardware diversion, the second-order effect alters global infrastructure power dynamics. By maintaining physical ownership and imposing continuous inspections, Nvidia ceases to operate purely as an equipment vendor. Instead, it assumes the role of a centralized compute sovereign with direct oversight of global compute access, working in tandem with US intelligence requirements.\n\nWill foreign data centers accept operating as mere custodial tenants under American surveillance, or will these ownership controls accelerate non-aligned efforts to build independent chip supply chains?\n\nSource: The Verge\n\n#TechnologyAI #Semiconductors #Blindspot",
+    "telegramPost": "<b>NVIDIA OVERHAULS GLOBAL CHIP DISTRIBUTION TO HALT CHINA SMUGGLING</b>\n\n• <b>What happened:</b> Nvidia CEO Jensen Huang told the US House Intelligence Committee that Nvidia will retain ownership of hardware deployed to regional cloud providers following reports that hoster Megaspeed diverted AI chips to China.\n• <b>Why it matters:</b> The policy shift transforms Nvidia from a chip vendor into a global hardware landlord, establishing central control and audit powers over foreign compute infrastructure to satisfy US national security demands.\n• <b>What is next:</b> Nvidia will deploy physical equipment inspections and restrict access to its upcoming Vera Rubin architecture under the new compliance model.",
+    "linkedInPost": "Nvidia CEO Jensen Huang’s testimony before the US House Intelligence Committee marks a fundamental structural shift in semiconductor supply chain governance. To prevent high-performance silicon from entering China through intermediary entities like Megaspeed, Nvidia will retain ownership of hardware supplied to regional cloud providers rather than executing outright equipment sales.\n\nThis structural change alters risk assessments for global data center operators and institutional investors. By retaining title to server systems, Nvidia shifts from a traditional hardware supplier to an active infrastructure gatekeeper. Access to next-generation processors, including the Vera Rubin architecture, will be contingent upon vendor physical inspections and transparent end-user tracking.\n\nFor enterprise operators, capital expenditure models will pivot toward long-term operational tenancy under US regulatory jurisdiction. Foreign cloud hosters must now weigh the counterparty risk of complete disintermediation if their client base triggers regulatory flags in Washington.\n\nSource: The Verge\n\n#TechnologyAI #Semiconductors #Blindspot",
+    "blueskyPost": "Nvidia will retain ownership of chips sent to regional cloud hosts following smuggling cases involving Megaspeed. The vendor becomes a central surveillance gatekeeper. #TechnologyAI #Blindspot",
+    "copies": {
+      "facebook": "Nvidia CEO Jensen Huang has presented a new national security compliance framework to the US House Intelligence Committee. Under the proposed model, the semiconductor manufacturer will retain ownership of high-performance compute systems supplied to regional cloud providers. The decision follows federal proceedings linking intermediary firm Megaspeed to smuggling schemes that funneled restricted Nvidia silicon into China.\n\nWhile corporate communications frame the move as an effort to curb illicit hardware diversion, the second-order effect alters global infrastructure power dynamics. By maintaining physical ownership and imposing continuous inspections, Nvidia ceases to operate purely as an equipment vendor. Instead, it assumes the role of a centralized compute sovereign with direct oversight of global compute access, working in tandem with US intelligence requirements.\n\nWill foreign data centers accept operating as mere custodial tenants under American surveillance, or will these ownership controls accelerate non-aligned efforts to build independent chip supply chains? #TechnologyAI #Semiconductors #Blindspot",
+      "telegram": "<b>NVIDIA OVERHAULS GLOBAL CHIP DISTRIBUTION TO HALT CHINA SMUGGLING</b>\n\n• <b>What happened:</b> Nvidia CEO Jensen Huang told the US House Intelligence Committee that Nvidia will retain ownership of hardware deployed to regional cloud providers following reports that hoster Megaspeed diverted AI chips to China.\n• <b>Why it matters:</b> The policy shift transforms Nvidia from a chip vendor into a global hardware landlord, establishing central control and audit powers over foreign compute infrastructure to satisfy US national security demands.\n• <b>What is next:</b> Nvidia will deploy physical equipment inspections and restrict access to its upcoming Vera Rubin architecture under the new compliance model.",
+      "bluesky": "Nvidia will retain ownership of chips sent to regional cloud hosts following smuggling cases involving Megaspeed. The vendor becomes a central surveillance gatekeeper. #TechnologyAI #Blindspot",
+      "linkedIn": "Nvidia CEO Jensen Huang’s testimony before the US House Intelligence Committee marks a fundamental structural shift in semiconductor supply chain governance. To prevent high-performance silicon from entering China through intermediary entities like Megaspeed, Nvidia will retain ownership of hardware supplied to regional cloud providers rather than executing outright equipment sales.\n\nThis structural change alters risk assessments for global data center operators and institutional investors. By retaining title to server systems, Nvidia shifts from a traditional hardware supplier to an active infrastructure gatekeeper. Access to next-generation processors, including the Vera Rubin architecture, will be contingent upon vendor physical inspections and transparent end-user tracking.\n\nFor enterprise operators, capital expenditure models will pivot toward long-term operational tenancy under US regulatory jurisdiction. Foreign cloud hosters must now weigh the counterparty risk of complete disintermediation if their client base triggers regulatory flags in Washington. #TechnologyAI #Semiconductors #Blindspot"
+    },
+    "article": {
+      "slug": "nvidia-retains-hardware-ownership-plug-advanced-fmtl",
+      "title": "Nvidia Retains Hardware Ownership to Plug Advanced AI Chip Smuggling to China",
+      "dek": "Following congressional scrutiny over illicit chip diversions, Nvidia CEO Jensen Huang revealed plans to retain ownership of server systems deployed to regional cloud providers. The move shifts the semiconductor giant from an equipment vendor into an active manager of global compute infrastructure.",
+      "keyFacts": [
+        "Nvidia CEO Jensen Huang submitted prepared remarks for a closed-door hearing before the US House Intelligence Committee.",
+        "Nvidia will retain ownership of computer systems supplied to regional cloud providers to prevent unauthorized reselling.",
+        "Federal prosecutors linked regional cloud firm Megaspeed to an alleged scheme funneling Nvidia AI chips into China.",
+        "Nvidia will restrict access to its upcoming Vera Rubin chip under the new compliance policy.",
+        "The corporate overhaul includes physical equipment inspections and elevating the Chief Security Officer to an executive role."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Nvidia CEO Jensen Huang presented a new compliance strategy during a closed-door hearing before the US House Intelligence Committee, chaired by Representative Crawford alongside Vice Chairman Kelly and Ranking Member Himes. The strategy directly addresses federal investigations into illegal chip diversion to China.",
+            "Under the plan, Nvidia will retain physical ownership of hardware systems supplied to regional cloud providers. According to Huang's prepared remarks, the ownership retention model prevents third-party providers from reselling hardware, directly addressing diversion mechanisms identified in recent federal actions involving intermediary company Megaspeed."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The policy rollout comes after federal prosecutors tied regional provider Megaspeed to an alleged illicit network that funneled high-performance Nvidia AI chips into Chinese entities. The hearing marked Huang's third appearance before lawmakers facing scrutiny over supply chain vulnerabilities and executive oversight.",
+            "In his testimony, Huang acknowledged that Nvidia chips had been diverted to China through complex international distribution channels. To mitigate these vulnerabilities, Nvidia is elevating its Chief Security Officer to an executive position and launching a Global Intelligence and National Security Team staffed by former members of the intelligence community."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Mainstream coverage has focused primarily on the corporate compliance aspect of Huang's testimony. However, the structural implication of Nvidia retaining ownership of hardware in foreign data centers shifts the company's core business model. Nvidia is transitioning from a component vendor into an active hardware sovereign.",
+            "By remaining the legal owner of server systems and conditioning access to its next-generation Vera Rubin chips on physical audits, Nvidia embeds itself directly into the operational fabric of international cloud hosts. This framework grants Washington expanded visibility into global compute distribution without relying solely on traditional export license enforcement."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The primary beneficiary of this policy shift is the US national security establishment, which gains operational visibility over secondary market compute allocation. Nvidia also preserves its ability to export high-margin technology globally without exposing itself to direct corporate criminal liability for third-party smuggling.",
+            "The principal losers are regional cloud service providers. Deprived of asset ownership, these foreign operators are reduced to mere facility managers vulnerable to sudden access revocation by a single corporate entity acting under US regulatory pressure."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Attention now turns to how non-US data center hosters respond to Nvidia's non-negotiable ownership framework. The industry will monitor whether regional providers comply with physical inspection protocols or accelerate efforts to procure alternative, non-US silicon architectures.",
+            "Furthermore, market watchers will track the commercial rollout of the Vera Rubin chip architecture to evaluate whether Nvidia's restrictive cloud tenancy model impacts overall international sales volume."
+          ]
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "Semiconductors",
+        "China",
+        "Artificial Intelligence",
+        "Supply Chain"
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+        },
+        {
+          "name": "Axios",
+          "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHEtUm95bzl1dDVzaTd1eEVsYjctdF9hcGo5bTdrLWlnWWt1VEwwOFNrWS1WR2lzdlUtM0Q3Q2JkLTk3MWdSWkFqUGFGXzIwekFMY2t2NFdPSTFyUzlDMHlFTS1aVlJzNHhaMXdLcFQ0SnR2T1FtUEdKNmpWNUcxWHVB?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "title": "Nvidia CEO unveils plans to keep ownership of some chips in smuggling crackdown",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5"
+        },
+        {
+          "name": "NPR",
+          "title": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWU1WYVZOaENsbTJEN1FkMy1fbjNXVk9JY2hnUmkyaGc4UTB4OWF3MnVMeXI0RnBEU0JET0w5dExOM2QzNHo0UWoyRlV2UXFxdUlrSFhkVFpFRU9iS3JTTmcwSDFOOGkxNVMzbHZNREtaRTA1NnNvZE1hcWVpYVlVQWJQc2hoQXliX1ZRSjRPbUN0RHFUTnc?oc=5"
+        },
+        {
+          "name": "Bloomberg",
+          "title": "Nvidia Says It Will Control Where Chips Are Used, Keep Ownership",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUVfS2p5a2gxS3BfNjFlUFlNVVY0RUdfVEZqR1dFT1lSWS1YNDdPMXNNazJ6MkpHeHdwd0VLYlV1T2NVQzluLTRWUlQzdGQtcGl2OWJuQzlsMU5pLU1SWV9UOHh5WlFFdDg3XzlGNGlCek5zM3JjYnVQVGoybFhWVGRWTXIxcVJjQnVrUDdpMU5pbmJIaHhGbmJ3RDM5dEN2a3dWYmRjVXlFRUR1R2lYQ1NNa00?oc=5"
+        }
+      ],
+      "wordCount": 458
+    },
+    "videoScript": {
+      "hook": "Why is Nvidia refusing to sell its newest AI hardware to cloud providers?",
+      "beats": [
+        "Facing his 3 congressional hearings Jensen Huang declared Nvidia will retain legal ownership of regional server systems.",
+        "The strategy follows federal cases showing hoster Megaspeed illegally diverted high performance chips into China.",
+        "By keeping hardware ownership Nvidia turns foreign data centers into tenants while granting Washington direct audit controls."
+      ],
+      "close": "Read the full intelligence breakdown on our website via the link in bio."
+    },
+    "rawImageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
+    "sourceVideo": {
+      "provider": "youtube",
+      "id": "tvuTjLRulUc",
+      "title": "'It's Not My Fault\": Jensen Huang's Senate Defense #nvidia #senate #jensenhuang",
+      "channel": "OCmodshop",
+      "license": "cc-by"
+    },
+    "status": "published",
+    "createdAt": "2026-12-10T23:05:25.903Z",
+    "cardImageUrl": "/news-cards/news-ij9iwtdmr-1796943925904.jpg",
+    "reelCoverUrl": "/news-cards/news-ij9iwtdmr-1796943927963-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-ij9iwtdmr-1796943928427-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/nvidia-retains-hardware-ownership-plug-advanced-fmtl/",
+    "publishedAt": "2026-12-11T01:01:45.234Z"
+  },
+  {
     "id": "9mnwrzhhi",
     "originalUrl": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
     "originalTitle": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
@@ -24177,126 +24307,5 @@
     "instagramCardUrl": "/news-cards/news-771coq1ob-1795075335109-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/russian-strikes-odesa-expose-brutal-calculus-3qei/",
     "publishedAt": "2026-11-19T08:04:58.350Z"
-  },
-  {
-    "id": "bbe5q8ctj",
-    "originalUrl": "https://www.euronews.com/2026/11/18/bukele-confirms-airstrike-on-haitian-gang-leader-jeffs-luxury-mansion",
-    "originalTitle": "Bukele confirms airstrike on Haitian gang leader Jeff's luxury mansion",
-    "sourceName": "Euronews",
-    "category": "GEOPOLITICS",
-    "urgencyScore": 88,
-    "headline": "BUKELE CONFIRMS AIRSTRIKE ON HAITIAN GANG LEADER MANSION",
-    "subHeadline": "El Salvador president Nayib Bukele confirmed his forces destroyed the luxury mansion of gang leader Jeff Larose, marking an escalation in foreign military intervention in Haiti.",
-    "blindSpotAngle": "While domestic crowds in Port-au-Prince cheer the foreign intervention, the reliance on aerial bombardments by external military forces bypasses local institutional accountability and risks severe civilian collateral damage. This deployment of 2,500 Salvadoran troops transforms Haiti into a testing ground for exportable authoritarian security models without a clear legal framework.",
-    "facebookPost": "Salvadoran President Nayib Bukele confirmed that his forces launched an airstrike destroying the luxury mansion of Haitian gang leader Jeff Larose, framed as a gift for the anniversary of the Battle of Vertières. Thousands of citizens have taken to the streets of Port-au-Prince to chant Bukele's name, desperate for relief from years of gang dominance.\n\nYet beneath the popular euphoria lies an uncomfortable reality: an outsourced military intervention relying on aerial bombardments and attack helicopters introduces high risks of civilian casualties without establishing sustainable local governance or judicial structures.\n\nHow sustainable is an external security model that bypasses local institutions entirely?\n\nSource: Euronews\n\n#Geopolitics #Haiti #Blindspot",
-    "telegramPost": "<b>BUKELE CONFIRMS AIRSTRIKE ON HAITIAN GANG LEADER MANSION</b>\n\n• <b>What happened:</b> Salvadoran forces carried out an airstrike destroying the luxury mansion of Haitian gang leader Jeff Larose, following a previous strike on alliance leader Wilson Joseph.\n• <b>Why it matters:</b> El Salvador has deployed approximately 2,500 troops to Haiti, establishing a precedent of unilateral foreign military intervention using attack helicopters and explosive drones.\n• <b>What is next:</b> Experts warn that holding retaken territories and preventing brutal gang reprisals against local residents remain major unresolved operational challenges.",
-    "linkedInPost": "President Nayib Bukele's confirmation of an airstrike on a primary Haitian gang leader's compound underscores a profound shift in regional security dynamics. With 2,500 Salvadoran troops now operating on the ground in Port-au-Prince, El Salvador is exporting its domestic security playbook internationally.\n\nWhile public support in Haiti remains high due to state absence and prolonged gang terror, the long-term institutional implications of extraterritorial military operations warrant rigorous scrutiny. Relying on aerial combat assets without robust civil-military legal frameworks introduces severe execution risks for foreign forces and civilian populations alike.\n\nSource: Euronews\n\n#Geopolitics #GlobalSecurity #Blindspot",
-    "blueskyPost": "Salvadoran airstrikes destroy a top Haitian gang leader's mansion, but foreign military intervention without local institutional accountability risks severe collateral damage. #Blindspot #Geopolitics",
-    "copies": {
-      "facebook": "Salvadoran President Nayib Bukele confirmed that his forces launched an airstrike destroying the luxury mansion of Haitian gang leader Jeff Larose, framed as a gift for the anniversary of the Battle of Vertières. Thousands of citizens have taken to the streets of Port-au-Prince to chant Bukele's name, desperate for relief from years of gang dominance.\n\nYet beneath the popular euphoria lies an uncomfortable reality: an outsourced military intervention relying on aerial bombardments and attack helicopters introduces high risks of civilian casualties without establishing sustainable local governance or judicial structures.\n\nHow sustainable is an external security model that bypasses local institutions entirely?\n\n#Geopolitics #Haiti #Blindspot",
-      "telegram": "<b>BUKELE CONFIRMS AIRSTRIKE ON HAITIAN GANG LEADER MANSION</b>\n\n• <b>What happened:</b> Salvadoran forces carried out an airstrike destroying the luxury mansion of Haitian gang leader Jeff Larose, following a previous strike on alliance leader Wilson Joseph.\n• <b>Why it matters:</b> El Salvador has deployed approximately 2,500 troops to Haiti, establishing a precedent of unilateral foreign military intervention using attack helicopters and explosive drones.\n• <b>What is next:</b> Experts warn that holding retaken territories and preventing brutal gang reprisals against local residents remain major unresolved operational challenges.",
-      "bluesky": "Salvadoran airstrikes destroy a top Haitian gang leader's mansion, but foreign military intervention without local institutional accountability risks severe collateral damage. #Blindspot #Geopolitics",
-      "linkedIn": "President Nayib Bukele's confirmation of an airstrike on a primary Haitian gang leader's compound underscores a profound shift in regional security dynamics. With 2,500 Salvadoran troops now operating on the ground in Port-au-Prince, El Salvador is exporting its domestic security playbook internationally.\n\nWhile public support in Haiti remains high due to state absence and prolonged gang terror, the long-term institutional implications of extraterritorial military operations warrant rigorous scrutiny. Relying on aerial combat assets without robust civil-military legal frameworks introduces severe execution risks for foreign forces and civilian populations alike.\n\n#Geopolitics #GlobalSecurity #Blindspot"
-    },
-    "article": {
-      "slug": "inside-bukele-s-military-intervention-haiti-5sf1",
-      "title": "Inside Bukele's military intervention in Haiti and the hidden risks of outsourced security",
-      "dek": "El Salvador's confirmation of an airstrike against a major Haitian gang leader highlights a radical shift toward extraterritorial military intervention. Beneath the celebrations in Port-au-Prince lie urgent questions about civilian risks and long-term governance.",
-      "keyFacts": [
-        "President Nayib Bukele confirmed on Wednesday that Salvadoran forces attacked and destroyed the luxury mansion of gang leader Jeff Larose.",
-        "El Salvador deployed about 2,500 troops to Haiti following an attack on four Salvadoran soldiers on 18 October.",
-        "The strike follows a previous attack on 8 November targeting the residence of Wilson Joseph, leader of the 400 Mawozo gang.",
-        "Jeff Larose controls the community of Canaan north of Port-au-Prince and leads one of the country's most structured criminal organizations."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "According to Euronews, Salvadoran President Nayib Bukele confirmed on Wednesday that his forces launched an airstrike that destroyed the luxurious mansion of Jeff Larose, a prominent leader of Haiti's criminal underworld. Bukele published video footage on the social network X showing Jeff posing in front of his property, followed by Salvadoran helicopters approaching the structure and opening fire with subsequent columns of smoke rising from the site.",
-            "The operation occurred on the anniversary of the Battle of Vertières, an 1803 conflict that secured Haiti's independence from France. For now, authorities have not confirmed whether Larose was killed in the bombing or if he was inside the building at the time of the strike."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "The airstrike follows a similar operation on 8 November targeting the residence of Wilson Joseph, leader of the 400 Mawozo gang. Larose and Joseph have operated as key allies and primary criminal bosses in the capital. The military actions follow El Salvador's deployment of approximately 2,500 troops to Haiti last month, initiated after four Salvadoran soldiers were attacked and went missing on 18 October in gang-controlled territory.",
-            "In Port-au-Prince, the intervention has drawn vocal public support. Thousands of residents took to the streets for two consecutive days to celebrate the operation and chant Bukele's name, reflecting profound desperation amid prolonged gang violence."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "While public demonstrations in Haiti celebrate foreign intervention as deliverance, international analysts note significant structural risks that mainstream coverage frequently overlooks. According to Haiti expert Diego Da Rin of the International Crisis Group, Canaan is one of the country's most structured and territorially entrenched organizations.",
-            "The integration of attack helicopters and explosive drones significantly increases operational capabilities against gangs, but it simultaneously amplifies the threat to civilian populations caught in densely populated areas. Furthermore, military experts warn that destroying infrastructure does not equate to dismantling criminal networks, leaving a critical vacuum in holding retaken ground against potential reprisals."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "El Salvador gains considerable international visibility and projects hard power beyond its borders, cementing Bukele's standing as a formidable regional security actor. Conversely, traditional multilateral bodies and local Haitian governance structures are sidelined, underscoring the inability of domestic institutions to secure the state.",
-            "Ordinary residents of Port-au-Prince experience immediate relief from high-profile gang dominance, yet they continue to bear the physical and security costs of high-intensity kinetic operations conducted without transparent institutional oversight."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "Key indicators moving forward include the ability of foreign deployed troops to maintain territorial control without provoking catastrophic retaliatory cycles from gangs against vulnerable civilians. Observers will also monitor whether El Salvador's intervention prompts formal multilateral adjustments or further unilateral deployments in the Caribbean nation."
-          ]
-        }
-      ],
-      "tags": [
-        "Geopolitics",
-        "Haiti",
-        "El Salvador",
-        "Security",
-        "Latin America"
-      ],
-      "sources": [
-        {
-          "name": "Euronews",
-          "title": "Bukele confirms airstrike on Haitian gang leader Jeff's luxury mansion",
-          "url": "https://www.euronews.com/2026/11/18/bukele-confirms-airstrike-on-haitian-gang-leader-jeffs-luxury-mansion"
-        },
-        {
-          "name": "Euronews.com",
-          "title": "Bukele confirms airstrike on Haitian gang leader Jeff's luxury mansion",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYnhrSGJNNjBvSzFyWnZEd1hmZ2JLYkdlcFVDRGtvN1E0d2t3UVlKY1BlQ3psR00yTDhKc1lXYXRDVEVyNmRWNk1uakxyeHN0NHQ3ZW14TEhQZkJEY2ZaV29CWFZWaHo4X2xQaGdpSUVHdTRLU3pFT3VoRWdEY2NpSzRGMFhZbFNHN2VkVUEzbEJQY2g5bG8xVkMzckF6S1FIUW1hREluQXE?oc=5"
-        },
-        {
-          "name": "Al Jazeera",
-          "title": "Inside Bukele's military intervention in Haiti and the hidden risks of outsourced security (Al Jazeera)",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcDJnNXVQQzl6cnhNb0xyYUtBUjFZQXdiZG1IZEFrckpRamhEa29UOFV1enM0a0FmTWNvS0ZxZWtuMnVyT2prcE9QZlBISkhxejdHN25Xa2ZhODVnejkyUl9Jck9qeUl4QnBQZHdoR2Z1ZklWLU1sUjJ1SEtGMkdfcmFCdmFMYmJDNk5jTXotb1M2T2pUUEJTLXE2MjNqMEJEYmJLOFJHTVYzRjhfMl85dkZR0gG3AUFVX3lxTFBsdDR6RHNwOXUtclp1UnVVV3lBNm04WW83RjkxOGFKT0h4S3BpYXZxSm41cGZyaDdybUQ1NzdpdFdHdEZGZ2R1WkpMNUJnT3piQWtTeVFCUTVfMnlORUNOVHI1MG9TRFcxc3AzOHVFZjh3TWU0MGxiVzlndTNpX1RRU3JrM3JyWGhHUHJHNXQ1aW4wTHlUYWl6TVBLeklSMWgxeHRSbnVMNXRpbERrWmVXNUNGZjk2SQ?oc=5"
-        },
-        {
-          "name": "inkl",
-          "title": "Inside Bukele's military intervention in Haiti and the hidden risks of outsourced security (inkl)",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUDNUdEFrLVV0OEEtZkRnczBWaUhZQl91RW1Td2FsYk1RRkF3QmljNUhBTjRFU2ExVGFjWllwRzhub2VfVG9Va29PamVCSjZwSGUwMXQ1Qm1za1BQNm83TmV2X09zUk1hd244QWxtZWMzbUhwTnh3a1BvZndZZXdqOFlTMVBvTWRzUVVZeUtzdk05OFplNlpBR3lhUTdoNkNDbl9hR3NsSFV2VkEtM2Rta0R4UHI?oc=5"
-        }
-      ],
-      "wordCount": 465
-    },
-    "videoScript": {
-      "hook": "Salvadoran forces just launched an airstrike on a luxury Haitian mansion.",
-      "beats": [
-        "President Nayib Bukele confirmed the attack on the compound of gang leader Jeff Larose.",
-        "El Salvador has deployed 2,500 troops to Haiti following clashes in gang-controlled territory.",
-        "While citizens celebrate in the streets, experts warn that aerial bombings dramatically increase civilian risks."
-      ],
-      "close": "Read the full analysis at the link in our bio."
-    },
-    "rawImageUrl": "https://images.euronews.com/articles/stories/09/99/74/98/1200x675_cmsv2_808d4850-3a9c-54eb-b8ce-4bbe1e755de5-9997498.jpg",
-    "sourceVideo": {
-      "provider": "youtube",
-      "id": "U-ZLiv6QHMQ",
-      "title": "Bukele says Salvadoran troops demolished Haitian gang leader Jeff's mansion #Shorts",
-      "channel": "Voice Of oppress"
-    },
-    "status": "published",
-    "createdAt": "2026-11-19T05:32:19.979Z",
-    "cardImageUrl": "/news-cards/news-bbe5q8ctj-1795066339979.jpg",
-    "reelCoverUrl": "/news-cards/news-bbe5q8ctj-1795066340869-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-bbe5q8ctj-1795066341519-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/inside-bukele-s-military-intervention-haiti-5sf1/",
-    "publishedAt": "2026-11-19T05:36:31.064Z"
   }
 ]
