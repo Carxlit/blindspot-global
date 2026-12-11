@@ -369,9 +369,35 @@
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR1JuWmd4WHBZMUkyT2JFQTEyeFRtVFpVMVhnVk9rOFkyMlNMb3JYUDlWZzVWSTVSZ1F3azU0c2VhSUlQT0NyWHBDQjd4Si01dnFBMUFFQmhtandnMk45SXlhTFpPczRqQUxBZTE0VWNpZlR0dXlrVUtKSFp3RkZUOW5zczdqN2I4clYxaXdBNUNKaHZNMXVKWFA2MA?oc=5",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYUNlb1dYc19LdGlSS2NZbFNVQVZRaHk0V0hKN0prUlcxQkhzZDZManFxWDVDbkJ5M3paZ05rMy1TV09DeVF0bEo0aTJvMG5CSGVySl8zN3B4RlJHRVVSRGI3WEtBRjJ6clVhSGpoakVYTDNtMU1QYXU3bkhnTjVXQjg1NVNBY1BOOF94RjIxLWRNbWc?oc=5",
     "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
-    "https://www.dw.com/es/suman-20-los-muertos-en-bombardeo-a-disidentes-de-las-farc-en-colombia/a-80195801?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/suman-20-los-muertos-en-bombardeo-a-disidentes-de-las-farc-en-colombia/a-80195801?maca=spa-rss-sp-all-1122-rdf",
+    "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "DON MCLEAN SINGER OF AMERICAN PIE DIES AT 81",
+      "normalizedTokens": [
+        "don",
+        "mclean",
+        "singer",
+        "american",
+        "pie",
+        "dies"
+      ],
+      "date": "2026-12-11T07:17:01.577Z"
+    },
+    {
+      "title": "'American Pie' singer-songwriter Don McLean dies at 81",
+      "normalizedTokens": [
+        "american",
+        "pie",
+        "singer",
+        "songwriter",
+        "don",
+        "mclean",
+        "dies"
+      ],
+      "date": "2026-12-11T07:17:01.566Z"
+    },
     {
       "title": "UPDATE: COLOMBIAN AIRSTRIKE KILLS TWENTY FARC DISSIDENTS IN ANTIOQUIA",
       "normalizedTokens": [
@@ -7290,35 +7316,6 @@
         "debut"
       ],
       "date": "2026-11-19T03:08:16.702Z"
-    },
-    {
-      "title": "UKRAINE BYPASSES STARLINK LIMITS TO STRIKE KERCH BRIDGE",
-      "normalizedTokens": [
-        "ukraine",
-        "bypasses",
-        "starlink",
-        "limits",
-        "strike",
-        "kerch",
-        "bridge"
-      ],
-      "date": "2026-11-19T02:06:24.031Z"
-    },
-    {
-      "title": "Ukraine blew up Putin’s bridge using relay drones to bypass Starlink limits",
-      "normalizedTokens": [
-        "ukraine",
-        "blew",
-        "putin",
-        "bridge",
-        "using",
-        "relay",
-        "drones",
-        "bypass",
-        "starlink",
-        "limits"
-      ],
-      "date": "2026-11-19T02:06:24.029Z"
     }
   ]
 }
