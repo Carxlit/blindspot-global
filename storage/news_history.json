@@ -368,9 +368,36 @@
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR1JuWmd4WHBZMUkyT2JFQTEyeFRtVFpVMVhnVk9rOFkyMlNMb3JYUDlWZzVWSTVSZ1F3azU0c2VhSUlQT0NyWHBDQjd4Si01dnFBMUFFQmhtandnMk45SXlhTFpPczRqQUxBZTE0VWNpZlR0dXlrVUtKSFp3RkZUOW5zczdqN2I4clYxaXdBNUNKaHZNMXVKWFA2MA?oc=5",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYUNlb1dYc19LdGlSS2NZbFNVQVZRaHk0V0hKN0prUlcxQkhzZDZManFxWDVDbkJ5M3paZ05rMy1TV09DeVF0bEo0aTJvMG5CSGVySl8zN3B4RlJHRVVSRGI3WEtBRjJ6clVhSGpoakVYTDNtMU1QYXU3bkhnTjVXQjg1NVNBY1BOOF94RjIxLWRNbWc?oc=5",
-    "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+    "https://www.dw.com/es/suman-20-los-muertos-en-bombardeo-a-disidentes-de-las-farc-en-colombia/a-80195801?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "UPDATE: COLOMBIAN AIRSTRIKE KILLS TWENTY FARC DISSIDENTS IN ANTIOQUIA",
+      "normalizedTokens": [
+        "update",
+        "colombian",
+        "airstrike",
+        "kills",
+        "twenty",
+        "farc",
+        "dissidents",
+        "antioquia"
+      ],
+      "date": "2026-12-11T06:32:25.830Z"
+    },
+    {
+      "title": "Suman 20 los muertos en bombardeo a disidentes de las FARC en Colombia",
+      "normalizedTokens": [
+        "suman",
+        "muertos",
+        "bombardeo",
+        "disidentes",
+        "farc",
+        "colombia"
+      ],
+      "date": "2026-12-11T06:32:25.828Z"
+    },
     {
       "title": "AUSTRALIAN CYBER VULNERABILITY EXPOSED AS RETAIL INFRASTRUCTURE COLLAPSES",
       "normalizedTokens": [
@@ -7292,32 +7319,6 @@
         "limits"
       ],
       "date": "2026-11-19T02:06:24.029Z"
-    },
-    {
-      "title": "ANTHROPIC FOUNDERS SET FOR MULTIBILLION-DOLLAR WINDFALL IN PUBLIC DEBUT",
-      "normalizedTokens": [
-        "anthropic",
-        "founders",
-        "set",
-        "multibillion",
-        "dollar",
-        "windfall",
-        "public",
-        "debut"
-      ],
-      "date": "2026-11-19T01:03:01.074Z"
-    },
-    {
-      "title": "The seven Anthropic founders who are about to become multi-billionaires",
-      "normalizedTokens": [
-        "seven",
-        "anthropic",
-        "founders",
-        "become",
-        "multi",
-        "billionaires"
-      ],
-      "date": "2026-11-19T01:03:01.072Z"
     }
   ]
 }
