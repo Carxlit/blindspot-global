@@ -365,9 +365,37 @@
     "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
     "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSEJYaWotcWpRWktocWhJTzRlZmRWOUEwbnZHN0dWdkFJYjZWSnJOZ0VQazJzUjlyd3cyZDFzZ2VmeXFlNnIzdmVkcHBGSG1NY2ZBeTdSYWp1di16Unc4UlZPMmc4d3RkMkZ3OHVJWXktcEk2eXYzY1NEZjVXaWtxUEs1eUc4WnU5X1V5UXNRQkxQNkNkbTAzV0pXSkRCa1pEeDhBRXJzVHU3VTZmUmFHNnh1Yk1QMGtFT2ZlY3FyVEFOUzJpbmtaY1ZyS25kZTJxWlFB?oc=5",
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdW1jWEtwRldyQ01rM1B4bmROa216SFkyZHdGMHUtbkhGZmRfQVhyWm05SWNGUU1ad2lHYWFmUlVwbFZXTXFUd3dSNnd2dGhOSnI4UmZmWnhzQ25jRkFGQlVvYkhZUV9Db0gzVEJXWm5WYVZDdnJpdTlUR1lMY3c3YTF4MXJQbmNJS0ROczZRMTJmZmZJeWdjUjdKNkhFSm1vQmF4alR3Unc1REMtWVQ0bXJ4QTRzbjE0U1Q2NFpXajdxLXNFajltbE5BTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5"
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR1JuWmd4WHBZMUkyT2JFQTEyeFRtVFpVMVhnVk9rOFkyMlNMb3JYUDlWZzVWSTVSZ1F3azU0c2VhSUlQT0NyWHBDQjd4Si01dnFBMUFFQmhtandnMk45SXlhTFpPczRqQUxBZTE0VWNpZlR0dXlrVUtKSFp3RkZUOW5zczdqN2I4clYxaXdBNUNKaHZNMXVKWFA2MA?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "SENATE POISED TO PASS BILL TO AVOID SHUTDOWN",
+      "normalizedTokens": [
+        "senate",
+        "poised",
+        "pass",
+        "bill",
+        "avoid",
+        "shutdown"
+      ],
+      "date": "2026-12-11T03:19:59.121Z"
+    },
+    {
+      "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
+      "normalizedTokens": [
+        "senate",
+        "poised",
+        "pass",
+        "bill",
+        "avoid",
+        "shutdown",
+        "midnight",
+        "friday",
+        "deadline"
+      ],
+      "date": "2026-12-11T03:19:59.116Z"
+    },
     {
       "title": "MICROSOFT ISSUES EMERGENCY PATCH FOR CRITICAL ZERO DAY VULNERABILITY",
       "normalizedTokens": [
@@ -7294,33 +7322,6 @@
         "say"
       ],
       "date": "2026-11-18T23:05:19.362Z"
-    },
-    {
-      "title": "COREWAVE GAINS DESPITE NVIDIA FINANCING CAUTION",
-      "normalizedTokens": [
-        "corewave",
-        "gains",
-        "despite",
-        "nvidia",
-        "financing",
-        "caution"
-      ],
-      "date": "2026-11-18T12:21:22.526Z"
-    },
-    {
-      "title": "CoreWeave’s stock pops — even as Nvidia talks up a ‘disciplined’ approach to financing",
-      "normalizedTokens": [
-        "coreweave",
-        "stock",
-        "pops",
-        "even",
-        "nvidia",
-        "talks",
-        "disciplined",
-        "approach",
-        "financing"
-      ],
-      "date": "2026-11-18T12:21:22.524Z"
     }
   ]
 }

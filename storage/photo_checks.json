@@ -2138,5 +2138,10 @@
     "relevant": true,
     "reason": "The image displays a Microsoft logo alongside security warning symbols, directly illustrating a cybersecurity vulnerability and emergency patch.",
     "at": "2026-12-11T02:10:54.166Z"
+  },
+  "e94a63b3300386d2:6quw7gfyc": {
+    "relevant": true,
+    "reason": "The image depicts US senators standing at a press conference, which directly relates to a Senate funding bill and government shutdown story.",
+    "at": "2026-12-11T03:19:55.459Z"
   }
 }
