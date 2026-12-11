@@ -1,5 +1,99 @@
 [
   {
+    "slug": "fragility-australia-s-digital-infrastructure-under-azap",
+    "path": "news/fragility-australia-s-digital-infrastructure-under-azap/",
+    "title": "The fragility of Australia’s digital infrastructure under wave of cyber-attacks",
+    "headline": "AUSTRALIAN CYBER VULNERABILITY EXPOSED AS RETAIL INFRASTRUCTURE COLLAPSES",
+    "dek": "A cascading series of breaches has crippled major retailers and government departments, exposing deep systemic vulnerabilities. The government’s response highlights a growing gap between high-level policy rhetoric and operational reality.",
+    "category": "SECURITY & DEFENSE",
+    "sourceName": "BBC News",
+    "image": "img/fragility-australia-s-digital-infrastructure-under-azap.jpg",
+    "photo": "img/fragility-australia-s-digital-infrastructure-under-azap-foto.jpg",
+    "publishedAt": "2026-12-11T05:16:47.935Z",
+    "article": {
+      "slug": "fragility-australia-s-digital-infrastructure-under-azap",
+      "title": "The fragility of Australia’s digital infrastructure under wave of cyber-attacks",
+      "dek": "A cascading series of breaches has crippled major retailers and government departments, exposing deep systemic vulnerabilities. The government’s response highlights a growing gap between high-level policy rhetoric and operational reality.",
+      "keyFacts": [
+        "Woolworths remains offline for the fourth day after a breach impacting 14 million customer records.",
+        "The Attorney-General’s department confirmed a breach of the family dispute resolution register.",
+        "Bunnings identified a data breach involving 70,000 customers and suppliers.",
+        "Other impacted entities include NAB, Monash IVF, and Australia Post."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Australia is currently navigating a widespread cybersecurity crisis. Woolworths, the nation’s largest supermarket chain, has been forced to keep its online operations offline for four consecutive days following an initial breach of 14 million customer records. The outage has disrupted retail logistics, forcing competitors like Coles to implement online waiting rooms to manage the surge in redirected traffic.",
+            "Beyond the retail sector, the breach has reached the core of the state. The Attorney-General’s department confirmed that personal details from the family dispute resolution register were compromised. Simultaneously, DIY chain Bunnings and financial giant NAB have reported their own security failures, signaling a systemic vulnerability across both public and private sectors."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Prime Minister Anthony Albanese has publicly defended the government's response, claiming that national systems are working well. Speaking in Sydney, the Prime Minister emphasized that Australia is not alone in facing this surge, attributing much of the current threat environment to the rapid, unchecked development of AI.",
+            "Albanese is scheduled to meet with leaders from Anthropic, Google, and OpenAI at the upcoming G20 summit in Miami. He intends to push these firms to ensure their technologies do not facilitate such attacks, positioning Australia as a leader in global AI guardrails."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "The government’s pivot to international AI regulation serves a convenient narrative, yet it obscures a more immediate failure. While the focus remains on future-facing tech regulation, the current wave of attacks exploits fundamental flaws in legacy infrastructure and data management that existed long before the current AI boom.",
+            "By framing the crisis as an external technological phenomenon that requires global oversight, the administration avoids a direct accounting of why domestic digital hygiene has proven so inadequate. The focus on the G20 serves to externalize the problem, diverting attention from the lack of robust, localized defensive systems."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The clear losers in this situation are the millions of Australians whose personal data has been exposed, alongside the retail sector, which is suffering significant operational losses during the critical pre-Christmas period. The government, conversely, is attempting to position itself as a global leader in AI ethics, potentially gaining diplomatic capital at the G20 at the expense of addressing the immediate, tangible failure at home."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "The upcoming G20 summit will be the testing ground for the Prime Minister’s diplomatic strategy. Observers should monitor whether the government can shift from rhetorical posturing to tangible legislative action that mandates higher security standards for private companies handling sensitive data. Without a change in domestic policy, the current wave of attacks may be the new normal."
+          ]
+        }
+      ],
+      "tags": [
+        "Cybersecurity",
+        "Australia",
+        "Infrastructure",
+        "DataPrivacy",
+        "Geopolitics"
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "PM reassures Australians as cyber-attack targets government and retail giant stays offline",
+          "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Howl.Link",
+          "title": "PM reassures Australians as cyber-attack targets government and retail giant stays offline",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1FUkJvaFdUMllJbjZSUGY2N0pLZ21NMHp4bWE3UjNhLU9MY0xycXVGRk5EV0FHQmJUTEM4?oc=5"
+        },
+        {
+          "name": "AOL.com",
+          "title": "Australia warns of ‘new era’ in cyberattacks as 11 companies affected and Woolworths site still down",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYk5sN1cyRG9GMTUxdkR4NWd3SHowRE5jZVdTMzBYZk5XNl9fc25Pa0NRTHo4N0Nqdld2MWFJV2NVUGo3WmRnaXU0Q2VHZW1NSWRmSTNocVBoUkFwcHBPUS11UlRzcHRtYTFXbk12OFBPVE45LS0wdjRDYnZWRElsOFlQQWZOQQ?oc=5"
+        },
+        {
+          "name": "BBC",
+          "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xMkc2eEZtN0JnSm5oUTBwWkpDZmwxRS1oT0czRUROdERZd1BTblhLcWdOT0gxbDhodjE4MHRkdjVuZDNFeUh3U3VqSkdUNTJ0T2FnVFpPa3N3Wm8?oc=5"
+        },
+        {
+          "name": "SMH.com.au",
+          "title": "A supermarket, Australia Post and a big four bank: Why this spate of cyberattacks is different",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLUpvNkV0V1YtQ0kyX2U3Q29BZ3ltNGZEMVdPVWx5aHJzcFlXZlhtcWFaZE13T1VVVmhFRVVnZ3FsbDRRY3BBcUlLYW1pYWlpX3FqSjVyTU8xdGEwel9qTVdwWUFjVjZuT0duN1Foa0x4MFNKVVJ2U3BsVHhWRG5IRVRRRFRsZmk2bGZvZV9JeVZrdW41WnBTLUlSNFF5XzZLUk40bkVJLUhXREdySXRtTjVKSGZyNmY1SnlXYmpLX2xTU1R5Z3FJYk1icERJSDJBSjNWY1V4TlhveWdwWktXVg?oc=5"
+        }
+      ],
+      "wordCount": 448
+    },
+    "blindSpot": "The government's focus on AI regulation at the G20 masks a failure in basic digital hygiene and legacy infrastructure resilience. By framing the crisis through the lens of AI guardrails, the administration deflects from the immediate operational collapse of the nation's supply chain and public trust."
+  },
+  {
     "slug": "microsoft-deploys-emergency-security-fix-contain-lplq",
     "path": "news/microsoft-deploys-emergency-security-fix-contain-lplq/",
     "title": "Microsoft Deploys Emergency Security Fix to Contain Active Zero-Day Exploitation",

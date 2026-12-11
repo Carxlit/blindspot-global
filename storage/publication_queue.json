@@ -24744,5 +24744,143 @@
       }
     },
     "publishedAt": "2026-12-11T05:06:48.385Z"
+  },
+  {
+    "id": "queue-1796966208089-s5njg",
+    "news": {
+      "id": "wwlkiohmf",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss",
+      "originalTitle": "PM reassures Australians as cyber-attack targets government and retail giant stays offline",
+      "sourceName": "BBC News",
+      "category": "SECURITY & DEFENSE",
+      "urgencyScore": 88,
+      "headline": "AUSTRALIAN CYBER VULNERABILITY EXPOSED AS RETAIL INFRASTRUCTURE COLLAPSES",
+      "subHeadline": "Prime Minister Anthony Albanese faces mounting pressure as simultaneous breaches hit Woolworths, the Attorney-General's department, and major financial institutions.",
+      "blindSpotAngle": "The government's focus on AI regulation at the G20 masks a failure in basic digital hygiene and legacy infrastructure resilience. By framing the crisis through the lens of AI guardrails, the administration deflects from the immediate operational collapse of the nation's supply chain and public trust.",
+      "facebookPost": "The Australian government is projecting confidence in the face of a cascading series of cyber-attacks that have crippled Woolworths, compromised the Attorney-General’s department, and impacted major institutions like NAB and Australia Post. While Prime Minister Anthony Albanese insists that national infrastructure is resilient and world-class, the reality for millions of shoppers is a paralyzed retail sector and stolen data.\n\nThe blind spot here is the disconnect between state-level rhetoric on AI governance and the granular failure to protect basic enterprise networks. Is the government’s focus on international AI summits merely a distraction from internal systemic fragility?\n\nHow can a nation claim to be at the forefront of digital security when its largest retail and legal databases remain fundamentally exposed?\n\nSource: BBC News\n\n#CyberSecurity #Australia #Blindspot",
+      "telegramPost": "<b>AUSTRALIAN CYBER VULNERABILITY EXPOSED AS RETAIL INFRASTRUCTURE COLLAPSES</b>\n\n• <b>What happened:</b> Australia’s largest supermarket, Woolworths, remains offline for the fourth day following a breach involving 14 million customer records, while the Attorney-General’s department and other major entities report simultaneous cyber-attacks.\n• <b>Why it matters:</b> The scale of these breaches reveals a systemic inability to safeguard critical commercial and governmental data, threatening the stability of the national supply chain.\n• <b>What is next:</b> Prime Minister Albanese is set to pressure AI leaders at the G20, yet the immediate crisis remains an operational failure in defensive cybersecurity infrastructure.",
+      "linkedInPost": "The ongoing series of cyber-attacks across Australia—impacting Woolworths, the Attorney-General’s department, and major financial institutions—is more than a series of isolated incidents. It represents a critical stress test for national infrastructure resilience. While the government pivots toward global AI regulatory frameworks, the immediate economic reality is a disruption of retail operations and a compromise of sensitive citizen data. For investors and stakeholders, this signals a need to re-evaluate the cyber-risk profile of the Australian market, as legacy systems struggle to match the sophistication of current threat actors.\n\nSource: BBC News\n\n#RiskManagement #CyberSecurity #Blindspot",
+      "blueskyPost": "Australia's government touts AI guardrails while its largest supermarket and legal databases fall to cyber-attacks. Distraction or policy failure? #CyberSecurity #Blindspot",
+      "copies": {
+        "facebook": "The Australian government is projecting confidence in the face of a cascading series of cyber-attacks that have crippled Woolworths, compromised the Attorney-General’s department, and impacted major institutions like NAB and Australia Post. While Prime Minister Anthony Albanese insists that national infrastructure is resilient and world-class, the reality for millions of shoppers is a paralyzed retail sector and stolen data.\n\nThe blind spot here is the disconnect between state-level rhetoric on AI governance and the granular failure to protect basic enterprise networks. Is the government’s focus on international AI summits merely a distraction from internal systemic fragility?\n\nHow can a nation claim to be at the forefront of digital security when its largest retail and legal databases remain fundamentally exposed? #CyberSecurity #Australia #Blindspot",
+        "telegram": "<b>AUSTRALIAN CYBER VULNERABILITY EXPOSED AS RETAIL INFRASTRUCTURE COLLAPSES</b>\n\n• <b>What happened:</b> Australia’s largest supermarket, Woolworths, remains offline for the fourth day following a breach involving 14 million customer records, while the Attorney-General’s department and other major entities report simultaneous cyber-attacks.\n• <b>Why it matters:</b> The scale of these breaches reveals a systemic inability to safeguard critical commercial and governmental data, threatening the stability of the national supply chain.\n• <b>What is next:</b> Prime Minister Albanese is set to pressure AI leaders at the G20, yet the immediate crisis remains an operational failure in defensive cybersecurity infrastructure.",
+        "bluesky": "Australia's government touts AI guardrails while its largest supermarket and legal databases fall to cyber-attacks. Distraction or policy failure? #CyberSecurity #Blindspot",
+        "linkedIn": "The ongoing series of cyber-attacks across Australia—impacting Woolworths, the Attorney-General’s department, and major financial institutions—is more than a series of isolated incidents. It represents a critical stress test for national infrastructure resilience. While the government pivots toward global AI regulatory frameworks, the immediate economic reality is a disruption of retail operations and a compromise of sensitive citizen data. For investors and stakeholders, this signals a need to re-evaluate the cyber-risk profile of the Australian market, as legacy systems struggle to match the sophistication of current threat actors. #RiskManagement #CyberSecurity #Blindspot"
+      },
+      "article": {
+        "slug": "fragility-australia-s-digital-infrastructure-under-azap",
+        "title": "The fragility of Australia’s digital infrastructure under wave of cyber-attacks",
+        "dek": "A cascading series of breaches has crippled major retailers and government departments, exposing deep systemic vulnerabilities. The government’s response highlights a growing gap between high-level policy rhetoric and operational reality.",
+        "keyFacts": [
+          "Woolworths remains offline for the fourth day after a breach impacting 14 million customer records.",
+          "The Attorney-General’s department confirmed a breach of the family dispute resolution register.",
+          "Bunnings identified a data breach involving 70,000 customers and suppliers.",
+          "Other impacted entities include NAB, Monash IVF, and Australia Post."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "Australia is currently navigating a widespread cybersecurity crisis. Woolworths, the nation’s largest supermarket chain, has been forced to keep its online operations offline for four consecutive days following an initial breach of 14 million customer records. The outage has disrupted retail logistics, forcing competitors like Coles to implement online waiting rooms to manage the surge in redirected traffic.",
+              "Beyond the retail sector, the breach has reached the core of the state. The Attorney-General’s department confirmed that personal details from the family dispute resolution register were compromised. Simultaneously, DIY chain Bunnings and financial giant NAB have reported their own security failures, signaling a systemic vulnerability across both public and private sectors."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "Prime Minister Anthony Albanese has publicly defended the government's response, claiming that national systems are working well. Speaking in Sydney, the Prime Minister emphasized that Australia is not alone in facing this surge, attributing much of the current threat environment to the rapid, unchecked development of AI.",
+              "Albanese is scheduled to meet with leaders from Anthropic, Google, and OpenAI at the upcoming G20 summit in Miami. He intends to push these firms to ensure their technologies do not facilitate such attacks, positioning Australia as a leader in global AI guardrails."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "The government’s pivot to international AI regulation serves a convenient narrative, yet it obscures a more immediate failure. While the focus remains on future-facing tech regulation, the current wave of attacks exploits fundamental flaws in legacy infrastructure and data management that existed long before the current AI boom.",
+              "By framing the crisis as an external technological phenomenon that requires global oversight, the administration avoids a direct accounting of why domestic digital hygiene has proven so inadequate. The focus on the G20 serves to externalize the problem, diverting attention from the lack of robust, localized defensive systems."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "The clear losers in this situation are the millions of Australians whose personal data has been exposed, alongside the retail sector, which is suffering significant operational losses during the critical pre-Christmas period. The government, conversely, is attempting to position itself as a global leader in AI ethics, potentially gaining diplomatic capital at the G20 at the expense of addressing the immediate, tangible failure at home."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "The upcoming G20 summit will be the testing ground for the Prime Minister’s diplomatic strategy. Observers should monitor whether the government can shift from rhetorical posturing to tangible legislative action that mandates higher security standards for private companies handling sensitive data. Without a change in domestic policy, the current wave of attacks may be the new normal."
+            ]
+          }
+        ],
+        "tags": [
+          "Cybersecurity",
+          "Australia",
+          "Infrastructure",
+          "DataPrivacy",
+          "Geopolitics"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "PM reassures Australians as cyber-attack targets government and retail giant stays offline",
+            "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "Howl.Link",
+            "title": "PM reassures Australians as cyber-attack targets government and retail giant stays offline",
+            "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1FUkJvaFdUMllJbjZSUGY2N0pLZ21NMHp4bWE3UjNhLU9MY0xycXVGRk5EV0FHQmJUTEM4?oc=5"
+          },
+          {
+            "name": "AOL.com",
+            "title": "Australia warns of ‘new era’ in cyberattacks as 11 companies affected and Woolworths site still down",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYk5sN1cyRG9GMTUxdkR4NWd3SHowRE5jZVdTMzBYZk5XNl9fc25Pa0NRTHo4N0Nqdld2MWFJV2NVUGo3WmRnaXU0Q2VHZW1NSWRmSTNocVBoUkFwcHBPUS11UlRzcHRtYTFXbk12OFBPVE45LS0wdjRDYnZWRElsOFlQQWZOQQ?oc=5"
+          },
+          {
+            "name": "BBC",
+            "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xMkc2eEZtN0JnSm5oUTBwWkpDZmwxRS1oT0czRUROdERZd1BTblhLcWdOT0gxbDhodjE4MHRkdjVuZDNFeUh3U3VqSkdUNTJ0T2FnVFpPa3N3Wm8?oc=5"
+          },
+          {
+            "name": "SMH.com.au",
+            "title": "A supermarket, Australia Post and a big four bank: Why this spate of cyberattacks is different",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPLUpvNkV0V1YtQ0kyX2U3Q29BZ3ltNGZEMVdPVWx5aHJzcFlXZlhtcWFaZE13T1VVVmhFRVVnZ3FsbDRRY3BBcUlLYW1pYWlpX3FqSjVyTU8xdGEwel9qTVdwWUFjVjZuT0duN1Foa0x4MFNKVVJ2U3BsVHhWRG5IRVRRRFRsZmk2bGZvZV9JeVZrdW41WnBTLUlSNFF5XzZLUk40bkVJLUhXREdySXRtTjVKSGZyNmY1SnlXYmpLX2xTU1R5Z3FJYk1icERJSDJBSjNWY1V4TlhveWdwWktXVg?oc=5"
+          }
+        ],
+        "wordCount": 448
+      },
+      "videoScript": {
+        "hook": "Australia is facing a massive wave of cyber-attacks, but is the government looking away?",
+        "beats": [
+          "Woolworths has been offline for 4 days after a breach compromised the data of 14 million customers.",
+          "The Attorney-General's department and major banks are also under fire as the country struggles to contain the damage.",
+          "While the Prime Minister focuses on AI regulation at the G20, the real issue is a failure of basic digital security."
+        ],
+        "close": "Read the full analysis at the link in our bio."
+      },
+      "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/034f/live/bf69fbd0-f50d-11f1-8182-3d078ed85d92.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-11T05:16:45.087Z",
+      "cardImageUrl": "/news-cards/news-wwlkiohmf-1796966205088.jpg",
+      "reelCoverUrl": "/news-cards/news-wwlkiohmf-1796966206122-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-wwlkiohmf-1796966206799-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/fragility-australia-s-digital-infrastructure-under-azap/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-11T05:16:48.089Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-11T05:16:48.089Z",
+    "isBreaking": true
   }
 ]

@@ -367,9 +367,39 @@
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdW1jWEtwRldyQ01rM1B4bmROa216SFkyZHdGMHUtbkhGZmRfQVhyWm05SWNGUU1ad2lHYWFmUlVwbFZXTXFUd3dSNnd2dGhOSnI4UmZmWnhzQ25jRkFGQlVvYkhZUV9Db0gzVEJXWm5WYVZDdnJpdTlUR1lMY3c3YTF4MXJQbmNJS0ROczZRMTJmZmZJeWdjUjdKNkhFSm1vQmF4alR3Unc1REMtWVQ0bXJ4QTRzbjE0U1Q2NFpXajdxLXNFajltbE5BTQ?oc=5",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOR1JuWmd4WHBZMUkyT2JFQTEyeFRtVFpVMVhnVk9rOFkyMlNMb3JYUDlWZzVWSTVSZ1F3azU0c2VhSUlQT0NyWHBDQjd4Si01dnFBMUFFQmhtandnMk45SXlhTFpPczRqQUxBZTE0VWNpZlR0dXlrVUtKSFp3RkZUOW5zczdqN2I4clYxaXdBNUNKaHZNMXVKWFA2MA?oc=5",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYUNlb1dYc19LdGlSS2NZbFNVQVZRaHk0V0hKN0prUlcxQkhzZDZManFxWDVDbkJ5M3paZ05rMy1TV09DeVF0bEo0aTJvMG5CSGVySl8zN3B4RlJHRVVSRGI3WEtBRjJ6clVhSGpoakVYTDNtMU1QYXU3bkhnTjVXQjg1NVNBY1BOOF94RjIxLWRNbWc?oc=5"
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYUNlb1dYc19LdGlSS2NZbFNVQVZRaHk0V0hKN0prUlcxQkhzZDZManFxWDVDbkJ5M3paZ05rMy1TV09DeVF0bEo0aTJvMG5CSGVySl8zN3B4RlJHRVVSRGI3WEtBRjJ6clVhSGpoakVYTDNtMU1QYXU3bkhnTjVXQjg1NVNBY1BOOF94RjIxLWRNbWc?oc=5",
+    "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "AUSTRALIAN CYBER VULNERABILITY EXPOSED AS RETAIL INFRASTRUCTURE COLLAPSES",
+      "normalizedTokens": [
+        "australian",
+        "cyber",
+        "vulnerability",
+        "exposed",
+        "retail",
+        "infrastructure",
+        "collapses"
+      ],
+      "date": "2026-12-11T05:16:48.103Z"
+    },
+    {
+      "title": "PM reassures Australians as cyber-attack targets government and retail giant stays offline",
+      "normalizedTokens": [
+        "reassures",
+        "australians",
+        "cyber",
+        "attack",
+        "targets",
+        "government",
+        "retail",
+        "giant",
+        "stays",
+        "offline"
+      ],
+      "date": "2026-12-11T05:16:48.101Z"
+    },
     {
       "title": "MODERATE EARTHQUAKE STRIKES VENEZUELA SPARKING FRESH PUBLIC PANIC",
       "normalizedTokens": [
@@ -7288,39 +7318,6 @@
         "billionaires"
       ],
       "date": "2026-11-19T01:03:01.072Z"
-    },
-    {
-      "title": "IRAN LAUNCHES REGIONAL RETALIATION AMID ESCALATING MIDDLE EAST CONFLICT",
-      "normalizedTokens": [
-        "iran",
-        "launches",
-        "regional",
-        "retaliation",
-        "escalating",
-        "middle",
-        "east",
-        "conflict"
-      ],
-      "date": "2026-11-19T00:09:45.263Z"
-    },
-    {
-      "title": "Nueva escalada en Medio Oriente: Irán ataca a Kuwait y Baréin tras bombardeo de Estados Unidos en la isla de Qeshm",
-      "normalizedTokens": [
-        "nueva",
-        "escalada",
-        "medio",
-        "oriente",
-        "iran",
-        "ataca",
-        "kuwait",
-        "barein",
-        "bombardeo",
-        "estados",
-        "unidos",
-        "isla",
-        "qeshm"
-      ],
-      "date": "2026-11-19T00:09:45.259Z"
     }
   ]
 }
