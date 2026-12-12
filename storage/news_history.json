@@ -381,9 +381,40 @@
     "https://www.dw.com/es/dos-muertos-y-un-herido-en-tiroteo-en-un-centro-islámico-en-ee-uu/a-80206290?maca=spa-rss-sp-all-1122-rdf",
     "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss",
-    "https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-rdf"
+    "https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-rdf",
+    "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war"
   ],
   "processedSignatures": [
+    {
+      "title": "TRUMP URGES ZELENSKY MOSCOW TALKS AMID RUSSIAN ESCALATION",
+      "normalizedTokens": [
+        "trump",
+        "urges",
+        "zelensky",
+        "moscow",
+        "talks",
+        "russian",
+        "escalation"
+      ],
+      "date": "2026-12-12T23:05:07.466Z"
+    },
+    {
+      "title": "Trump claims Putin 'will stop' escalating Ukraine war, urges Zelensky to go to Moscow for talks",
+      "normalizedTokens": [
+        "trump",
+        "claims",
+        "putin",
+        "stop",
+        "escalating",
+        "ukraine",
+        "war",
+        "urges",
+        "zelensky",
+        "moscow",
+        "talks"
+      ],
+      "date": "2026-12-12T23:05:07.463Z"
+    },
     {
       "title": "EXPLOSION AT SERBIAN DEFENSE PLANT INJURES HUNDREDS NEAR BELGRADE",
       "normalizedTokens": [
@@ -7308,33 +7339,6 @@
         "ucraniana"
       ],
       "date": "2026-11-20T07:03:44.752Z"
-    },
-    {
-      "title": "CINCINNATI HIPPO FIONA DIES AFTER SWALLOWING VISITOR HAT",
-      "normalizedTokens": [
-        "cincinnati",
-        "hippo",
-        "fiona",
-        "dies",
-        "swallowing",
-        "visitor",
-        "hat"
-      ],
-      "date": "2026-11-20T05:47:07.236Z"
-    },
-    {
-      "title": "Cincinnati's famous hippo Fiona dies after eating visitor's hat",
-      "normalizedTokens": [
-        "cincinnati",
-        "famous",
-        "hippo",
-        "fiona",
-        "dies",
-        "eating",
-        "visitor",
-        "hat"
-      ],
-      "date": "2026-11-20T05:47:07.235Z"
     }
   ]
 }
