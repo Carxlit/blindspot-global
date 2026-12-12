@@ -380,9 +380,38 @@
     "https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-rdf",
     "https://www.dw.com/es/dos-muertos-y-un-herido-en-tiroteo-en-un-centro-islámico-en-ee-uu/a-80206290?maca=spa-rss-sp-all-1122-rdf",
     "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss"
+    "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss",
+    "https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "EXPLOSION AT SERBIAN DEFENSE PLANT INJURES HUNDREDS NEAR BELGRADE",
+      "normalizedTokens": [
+        "explosion",
+        "serbian",
+        "defense",
+        "plant",
+        "injures",
+        "hundreds",
+        "near",
+        "belgrade"
+      ],
+      "date": "2026-12-12T11:09:11.310Z"
+    },
+    {
+      "title": "Several killed, hundreds hurt by blast at Serbian explosives factory",
+      "normalizedTokens": [
+        "several",
+        "killed",
+        "hundreds",
+        "hurt",
+        "blast",
+        "serbian",
+        "explosives",
+        "factory"
+      ],
+      "date": "2026-12-12T11:09:11.307Z"
+    },
     {
       "title": "UPDATE: MILWAUKEE MOSQUE ATTACK IDENTIFIED AS NEO-NAZI EXTREMISM",
       "normalizedTokens": [
@@ -7306,33 +7335,6 @@
         "hat"
       ],
       "date": "2026-11-20T05:47:07.235Z"
-    },
-    {
-      "title": "UPDATE: HAITIAN FORCES KILL 34 IN MARTISSANT OFFENSIVE",
-      "normalizedTokens": [
-        "update",
-        "haitian",
-        "forces",
-        "kill",
-        "martissant",
-        "offensive"
-      ],
-      "date": "2026-11-20T05:02:23.772Z"
-    },
-    {
-      "title": "Major anti-gang offensive in Haiti kills 34 suspected gang members",
-      "normalizedTokens": [
-        "major",
-        "anti",
-        "gang",
-        "offensive",
-        "haiti",
-        "kills",
-        "suspected",
-        "gang",
-        "members"
-      ],
-      "date": "2026-11-20T05:02:23.770Z"
     }
   ]
 }

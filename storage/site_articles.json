@@ -1,5 +1,89 @@
 [
   {
+    "slug": "serbian-defense-factory-explosion-exposes-vulnerabilities-05rd",
+    "path": "news/serbian-defense-factory-explosion-exposes-vulnerabilities-05rd/",
+    "title": "Serbian Defense Factory Explosion Exposes Vulnerabilities in Regional Energetics Production",
+    "headline": "EXPLOSION AT SERBIAN DEFENSE PLANT INJURES HUNDREDS NEAR BELGRADE",
+    "dek": "A catastrophic blast at the Prva Iskra plant near Belgrade injured roughly 700 people. The incident reveals critical operational strains on Eastern Europe's defense manufacturing infrastructure.",
+    "category": "SECURITY & DEFENSE",
+    "sourceName": "DW News",
+    "image": "img/serbian-defense-factory-explosion-exposes-vulnerabilities-05rd.jpg",
+    "photo": "img/serbian-defense-factory-explosion-exposes-vulnerabilities-05rd-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "Om9sJYiJo1A",
+      "title": "Serbian explosives factory blast triggers fires and widespread damage",
+      "channel": "Kanal13",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-12T11:09:11.092Z",
+    "article": {
+      "slug": "serbian-defense-factory-explosion-exposes-vulnerabilities-05rd",
+      "title": "Serbian Defense Factory Explosion Exposes Vulnerabilities in Regional Energetics Production",
+      "dek": "A catastrophic blast at the Prva Iskra plant near Belgrade injured roughly 700 people. The incident reveals critical operational strains on Eastern Europe's defense manufacturing infrastructure.",
+      "keyFacts": [
+        "The explosion occurred around 3:30 a.m. local time at the Prva Iskra factory warehouse in Barić, 18 miles from Belgrade.",
+        "Approximately 700 people were injured, and one firefighter was reported killed in the aftermath.",
+        "Authorities declared a state of emergency in Obrenovac and ordered the complete evacuation of Barić.",
+        "Company director Stanoje Biocanin confirmed the initial blast happened in a building used for automated explosives drying."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to reports from state broadcaster RTS and emergency officials, a massive blast struck the Prva Iskra military explosives facility in Barić at approximately 3:30 a.m. local time. Luka Causic, head of the Interior Ministry's emergency department, stated that a powerful initial blast triggered a series of secondary detonations across the industrial complex.",
+            "The fire rapidly spread to an adjacent factory and a parking area packed with transport trucks. Local authorities declared a state of emergency across the Obrenovac municipality, ordering the immediate evacuation of Barić residents into temporary shelter facilities in nearby schools while advising remaining citizens to seal windows against toxic smoke."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Located 18 miles southwest of Belgrade, the Prva Iskra facility is a key manufacturer of high-powered explosives for defense applications. Defense Minister Bratislav Gasic confirmed that only a small shift of workers was inside the plant at the time of the late-night detonation.",
+            "Company director Stanoje Biocanin indicated that the blast originated in a structure designated for drying high explosives via an automated system designed to operate securely. Debris thrown from the initial explosion impacted surrounding structures, setting off secondary detonations."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Mainstream coverage has focused primarily on emergency response efforts and equipment failure hypotheses. However, the broader structural issue lies in the operational intensity forced upon Balkan defense facilities amid high global demand for military energetics and raw explosive precursor materials.",
+            "Operating near maximum capacity for prolonged periods increases thermal and mechanical wear on specialized processing equipment. The complete disruption of Prva Iskra's drying and storage units removes an irreplaceable source of high explosives from the European market, exposing how thin the region's industrial defense buffer really is."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Serbia's domestic defense sector suffers a severe loss of export capacity and capital, while municipal authorities in Obrenovac bear significant immediate emergency recovery costs.",
+            "Conversely, competing chemical energetics suppliers in Western Europe and Asia stand to capture redirected procurement orders as defense contractors scramble to secure alternative sources of high-powered explosive materials."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Emergency crews continue efforts to isolate remaining fires before they reach primary storage bunkers holding bulk explosive charges. The City Institute of Public Health is currently monitoring air quality levels across the Belgrade metropolitan perimeter for chemical combustion residue.",
+            "A formal state investigation will determine whether mechanical failure, operator oversight, or structural strain caused the primary drying unit to detonate."
+          ]
+        }
+      ],
+      "tags": [
+        "Serbia",
+        "Defense Industry",
+        "Barić",
+        "Prva Iskra",
+        "Supply Chain",
+        "Security"
+      ],
+      "sources": [
+        {
+          "name": "DW News",
+          "title": "Several killed, hundreds hurt by blast at Serbian explosives factory",
+          "url": "https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-rdf"
+        }
+      ],
+      "wordCount": 410
+    },
+    "blindSpot": "While official accounts focus on failures in an automated drying process, the disaster strikes a critical node in Eastern Europe's defense supply chain. Serbia's military chemical sector has operated under intense operational strain to meet global demand, leaving industrial safety infrastructure vulnerable to catastrophic systemic failure."
+  },
+  {
     "slug": "milwaukee-mosque-shooting-exposes-systemic-vulnerabilities-5t8r",
     "path": "news/milwaukee-mosque-shooting-exposes-systemic-vulnerabilities-5t8r/",
     "title": "Milwaukee Mosque Shooting Exposes Systemic Vulnerabilities in Religious Infrastructure Defense",

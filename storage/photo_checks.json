@@ -2223,5 +2223,15 @@
     "relevant": true,
     "reason": "The image shows police officers stationed outside the Milwaukee Islamic Dawa Center, directly relevant to a shooting at a Milwaukee mosque.",
     "at": "2026-12-12T06:17:13.110Z"
+  },
+  "c67433bbc58af8c0:p5a17tv3m": {
+    "relevant": false,
+    "reason": "The image shows war damage to an industrial site in Ukraine, not a defense plant near Belgrade, Serbia.",
+    "at": "2026-12-12T11:08:51.538Z"
+  },
+  "4174b5e50932a4ea:p5a17tv3m": {
+    "relevant": true,
+    "reason": "The image shows heavy smoke rising from a damaged facility site following an explosion.",
+    "at": "2026-12-12T11:09:07.815Z"
   }
 }
