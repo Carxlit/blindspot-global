@@ -1,5 +1,108 @@
 [
   {
+    "slug": "milwaukee-mosque-attacker-identified-19-year-old-neo-nazi-w3sl",
+    "path": "news/milwaukee-mosque-attacker-identified-19-year-old-neo-nazi-w3sl/",
+    "title": "UPDATE: Milwaukee Mosque Attacker Identified as 19-Year-Old Neo-Nazi Livestreaming Assault",
+    "headline": "UPDATE: MILWAUKEE MOSQUE ATTACK IDENTIFIED AS NEO-NAZI EXTREMISM",
+    "dek": "Police identified the gunman who killed 21-year-old David Alston at the Islamic Dawa Center as Kaiden Fitterer. The 19-year-old wore a swastika, posted extremist rants on Telegram, and was stopped by an armed bystander.",
+    "category": "SECURITY & DEFENSE",
+    "sourceName": "BBC News",
+    "image": "img/milwaukee-mosque-attacker-identified-19-year-old-neo-nazi-w3sl.jpg",
+    "photo": "img/milwaukee-mosque-attacker-identified-19-year-old-neo-nazi-w3sl-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "MngfYvwnPW0",
+      "title": "Milwaukee Mosque Shooting Kills 1, Gunman Dead",
+      "channel": "Daily News Explained",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-12T02:57:43.798Z",
+    "article": {
+      "slug": "milwaukee-mosque-attacker-identified-19-year-old-neo-nazi-w3sl",
+      "title": "UPDATE: Milwaukee Mosque Attacker Identified as 19-Year-Old Neo-Nazi Livestreaming Assault",
+      "dek": "Police identified the gunman who killed 21-year-old David Alston at the Islamic Dawa Center as Kaiden Fitterer. The 19-year-old wore a swastika, posted extremist rants on Telegram, and was stopped by an armed bystander.",
+      "keyFacts": [
+        "The gunman was identified as 19-year-old Kaiden Fitterer from Edgerton, Wisconsin.",
+        "Fitterer wore body armor displaying a swastika and livestreamed the attack on Telegram.",
+        "The attack resulted in the death of 21-year-old David Alston and left another individual wounded.",
+        "An armed individual on scene engaged and fatally shot Fitterer, preventing further casualties at about 13:15 local time."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Law enforcement officials in Milwaukee have released crucial updates regarding Friday's fatal shooting at the Islamic Dawa Center. Authorities identified the gunman as 19-year-old Kaiden Fitterer, hailing from Edgerton, Wisconsin, located approximately 70 miles east of Milwaukee. Dressed in body armor displaying a swastika, Fitterer opened fire outside the mosque at approximately 13:15 local time (19:15 GMT) during afternoon prayer services.",
+            "According to Milwaukee Police Chief Jeffrey Norman, Fitterer injured one person and fatally shot 21-year-old David Alston. The violent rampage was halted when an armed individual at the scene intervened and engaged the suspect. Fitterer was transferred to a local hospital where he later succumbed to gunshot wounds."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The update confirms that the assault was an explicit act of targeted ideological violence against the local Muslim community. Federal and municipal investigators confirmed that Fitterer posted extremist neo-Nazi manifestos online and shared a link to a live video feed of the assault via Telegram.",
+            "Public officials, including Michigan Senator-elect Abdul El-Sayed, publicly commended the armed civilian—reported by some sources to be a security guard—whose quick tactical response contained the assailant before additional worshippers inside the center could be targeted."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While initial reports focused on the immediate tactical resolution of the shooting, the systemic failure precedes the first gunshot. Unmoderated channels on messaging platforms such as Telegram continue to act as operational hubs for self-radicalized lone actors. Fitterer was able to acquire tactical gear, assemble multiple firearms, and schedule a public broadcast of mass violence without triggering federal counterterrorism flags.",
+            "The episode also reveals an uncomfortable reality for public safety policy: community defense in high-risk zones is increasingly shifting to private armed citizens or informal security, reflecting a structural deficit in preventative intelligence and perimeter protection for minority religious institutions."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The immediate beneficiaries of institutional scrutiny are domestic surveillance proponents and law enforcement agencies seeking expanded mandates to monitor encrypted social media networks. Conversely, religious minorities face escalated security burdens, forcing community centers to divert financial resources toward private tactical security.",
+            "Technological platforms facing minimal oversight will once again confront political backlash, as automated moderation systems consistently fail to intercept real-time broadcasts of violent extremism."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Investigators are analyzing recovered firearms and digital footprints to determine if Fitterer operated with assistance from broader regional neo-Nazi cells. Watch for legislative proposals targeting encrypted livestreaming protocols and heightened funding allocations for security grants directed at vulnerable houses of worship across the Midwest."
+          ]
+        }
+      ],
+      "tags": [
+        "Security",
+        "Extremism",
+        "Milwaukee",
+        "Telegram",
+        "Counterterrorism"
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DcEJjNmMzT3hwVnI5SXdOLXIyd0lGYXJqS1RiM2dpTWpUczBxTWhiZDBCcGF1SlN6TF82NEttMUVETVBpY2FGZXFtUUZEbjk5QzZDbU8yT2JZRkU?oc=5"
+        },
+        {
+          "name": "PBS",
+          "title": "Gunman opens fire at Milwaukee mosque in 'targeted attack'",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLU9NMVUyU0xLVEJxVkdNdVNNdmJWbHRvS1RBdFhWX0Y4VmlSWWt5bXlYY3g2Ni1LbFdQUm5NaXE3aElsTHREYzJYUFpGTTdhRTFZanRFWFpCM1RVa3IxNmxFTHdRNTJsQm1MbmdramE2eHZqU1RwT3NHREV2OEtDT1pjY2tVeWlBTkVTc0YtOHNFQTVZ?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "One person dead and another injured in ‘targeted attack’ on Milwaukee mosque",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTkVFMDlZU1JiVXU1clltT2xQSnFaenBxVElhdFJTSlRsTnR6SkVjV01HUVl5T1lfOVh6UzlHY0NJNXZLeWJlNW0xczh4N000amNGaHQ2U2FZMXVPRmJnaUpFVnVoUWRWcXlyQXZNaDJZSTV6eDVGRGZYZWdKZGZZNERJSExqb01K?oc=5"
+        },
+        {
+          "name": "Yahoo News Canada",
+          "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdXQ0ZzNNZmVCa1Y1bExqdGZSdUlRZkZyS2JuUHdsQUx3cmw4ZVExczBZMmRndFdFU09wbnA0eVc1d2hYcFBNVFJhU1owdE95V3VjLVJ3cnpkRVRBMnA2el9OUDVYa0FPR3lEZGowV2xVcjY3UFhFN1piZ09IRDd2Tg?oc=5"
+        }
+      ],
+      "wordCount": 432
+    },
+    "blindSpot": "Beyond the immediate violent manifestation of hate, the attack underscores how encrypted platforms like Telegram continue to serve as unmonitored force multipliers for lone-wolf neo-Nazi radicalization and live broadcast violence. Furthermore, the reliance on an armed citizen to stop a tactical-vested assailant highlights structural gaps in proactive federal threat intelligence regarding domestic extremist networks.",
+    "updateOf": "two-dead-following-fatal-shooting-milwaukee-y91h"
+  },
+  {
     "slug": "ryanair-data-breach-reveals-security-failures-1ny8",
     "path": "news/ryanair-data-breach-reveals-security-failures-1ny8/",
     "title": "Ryanair data breach reveals security failures across enterprise third-party vendor networks",
@@ -372,7 +475,8 @@
       ],
       "wordCount": 422
     },
-    "blindSpot": "Beyond immediate law enforcement responses to active shooter incidents at places of worship, mainstream coverage frequently overlooks how localized violence against minority religious infrastructure triggers broader shifts in municipal security budgets, private physical security deployments, and community surveillance frameworks. As federal and local authorities investigate motives, institutional security protocols across urban religious centers face immediate operational escalation."
+    "blindSpot": "Beyond immediate law enforcement responses to active shooter incidents at places of worship, mainstream coverage frequently overlooks how localized violence against minority religious infrastructure triggers broader shifts in municipal security budgets, private physical security deployments, and community surveillance frameworks. As federal and local authorities investigate motives, institutional security protocols across urban religious centers face immediate operational escalation.",
+    "updatedBy": "milwaukee-mosque-attacker-identified-19-year-old-neo-nazi-w3sl"
   },
   {
     "slug": "uk-gdp-stagnates-october-brent-crude-3dev",
