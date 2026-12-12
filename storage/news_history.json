@@ -384,6 +384,35 @@
   ],
   "processedSignatures": [
     {
+      "title": "UPDATE: MILWAUKEE MOSQUE ATTACK IDENTIFIED AS NEO-NAZI EXTREMISM",
+      "normalizedTokens": [
+        "update",
+        "milwaukee",
+        "mosque",
+        "attack",
+        "identified",
+        "neo",
+        "nazi",
+        "extremism"
+      ],
+      "date": "2026-12-12T11:06:23.911Z"
+    },
+    {
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "normalizedTokens": [
+        "one",
+        "person",
+        "killed",
+        "targeted",
+        "attack",
+        "muslim",
+        "community",
+        "milwaukee",
+        "mosque"
+      ],
+      "date": "2026-12-12T11:06:23.909Z"
+    },
+    {
       "title": "MILWAUKEE MOSQUE SHOOTING TRIGGERS NATIONWIDE CIVIL SECURITY CRISIS",
       "normalizedTokens": [
         "milwaukee",
@@ -7304,35 +7333,6 @@
         "members"
       ],
       "date": "2026-11-20T05:02:23.770Z"
-    },
-    {
-      "title": "TRUMP ELECTION SECURITY NOMINEE DENIES JANUARY SIX WAS ATTACK",
-      "normalizedTokens": [
-        "trump",
-        "election",
-        "security",
-        "nominee",
-        "denies",
-        "january",
-        "six",
-        "attack"
-      ],
-      "date": "2026-11-20T03:00:19.309Z"
-    },
-    {
-      "title": "Trump’s pick to lead an agency protecting US elections says Jan. 6 wasn’t an ‘attack’",
-      "normalizedTokens": [
-        "trump",
-        "pick",
-        "lead",
-        "agency",
-        "protecting",
-        "elections",
-        "jan",
-        "wasn",
-        "attack"
-      ],
-      "date": "2026-11-20T03:00:19.302Z"
     }
   ]
 }
