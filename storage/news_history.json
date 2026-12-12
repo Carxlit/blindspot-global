@@ -376,9 +376,38 @@
     "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
     "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+    "https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "GERMAN POLICE DETAIN IRAQI NATIONAL OVER COLOGNE ATTACK PLOT",
+      "normalizedTokens": [
+        "german",
+        "police",
+        "detain",
+        "iraqi",
+        "national",
+        "cologne",
+        "attack",
+        "plot"
+      ],
+      "date": "2026-12-12T05:17:14.847Z"
+    },
+    {
+      "title": "Man held over suspected Cologne Christmas market attack plot",
+      "normalizedTokens": [
+        "man",
+        "held",
+        "suspected",
+        "cologne",
+        "christmas",
+        "market",
+        "attack",
+        "plot"
+      ],
+      "date": "2026-12-12T05:17:14.844Z"
+    },
     {
       "title": "UPDATE: MILWAUKEE MOSQUE ATTACK IDENTIFIED AS NEO-NAZI EXTREMISM",
       "normalizedTokens": [
@@ -7308,35 +7337,6 @@
         "race"
       ],
       "date": "2026-11-20T00:13:11.574Z"
-    },
-    {
-      "title": "MBDA AND ATMOS STUDY ORBITAL DEEP STRIKE WEAPON SYSTEM",
-      "normalizedTokens": [
-        "mbda",
-        "atmos",
-        "study",
-        "orbital",
-        "deep",
-        "strike",
-        "weapon",
-        "system"
-      ],
-      "date": "2026-11-19T23:04:24.925Z"
-    },
-    {
-      "title": "MBDA and Atmos Study Orbital Strike Weapon That Could Be Mistaken for Nuclear Attack",
-      "normalizedTokens": [
-        "mbda",
-        "atmos",
-        "study",
-        "orbital",
-        "strike",
-        "weapon",
-        "mistaken",
-        "nuclear",
-        "attack"
-      ],
-      "date": "2026-11-19T23:04:24.924Z"
     }
   ]
 }
