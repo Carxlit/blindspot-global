@@ -1,5 +1,101 @@
 [
   {
+    "slug": "milwaukee-mosque-shooting-exposes-federal-tracking-8cr2",
+    "path": "news/milwaukee-mosque-shooting-exposes-federal-tracking-8cr2/",
+    "title": "Milwaukee Mosque Shooting Exposes Federal Tracking Gaps in Domestic Extremism",
+    "headline": "MILWAUKEE MOSQUE ATTACK REVEALS GROWING DOMESTIC EXTREMISM THREAT",
+    "dek": "A targeted attack on the Islamic Dawah Center leaves one volunteer dead and raises systemic questions about online radicalization and civilian response. While law enforcement conducts post-incident analysis, broader strategic vulnerabilities in domestic threat detection remain unaddressed.",
+    "category": "POWER & SOCIETY",
+    "sourceName": "Al Jazeera",
+    "image": "img/milwaukee-mosque-shooting-exposes-federal-tracking-8cr2.jpg",
+    "photo": "img/milwaukee-mosque-shooting-exposes-federal-tracking-8cr2-foto.jpg",
+    "publishedAt": "2026-12-12T06:02:55.703Z",
+    "article": {
+      "slug": "milwaukee-mosque-shooting-exposes-federal-tracking-8cr2",
+      "title": "Milwaukee Mosque Shooting Exposes Federal Tracking Gaps in Domestic Extremism",
+      "dek": "A targeted attack on the Islamic Dawah Center leaves one volunteer dead and raises systemic questions about online radicalization and civilian response. While law enforcement conducts post-incident analysis, broader strategic vulnerabilities in domestic threat detection remain unaddressed.",
+      "keyFacts": [
+        "The attack occurred at 1:18pm local time outside the Islamic Dawah Center in northern Milwaukee.",
+        "Victim David Alston, a longtime volunteer at the center, was killed in the shooting.",
+        "The suspect was identified by law enforcement as 19-year-old Kaiden Fitterer.",
+        "Recovered items at the scene included firearms, ammunition, and ballistic body armor displaying a swastika emblem.",
+        "An armed individual on the scene engaged and shot the suspect, ending the active shooting."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to statements from Milwaukee Police Chief Jeffrey Norman, an armed gunman carried out a targeted attack outside the Islamic Dawah Center in northern Milwaukee at approximately 1:18pm local time. The gunman opened fire on individuals near the facility, killing longtime volunteer David Alston and wounding a second person.",
+            "During the assault, an armed citizen on the scene intervened, engaging the suspect with gunfire and neutralizing the threat. The suspect was transported to a regional medical facility where he later succumbed to his injuries. According to reporting from NBC News and The Associated Press citing law enforcement officials, the shooter was identified as 19-year-old Kaiden Fitterer."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Investigators recovered firearms, ammunition, and ballistic body armor marked with a swastika emblem from the crime scene. According to documents obtained by media outlets, the suspect authored a manifesto prior to the attack outlining race-based grievances and explicit white nationalist rhetoric aimed at Black, Muslim, and Jewish communities.",
+            "The author stated he grew up in rural Wisconsin, had quietly quit his job, and spent months acquiring weapons to execute a livestreamed attack modeled on prior mass casualty events. Social media video footage recorded during the event adopted a first-person perspective, reflecting tactics used in previous ideologically motivated assaults."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While official public disclosures focus primarily on local crime scene management and law enforcement coordination with the Federal Bureau of Investigation, mainstream commentary fails to address the failure of preventative digital intelligence. Despite years of policy commitments to counter violent extremism, federal monitoring apparatuses struggle to detect self-radicalized individuals operating across unindexed online platforms.",
+            "Additionally, the intervention of an armed civilian to halt the shooting underlines an unacknowledged reality: vulnerable religious minority communities are increasingly reliant on immediate tactical self-defense rather than state protection. This structural gap forces soft targets to assume the logistical burdens of military-grade threat mitigation."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Advocacy groups for domestic counter-terrorism resources gain leverage to demand increased federal funding and expanded digital surveillance mandates. Conversely, local religious institutions bear immediate financial and operational costs, forced to divert resources toward private security infrastructure and physical hardening.",
+            "Federal law enforcement agencies face heightened public scrutiny regarding their capacity to preempt lone-actor plotters, while extremist digital networks demonstrate the continued efficacy of their decentralized operational blueprints."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Subsequent investigations will focus on tracing the financial trail and digital footprint of the suspect to identify potential accomplices or structural online support networks. Observers should track legislative proposals concerning domestic terrorism designations and digital platform accountability in the upcoming congressional session."
+          ]
+        }
+      ],
+      "tags": [
+        "Milwaukee",
+        "Domestic Extremism",
+        "FBI",
+        "Civil Security",
+        "Law Enforcement"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "title": "Milwaukee mosque attack: What we know about the victims, suspected gunman",
+          "url": "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss"
+        },
+        {
+          "name": "AP News",
+          "title": "19-year-old man kills 1 and wounds another in a ‘targeted attack’ at a Milwaukee mosque, police say",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNHFOeGJieHJ0VTIyTGlFQWNlWTJqMUxkRThSUDBsRzlhUzdSa25vMUlzT1hlMWFLcWpxR29LMjhSSXdhQjhkVEI1VHdhUVhZc3BOTi1sWW9nS04yYlV0d3FMLXhsYk9PcnhVdk9jWGswWkFaVDdLTmI2bF96dlBZSURqNUo2cjMydGNMa3phZ3ZDV2FQQWhwdw?oc=5"
+        },
+        {
+          "name": "WISN",
+          "title": "2 dead, 1 injured in shooting at Milwaukee Islamic Dawah Center",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmend5a01DZ3BhdEhRWkF0NWwxemFneGQ5MW9yc1lmUXBRUzRDYlBTR0ZySDNCOWpIUkt3OTN6dERKNlpzOTF2ejdlRmNhTmRMQXFGSW5qS3FJT3E4TjFmNElDWVYwV1doVDRucXFn?oc=5"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Milwaukee Mosque Shooting Live Updates: At Least 1 Dead at Islamic Center",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT3FaMk83QVRUNHpTOGU3VW9na2JTSUtyMl9hYWU4Tk5wYWJfWlE4eXBKSWxTSk5TeGhaaTdtTlphc05qTERzT0V0M1RnOTVBR3lXR1lHN2I1N3pweEpfd0lqajRBc0R0M0xSamR5bExmb3dKV054eXJ5dXFHOXk4TW93?oc=5"
+        },
+        {
+          "name": "The Hill",
+          "title": "What we know about the Milwaukee mosque shooting",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQS0h0YzBkQ3ZLVThfZjB4X1Z2S0t1ekZwYVRBXzhHb2FMdnVRSUxCUnV1QVROODVnbnh3SnhhV1pKV2c4bmIxckEwUlZhUEMxLWlmdXF3WHcxNHZMWkVBRG1UVzFENlVMRTVIaGp6c1NxblpIWm8tU0ZJY002ME5mV0Y5aV9GN1Z1QUhRSV9aeTdCZ9IBlwFBVV95cUxOSVhzd1hyZlh0WnRCTndvdEJqcU1fQzN5RFduOUpJZUZDdldFcG9IdDZFWUJvSVF1NFJ4aWZobG50eU5veEZJN1hoUEJVeF9PdU9ucU44UUdGRnFkVWtSMHNEYzRQY083SzVUWnlXa09ubGQ1cUZ2UXhzd1dyNEE2M3E0Qkk3M1dBbWY3UjdhaGQzWHhYWWVR?oc=5"
+        }
+      ],
+      "wordCount": 449
+    },
+    "blindSpot": "Mainstream reporting focuses almost exclusively on local police logistics and immediate casualty counts, overlooking how decentralized digital radicalization infrastructure enables lone-actor violent extremism to bypass traditional federal intelligence monitoring. Furthermore, the tactical intervention by an armed citizen underscores an accelerating reliance on civilian self-defense mechanisms in high-risk soft-target environments."
+  },
+  {
     "slug": "milwaukee-mosque-attack-highlights-privatized-defense-11id",
     "path": "news/milwaukee-mosque-attack-highlights-privatized-defense-11id/",
     "title": "Milwaukee Mosque Attack Highlights Privatized Defense and Gamified Terror Tactics",
