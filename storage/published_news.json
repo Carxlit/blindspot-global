@@ -1,5 +1,132 @@
 [
   {
+    "id": "rrklkkdx6",
+    "originalUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
+    "originalTitle": "Harry and Meghan among millions whose passport data may have been breached",
+    "sourceName": "Reuters",
+    "category": "TECHNOLOGY & AI",
+    "urgencyScore": 84,
+    "headline": "MASSIVE CYBER BREACH EXPOSES MILLIONS OF PASSPORT DATA RECORDS",
+    "subHeadline": "A major data breach has exposed sensitive passport credentials belonging to millions of citizens worldwide, including high-profile figures and former heads of state. According to reports from Reuters and the BBC, the incident exposes critical flaws in public-sector identity verification infrastructure.",
+    "blindSpotAngle": "While news cycles remain fixated on high-profile figures like Prince Harry and Meghan Markle, the central strategic failure is the outsourcing of sovereign identity data to commercial third-party vendors. Centralizing border credentials within external enterprise cloud networks creates high-yield intelligence targets for state-backed cyber units and criminal networks.",
+    "facebookPost": "Official reports confirm a massive cyber breach exposing the passport data of millions of individuals worldwide, including former prime ministers, tech executives, and high-profile figures like Prince Harry and Meghan Markle. Mainstream coverage focuses heavily on celebrity fallout and individual privacy violations.\n\nHowever, the real failure lies in the invisible architecture of national security: governments increasingly outsource sensitive biometric and identity verification processes to private cloud contractors. When identity databases managed by commercial vendors are compromised, sovereign border integrity and intelligence security are directly imperiled.\n\nAs state-sponsored actors and cybercrime cartels exploit third-party security flaws, should governments end the outsourcing of critical digital identity infrastructure?\n\nSource: Reuters\n\n#CyberSecurity #DataPrivacy #Blindspot",
+    "telegramPost": "<b>MASSIVE CYBER BREACH EXPOSES MILLIONS OF PASSPORT DATA RECORDS</b>\n\n• <b>What happened:</b> A major cyber attack has compromised the passport details of millions of citizens, including former prime ministers, tech leaders, and public figures.\n• <b>Why it matters:</b> Beyond headline celebrity privacy risks, the breach reveals systemic vulnerabilities in privatized identity verification pipelines used by sovereign states.\n• <b>What is next:</b> Expect legislative inquiries into private contractor security standards and emergency audits of state digital border databases.",
+    "linkedInPost": "The exposure of millions of passport records—including those of former prime ministers and corporate executives—marks a critical stress test for global supply chains of digital identity.\n\nWhile public narrative centers on high-profile privacy violations, enterprise leaders and chief information security officers must recognize the macro-strategic takeaway: vendor risk management in identity architecture is now a core geopolitical vulnerability. As public and private sectors converge on shared cloud infrastructure for authentication and border clearance, third-party compromises cascade across sovereign security, corporate espionage risks, and cross-border data compliance.\n\nOrganizations must urgently audit their supply chain dependencies on third-party identity processors.\n\nSource: Reuters\n\n#CyberSecurity #RiskManagement #Blindspot",
+    "blueskyPost": "Millions of passport records breached, including top leaders and celebrities. The real threat isn't media intrigue, but sovereign states outsourcing identity data to vulnerable private vendors. #CyberSecurity #Blindspot",
+    "copies": {
+      "facebook": "Official reports confirm a massive cyber breach exposing the passport data of millions of individuals worldwide, including former prime ministers, tech executives, and high-profile figures like Prince Harry and Meghan Markle. Mainstream coverage focuses heavily on celebrity fallout and individual privacy violations.\n\nHowever, the real failure lies in the invisible architecture of national security: governments increasingly outsource sensitive biometric and identity verification processes to private cloud contractors. When identity databases managed by commercial vendors are compromised, sovereign border integrity and intelligence security are directly imperiled.\n\nAs state-sponsored actors and cybercrime cartels exploit third-party security flaws, should governments end the outsourcing of critical digital identity infrastructure? #CyberSecurity #DataPrivacy #Blindspot",
+      "telegram": "<b>MASSIVE CYBER BREACH EXPOSES MILLIONS OF PASSPORT DATA RECORDS</b>\n\n• <b>What happened:</b> A major cyber attack has compromised the passport details of millions of citizens, including former prime ministers, tech leaders, and public figures.\n• <b>Why it matters:</b> Beyond headline celebrity privacy risks, the breach reveals systemic vulnerabilities in privatized identity verification pipelines used by sovereign states.\n• <b>What is next:</b> Expect legislative inquiries into private contractor security standards and emergency audits of state digital border databases.",
+      "bluesky": "Millions of passport records breached, including top leaders and celebrities. The real threat isn't media intrigue, but sovereign states outsourcing identity data to vulnerable private vendors. #CyberSecurity #Blindspot",
+      "linkedIn": "The exposure of millions of passport records—including those of former prime ministers and corporate executives—marks a critical stress test for global supply chains of digital identity.\n\nWhile public narrative centers on high-profile privacy violations, enterprise leaders and chief information security officers must recognize the macro-strategic takeaway: vendor risk management in identity architecture is now a core geopolitical vulnerability. As public and private sectors converge on shared cloud infrastructure for authentication and border clearance, third-party compromises cascade across sovereign security, corporate espionage risks, and cross-border data compliance.\n\nOrganizations must urgently audit their supply chain dependencies on third-party identity processors. #CyberSecurity #RiskManagement #Blindspot"
+    },
+    "article": {
+      "slug": "massive-passport-data-breach-exposes-systemic-d8dr",
+      "title": "Massive Passport Data Breach Exposes Systemic Vulnerabilities in Sovereign Identity Infrastructure",
+      "dek": "Reporting by Reuters and the BBC reveals that millions of passport records, including those of former prime ministers, have been compromised. The incident underscores the severe geopolitical risks of outsourcing border identity management to private vendors.",
+      "keyFacts": [
+        "According to Reuters, a major cyber breach has compromised the passport data of millions of individuals worldwide.",
+        "Reporting by the BBC and CBS News confirms that affected records include those of former prime ministers, tech executives, and public figures Prince Harry and Meghan Markle.",
+        "ABC News and NBC 7 San Diego reported that the exposed repositories contain sensitive biographical identity records and credential markers.",
+        "Government authorities and cybersecurity agencies have launched forensic audits into third-party vendor infrastructure to identify the intrusion vectors."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "A major cyber security breach has compromised the passport information of millions of individuals globally, according to reports by Reuters, the BBC, and CBS News. Among the compromised records are credentials belonging to former prime ministers, high-ranking political figures, technology executives, and public figures Prince Harry and Meghan Markle.",
+            "The breach was identified after security researchers and media outlets discovered exposed data archives containing official government identification details. Authorities across multiple jurisdictions have commenced forensic investigations to determine the breach's origin and the scope of exfiltrated files."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Over the past decade, government agencies and travel authorities have rapidly digitized identity verification to streamline immigration processing, visa issuing, and international border security. As detailed by ABC News and NBC 7 San Diego, this digital transformation centralized millions of biographic data points into large-scale cloud databases.",
+            "To operationalize these systems, state institutions heavily rely on external software providers and commercial cloud vendors. This architecture has created an interconnected supply chain where private contractors hold operational access to sensitive sovereign credential data."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Public coverage has largely focused on the involvement of high-profile names such as Prince Harry and Meghan Markle. However, the critical blind spot is the structural risk created by privatizing the management of sovereign identity infrastructure.",
+            "When national governments delegate credential verification to third-party vendors, they create single points of failure accessible to cybercrime cartels and state-backed intelligence entities. The core crisis is not individual celebrity privacy, but the systemic exposure of sovereign population databases."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Hostile intelligence agencies and cybercriminal syndicates gain significant advantages from the incident. Possessing unredacted passport records facilitates high-value spear-phishing, identity fraud, and intelligence mapping of diplomatic and executive personnel.",
+            "Conversely, sovereign states and commercial data custodians face severe institutional damage. National security agencies are left to contend with compromised credential systems, while private vendors face mounting liability and regulatory scrutiny."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Legislative committees and cyber regulatory bodies are expected to initiate formal hearings into third-party security standards for government contractors. Stricter mandates regarding zero-trust architecture and localized data sovereignty are likely to follow.",
+            "Intelligence analysts will also monitor secondary dark web marketplaces for evidence of data monetization, which could force national governments to reissue official travel documentation to affected populations."
+          ]
+        }
+      ],
+      "tags": [
+        "Cybersecurity",
+        "Data Breach",
+        "Digital Sovereignty",
+        "Passport Security",
+        "Vendor Risk"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Harry and Meghan among millions whose passport data may have been breached",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5"
+        },
+        {
+          "name": "BBC",
+          "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwQTFPSjlfXzBpWmFRYW42eS1uc1hrbUtMLVliSURHOW1ycEVGUVE2dXIxYmZqSFc3VHA2SHRkNlNfUkREVWVSbXIwVXlFaE8xUE8tNEdGbXRTUlU?oc=5"
+        },
+        {
+          "name": "CBS News",
+          "title": "Harry and Meghan among millions whose passport data apparently hacked",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fMks0aXhKbWM0N0dpNG91X19sZ2ZoVkNDOWlYaXFfTHBFVzh0elAzSzQ0Rm94am5NQUZjYTV4dFctdjZBX2RVd1B4bXNYazloRXJpWXJ2bFVqNHRuT2hfMkJ4dTBzaHlpZFZqbXN2Y3kwQlFPTWttN24tVQ?oc=5"
+        },
+        {
+          "name": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "title": "Prince Harry's and Meghan's passports leaked in data breach",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRTdmb1JSZThsbzFYQ0o1VE1nRVVyNU9oVDVuRTVCSEhiNXlqYnNUZjNxdHdJN09DekRlakdIMXN2cmVYaGNGSEhRRnRpaGdFbTNhTGZQSHhrcHl5RHZZMGpSNEY5VnljbGUyT09hcngzeVJCWDVWWXJMVG84ZjRBS28zcU5FbWw3ZFhtUnZR?oc=5"
+        },
+        {
+          "name": "NBC 7 San Diego",
+          "title": "Celebs, politicians, tech leaders among millions whose passport data may have been breached",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSmpkOXFYRWZNcTFCSlRTcUt6NHh5bzMzWjJobEJVTndQV0hIaDJPQ29FNlpXX3JIVHd0LXhOeElaT05jUXBhRU1fWXBYWFZ6NmU2Qko3Q015Zi1vb1d2M1QwR2VyMGlrOVAtdmo3cVFGb200d1lVWkRCRG5VRWM3RXBVR3RJbGQyTG5hOWxIdllpZkVFNjNnVEhLdllUQU5RUG1peGI1UklXd0tmNU1JVmczaU5jcXoyWG9scTVIVlJGTi00MFI5WmV4aV9FVm9WNnJBQXQ5cFlwaEstMjZsekJtcUVyUUJUX1hTM2tyaGXSAfgBQVVfeXFMUFQ2Ujlwb0lZX3hNZGphc0dRUmFvTHpZQ2dXUlZwRE96X3JOVUFjTHVMLWJIT1NMaVVGZXZGUFNLUGZpWXh2M0pHSkFmOGRubHFqdTl1ZnRiZEtzeGUwdjJrTW85NTJwYUVmM0xab2FBcWQxeE1QbmVWQl81VVc1dkNyazR5Y3lseEFvUUJDVUQ1Mm9QbzhTWVZKeU55WlpQTF8yM2lzb21kSF9sdFllOGhkUE4zTENrMGpOdzFrUXhHQ2lNODV5OTJNVGJCV0R1OUlsazJqbFUtM1JWYTJzcThyNDgxT2I2OVY2NGVHeTFXTTAyQm5yeWI?oc=5"
+        }
+      ],
+      "wordCount": 399
+    },
+    "videoScript": {
+      "hook": "Millions of passport records were exposed in a massive new cyber breach.",
+      "beats": [
+        "The leak includes credentials of former prime ministers, tech leaders, and public figures.",
+        "While headlines focus on celebrity privacy, the real issue is how governments handle sensitive identity data.",
+        "Here is the catch: outsourcing sovereign border processing to private contractors creates catastrophic targets for foreign intelligence."
+      ],
+      "close": "Read our complete geopolitical analysis of sovereign digital risk at the link in bio."
+    },
+    "rawImageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg",
+    "sourceVideo": {
+      "provider": "youtube",
+      "id": "1E0yKzFSPRA",
+      "title": "Passports Of Harry And Meghan Exposed In Massive Data Breach",
+      "channel": "Inside Edition"
+    },
+    "status": "published",
+    "createdAt": "2026-12-12T00:17:19.450Z",
+    "cardImageUrl": "/news-cards/news-rrklkkdx6-1797034639451.jpg",
+    "reelCoverUrl": "/news-cards/news-rrklkkdx6-1797034640060-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-rrklkkdx6-1797034640621-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/massive-passport-data-breach-exposes-systemic-d8dr/",
+    "publishedAt": "2026-12-12T01:51:24.384Z"
+  },
+  {
     "id": "yp0zvioq2",
     "originalUrl": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office",
     "originalTitle": "Two people, including suspected shooter, reported dead at Milwaukee Islamic Center",
@@ -24164,132 +24291,5 @@
     "instagramCardUrl": "/news-cards/news-w08mqn11f-1795143617826-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/trump-s-pick-federal-election-security-a05r/",
     "publishedAt": "2026-11-20T12:13:32.284Z"
-  },
-  {
-    "id": "kiy6ncz0x",
-    "originalUrl": "https://www.theguardian.com/technology/2026/nov/19/nvidia-new-ceo-search-jensen-huang-arm-rene-haas",
-    "originalTitle": "Nvidia approaches Arm boss Rene Haas in search for new CEO",
-    "sourceName": "The Guardian Tech",
-    "category": "TECHNOLOGY & AI",
-    "urgencyScore": 94,
-    "headline": "NVIDIA HUNTERS APPROACH ARM CHIEF FOR HUANG SUCCESSOR",
-    "subHeadline": "Recruiters have targeted Arm chief executive Rene Haas to succeed Jensen Huang following his abrupt resignation over a security scandal. The board has firmly rejected public appeals for Huang's reinstatement.",
-    "blindSpotAngle": "The potential appointment of Arm's CEO by Nvidia threatens to formally collapse the fragile structural wall between neutral semiconductor intellectual property licensing and dominant hardware manufacturing. Mainstream coverage focuses on executive gossip and Trump's public lobbying, entirely ignoring the profound antitrust implications of absorbing the architectural chief of an ecosystem that supplies nearly all major tech firms into the world's most aggressive hardware monopoly.",
-    "facebookPost": "Nvidia is actively searching for a successor to co-founder Jensen Huang following his dramatic exit after admitting to an affair with a woman accused of spying for China. Headhunters have approached Arm chief executive Rene Haas to take the helm of the $3.6 trillion tech giant, making him the leading contender alongside industry heavyweights like Lisa Su and Johny Srouji.\n\nWhile political figures and Silicon Valley insiders publicly lobby for Huang's return, Nvidia's board has firmly shut the door on reinstatement. Yet, mainstream reports completely gloss over the profound structural conflict: Arm licenses its foundational chip architecture to roughly 500 companies worldwide, including rivals like Apple, Samsung, and Qualcomm. Placing Arm's chief at the top of Nvidia risks collapsing the institutional neutrality of the entire global mobile and computing design ecosystem.\n\nHow can the semiconductor industry maintain open intellectual property access when its foundational licensor is absorbed by its most dominant hardware titan?\n\nSource: The Guardian Tech\n\n#Technology #Semiconductors #Blindspot",
-    "telegramPost": "<b>NVIDIA BOARD TARGETS ARM CHIEF FOR CEO ROLE AMID POLITICAL PUSHBACK</b>\n\n• <b>What happened:</b> Headhunters for Nvidia have approached Arm chief executive Rene Haas to succeed Jensen Huang, who resigned following a security scandal.\n• <b>Why it matters:</b> Merging leadership between the dominant hardware manufacturer and the industry's primary neutral chip architect threatens the foundational IP licensing model relied upon by 500 global companies.\n• <b>What is next:</b> Despite public lobbying from Donald Trump and Silicon Valley figures for Huang's return, Nvidia's board insists the transition is permanent as interim CEO Colette Kress steers record financials.",
-    "linkedInPost": "Nvidia's executive search for Jensen Huang's successor has moved to the center of global semiconductor governance. Heidrick Struggles has approached Arm CEO Rene Haas for the top job at the $3.6tn firm.\n\nWhile market commentary fixates on executive pedigree and political lobbying from Silicon Valley figures, the second-order strategic implication is severe. Arm operates as the neutral architecture provider for over 500 licensees, including Apple, Samsung, and Qualcomm. Elevating Arm's chief executive to lead Nvidia risks compromising the structural firewall that ensures fair access to foundational chip designs globally.\n\nInvestors and regulatory strategists must monitor how supply chain dependencies and licensing neutrality shift as hardware consolidation accelerates.\n\nSource: The Guardian Tech\n\n#Semiconductors #GlobalEconomy #Blindspot",
-    "blueskyPost": "Nvidia's hunt for a new CEO targets Arm chief Rene Haas, risking the neutrality of chip designs licensed to 500 global firms while markets ignore the antitrust fallout. #Blindspot #Technology",
-    "copies": {
-      "facebook": "Nvidia is actively searching for a successor to co-founder Jensen Huang following his dramatic exit after admitting to an affair with a woman accused of spying for China. Headhunters have approached Arm chief executive Rene Haas to take the helm of the $3.6 trillion tech giant, making him the leading contender alongside industry heavyweights like Lisa Su and Johny Srouji.\n\nWhile political figures and Silicon Valley insiders publicly lobby for Huang's return, Nvidia's board has firmly shut the door on reinstatement. Yet, mainstream reports completely gloss over the profound structural conflict: Arm licenses its foundational chip architecture to roughly 500 companies worldwide, including rivals like Apple, Samsung, and Qualcomm. Placing Arm's chief at the top of Nvidia risks collapsing the institutional neutrality of the entire global mobile and computing design ecosystem.\n\nHow can the semiconductor industry maintain open intellectual property access when its foundational licensor is absorbed by its most dominant hardware titan?\n\n#Technology #Semiconductors #Blindspot",
-      "telegram": "<b>NVIDIA BOARD TARGETS ARM CHIEF FOR CEO ROLE AMID POLITICAL PUSHBACK</b>\n\n• <b>What happened:</b> Headhunters for Nvidia have approached Arm chief executive Rene Haas to succeed Jensen Huang, who resigned following a security scandal.\n• <b>Why it matters:</b> Merging leadership between the dominant hardware manufacturer and the industry's primary neutral chip architect threatens the foundational IP licensing model relied upon by 500 global companies.\n• <b>What is next:</b> Despite public lobbying from Donald Trump and Silicon Valley figures for Huang's return, Nvidia's board insists the transition is permanent as interim CEO Colette Kress steers record financials.",
-      "bluesky": "Nvidia's hunt for a new CEO targets Arm chief Rene Haas, risking the neutrality of chip designs licensed to 500 global firms while markets ignore the antitrust fallout. #Blindspot #Technology",
-      "linkedIn": "Nvidia's executive search for Jensen Huang's successor has moved to the center of global semiconductor governance. Heidrick Struggles has approached Arm CEO Rene Haas for the top job at the $3.6tn firm.\n\nWhile market commentary fixates on executive pedigree and political lobbying from Silicon Valley figures, the second-order strategic implication is severe. Arm operates as the neutral architecture provider for over 500 licensees, including Apple, Samsung, and Qualcomm. Elevating Arm's chief executive to lead Nvidia risks compromising the structural firewall that ensures fair access to foundational chip designs globally.\n\nInvestors and regulatory strategists must monitor how supply chain dependencies and licensing neutrality shift as hardware consolidation accelerates.\n\n#Semiconductors #GlobalEconomy #Blindspot"
-    },
-    "article": {
-      "slug": "nvidia-targets-arm-chief-rene-haas-etpz",
-      "title": "Nvidia targets Arm chief Rene Haas as board rejects Jensen Huang return",
-      "dek": "Nvidia's search for a successor to Jensen Huang has led recruiters to Arm chief executive Rene Haas. While markets fixate on political lobbying and executive drama, the move threatens the neutral architecture underpinning global chip design.",
-      "keyFacts": [
-        "Nvidia co-founder Jensen Huang resigned last week after admitting to an extramarital affair with a woman accused of spying for China.",
-        "Recruiting firm Heidrick Struggles approached Arm CEO Rene Haas, viewed as the leading contender for the $3.6tn company.",
-        "Arm employs over 7,000 staff, has about 500 users worldwide, and is valued at $196bn.",
-        "Nvidia's quarterly revenue doubled from the same period a year ago to $115.84bn under interim CEO Colette Kress."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "According to Bloomberg and reports from The Guardian, Nvidia’s headhunters have approached Rene Haas, the chief executive of Cambridge-based chip company Arm, as part of the search for a new leader. The recruitment firm Heidrick Struggles has begun contacting potential candidates following the dramatic exit of Jensen Huang, one of the firm’s co-founders.",
-            "Huang resigned last week after admitting to an extramarital affair with a woman accused of spying for China. Haas, who joined Arm in 2013 and became chief executive in 2022, is reportedly viewed as the leading contender for the top job at the $3.6tn company, having previously spent seven years as the general manager of its computing products."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "The executive search unfolds amid intense political and industrial lobbying for Huang's reinstatement. US President Donald Trump and prominent Silicon Valley figures, including Elon Musk and venture capitalists, have publicly called for Huang to return. Huang himself stated that he would be honored to return if the board deemed it in the best interest of shareholders and America.",
-            "However, Nvidia chair Harvey Jones confirmed during the company's quarterly earnings results that the board does not intend to reinstate Huang. Interim CEO Colette Kress presented financial results showing that quarterly revenue had doubled year-on-year to $115.84bn. Alongside Haas, reported candidates for the permanent CEO role include Ian Buck, Lisa Su, and Johny Srouji."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "Mainstream coverage has largely framed the leadership transition around executive gossip, personal scandal, and political pressure from Washington. Yet, analysts note a glaring structural blind spot: Arm is the cornerstone of the global mobile and computing ecosystem. Listed in New York but headquartered in Cambridge, Arm provides chip designs to about 500 users worldwide, including direct Nvidia competitors like Apple, Samsung, and Qualcomm.",
-            "Placing Arm's sitting chief executive at the helm of Nvidia risks eroding the perceived neutrality of Arm's intellectual property licensing model. When the world's most dominant AI hardware manufacturer absorbs the leadership of the industry's primary architectural gatekeeper, antitrust regulators and rival firms face a profound conflict of interest that goes unaddressed in superficial accounts of the CEO search."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "Nvidia stands to cement its technological dominance by securing leadership deeply experienced in foundational computing architecture. Conversely, Arm's diverse global customer base—ranging from smartphone manufacturers to hyperscale cloud providers—bears the strategic cost of compromised neutrality.",
-            "Regulatory bodies in the UK, European Union, and United States also face renewed pressure, as any executive crossover between these two entities revives ghosts of abandoned acquisition attempts and market concentration anxieties."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "Observers should monitor whether Rene Haas formally enters negotiations with Nvidia's board or chooses to remain at Arm, where the company employs more than 3,000 staff in the UK alone.",
-            "Additionally, watch for formal commentary from major Arm licensees like Apple and Qualcomm regarding potential intellectual property conflicts if Nvidia succeeds in capturing Arm's executive leadership."
-          ]
-        }
-      ],
-      "tags": [
-        "Nvidia",
-        "Arm",
-        "Semiconductors",
-        "Artificial Intelligence",
-        "Corporate Governance"
-      ],
-      "sources": [
-        {
-          "name": "The Guardian Tech",
-          "title": "Nvidia approaches Arm boss Rene Haas in search for new CEO",
-          "url": "https://www.theguardian.com/technology/2026/nov/19/nvidia-new-ceo-search-jensen-huang-arm-rene-haas"
-        },
-        {
-          "name": "The Guardian",
-          "title": "Nvidia approaches Arm boss Rene Haas in search for new CEO",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQS2F0OW5ZRHVmc3JObmpsY3V3UWZyMHMyb1dYNFZkaTMyNDJtN1FjdjVoQlZKRzB3WkxTVkM0cVJUTElVNm15a0QzWDVGNjlVbnNMLVJYZjNaYkc5TXBsMlBnZ3UwTjRQclVDWl9veGxxNU1WV2FzN1NHY0pkb3NZeDNGYk1zQVNhM3I3Q0dWTGlBLUhtRUVNeWN1dTN2RDRf?oc=5"
-        },
-        {
-          "name": "Yahoo Finance",
-          "title": "Nvidia reportedly approaches Arm CEO Rene Haas in search for Jensen Huang successor",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONkt2a1FuMHgxdndLQXlVbTExU05Vd3FoU25SWFhIY0pXZTlVZWdtWk1IUEt4Y2tzcnI2OUprTENuY0FYekpJcXVXWGhPdElMeUpvNXMtWGlob3hSaklkU0ZoWnJuU3dXM0dPR1h5bkVRVVZ2bFFSanUwdTVZMVpWdDdOMEhiZ0xBQnJRRmdtQnZWY0d4UlFyUFRtNXZzbUZsUVE?oc=5"
-        },
-        {
-          "name": "联合早报",
-          "title": "Nvidia board seeks Jensen Huang’s successor; headhunter approaches Arm CEO Haas",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQbk1rU2NaVE4tTHV6dks2dGdrazU2YUQ4VkJjbEk0YjVTQVNSTFRmamlZeHBoSHNSUEpXVEJjWE1meGdZN1gzcHVBWkNKU1M2cHVRSHJucGotS0hMcEpVVUY5UlJMaEtZU09jSGFFUWtxLTFvcDIxLVBnLUtzVFl1RWprVmhzR2xMUTg0blFGWExQckY3MEFRYWRmUm1xZFdlRHhFMlFfYWZaenhPWHBwdm1SMm5YaFoy?oc=5"
-        },
-        {
-          "name": "Techloy",
-          "title": "How to Switch Characters in GTA 6: Jason and Lucia",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Zc0ZrbkNQYTcyOU1pQmEyMXBFakZNbHFNSUhZVDJxNzQxc3E0SGVzelVIaVRNOUQwTXVTYVMxUmZpMEY3NXE5SUI2MmZzMmhVdHRXamFidXFwdFc5dEt6NFpGbkFIZ0lEX0YxaQ?oc=5"
-        }
-      ],
-      "wordCount": 504
-    },
-    "videoScript": {
-      "hook": "Nvidia is hunting for a new CEO and targeting the boss of Arm.",
-      "beats": [
-        "Jensen Huang resigned following a security scandal involving accusations of Chinese espionage.",
-        "Recruiters have approached Arm chief Rene Haas, who oversees designs used by 500 global tech firms.",
-        "While markets watch executive drama, absorbing the chief of a neutral chip architect threatens global tech competition."
-      ],
-      "close": "Read the full blind spot analysis at the link in bio."
-    },
-    "rawImageUrl": "https://i.guim.co.uk/img/media/ce0d34e7679c080109b46bd269b8671589afd5e7/319_0_3193_2556/master/3193.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a203ca0d09e0a45d6944127f919593a5",
-    "sourceVideo": {
-      "provider": "youtube",
-      "id": "xMHM0506uPQ",
-      "title": "Nvidia's Next CEO? Arm Boss Approached — Board Says NO!",
-      "channel": "AI decoded"
-    },
-    "status": "published",
-    "createdAt": "2026-11-20T01:46:32.397Z",
-    "cardImageUrl": "/news-cards/news-kiy6ncz0x-1795139192397.jpg",
-    "reelCoverUrl": "/news-cards/news-kiy6ncz0x-1795139193024-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-kiy6ncz0x-1795139193560-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/nvidia-targets-arm-chief-rene-haas-etpz/",
-    "publishedAt": "2026-11-20T11:13:23.704Z"
   }
 ]
