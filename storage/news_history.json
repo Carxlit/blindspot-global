@@ -379,9 +379,35 @@
     "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-rdf",
     "https://www.dw.com/es/dos-muertos-y-un-herido-en-tiroteo-en-un-centro-islámico-en-ee-uu/a-80206290?maca=spa-rss-sp-all-1122-rdf",
-    "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "MILWAUKEE MOSQUE SHOOTING TRIGGERS NATIONWIDE CIVIL SECURITY CRISIS",
+      "normalizedTokens": [
+        "milwaukee",
+        "mosque",
+        "shooting",
+        "triggers",
+        "nationwide",
+        "civil",
+        "security",
+        "crisis"
+      ],
+      "date": "2026-12-12T06:17:15.634Z"
+    },
+    {
+      "title": "Muslim leaders respond to Milwaukee shooting",
+      "normalizedTokens": [
+        "muslim",
+        "leaders",
+        "respond",
+        "milwaukee",
+        "shooting"
+      ],
+      "date": "2026-12-12T06:17:15.632Z"
+    },
     {
       "title": "MILWAUKEE MOSQUE ATTACK REVEALS GROWING DOMESTIC EXTREMISM THREAT",
       "normalizedTokens": [
@@ -7307,33 +7333,6 @@
         "attack"
       ],
       "date": "2026-11-20T03:00:19.302Z"
-    },
-    {
-      "title": "NVIDIA HUNTERS APPROACH ARM CHIEF FOR HUANG SUCCESSOR",
-      "normalizedTokens": [
-        "nvidia",
-        "hunters",
-        "approach",
-        "arm",
-        "chief",
-        "huang",
-        "successor"
-      ],
-      "date": "2026-11-20T01:46:34.622Z"
-    },
-    {
-      "title": "Nvidia approaches Arm boss Rene Haas in search for new CEO",
-      "normalizedTokens": [
-        "nvidia",
-        "approaches",
-        "arm",
-        "boss",
-        "rene",
-        "haas",
-        "search",
-        "ceo"
-      ],
-      "date": "2026-11-20T01:46:34.621Z"
     }
   ]
 }
