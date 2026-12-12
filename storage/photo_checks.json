@@ -2238,5 +2238,10 @@
     "relevant": true,
     "reason": "The image clearly depicts Donald Trump, who is the central figure mentioned in the headline and context.",
     "at": "2026-12-12T23:05:04.806Z"
+  },
+  "5dabc3801258b9f9:y3gmjwgf1": {
+    "relevant": true,
+    "reason": "The image features a portrait of Elon Musk, the central figure governing both SpaceX and Tesla, overlaid with a Tesla logo and industrial imagery relevant to the companies.",
+    "at": "2026-12-12T23:55:03.770Z"
   }
 }

@@ -382,9 +382,33 @@
     "https://www.aljazeera.com/news/2026/12/12/milwaukee-mosque-shooting-what-to-know-about-gunman?traffic_source=rss",
     "https://www.aljazeera.com/video/newsfeed/2026/12/12/aje-onl-nf_muslim-leaders-respond-to-milwaukee-shooting-111226?traffic_source=rss",
     "https://www.dw.com/en/several-killed-hundreds-hurt-by-blast-at-serbian-explosives-factory/a-80206839?maca=en-rss-en-all-1573-rdf",
-    "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war"
+    "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
+    "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart"
   ],
   "processedSignatures": [
+    {
+      "title": "WHY THE SPACEX TESLA MERGER COLLAPSED UNDER EXPENSIVE AI AMBITIONS",
+      "normalizedTokens": [
+        "spacex",
+        "tesla",
+        "merger",
+        "collapsed",
+        "expensive",
+        "ambitions"
+      ],
+      "date": "2026-12-12T23:55:06.135Z"
+    },
+    {
+      "title": "Why the SpaceX-Tesla merger fell apart",
+      "normalizedTokens": [
+        "spacex",
+        "tesla",
+        "merger",
+        "fell",
+        "apart"
+      ],
+      "date": "2026-12-12T23:55:06.133Z"
+    },
     {
       "title": "TRUMP URGES ZELENSKY MOSCOW TALKS AMID RUSSIAN ESCALATION",
       "normalizedTokens": [
@@ -7308,37 +7332,6 @@
         "embassies"
       ],
       "date": "2026-11-20T09:47:38.971Z"
-    },
-    {
-      "title": "RUSSIAN MISSILES STRIKE KYIV BRIDGES RETALIATING FOR KERCH ATTACKS",
-      "normalizedTokens": [
-        "russian",
-        "missiles",
-        "strike",
-        "kyiv",
-        "bridges",
-        "retaliating",
-        "kerch",
-        "attacks"
-      ],
-      "date": "2026-11-20T07:03:44.754Z"
-    },
-    {
-      "title": "Ataque de misiles rusos dañan tres puentes y dejan tres muertos en la capital ucraniana",
-      "normalizedTokens": [
-        "ataque",
-        "misiles",
-        "rusos",
-        "danan",
-        "tres",
-        "puentes",
-        "dejan",
-        "tres",
-        "muertos",
-        "capital",
-        "ucraniana"
-      ],
-      "date": "2026-11-20T07:03:44.752Z"
     }
   ]
 }
