@@ -373,9 +373,39 @@
     "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf",
     "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
     "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office",
-    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5"
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "OIL PRICES DROP AS US HOUSE VOTES TO LIMIT IRAN WAR",
+      "normalizedTokens": [
+        "oil",
+        "prices",
+        "drop",
+        "house",
+        "votes",
+        "limit",
+        "iran",
+        "war"
+      ],
+      "date": "2026-12-12T00:56:31.119Z"
+    },
+    {
+      "title": "Oil falls on US House vote to curb Iran war, Netanyahu departure",
+      "normalizedTokens": [
+        "oil",
+        "falls",
+        "house",
+        "vote",
+        "curb",
+        "iran",
+        "war",
+        "netanyahu",
+        "departure"
+      ],
+      "date": "2026-12-12T00:56:31.117Z"
+    },
     {
       "title": "MASSIVE CYBER BREACH EXPOSES MILLIONS OF PASSPORT DATA RECORDS",
       "normalizedTokens": [
@@ -7302,33 +7332,6 @@
         "limits"
       ],
       "date": "2026-11-19T11:02:23.222Z"
-    },
-    {
-      "title": "RUSSIAN STRIKES ON ODESA KILL FOUR AMID DIPLOMATIC STAGNATION",
-      "normalizedTokens": [
-        "russian",
-        "strikes",
-        "odesa",
-        "kill",
-        "four",
-        "diplomatic",
-        "stagnation"
-      ],
-      "date": "2026-11-19T08:02:17.559Z"
-    },
-    {
-      "title": "Ukraine: Four killed and at least 13 injured in Russian strike on Odesa",
-      "normalizedTokens": [
-        "ukraine",
-        "four",
-        "killed",
-        "least",
-        "injured",
-        "russian",
-        "strike",
-        "odesa"
-      ],
-      "date": "2026-11-19T08:02:17.558Z"
     }
   ]
 }
