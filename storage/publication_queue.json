@@ -1,167 +1,5 @@
 [
   {
-    "id": "queue-1795917828832-ge9xe",
-    "news": {
-      "id": "ajld4e16p",
-      "originalUrl": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5",
-      "originalTitle": "UK pensions department says cyberattack hit services, payments unaffected",
-      "sourceName": "Reuters",
-      "category": "GLOBAL ECONOMY",
-      "urgencyScore": 84,
-      "headline": "UK PENSIONS DEPARTMENT TAKEN OFFLINE IN MAJOR CYBERATTACK",
-      "subHeadline": "The Department for Work and Pensions confirmed a cyberattack forced critical internal services offline. Officials maintain that benefit payouts remain unaffected, but administrative operations were disrupted.",
-      "blindSpotAngle": "While officials stress that direct welfare payments remain operational, the temporary blackout of internal administrative systems exposes deep operational vulnerabilities in the state's largest spending authority. Relying on Legacy IT infrastructure creates severe systematic counterparty risk across automated financial disbursements.",
-      "facebookPost": "The UK Department for Work and Pensions, the government's largest spending body, confirmed it suffered a cyberattack that took key internal services offline. Official communications insist that direct pension and benefit payouts remain operational and unaffected.\n\nHowever, focusing solely on uninterrupted payments masks a critical fracture: administrative outage degrades background oversight, verification systems, and fraud prevention. When state disbursement machinery goes dark internally, operational risk multiplies across downstream financial institutions forced to absorb processing delays.\n\nCan state welfare systems truly guarantee financial security when their administrative backbones remain vulnerable to recurring external compromise?\n\nSource: Reuters\n\n#GlobalEconomy #Cybersecurity #Blindspot",
-      "telegramPost": "<b>UK PENSIONS DEPARTMENT TAKEN OFFLINE IN MAJOR CYBERATTACK</b>\n\n• <b>What happened:</b> The UK Department for Work and Pensions confirmed a cyberattack forced key internal IT services offline, though public benefit disbursements continue as scheduled.\n• <b>Why it matters:</b> As the highest-spending UK department, any functional blackout highlights the fragility of sovereign digital infrastructure and risks severe operational bottlenecks in welfare administration.\n• <b>What is next:</b> Forensic auditing of state networks and heightened regulatory scrutiny over technical redundancies in critical public financial systems.",
-      "linkedInPost": "The confirmed cyberattack on the UK Department for Work and Pensions highlights the systemic risks embedded within national financial distribution networks. As the government's largest spending entity, the department serves as a single point of operational dependence for millions of citizens.\n\nWhile assurance that payment flows remain intact limits immediate macroeconomic fallout, institutional failure at the administrative level exposes serious vulnerabilities in sovereign IT resiliency. Foreign partners and institutional investors closely monitor how state entities handle defense against persistent digital infrastructure disruptions.\n\nOrganizations must reassess systemic counterparty dependencies and ensure contingency protocols account for sovereign administrative downtime.\n\nSource: Reuters\n\n#GlobalEconomy #RiskManagement #Blindspot",
-      "blueskyPost": "The UK's largest spending department suffered a cyberattack taking systems offline. Payments are intact, but operational vulnerability is clear. #GlobalEconomy #Blindspot",
-      "copies": {
-        "facebook": "The UK Department for Work and Pensions, the government's largest spending body, confirmed it suffered a cyberattack that took key internal services offline. Official communications insist that direct pension and benefit payouts remain operational and unaffected.\n\nHowever, focusing solely on uninterrupted payments masks a critical fracture: administrative outage degrades background oversight, verification systems, and fraud prevention. When state disbursement machinery goes dark internally, operational risk multiplies across downstream financial institutions forced to absorb processing delays.\n\nCan state welfare systems truly guarantee financial security when their administrative backbones remain vulnerable to recurring external compromise?\n\n#GlobalEconomy #Cybersecurity #Blindspot",
-        "telegram": "<b>UK PENSIONS DEPARTMENT TAKEN OFFLINE IN MAJOR CYBERATTACK</b>\n\n• <b>What happened:</b> The UK Department for Work and Pensions confirmed a cyberattack forced key internal IT services offline, though public benefit disbursements continue as scheduled.\n• <b>Why it matters:</b> As the highest-spending UK department, any functional blackout highlights the fragility of sovereign digital infrastructure and risks severe operational bottlenecks in welfare administration.\n• <b>What is next:</b> Forensic auditing of state networks and heightened regulatory scrutiny over technical redundancies in critical public financial systems.",
-        "bluesky": "The UK's largest spending department suffered a cyberattack taking systems offline. Payments are intact, but operational vulnerability is clear. #GlobalEconomy #Blindspot",
-        "linkedIn": "The confirmed cyberattack on the UK Department for Work and Pensions highlights the systemic risks embedded within national financial distribution networks. As the government's largest spending entity, the department serves as a single point of operational dependence for millions of citizens.\n\nWhile assurance that payment flows remain intact limits immediate macroeconomic fallout, institutional failure at the administrative level exposes serious vulnerabilities in sovereign IT resiliency. Foreign partners and institutional investors closely monitor how state entities handle defense against persistent digital infrastructure disruptions.\n\nOrganizations must reassess systemic counterparty dependencies and ensure contingency protocols account for sovereign administrative downtime.\n\n#GlobalEconomy #RiskManagement #Blindspot"
-      },
-      "article": {
-        "slug": "cyberattack-hits-britain-s-biggest-spending-ib3a",
-        "title": "Cyberattack hits Britain's biggest spending department taking key administrative services offline",
-        "dek": "The Department for Work and Pensions has confirmed a technical breach disrupting administrative systems. While officials assert payments continue, the incident exposes sovereign operational vulnerabilities.",
-        "keyFacts": [
-          "The Department for Work and Pensions is the UK's largest-spending government department.",
-          "A cyberattack forced internal systems and administrative services offline.",
-          "According to Reuters, official sources state that pension and benefit payments remain unaffected."
-        ],
-        "sections": [
-          {
-            "heading": "What Happened",
-            "paragraphs": [
-              "The UK Department for Work and Pensions confirmed that a cyberattack targeted its systems, forcing key services offline and disrupting daily administrative operations across the agency.",
-              "According to Reuters, official spokespersons emphasized that direct pension payments and welfare disbursements remain unaffected, maintaining that routine capital flows to citizens continue as scheduled."
-            ]
-          },
-          {
-            "heading": "The Context",
-            "paragraphs": [
-              "As the United Kingdom's largest spending department, the agency processes billions of pounds annually, managing social safety net distribution for millions of retirees and vulnerable citizens.",
-              "Public sector networks across Western economies have faced escalating technical intrusions, placing persistent pressure on legacy IT architecture and digital governance frameworks."
-            ]
-          },
-          {
-            "heading": "The Blind Spot",
-            "paragraphs": [
-              "Official commentary focuses exclusively on uninterrupted financial outputs, masking the operational degradation that occurs when administrative portals go dark.",
-              "Offline background services cripple data verification, audit trails, and anti-fraud monitoring, transferring hidden system friction and long-term compliance risks onto the broader banking network."
-            ]
-          },
-          {
-            "heading": "Winners and Losers",
-            "paragraphs": [
-              "Hostile cyber threat actors gain valuable operational intelligence by testing the technical fault lines of primary state financial channels without triggering immediate systemic collapse.",
-              "Taxpayers and state administrators bear the ultimate cost through emergency remediation expenses, operational delays, and diminished trust in sovereign digital security."
-            ]
-          },
-          {
-            "heading": "What to Watch",
-            "paragraphs": [
-              "Future disclosures will reveal whether sensitive personal data was exfiltrated during the disruption.",
-              "Parliamentary oversight committees are expected to demand urgent reviews of technical redundancies across all high-spending government departments."
-            ]
-          }
-        ],
-        "tags": [
-          "Cybersecurity",
-          "UK Politics",
-          "Public Finance",
-          "Global Economy",
-          "Infrastructure"
-        ],
-        "sources": [
-          {
-            "name": "Reuters",
-            "title": "UK pensions department says cyberattack hit services, payments unaffected",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOYWlNYkdOM3dDWG9jLXJ2ZmI2LUZKSXBnQkUwWklmQzVhQzVNZVVicnBnbFNhMHQ0UHB6M2VodzFoOXpzWklDbGQxT2lJWXhhSzRHMEdDN0xkcHZhNG92OVI0NU9ncUtEMjhRUW9aa2xKSTczYlpKZnBoa3d1YXZQNTZmMm1fQUc5Y3BLOXNqLWtSRXVhWm5JcUhRTmQ4bjItWnc1MVNzTG5LcDJw?oc=5"
-          },
-          {
-            "name": "Los Angeles Times",
-            "title": "U.K.’s biggest-spending government department confirms it was hit by a cyberattack",
-            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVEFIeUU5SmpZYUN2TWxMSTVNdjNmVHdYbUE2QTFpcWxvb0VNc0pLdjBWaFRQdkhaUjZDWDZteXRzNlBCb3ZoMERYdXFpckVmNk0xM3RZd0JBQWhTSTJTLUlBV0hoblFIYUpCN1JGeHJQaW9ZeEdRZVpsMzZ4YjVxRUwyZllqMUNLYVN4eXM0NFllVGd4VldWTlRNY2syWVcyU3c0S0NTci1QektVd0x0RFduX0w3bGVSTExBaWIzVkd3Y0g5U2d4V2R4eGx5UQ?oc=5"
-          },
-          {
-            "name": "The Jerusalem Post",
-            "title": "UK gov't pensions department was targeted in cyberattack which took services offline",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94OXJlTHBxWHBBYVVwOUs5WWtBLXdjakZJTW1weFpRaml6Z1ZSOURCa210cldWNTh6by1Yb3lYVnpfaVJ3elZrekpqNWZMVVRZVXVLbXR2Skk5amNRSWhr?oc=5"
-          },
-          {
-            "name": "The Guardian",
-            "title": "Department for Work and Pensions confirms cyber-attack on its systems",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYlFOMDgxd2lDNkc1aE1JTFEwbGNBOEVZdlVMV2NJSUl2Y0MxZHg0S3JlMmVEN3h2S1BaeTMyME0zSUpmM0JmcFg3SEx2dU9BUVhCNE90SU5GRUNpVDdkQXpqUkZOeVhVMnVIWU56MF82T1FQdnBIMUF1ZjJiWTAzSl8zcHBOT1kyYXlGWjBpQXZhMk1oX2VwNzVxRlJkMTZybVpDbHhSd2h2QUZvVm9oQjdZMldIblp5dEJZcms0bw?oc=5"
-          },
-          {
-            "name": "Financial Times",
-            "title": "UK Department for Work and Pensions hit by cyber attack",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOd2tmUkUwZlpmeFlNdGFsWDVhRzR0MkEzOUwxSzlpRDVBYzNlTm94UUk5R0JtcGc4emJJMzZxVGEzU05HcDBuOHJsSG53SHBWNDhnWnhnemM3TTVIMER5ZFJsc2lpbDZkT0xXTEtOYTJ4ZGQ1UlFlUGNjRUtFbldqclA3dGY?oc=5"
-          }
-        ],
-        "wordCount": 242
-      },
-      "videoScript": {
-        "hook": "What happens when Britain's biggest spending government department goes dark?",
-        "beats": [
-          "The UK Department for Work and Pensions was hit by a major cyberattack.",
-          "Official statements claim citizen benefit payments remain completely unaffected for now.",
-          "Here is the catch: offline administrative systems quietly freeze vital background anti-fraud verification."
-        ],
-        "close": "Read the full sovereign risk analysis at the link in our bio."
-      },
-      "rawImageUrl": "https://s.yimg.com/lo/mysterio/api/8258015751a4d8e4641fc4085007cf0ad9a040850ecc869224f2c95aadacbb18/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https://media.zenfs.com/en/dpa_international_526/718d25b54b8a43695b8b20c8a309f44a.jpg",
-      "status": "published",
-      "createdAt": "2026-11-29T02:03:47.356Z",
-      "cardImageUrl": "/news-cards/news-ajld4e16p-1795917827356.jpg",
-      "reelCoverUrl": "/news-cards/news-ajld4e16p-1795917827872-cover.jpg",
-      "instagramCardUrl": "/news-cards/news-ajld4e16p-1795917828352-ig.jpg",
-      "publishedAt": "2026-11-29T11:09:18.939Z"
-    },
-    "channels": {
-      "facebook": true,
-      "telegram": false,
-      "bluesky": false,
-      "linkedIn": false,
-      "instagram": true,
-      "facebookReel": true,
-      "mastodon": false,
-      "threads": false,
-      "youtube": true
-    },
-    "scheduledFor": "2026-11-29T11:09:00.000Z",
-    "status": "published",
-    "attempts": 1,
-    "maxAttempts": 3,
-    "createdAt": "2026-11-29T02:03:48.832Z",
-    "lastAttemptAt": "2026-11-29T11:09:15.122Z",
-    "results": {
-      "facebook": {
-        "success": true,
-        "postId": "122114997201539825",
-        "simulated": false
-      },
-      "instagram": {
-        "success": false,
-        "skipped": true,
-        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
-      },
-      "facebookReel": {
-        "success": false,
-        "skipped": true,
-        "error": "Noticia sin video libre: solo post con imagen"
-      },
-      "youtube": {
-        "success": false,
-        "skipped": true,
-        "error": "YouTube: tope diario de 3 Shorts alcanzado"
-      }
-    },
-    "publishedAt": "2026-11-29T11:09:18.939Z"
-  },
-  {
     "id": "queue-1795921997818-uhlwq",
     "news": {
       "id": "rr4u7ux1b",
@@ -24792,12 +24630,13 @@
         "title": "Maryland Muslim leaders react to Milwaukee mosque shooting",
         "channel": "WBAL-TV 11 Baltimore"
       },
-      "status": "pending",
+      "status": "published",
       "createdAt": "2026-12-12T06:17:13.117Z",
       "cardImageUrl": "/news-cards/news-ysn0kiki1-1797056233117.jpg",
       "reelCoverUrl": "/news-cards/news-ysn0kiki1-1797056233757-cover.jpg",
       "instagramCardUrl": "/news-cards/news-ysn0kiki1-1797056234487-ig.jpg",
-      "articleUrl": "https://blindspotglobal.pages.dev/news/milwaukee-mosque-shooting-exposes-systemic-vulnerabilities-5t8r/"
+      "articleUrl": "https://blindspotglobal.pages.dev/news/milwaukee-mosque-shooting-exposes-systemic-vulnerabilities-5t8r/",
+      "publishedAt": "2026-12-12T06:20:56.506Z"
     },
     "channels": {
       "facebook": true,
@@ -24811,10 +24650,34 @@
       "youtube": true
     },
     "scheduledFor": "2026-12-12T06:17:15.621Z",
-    "status": "queued",
-    "attempts": 0,
+    "status": "published",
+    "attempts": 1,
     "maxAttempts": 3,
     "createdAt": "2026-12-12T06:17:15.621Z",
-    "isBreaking": true
+    "isBreaking": true,
+    "lastAttemptAt": "2026-12-12T06:18:22.904Z",
+    "results": {
+      "facebook": {
+        "success": true,
+        "postId": "122120206665539825",
+        "simulated": false
+      },
+      "instagram": {
+        "success": true,
+        "mediaId": "18082053866460608",
+        "permalink": "https://www.instagram.com/reel/Dg1pWv1yrub/"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: solo post con imagen"
+      },
+      "youtube": {
+        "success": false,
+        "skipped": true,
+        "error": "YouTube: tope diario de 3 Shorts alcanzado"
+      }
+    },
+    "publishedAt": "2026-12-12T06:20:56.506Z"
   }
 ]
