@@ -372,9 +372,38 @@
     "https://www.dw.com/es/suman-20-los-muertos-en-bombardeo-a-disidentes-de-las-farc-en-colombia/a-80195801?maca=spa-rss-sp-all-1122-rdf",
     "https://www.dw.com/en/american-pie-singer-songwriter-don-mclean-dies-at-81/a-80195650?maca=en-rss-en-all-1573-rdf",
     "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
-    "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office"
+    "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office",
+    "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "MASSIVE CYBER BREACH EXPOSES MILLIONS OF PASSPORT DATA RECORDS",
+      "normalizedTokens": [
+        "massive",
+        "cyber",
+        "breach",
+        "exposes",
+        "millions",
+        "passport",
+        "data",
+        "records"
+      ],
+      "date": "2026-12-12T00:17:21.800Z"
+    },
+    {
+      "title": "Harry and Meghan among millions whose passport data may have been breached",
+      "normalizedTokens": [
+        "harry",
+        "meghan",
+        "among",
+        "millions",
+        "whose",
+        "passport",
+        "data",
+        "breached"
+      ],
+      "date": "2026-12-12T00:17:21.798Z"
+    },
     {
       "title": "TWO DEAD IN SHOOTING AT MILWAUKEE ISLAMIC CENTER",
       "normalizedTokens": [
@@ -7300,34 +7329,6 @@
         "odesa"
       ],
       "date": "2026-11-19T08:02:17.558Z"
-    },
-    {
-      "title": "BUKELE CONFIRMS AIRSTRIKE ON HAITIAN GANG LEADER MANSION",
-      "normalizedTokens": [
-        "bukele",
-        "confirms",
-        "airstrike",
-        "haitian",
-        "gang",
-        "leader",
-        "mansion"
-      ],
-      "date": "2026-11-19T05:32:22.711Z"
-    },
-    {
-      "title": "Bukele confirms airstrike on Haitian gang leader Jeff's luxury mansion",
-      "normalizedTokens": [
-        "bukele",
-        "confirms",
-        "airstrike",
-        "haitian",
-        "gang",
-        "leader",
-        "jeff",
-        "luxury",
-        "mansion"
-      ],
-      "date": "2026-11-19T05:32:22.710Z"
     }
   ]
 }
