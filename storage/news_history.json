@@ -374,9 +374,39 @@
     "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
     "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office",
     "https://news.google.com/rss/articles/CBMizgFBVV95cUxPekRURHRIaVBHMjJ6blBKNGQ1Vms4X3gxWVQxZnR0aHNyZmVJbndvSVlnRzd5SzZLOWI2MzlyRWlnZWUxRTV3U1FXWURZa3J0dEdsdkVyWnQ2RnBOaW5YNHhJbWdjLVVVRTBQNE5qZnBSOUUtcjFhSmYtSDljS3dRZXJDNnFLNFY0VWVBVzZ3Y2EwejZCMXdkQ3pHWktNZC1jWUxpTjE3UERJNlA3dEJ3ZjNtdjJlc0RsUXNvbzVYc0hvU3Byb3RBaGt0ZFZtUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5"
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+    "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "RYANAIR BREACH EXPOSES SYSTEMIC RISKS IN THIRD-PARTY PAYMENT ARCHITECTURE",
+      "normalizedTokens": [
+        "ryanair",
+        "breach",
+        "exposes",
+        "systemic",
+        "risks",
+        "third",
+        "party",
+        "payment",
+        "architecture"
+      ],
+      "date": "2026-12-12T01:53:49.764Z"
+    },
+    {
+      "title": "Ryanair reports data breach, affecting half a million passengers",
+      "normalizedTokens": [
+        "ryanair",
+        "reports",
+        "data",
+        "breach",
+        "affecting",
+        "half",
+        "million",
+        "passengers"
+      ],
+      "date": "2026-12-12T01:53:49.763Z"
+    },
     {
       "title": "OIL PRICES DROP AS US HOUSE VOTES TO LIMIT IRAN WAR",
       "normalizedTokens": [
@@ -7303,35 +7333,6 @@
         "debut"
       ],
       "date": "2026-11-19T12:16:21.886Z"
-    },
-    {
-      "title": "UKRAINE BYPASSES STARLINK LIMITS TO STRIKE KERCH BRIDGE",
-      "normalizedTokens": [
-        "ukraine",
-        "bypasses",
-        "starlink",
-        "limits",
-        "strike",
-        "kerch",
-        "bridge"
-      ],
-      "date": "2026-11-19T11:02:23.224Z"
-    },
-    {
-      "title": "Ukraine blew up Putin’s bridge using relay drones to bypass Starlink limits",
-      "normalizedTokens": [
-        "ukraine",
-        "blew",
-        "putin",
-        "bridge",
-        "using",
-        "relay",
-        "drones",
-        "bypass",
-        "starlink",
-        "limits"
-      ],
-      "date": "2026-11-19T11:02:23.222Z"
     }
   ]
 }
