@@ -377,9 +377,36 @@
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
     "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
-    "https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-rdf"
+    "https://www.dw.com/en/man-held-over-suspected-cologne-christmas-market-attack-plot/a-80206348?maca=en-rss-en-all-1573-rdf",
+    "https://www.dw.com/es/dos-muertos-y-un-herido-en-tiroteo-en-un-centro-islámico-en-ee-uu/a-80206290?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "MILWAUKEE MOSQUE ATTACK EXPOSES EVOLVING THREAT OF GAMIFIED TERRORISM",
+      "normalizedTokens": [
+        "milwaukee",
+        "mosque",
+        "attack",
+        "exposes",
+        "evolving",
+        "threat",
+        "gamified",
+        "terrorism"
+      ],
+      "date": "2026-12-12T05:32:33.790Z"
+    },
+    {
+      "title": "Dos muertos y un herido en tiroteo en un centro islámico en EE.UU.",
+      "normalizedTokens": [
+        "dos",
+        "muertos",
+        "herido",
+        "tiroteo",
+        "centro",
+        "islamico"
+      ],
+      "date": "2026-12-12T05:32:33.787Z"
+    },
     {
       "title": "GERMAN POLICE DETAIN IRAQI NATIONAL OVER COLOGNE ATTACK PLOT",
       "normalizedTokens": [
@@ -7308,35 +7335,6 @@
         "happened"
       ],
       "date": "2026-11-20T00:59:18.308Z"
-    },
-    {
-      "title": "DEMOCRAT SCOTT COLOM WINS HISTORIC MISSISSIPPI SENATE ELECTION",
-      "normalizedTokens": [
-        "democrat",
-        "scott",
-        "colom",
-        "wins",
-        "historic",
-        "mississippi",
-        "senate",
-        "election"
-      ],
-      "date": "2026-11-20T00:13:11.575Z"
-    },
-    {
-      "title": "'Bigger than Barack Obama's election': Scholars reflect on Mississippi Senate race",
-      "normalizedTokens": [
-        "bigger",
-        "barack",
-        "obama",
-        "election",
-        "scholars",
-        "reflect",
-        "mississippi",
-        "senate",
-        "race"
-      ],
-      "date": "2026-11-20T00:13:11.574Z"
     }
   ]
 }
