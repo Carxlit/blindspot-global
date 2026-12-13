@@ -2278,5 +2278,15 @@
     "relevant": true,
     "reason": "The image depicts community members gathered, fitting the context of mosque leaders and community response following a shooting in Milwaukee.",
     "at": "2026-12-13T05:49:18.580Z"
+  },
+  "60289571aa3a60b1:m71hpjc6b": {
+    "relevant": false,
+    "reason": "The image shows the Sydney Cricket Ground (SCG) and surrounding area in Moore Park, whereas the news story is about an event at Sydney Olympic Park.",
+    "at": "2026-12-13T06:33:21.934Z"
+  },
+  "e652470828628459:m71hpjc6b": {
+    "relevant": true,
+    "reason": "The image shows Australian police tape, which directly relates to the investigation of deaths at the Sydney festival mentioned in the headline and context.",
+    "at": "2026-12-13T06:33:27.530Z"
   }
 }

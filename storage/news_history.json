@@ -389,9 +389,38 @@
     "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
     "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
     "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
-    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYVE5S1hFOHZ3WlJ4NlpVS0ZRcGVYdVhlbENHTEJPQ3NrakV1RmpiWFdCY0VCNHBLTTNlelh1UEp4Y3A3RENOcGVuSUZaQ2p3NlcwdUdzSlN0TTFTeUR1LWJmQlduNDI2WVB0SlpOM0tQcG1vT3RrM1FsaWxvRy04MlduOGg1Umk1QXdibE9jMDAxTEVLRmtuX2MwSTBVdTZKNDc1aTZB?oc=5"
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYVE5S1hFOHZ3WlJ4NlpVS0ZRcGVYdVhlbENHTEJPQ3NrakV1RmpiWFdCY0VCNHBLTTNlelh1UEp4Y3A3RENOcGVuSUZaQ2p3NlcwdUdzSlN0TTFTeUR1LWJmQlduNDI2WVB0SlpOM0tQcG1vT3RrM1FsaWxvRy04MlduOGg1Umk1QXdibE9jMDAxTEVLRmtuX2MwSTBVdTZKNDc1aTZB?oc=5",
+    "https://www.dw.com/en/australia-two-dead-three-critical-after-sydney-music-festival/a-80211046?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "FATAL OVERDOSES AT SYDNEY FESTIVAL REVIVE DRUG POLICY DEBATE",
+      "normalizedTokens": [
+        "fatal",
+        "overdoses",
+        "sydney",
+        "festival",
+        "revive",
+        "drug",
+        "policy",
+        "debate"
+      ],
+      "date": "2026-12-13T06:33:29.721Z"
+    },
+    {
+      "title": "Australia: Two dead, three critical after Sydney music festival",
+      "normalizedTokens": [
+        "australia",
+        "two",
+        "dead",
+        "three",
+        "critical",
+        "sydney",
+        "music",
+        "festival"
+      ],
+      "date": "2026-12-13T06:33:29.719Z"
+    },
     {
       "title": "MILWAUKEE MOSQUE LEADERS PRAISE SACRIFICE OF MAN KILLED",
       "normalizedTokens": [
@@ -7306,36 +7335,6 @@
         "bessent"
       ],
       "date": "2026-11-21T03:07:20.836Z"
-    },
-    {
-      "title": "TWO SALVADORAN SOLDIERS KILLED IN HAITI EXPLOSION INCIDENT",
-      "normalizedTokens": [
-        "two",
-        "salvadoran",
-        "soldiers",
-        "killed",
-        "haiti",
-        "explosion",
-        "incident"
-      ],
-      "date": "2026-11-21T02:02:39.749Z"
-    },
-    {
-      "title": "Two Salvadorans killed in Haiti handling explosives in first official deaths since deployment",
-      "normalizedTokens": [
-        "two",
-        "salvadorans",
-        "killed",
-        "haiti",
-        "handling",
-        "explosives",
-        "first",
-        "official",
-        "deaths",
-        "since",
-        "deployment"
-      ],
-      "date": "2026-11-21T02:02:39.748Z"
     }
   ]
 }
