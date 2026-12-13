@@ -394,6 +394,31 @@
   ],
   "processedSignatures": [
     {
+      "title": "SERBIAN AMMUNITION FACTORY BLASTS LEAVE 11 DEAD",
+      "normalizedTokens": [
+        "serbian",
+        "ammunition",
+        "factory",
+        "blasts",
+        "leave",
+        "dead"
+      ],
+      "date": "2026-12-13T11:27:24.908Z"
+    },
+    {
+      "title": "11 dead and over 1,700 injured in Serbian arms factory explosions",
+      "normalizedTokens": [
+        "dead",
+        "700",
+        "injured",
+        "serbian",
+        "arms",
+        "factory",
+        "explosions"
+      ],
+      "date": "2026-12-13T11:27:24.905Z"
+    },
+    {
       "title": "FATAL OVERDOSES AT SYDNEY FESTIVAL REVIVE DRUG POLICY DEBATE",
       "normalizedTokens": [
         "fatal",
@@ -7310,31 +7335,6 @@
         "sismo"
       ],
       "date": "2026-11-21T05:31:52.443Z"
-    },
-    {
-      "title": "TRUMP AND XI AGREE HUMANS MUST CONTROL MILITARY AI",
-      "normalizedTokens": [
-        "trump",
-        "agree",
-        "humans",
-        "must",
-        "control",
-        "military"
-      ],
-      "date": "2026-11-21T03:07:20.837Z"
-    },
-    {
-      "title": "Trump, Xi agreed that military AI decisions should involve humans, Bessent says",
-      "normalizedTokens": [
-        "trump",
-        "agreed",
-        "military",
-        "decisions",
-        "involve",
-        "humans",
-        "bessent"
-      ],
-      "date": "2026-11-21T03:07:20.836Z"
     }
   ]
 }
