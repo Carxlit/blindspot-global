@@ -2268,5 +2268,15 @@
     "relevant": true,
     "reason": "The image shows the skyline of Riyadh, Saudi Arabia, which is directly mentioned in the headline and context regarding the Houthi strikes.",
     "at": "2026-12-13T05:16:28.260Z"
+  },
+  "24b0625ec7c351e2:lq8glnkz9": {
+    "relevant": false,
+    "reason": "The image shows people embracing and crying at a protest or gathering, but it does not specifically illustrate the Milwaukee mosque leaders or the man killed in the shooting.",
+    "at": "2026-12-13T05:48:44.181Z"
+  },
+  "1027345b1d27b2eb:lq8glnkz9": {
+    "relevant": true,
+    "reason": "The image depicts community members gathered, fitting the context of mosque leaders and community response following a shooting in Milwaukee.",
+    "at": "2026-12-13T05:49:18.580Z"
   }
 }

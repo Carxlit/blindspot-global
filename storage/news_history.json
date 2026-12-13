@@ -388,9 +388,40 @@
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV2ZkUU0xWlVENFdQaFMtRFNEQUl0WC1vSHVKS3JYT3lXbEhVX3RPWlNRWmlRTC1LTjU4RkFMUy1acUhqTnhwa3lEZVRRYmotaEo3eHl4MUgwUXhTVHd1VDNvMmxRbk5Eb1JrWlNYblBzeDJiRUN0eHA2UWdTZGtvM0ZEUWw?oc=5",
     "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
     "https://www.npr.org/2026/12/12/nx-s1-6076858/massive-explosion-rips-through-serbian-sky-early-saturday-morning",
-    "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen"
+    "https://www.france24.com/en/middle-east/20261212-new-houthi-strikes-in-saudi-arabia-following-attack-in-yemen",
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYVE5S1hFOHZ3WlJ4NlpVS0ZRcGVYdVhlbENHTEJPQ3NrakV1RmpiWFdCY0VCNHBLTTNlelh1UEp4Y3A3RENOcGVuSUZaQ2p3NlcwdUdzSlN0TTFTeUR1LWJmQlduNDI2WVB0SlpOM0tQcG1vT3RrM1FsaWxvRy04MlduOGg1Umk1QXdibE9jMDAxTEVLRmtuX2MwSTBVdTZKNDc1aTZB?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "MILWAUKEE MOSQUE LEADERS PRAISE SACRIFICE OF MAN KILLED",
+      "normalizedTokens": [
+        "milwaukee",
+        "mosque",
+        "leaders",
+        "praise",
+        "sacrifice",
+        "man",
+        "killed"
+      ],
+      "date": "2026-12-13T05:49:22.458Z"
+    },
+    {
+      "title": "Milwaukee mosque leaders praise sacrifice of man killed by gunman, saying he saved lives",
+      "normalizedTokens": [
+        "milwaukee",
+        "mosque",
+        "leaders",
+        "praise",
+        "sacrifice",
+        "man",
+        "killed",
+        "gunman",
+        "saying",
+        "saved",
+        "lives"
+      ],
+      "date": "2026-12-13T05:49:22.456Z"
+    },
     {
       "title": "HOUTHIS STRIKE SAUDI ARABIA FOLLOWING YEMEN ESCALATION",
       "normalizedTokens": [
@@ -7305,36 +7336,6 @@
         "deployment"
       ],
       "date": "2026-11-21T02:02:39.748Z"
-    },
-    {
-      "title": "S&P 500 SINKS AS TECH STOCK ROUT ERASES ANNUAL GAINS",
-      "normalizedTokens": [
-        "500",
-        "sinks",
-        "tech",
-        "stock",
-        "rout",
-        "erases",
-        "annual",
-        "gains"
-      ],
-      "date": "2026-11-21T00:54:42.669Z"
-    },
-    {
-      "title": "S&P 500 sinks 3.7% and Nasdaq composite goes negative for the year as tech sell-off worsens",
-      "normalizedTokens": [
-        "500",
-        "sinks",
-        "nasdaq",
-        "composite",
-        "goes",
-        "negative",
-        "year",
-        "tech",
-        "sell",
-        "worsens"
-      ],
-      "date": "2026-11-21T00:54:42.668Z"
     }
   ]
 }
