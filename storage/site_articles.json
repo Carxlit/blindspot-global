@@ -1,5 +1,108 @@
 [
   {
+    "slug": "google-nano-banana-3-signals-pivot-mdpl",
+    "path": "news/google-nano-banana-3-signals-pivot-mdpl/",
+    "title": "Google Nano Banana 3 Signals Pivot Toward Enterprise Creative Workflow Control",
+    "headline": "GOOGLE SHIFTS AI GENERATION FROM CREATIVE NOVELTY TO CORPORATE WORKFLOW CONTROL",
+    "dek": "Google has launched Nano Banana 3, shifting its image generation architecture toward surgical photo editing and multi-layer asset manipulation. The update underscores a broader drive to entrench proprietary AI models within corporate design pipelines.",
+    "category": "TECHNOLOGY & AI",
+    "sourceName": "Wired",
+    "image": "img/google-nano-banana-3-signals-pivot-mdpl.jpg",
+    "photo": "img/google-nano-banana-3-signals-pivot-mdpl-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "plQiv5BJUY4",
+      "title": "Google Nano Banana 3 Is INSANE! New AI Features Explained 🔥",
+      "channel": "SA Tech",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-13T12:30:41.083Z",
+    "article": {
+      "slug": "google-nano-banana-3-signals-pivot-mdpl",
+      "title": "Google Nano Banana 3 Signals Pivot Toward Enterprise Creative Workflow Control",
+      "dek": "Google has launched Nano Banana 3, shifting its image generation architecture toward surgical photo editing and multi-layer asset manipulation. The update underscores a broader drive to entrench proprietary AI models within corporate design pipelines.",
+      "keyFacts": [
+        "Google released Nano Banana 3 earlier this week, integrating the model into its Gemini and Flow software platforms.",
+        "The tool introduces targeted editing capabilities, including adaptive shadow adjustments, transparent background splitting, and precise typographic rendering on textured surfaces.",
+        "High-tier processing within the Flow interface supports renders up to 2K resolution under a 4x thorough computational tier.",
+        "Reporting from Wired, PCMag Middle East, Yahoo Tech, and Fello AI confirms the model's shift away from pure canvas generation toward layer-based editing."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to reports from Wired and PCMag Middle East, Google released Nano Banana 3 earlier this week, introducing an upgraded visual model engineered for precision editing rather than whole-canvas image generation. The new iteration has been deployed across Google's Gemini and Flow environments.",
+            "Unlike earlier image generation tools designed to draft complete visuals from scratch, Nano Banana 3 focuses on granular manipulation. Test workflows reveal capabilities such as selecting individual elements within a photograph—such as a desk lamp—and repositioning them while the model automatically recalculates light distribution and realistic shadow placement. Additional technical features include automatic extraction of subject layers onto transparent backgrounds, text placement that bends accurately along cloth folds, and advanced render settings reaching 2K resolution."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The deployment of Nano Banana 3 follows a rapid progression of artificial intelligence image utilities. Last winter, Google deployed Nano Banana Pro, which primarily expanded raw generative output for commercial and internal business use. That release was quickly followed by Nano Banana 2, which began introducing rudimentary photo-alteration mechanics.",
+            "This trajectory reflects a fundamental realization among technology conglomerates: pure consumer text-to-image tools offer limited long-term commercial value. By shifting emphasis toward surgical controls, style consistency, and editable multi-layer digital assets, cloud providers are directly targeting the professional creative operations that power commercial advertising, digital publishing, and brand marketing."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While product reviews focus on consumer novelty features like digital sticker creation and background removal, the critical shift involves enterprise platform capture. Google is not merely competing with rival image generation models; it is building a system designed to replace traditional, offline graphic editing software with cloud-hosted artificial intelligence workflows.",
+            "By enabling non-specialist corporate teams to split flat images into manageable visual layers and apply directional relighting in real time, Google reduces reliance on incumbent desktop creative software suites. However, this transition embeds enterprise graphic production inside proprietary cloud ecosystems, creating long-term platform lock-in. Furthermore, as surgical photo manipulation becomes seamless and accessible across corporate environments, established forensic methods for distinguishing authentic photography from altered media face unprecedented friction."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Google stands as the primary beneficiary, strengthening the market position of its Gemini ecosystem by securing deeper integration into corporate creative departments. Enterprise marketing divisions also gain immediate operational efficiency, reducing the time and overhead required to produce localized visual assets and marketing collateral.",
+            "Conversely, traditional creative software vendors face structural disruption as core editing functions migrate to generative cloud engines. Mid-level digital retouchers and graphic artists face diminished demand for manual layer preparation, while broader digital publishing networks must navigate an environment where hyper-realistic photo alteration requires zero specialized technical skill."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Industry analysts will monitor enterprise adoption rates of Google's Flow software tier to evaluate how rapidly corporate marketing departments shift away from legacy creative desktop applications. Key indicators include enterprise contract wins and integration announcements from major advertising conglomerates.",
+            "Attention will also focus on regulatory and technical responses regarding media provenance. As layer-based manipulation becomes indistinguishable from raw photography, regulators in the United States and European Union may force cloud providers to implement mandatory cryptographic watermarking standards at the asset layer level."
+          ]
+        }
+      ],
+      "tags": [
+        "Google",
+        "Artificial Intelligence",
+        "Enterprise Tech",
+        "Digital Media",
+        "Software Infrastructure"
+      ],
+      "sources": [
+        {
+          "name": "Wired",
+          "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
+          "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
+        },
+        {
+          "name": "PCMag Middle East",
+          "title": "Nano Banana 3 Is Eerily Good at Editing Photos: 10 Tricks to Try in Gemini",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcXJZTFlrdkVwODYwWW8zb3hfM042VHozb0ZQLUYtdWlUZjNPSzdMSkNOX24yS2xFVVp1SFJua3gwSzNJYzBXZ19NVHRIMXFwV1hCbE1HTmxQdktYWnVoazdSZ1pVZktYYk1MQ3A2em9WUVlNVWt1VlZObWJzRVNYV3ZTWkowaGswYkVVVzZ1MnJrV1dHaDZNUUwxNU5jVmg1YWxHTnpsaXVoR0I3SDVmSlhXOEdfV19Z?oc=5"
+        },
+        {
+          "name": "The Tech Buzz",
+          "title": "Google's Nano Banana 3 Brings Surgical AI Editing to Images",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOa1gtLUZla3dxWkNWdzlqTWJKT191cV90VVpSNVp1VTlmdmxacUFBcks4VTZKSlNOczNTdXNnTDBrNVExcGdWVjIycGloZGM4S3BURGF5dy14YmVWRWgwYlc5dDZBbnlHQ2Y1RnFzX1BTRE9KSDVya215bnNtSXRDYm9aMWdSbFpHeGxiSGtaU0UxNnJBMDg4?oc=5"
+        },
+        {
+          "name": "Fello AI",
+          "title": "Nano Banana 3: New Features, Price and How to Use It",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9fV2JmVW1pVzhTbnQ4eE9NdTBOTjBsU1lsMHN5ZGc3QTFXdnZaaHc4VDRuNXZqRlhsRXlqT3lydGdYX3BFWjE2UEJ3?oc=5"
+        },
+        {
+          "name": "Yahoo Tech",
+          "title": "Gemini’s Nano Banana 3 is here with precise object edits, image layers and transparent backgrounds",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeVQ5US0tTGZSdkVabFYxdmFFM0NNUVN1cWlfUTRxbkVWOV9iZjR6U1Q1R051MjRSWU42cFdCTmh3MlR1bzgxYnMyQmxsZTNhV2RxNFNZR1BLNnN5R0xPVE5SeGN1Y0JQcUthMkJsRmJWdHBKWmFmeEwzZVJYejM4M2F1Rk4wMFVoRVV5cHpB?oc=5"
+        }
+      ],
+      "wordCount": 543
+    },
+    "blindSpot": "While mainstream coverage focuses on consumer photo tricks and background removal features, Google's structural strategy is to capture corporate creative pipelines. By replacing multi-layer digital design tools with proprietary cloud AI workflows, tech conglomerates aim to lock enterprise marketing departments into their infrastructure while creating unprecedented challenges for image authenticity verification."
+  },
+  {
     "slug": "fatal-overdoses-sydney-music-festival-revive-1d4t",
     "path": "news/fatal-overdoses-sydney-music-festival-revive-1d4t/",
     "title": "Fatal overdoses at Sydney music festival revive Australia's drug policy debate",

@@ -2288,5 +2288,15 @@
     "relevant": true,
     "reason": "The image shows Australian police tape, which directly relates to the investigation of deaths at the Sydney festival mentioned in the headline and context.",
     "at": "2026-12-13T06:33:27.530Z"
+  },
+  "79ba5e993185e3ca:hww3b9gdn": {
+    "relevant": false,
+    "reason": "The image depicts a generic can of soda with foam, unrelated to Google's AI generation technology or corporate workflow control.",
+    "at": "2026-12-13T12:30:14.139Z"
+  },
+  "5bf35c9594985540:hww3b9gdn": {
+    "relevant": true,
+    "reason": "The graphic visually combines Google's signature AI star emblem (featuring a banana icon) with an image editing tool symbol, illustrating Google's AI image generation and editing n",
+    "at": "2026-12-13T12:30:39.174Z"
   }
 }
