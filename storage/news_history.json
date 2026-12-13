@@ -385,9 +385,38 @@
     "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war",
     "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
     "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcjJRSkpkaHE5eEVXcUxBYVpqeUZFRk80bk5fUGhuMlJPZ0d4VjhOdUUweGtQcF81MlVDYUNpVzlsRl9lWGVCRmhxVVdOSnJWY2JTOEFFbUx3ZUZGUnJ4QnRCU2tvS0xqbzNQZnZWQXQ2eGRmVHpiUTZwOHV2dlh5VEdwYmdvVTNNQ1VLOUc5RlBxMGZVNjZkakJuclNieHM4Y2dXUTBhb3pvVGEzaU81d2JR?oc=5",
-    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV2ZkUU0xWlVENFdQaFMtRFNEQUl0WC1vSHVKS3JYT3lXbEhVX3RPWlNRWmlRTC1LTjU4RkFMUy1acUhqTnhwa3lEZVRRYmotaEo3eHl4MUgwUXhTVHd1VDNvMmxRbk5Eb1JrWlNYblBzeDJiRUN0eHA2UWdTZGtvM0ZEUWw?oc=5"
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQV2ZkUU0xWlVENFdQaFMtRFNEQUl0WC1vSHVKS3JYT3lXbEhVX3RPWlNRWmlRTC1LTjU4RkFMUy1acUhqTnhwa3lEZVRRYmotaEo3eHl4MUgwUXhTVHd1VDNvMmxRbk5Eb1JrWlNYblBzeDJiRUN0eHA2UWdTZGtvM0ZEUWw?oc=5",
+    "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
   ],
   "processedSignatures": [
+    {
+      "title": "CATALAN SEPARATIST LEADER PUIGDEMONT RETURNS TO SPAIN AFTER EXILE",
+      "normalizedTokens": [
+        "catalan",
+        "separatist",
+        "leader",
+        "puigdemont",
+        "returns",
+        "spain",
+        "exile"
+      ],
+      "date": "2026-12-13T03:01:36.663Z"
+    },
+    {
+      "title": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+      "normalizedTokens": [
+        "catalan",
+        "separatist",
+        "puigdemont",
+        "returns",
+        "spain",
+        "years",
+        "self",
+        "imposed",
+        "exile"
+      ],
+      "date": "2026-12-13T03:01:36.661Z"
+    },
     {
       "title": "SERBIAN AMMUNITION FACTORY BLASTS LEAVE 11 DEAD",
       "normalizedTokens": [
@@ -7302,35 +7331,6 @@
         "overseas"
       ],
       "date": "2026-11-20T23:04:29.941Z"
-    },
-    {
-      "title": "TRUMP ELECTION SECURITY NOMINEE DENIES JANUARY SIX WAS ATTACK",
-      "normalizedTokens": [
-        "trump",
-        "election",
-        "security",
-        "nominee",
-        "denies",
-        "january",
-        "six",
-        "attack"
-      ],
-      "date": "2026-11-20T12:13:32.237Z"
-    },
-    {
-      "title": "Trump’s pick to lead an agency protecting US elections says Jan. 6 wasn’t an ‘attack’",
-      "normalizedTokens": [
-        "trump",
-        "pick",
-        "lead",
-        "agency",
-        "protecting",
-        "elections",
-        "jan",
-        "wasn",
-        "attack"
-      ],
-      "date": "2026-11-20T12:13:32.235Z"
     }
   ]
 }
