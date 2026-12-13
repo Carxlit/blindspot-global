@@ -2263,5 +2263,10 @@
     "relevant": true,
     "reason": "The image clearly depicts a large explosion at a munitions plant, directly illustrating the event described in the headline and context.",
     "at": "2026-12-13T05:01:56.343Z"
+  },
+  "cb88578d3e8657c2:ux97qum68": {
+    "relevant": true,
+    "reason": "The image shows the skyline of Riyadh, Saudi Arabia, which is directly mentioned in the headline and context regarding the Houthi strikes.",
+    "at": "2026-12-13T05:16:28.260Z"
   }
 }
