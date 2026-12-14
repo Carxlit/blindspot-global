@@ -398,9 +398,37 @@
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
     "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkExYkJZTVBwSFl6aHZNWWloZEtsNE80NmtWdXdOcWIxUzhZREF3TFp1U3pRSWRiNHlvVWE3LVlDeFpqRFd5VGttdnFLaGVhbWtteUJMMGhUWFJ4Zk01MzBWX1hpeGE4ODJqVWJld0NET3ZRYmMyMmtYT19HU0JteWN0VkxoNFVXQ2JmRy1WeGRVODdfNm1JTy1WNTZIQ1F0?oc=5",
-    "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi"
+    "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
+    "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/"
   ],
   "processedSignatures": [
+    {
+      "title": "CHINA EARTHQUAKE IN GANSU TESTS RURAL INFRASTRUCTURE RESILIENCE",
+      "normalizedTokens": [
+        "china",
+        "earthquake",
+        "gansu",
+        "tests",
+        "rural",
+        "infrastructure",
+        "resilience"
+      ],
+      "date": "2026-12-14T05:43:41.196Z"
+    },
+    {
+      "title": "China’s deadliest earthquake of 2026 kills dozens in Gansu province",
+      "normalizedTokens": [
+        "china",
+        "deadliest",
+        "earthquake",
+        "2026",
+        "kills",
+        "dozens",
+        "gansu",
+        "province"
+      ],
+      "date": "2026-12-14T05:43:41.191Z"
+    },
     {
       "title": "ISRAEL KILLS SEVEN IN GAZA DESPITE RECENT CEASEFIRE",
       "normalizedTokens": [
@@ -7315,33 +7343,6 @@
         "backfired"
       ],
       "date": "2026-11-22T02:07:27.896Z"
-    },
-    {
-      "title": "WHITE HOUSE REIGNS IN FEDERAL CONTRACTOR COMMUNICATIONS",
-      "normalizedTokens": [
-        "white",
-        "house",
-        "reigns",
-        "federal",
-        "contractor",
-        "communications"
-      ],
-      "date": "2026-11-22T01:02:15.517Z"
-    },
-    {
-      "title": "Trump orders federal contractors to check with White House before responding to Congress",
-      "normalizedTokens": [
-        "trump",
-        "orders",
-        "federal",
-        "contractors",
-        "check",
-        "white",
-        "house",
-        "responding",
-        "congress"
-      ],
-      "date": "2026-11-22T01:02:15.515Z"
     }
   ]
 }
