@@ -401,9 +401,39 @@
     "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
     "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/",
     "https://www.dw.com/es/terremoto-sacude-china-y-deja-decenas-de-muertos-y-heridos/a-80214608?maca=spa-rss-sp-all-1122-rdf",
-    "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/"
+    "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "META INFRASTRUCTURE OUTAGE EXPOSES FRAGILITY OF GLOBAL DIGITAL COMMERCE",
+      "normalizedTokens": [
+        "meta",
+        "infrastructure",
+        "outage",
+        "exposes",
+        "fragility",
+        "global",
+        "digital",
+        "commerce"
+      ],
+      "date": "2026-12-14T23:05:30.233Z"
+    },
+    {
+      "title": "Meta's Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
+      "normalizedTokens": [
+        "meta",
+        "instagram",
+        "facebook",
+        "whatsapp",
+        "recover",
+        "outage",
+        "hits",
+        "thousands",
+        "users"
+      ],
+      "date": "2026-12-14T23:05:30.231Z"
+    },
     {
       "title": "THE POLITICAL COLLAPSE OF NVIDIA AND TRUMP ADMINISTRATION",
       "normalizedTokens": [
@@ -7305,36 +7335,6 @@
         "capture"
       ],
       "date": "2026-11-22T05:46:50.592Z"
-    },
-    {
-      "title": "PAOLO BULGARI DIES AT 89 AS CONGLOMERATES SWALLOW INDEPENDENT LUXURY",
-      "normalizedTokens": [
-        "paolo",
-        "bulgari",
-        "dies",
-        "conglomerates",
-        "swallow",
-        "independent",
-        "luxury"
-      ],
-      "date": "2026-11-22T05:17:03.476Z"
-    },
-    {
-      "title": "Paolo Bulgari, the Italian jeweler who turned a family business into global luxury brand, dies at 89",
-      "normalizedTokens": [
-        "paolo",
-        "bulgari",
-        "italian",
-        "jeweler",
-        "turned",
-        "family",
-        "business",
-        "global",
-        "luxury",
-        "brand",
-        "dies"
-      ],
-      "date": "2026-11-22T05:17:03.475Z"
     }
   ]
 }

@@ -2348,5 +2348,10 @@
     "relevant": true,
     "reason": "The image clearly features Donald Trump and Nvidia's CEO Jensen Huang, directly connecting to the headline about Nvidia and the Trump administration.",
     "at": "2026-12-14T12:24:25.094Z"
+  },
+  "36d9b6ee56a64d33:dpr3zxccb": {
+    "relevant": true,
+    "reason": "The image clearly displays the Meta logo, which directly represents the company and platform infrastructure central to the outage news story.",
+    "at": "2026-12-14T23:05:26.097Z"
   }
 }
