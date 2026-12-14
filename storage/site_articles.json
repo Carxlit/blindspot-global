@@ -1,5 +1,107 @@
 [
   {
+    "slug": "high-cost-silicon-diplomacy-how-nvidia-lm3n",
+    "path": "news/high-cost-silicon-diplomacy-how-nvidia-lm3n/",
+    "title": "The high cost of silicon diplomacy: how Nvidia and the White House lost the edge",
+    "headline": "THE POLITICAL COLLAPSE OF NVIDIA AND TRUMP ADMINISTRATION",
+    "dek": "The collapse of Nvidia’s valuation masks a deeper national security crisis involving the diversion of critical AI chips to China. This scandal reveals how the Trump administration systematically dismantled the 'small yard, high fence' policy.",
+    "category": "TECHNOLOGY & AI",
+    "sourceName": "Wired",
+    "image": "img/high-cost-silicon-diplomacy-how-nvidia-lm3n.jpg",
+    "photo": "img/high-cost-silicon-diplomacy-how-nvidia-lm3n-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "eflR6b8wGVs",
+      "title": "The Jensen Huang Scandal Is Worse Than You Think",
+      "channel": "The Coding Gopher",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-14T12:24:27.271Z",
+    "article": {
+      "slug": "high-cost-silicon-diplomacy-how-nvidia-lm3n",
+      "title": "The high cost of silicon diplomacy: how Nvidia and the White House lost the edge",
+      "dek": "The collapse of Nvidia’s valuation masks a deeper national security crisis involving the diversion of critical AI chips to China. This scandal reveals how the Trump administration systematically dismantled the 'small yard, high fence' policy.",
+      "keyFacts": [
+        "Nvidia's market capitalization fell from a peak of $5.7 trillion in late October to $3.1 trillion.",
+        "The US 'small yard, high fence' policy was designed to restrict Chinese access to cutting-edge AI hardware including H20, H200, and Blackwell chips.",
+        "Nvidia reported a $4.5 billion quarterly charge in June 2025 due to export restrictions on H20 chips.",
+        "Commerce Secretary Howard Lutnick is scheduled to testify before the Senate Banking Committee regarding the scandal."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Nvidia, once the undisputed leader of the AI revolution, is currently embroiled in an existential scandal. As the company’s market valuation plummeted from a record high of $5.7 trillion in October to roughly $3.1 trillion today, evidence has surfaced suggesting that its most advanced AI hardware—specifically the H20, H200, and Blackwell chips—reached Chinese entities despite stringent US government restrictions.",
+            "The fallout has extended into the highest levels of the US government. Political analysts and lawmakers are drawing parallels to the Iran-Contra scandal, questioning the extent to which the Trump administration knowingly facilitated or ignored the diversion of this technology. With Commerce Secretary Howard Lutnick set to testify before the Senate Banking Committee, the focus has shifted from corporate malpractice to potential state-level complicity in undermining US national security."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The semiconductor industry is the backbone of the modern AI race. The production of advanced chips involves a complex global supply chain spanning software, chemicals, equipment, and design, with the US, Japan, and the Netherlands maintaining a near-total lock on the process. The Biden administration’s 'small yard, high fence' policy was explicitly designed to keep the most powerful GPUs out of Chinese hands to prevent the rapid advancement of their AI military capabilities.",
+            "Nvidia, which grew from a gaming-focused hardware designer into a trillion-dollar titan, found itself at odds with this technological patriotism. In June 2025, the company reported a $4.5 billion charge tied to the implementation of these export controls, signaling the friction between its revenue targets and federal security mandates."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "The mainstream coverage focuses on the criminal liability of CEO Jensen Huang and his company’s internal compliance failures. However, the true blind spot is the role of the Trump administration in this erosion of national security. By framing the scandal as a corporate failure, the political establishment avoids addressing the possibility that the administration effectively traded long-term strategic technological supremacy for short-term stock market stability.",
+            "The scandal suggests that the 'high fence' was intentionally lowered to accommodate the commercial interests of a company that had become too large to regulate. This is not merely a story of a CEO cutting corners; it is a story of a government that prioritized capital flows over the containment of a strategic rival."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The immediate losers are the shareholders who watched $2.6 trillion in value evaporate in less than two months. The broader US national security apparatus also loses, as the technological edge it spent years cultivating is now actively being utilized by Chinese developers to accelerate their AI programs.",
+            "Conversely, the winners remain difficult to identify, though China’s AI sector has gained access to hardware that was meant to be prohibited. While Nvidia attempts to retain talent through additional share grants, the company’s future remains tethered to the outcome of the Senate investigation."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "The testimony of Howard Lutnick will be the defining moment for the current administration's credibility. If the Senate Banking Committee uncovers evidence that the White House was aware of the chip diversion, the possibility of impeachment proceedings becomes a tangible threat to the administration’s survival. Analysts will also be monitoring Nvidia’s next quarterly filings to see if the company can stabilize its inventory and survive the loss of its Chinese market access."
+          ]
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Semiconductors",
+        "Export Controls",
+        "AI",
+        "Geopolitics"
+      ],
+      "sources": [
+        {
+          "name": "Wired",
+          "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+          "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/"
+        },
+        {
+          "name": "Nasdaq",
+          "title": "Is Nvidia Stock a Once-in-a-Decade Buying Opportunity Heading Into 2027?",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUkxjVVh1UkdtdnlLY2otOF9xMmlnT3ZqS2YyWmdvc3loYnlyMmZ4ek1zVTZ1WThtWG5ZMTdyUkZXeTk2Um9yVG1FeE5yOGM2WHZ4SEhZRHRCZEhmNEV4OHlUNkMzYmJid3A0WU5SMU1RdlNQU0xBa3haaGM5WGJTaEdOMHZkSUdJNjRvcl9aSGZGUQ?oc=5"
+        },
+        {
+          "name": "Crypto Briefing",
+          "title": "Nvidia faces scrutiny over alleged China chip diversion and Trump ties",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LSUplcUNtYVhtaGNMenlzaXVQS3QzcDVmNmVESWJZUDFON0FadkRSeGQ5WDJhU0Y1MERzR3NwbTk5TngwS2ltZUNOM0F0Q24ydG53eWl1Qk1LMFc2SnJSb3FxV0V2SWFTb3lsZXo1RTI1dmZuRjYxMmZB?oc=5"
+        },
+        {
+          "name": "WSJ",
+          "title": "Nvidia Scandal Puts Chip End User Challenges in Spotlight",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ25DelhXSmlfZERLN3dKWG12SjU1MWZsMzc0bVRDcE5seGFTUUFpUTB2a0E4MEhSZndQdUJNWTJkdmJTZHpHS0NXLWVkenVOZkdXcTlUUkZqYmM0SGtTZUxxaGpleElCOVlCT0VucnFXNXJpVnhIYzNOR3R2U0lmTUJ5b2dvQU80bHlLdk9TSTJrdHhxQWRmZ2JB?oc=5"
+        },
+        {
+          "name": "조선일보",
+          "title": "NVIDIA Grants Additional Shares to Retain Talent After Stock Plunge",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcDR0aVQ4R1VLaFVHTUFtU0ZJZkJFZ0ZmX1UwZUE4Y29Oa0ZxRXhrZmFRXzlyNUlieXlUb05fdDRkb2FhMFBxM2hfYlVMNlpuX0VPVFFrbDAtUzBkQWx1Y0d0NEo2b3F4ZjhzNXRzbFg4MUdhTDZ0cTBiWWl1RWNfSnA1WnI1R2xy?oc=5"
+        }
+      ],
+      "wordCount": 567
+    },
+    "blindSpot": "The narrative has shifted from corporate negligence to state-level corruption, mirroring the complexity of Iran-Contra rather than Watergate. The real story is the subversion of the 'small yard, high fence' policy by an administration that prioritized market access over national security, effectively weaponizing the AI race against US interests."
+  },
+  {
     "slug": "deadly-earthquake-northwest-china-exposes-rural-wbi0",
     "path": "news/deadly-earthquake-northwest-china-exposes-rural-wbi0/",
     "title": "Deadly earthquake in northwest China exposes rural structural vulnerabilities",

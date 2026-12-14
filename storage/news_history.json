@@ -400,9 +400,36 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkExYkJZTVBwSFl6aHZNWWloZEtsNE80NmtWdXdOcWIxUzhZREF3TFp1U3pRSWRiNHlvVWE3LVlDeFpqRFd5VGttdnFLaGVhbWtteUJMMGhUWFJ4Zk01MzBWX1hpeGE4ODJqVWJld0NET3ZRYmMyMmtYT19HU0JteWN0VkxoNFVXQ2JmRy1WeGRVODdfNm1JTy1WNTZIQ1F0?oc=5",
     "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
     "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/",
-    "https://www.dw.com/es/terremoto-sacude-china-y-deja-decenas-de-muertos-y-heridos/a-80214608?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/terremoto-sacude-china-y-deja-decenas-de-muertos-y-heridos/a-80214608?maca=spa-rss-sp-all-1122-rdf",
+    "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/"
   ],
   "processedSignatures": [
+    {
+      "title": "THE POLITICAL COLLAPSE OF NVIDIA AND TRUMP ADMINISTRATION",
+      "normalizedTokens": [
+        "political",
+        "collapse",
+        "nvidia",
+        "trump",
+        "administration"
+      ],
+      "date": "2026-12-14T12:24:27.433Z"
+    },
+    {
+      "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+      "normalizedTokens": [
+        "jensen",
+        "huang",
+        "scandal",
+        "years",
+        "making",
+        "couldn",
+        "happened",
+        "without",
+        "trump"
+      ],
+      "date": "2026-12-14T12:24:27.431Z"
+    },
     {
       "title": "UKRAINE MOUNTS BATTLEFIELD STRIKES WHILE UNDER RUSSIAN BOMBARDMENT",
       "normalizedTokens": [
@@ -7308,33 +7335,6 @@
         "dies"
       ],
       "date": "2026-11-22T05:17:03.475Z"
-    },
-    {
-      "title": "RUSSIAN BARRAGE TARGETS WESTERN UKRAINIAN LOGISTICS AND ENERGY HUBS",
-      "normalizedTokens": [
-        "russian",
-        "barrage",
-        "targets",
-        "western",
-        "ukrainian",
-        "logistics",
-        "energy",
-        "hubs"
-      ],
-      "date": "2026-11-22T05:02:04.889Z"
-    },
-    {
-      "title": "Ukraine: Dashcam captures massive explosion on Lviv street",
-      "normalizedTokens": [
-        "ukraine",
-        "dashcam",
-        "captures",
-        "massive",
-        "explosion",
-        "lviv",
-        "street"
-      ],
-      "date": "2026-11-22T05:02:04.887Z"
     }
   ]
 }
