@@ -392,9 +392,33 @@
     "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYVE5S1hFOHZ3WlJ4NlpVS0ZRcGVYdVhlbENHTEJPQ3NrakV1RmpiWFdCY0VCNHBLTTNlelh1UEp4Y3A3RENOcGVuSUZaQ2p3NlcwdUdzSlN0TTFTeUR1LWJmQlduNDI2WVB0SlpOM0tQcG1vT3RrM1FsaWxvRy04MlduOGg1Umk1QXdibE9jMDAxTEVLRmtuX2MwSTBVdTZKNDc1aTZB?oc=5",
     "https://www.dw.com/en/australia-two-dead-three-critical-after-sydney-music-festival/a-80211046?maca=en-rss-en-all-1573-rdf",
     "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5"
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "UK LEADER CONFRONTS PUTIN AT G20 OVER AI AND UKRAINE",
+      "normalizedTokens": [
+        "leader",
+        "confronts",
+        "putin",
+        "g20",
+        "ukraine"
+      ],
+      "date": "2026-12-14T00:03:51.646Z"
+    },
+    {
+      "title": "UK's Burnham arrives at G20 with AI aims, challenge to Putin",
+      "normalizedTokens": [
+        "burnham",
+        "arrives",
+        "g20",
+        "aims",
+        "challenge",
+        "putin"
+      ],
+      "date": "2026-12-14T00:03:51.645Z"
+    },
     {
       "title": "TRUMP PRESSURES ZELENSKYY FOR PEACE DEAL AHEAD OF G20 SUMMIT",
       "normalizedTokens": [
@@ -7310,30 +7334,6 @@
         "basra"
       ],
       "date": "2026-11-21T08:01:30.649Z"
-    },
-    {
-      "title": "NETANYAHU EXPLOITS SECTARIAN RIFTS TO MAINTAIN LEGISLATIVE CONTROL",
-      "normalizedTokens": [
-        "netanyahu",
-        "exploits",
-        "sectarian",
-        "rifts",
-        "maintain",
-        "legislative",
-        "control"
-      ],
-      "date": "2026-11-21T06:32:31.056Z"
-    },
-    {
-      "title": "Netanyahu is playing with the fire that killed Rabin",
-      "normalizedTokens": [
-        "netanyahu",
-        "playing",
-        "fire",
-        "killed",
-        "rabin"
-      ],
-      "date": "2026-11-21T06:32:31.054Z"
     }
   ]
 }
