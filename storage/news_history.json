@@ -395,9 +395,36 @@
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5",
     "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5"
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
+    "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88"
   ],
   "processedSignatures": [
+    {
+      "title": "THE ARCHITECT OF MULTILATERALISM: PAUL MARTIN AT EIGHTY-EIGHT",
+      "normalizedTokens": [
+        "architect",
+        "multilateralism",
+        "paul",
+        "martin",
+        "eighty",
+        "eight"
+      ],
+      "date": "2026-12-14T02:57:33.290Z"
+    },
+    {
+      "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+      "normalizedTokens": [
+        "paul",
+        "martin",
+        "former",
+        "canadian",
+        "father",
+        "g20",
+        "dies",
+        "aged"
+      ],
+      "date": "2026-12-14T02:57:33.288Z"
+    },
     {
       "title": "UKRAINE MOUNTS BATTLEFIELD STRIKES WHILE UNDER RUSSIAN BOMBARDMENT",
       "normalizedTokens": [
@@ -7302,31 +7329,6 @@
         "gulf"
       ],
       "date": "2026-11-21T23:04:47.754Z"
-    },
-    {
-      "title": "TRUMP AND XI AGREE HUMANS MUST CONTROL MILITARY AI",
-      "normalizedTokens": [
-        "trump",
-        "agree",
-        "humans",
-        "must",
-        "control",
-        "military"
-      ],
-      "date": "2026-11-21T12:21:23.045Z"
-    },
-    {
-      "title": "Trump, Xi agreed that military AI decisions should involve humans, Bessent says",
-      "normalizedTokens": [
-        "trump",
-        "agreed",
-        "military",
-        "decisions",
-        "involve",
-        "humans",
-        "bessent"
-      ],
-      "date": "2026-11-21T12:21:23.043Z"
     }
   ]
 }
