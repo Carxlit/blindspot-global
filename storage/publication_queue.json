@@ -24727,5 +24727,144 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-14T00:03:51.632Z"
+  },
+  {
+    "id": "queue-1797209727478-z8ooe",
+    "news": {
+      "id": "u3vhy6my6",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+      "originalTitle": "Should India's bank customers be worried about their money?",
+      "sourceName": "BBC Business",
+      "category": "GLOBAL ECONOMY",
+      "urgencyScore": 84,
+      "headline": "INDIAN BANKS FACE AI CYBER THREATS AS REGULATORS TIGHTEN DEFENSES",
+      "subHeadline": "Indian cyber intelligence agencies I4C and CERT-In warned financial institutions that machine-speed AI exploits are draining non-banking financial platforms. In response, Reserve Bank of India Governor Sanjay Malhotra confirmed new cybersecurity enforcement rules for banks and payment operators.",
+      "blindSpotAngle": "Public panic around consumer banking glitches obscures a deeper systemic failure: financial institutions rely heavily on vulnerable third-party non-banking financial companies and external software vendors. Attackers execute automated, high-frequency fraud across integrated application programming interfaces faster than traditional central bank oversight can detect or halt.",
+      "facebookPost": "Central bank officials and security agencies in India have escalated warnings regarding AI-driven exploits against payment systems and non-banking financial institutions. State agencies including CERT-In and I4C confirmed that automated attacks targeting systemic security gaps have already facilitated unauthorized transfers amounting to tens of millions of rupees.\n\nWhile retail customers worry about transient app outages and phantom transaction alerts, the broader structural vulnerability lies in third-party fintech integrations. Central banks worldwide face a fundamental dilemma: rapid digital financial inclusion has dramatically expanded the attack surface faster than core banking infrastructure can be patched.\n\nCan legacy central banking frameworks effectively audit machine-speed cyber threats without suffocating financial innovation?\n\nSource: BBC Business\n\n#GlobalEconomy #CyberSecurity #Blindspot",
+      "telegramPost": "<b>INDIAN BANKS FACE AI CYBER THREATS AS REGULATORS TIGHTEN DEFENSES</b>\n\n• <b>What happened:</b> Indian agencies CERT-In and I4C warned that AI-powered exploits are executing unauthorized transfers across non-banking financial institutions at machine speed, prompting the Reserve Bank of India to tighten technology risk rules.\n• <b>Why it matters:</b> The issue extends beyond minor technical glitches. Digital integration between legacy banks and external fintech vendors creates systemic access points for automated financial crime syndicates.\n• <b>What is next:</b> Central banks globally will enforce strict operational resilience rules, raising compliance overhead and accelerating consolidation among digital payment providers.",
+      "linkedInPost": "Operational risk in the banking sector is shifting from traditional balance sheet exposure to third-party digital infrastructure. Following security warnings from India's I4C and CERT-In, Reserve Bank of India Governor Sanjay Malhotra underscored new cyber-defense rules for lenders and payment operators.\n\nAutomated AI tools permit threat actors to exploit micro-vulnerabilities across non-banking financial companies (NBFCs) and core banking APIs. When institutions rely on external service providers for transaction processing, localized breach events risk cascading across national payment networks.\n\nFor risk officers and central bankers, defense against high-frequency cyber fraud now requires continuous operational auditing rather than periodic compliance reporting.\n\nSource: BBC Business\n\n#GlobalEconomy #Banking #Blindspot",
+      "blueskyPost": "AI cyber exploits are hitting payment systems at machine speed. Mainstream panic focuses on app outages, but structural risk lies in third-party fintech access. #Blindspot #GlobalEconomy",
+      "copies": {
+        "facebook": "Central bank officials and security agencies in India have escalated warnings regarding AI-driven exploits against payment systems and non-banking financial institutions. State agencies including CERT-In and I4C confirmed that automated attacks targeting systemic security gaps have already facilitated unauthorized transfers amounting to tens of millions of rupees.\n\nWhile retail customers worry about transient app outages and phantom transaction alerts, the broader structural vulnerability lies in third-party fintech integrations. Central banks worldwide face a fundamental dilemma: rapid digital financial inclusion has dramatically expanded the attack surface faster than core banking infrastructure can be patched.\n\nCan legacy central banking frameworks effectively audit machine-speed cyber threats without suffocating financial innovation?\n\n#GlobalEconomy #CyberSecurity #Blindspot",
+        "telegram": "<b>INDIAN BANKS FACE AI CYBER THREATS AS REGULATORS TIGHTEN DEFENSES</b>\n\n• <b>What happened:</b> Indian agencies CERT-In and I4C warned that AI-powered exploits are executing unauthorized transfers across non-banking financial institutions at machine speed, prompting the Reserve Bank of India to tighten technology risk rules.\n• <b>Why it matters:</b> The issue extends beyond minor technical glitches. Digital integration between legacy banks and external fintech vendors creates systemic access points for automated financial crime syndicates.\n• <b>What is next:</b> Central banks globally will enforce strict operational resilience rules, raising compliance overhead and accelerating consolidation among digital payment providers.",
+        "bluesky": "AI cyber exploits are hitting payment systems at machine speed. Mainstream panic focuses on app outages, but structural risk lies in third-party fintech access. #Blindspot #GlobalEconomy",
+        "linkedIn": "Operational risk in the banking sector is shifting from traditional balance sheet exposure to third-party digital infrastructure. Following security warnings from India's I4C and CERT-In, Reserve Bank of India Governor Sanjay Malhotra underscored new cyber-defense rules for lenders and payment operators.\n\nAutomated AI tools permit threat actors to exploit micro-vulnerabilities across non-banking financial companies (NBFCs) and core banking APIs. When institutions rely on external service providers for transaction processing, localized breach events risk cascading across national payment networks.\n\nFor risk officers and central bankers, defense against high-frequency cyber fraud now requires continuous operational auditing rather than periodic compliance reporting.\n\n#GlobalEconomy #Banking #Blindspot"
+      },
+      "article": {
+        "slug": "indian-banking-infrastructure-confronts-automated-cyber-r99k",
+        "title": "Indian Banking Infrastructure Confronts Automated Cyber Threats as Central Bank Tightens Compliance",
+        "dek": "Government agencies warn that machine-speed attacks are targeting financial payment systems. The Reserve Bank of India responds with strict cybersecurity mandates to protect digital infrastructure.",
+        "keyFacts": [
+          "The Indian Cybercrime Coordination Centre (I4C) and CERT-In issued warnings regarding AI-powered attacks on payment systems.",
+          "Fraudsters exploited platform security gaps to execute unauthorized transfers worth tens of millions of rupees.",
+          "Reserve Bank of India Governor Sanjay Malhotra confirmed tightened cyber-security regulations for banks and NBFCs.",
+          "Standard Chartered temporarily suspended retail digital banking platforms in parts of Asia and Africa after detecting unusual activity."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "Indian security agencies, including the Indian Cybercrime Coordination Centre (I4C) and the Indian Computer Emergency Response Team (CERT-In), issued formal warnings to banks and non-banking financial companies (NBFCs) regarding artificial intelligence-driven cyber attacks. According to agency reports, threat actors are leveraging automated tools to breach payment systems at machine speed.",
+              "These vulnerabilities have yielded direct financial losses, with fraudsters utilizing platform security gaps to execute unauthorized transfers amounting to tens of millions of rupees through payment and loan-disbursement systems. Concurrently, major institutions such as Standard Chartered experienced temporary disruptions to digital platforms in regional markets following anomalous platform activity."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The rapid digitization of India's financial ecosystem has connected millions of new consumers to digital payment rails and micro-lending apps. Non-banking financial companies play a pivotal role in this expansion by extending credit and payment services where traditional retail banking coverage remains sparse.",
+              "However, this rapid integration relies heavily on external software vendors, application programming interfaces (APIs), and third-party cloud infrastructure. Central monetary authorities, including the European Banking Authority, have repeatedly warned that reliance on third-party service providers constitutes a primary source of operational risk for modern lenders."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "Public coverage of banking security often centers on individual phishing scams or transient mobile application outages. The underlying vulnerability, however, is structural. Automated cyber tools can probe thousands of integrated fintech endpoints per second, searching for minor coding discrepancies or outdated authorization protocols.",
+              "Because non-banking financial institutions frequently operate under lighter technology compliance regimes than tier-one commercial banks, they serve as initial entry points. Once inside an integrated network, automated scripts transfer capital across multiple accounts before human compliance teams or legacy fraud monitoring software trigger administrative alerts."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Major commercial institutions with substantial balance sheets benefit from regulatory tightening. Tier-one banks possess the capital required to build proprietary AI defenses, hire specialized cyber teams, and absorb elevated regulatory compliance costs imposed by central banks.",
+              "Conversely, smaller fintech firms and mid-tier non-banking financial entities face margin compression. Heightened technology risk rules raise capital requirements and operational expenditures, forcing smaller players into acquisitions or market exit while restricting credit availability in developing segments."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Reserve Bank of India Governor Sanjay Malhotra indicated that monetary authorities are actively engaging with lenders to enforce updated technology risk rules. The new framework mandates faster breach reporting, enhanced fraud monitoring, and strict defensive standards for digital payment operators.",
+              "Observers must track whether central banks implement mandatory security audits for all third-party software vendors connected to national payment gateways. As automated financial crime evolves, regulators will increasingly treat software supply chains as critical national infrastructure."
+            ]
+          }
+        ],
+        "tags": [
+          "India",
+          "Banking",
+          "Cybersecurity",
+          "Reserve Bank of India",
+          "Fintech"
+        ],
+        "sources": [
+          {
+            "name": "BBC Business",
+            "title": "Should India's bank customers be worried about their money?",
+            "url": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "BBC",
+            "title": "India’s banks battle cyber attacks and online scams",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mNzFFOVRvLXB1X1ZSeDBjYndOcmZ2cXM5cmdqemxzaG9zR21CNmFfazZuRkFKeVhZeU9RX3N2N2lPalBLMngzaUJXMnBDaS1jcmt4cFdMWjdDR1U?oc=5"
+          },
+          {
+            "name": "The Times of India",
+            "title": "As fears of cyber attacks on banks, power and water plants and other critical infrastructure brought top",
+            "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxQeXVfekVfTU9ZV2k5a1FNWG83RmExbllYNWhjZS1zZzJ0YzRiZm8wblI0VzZwQUJJMC1Mek9aNEo5dkd0N0Q3dGVwTHVDTklKb0RaWjhPRW5KM0c5Zkh0OWYza183eWYyV2JHU3JkOHcyNWVFUTFQY3UzbHJFUWVkV29XaE1fV1ZwQU53OGtRbDkwQlhkYUo1RnZ1MGVuNnNWMXNNNkFTV3NVVXpYVjN1V19aVmtpcnVZbEdYeUpldVAxc3h3dmllVU5Qa3RmZnVUaDZDR1BXZVRJX2NlUE8wQ280R1FaX0ZvSnE0cTVXMnhnamhxQmU3V2lubHZLZTZ6NE04OHFZS2RzMThWaVM1QVZaMEdCRGJWWDZjdkxwVEpZYzRnSlA4eElUWGYxS1ZoM0phdXpjWjZKcEM3azY3SW9EX1FtZmFzUnRaZFRTanJac3RDX09tQXVCWnc0TzFfVXlNLTRFdmpTTWZ3ZlQ1MU1Pa2Z1UmdlbE40c0czdFFYdHVCNTVzNG1uc2RMSmpINlVPXzItbExhcUZBaVZVV0pnNG5ONXpLNUdHTDlWTdIBtANBVV95cUxPeFk5SXFhYS00eTNyaVVOcEJBa2xKOUJBTFFIZmp6ZnZfamJQNUhUODZ6LU5NZ09ZQ1UyMTRxOE5lYzBXUGZaM3ljclV3X0dkSnV3bDAzbHpFWGZNbmN1TTBHeHUyeXFfS0hUNmtSTVUxRldKWm10dW1nLUJGZkQ5Z1BJbXZsSlpSckpTVHRVaWl4WktESXAtVTNZNk4zZFZndGFGX1R6bV9NM3c4c2VxRnFGbmNVMWFROUpiYjdSZ2ZiUU9sdUE5bC1lQkxpWC1jV3kwbldxYUoxcmcwRWJoNE12RTZZZDZnLXlHd0p6aHVROGdocHoxbVRSMWdxaENBYm5fQnZnQjNUY1p5QTRsdXB0a1FScURQbW8wV1dmWXM5b1RQdkk0V3BkU3U3Ul9EQ1ZHeTVlUU9KSlVkLTMzQy15TVYwVTVVdk02U3JYVk1YS1BSUXBsa0VYYzJjTjF2N3Utc19pM21UWlo4ME9mamxtbFUzbjJSVlNxWG5ycHlmNDdIYWlHLTR2TlJpR0RWUXFjNExxQkhSQ1cwNVFoTFduem1WeWgxZTVHVW5EeDgzRUg0?oc=5"
+          },
+          {
+            "name": "NDTV",
+            "title": "HDFC Customers Panic After Receiving Midnight Transaction Alerts, Bank Responds",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT3d0VmNITVdxOFYwUFE0YmFBWjJEMExFYTNZcGVOdXNJY1VXeWNzSVEwVldFQnpRV3pCWFltUTJaakNwa3pIU0dfMEpaNHRNbkZJdlQ4VUh3cVM2Y0dFQWtubjlsdkxmVTV2anlhUUJFSjFveFA0eExoRFZySkh4eXlLbTRkbmp4dGxiTTlTSUdpX24zS1ZOQm53bXVhYzBCREdWRGtrZHo2aEhONmluQVpQVWwtcEtkSlI00gHDAUFVX3lxTE5DOWk1XzVZQ293cU1JTWh5VVp3U1I5X1RLNmItc01NSVpDM0ZPTUY1R211YjdUNi13eDd0cGp6RVJlcUxUQnJ2RFJXVUN5aF9nbDIzWHctWEh0c0RnTjJDZ202MjJNd3ZVM1dWWEptRTh4MU9nNHFackJ0UEEyTHdJa2ZoOVpPcGR6Qk81Tk1VVzN5MGhlWW9EdnBuVHk4WlZFS3BUWW00bUl6WHdvWVZ0d0dLUnBJVnVsTXVvWlRZZ3FHbw?oc=5"
+          },
+          {
+            "name": "India Today",
+            "title": "HDFC Bank technical error floods phones with old transaction alerts, customers fear card fraud",
+            "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQVN1bmJLYkhxRW1QUGpzd1A4ZGhLTUxhVE5TQW1tSjZLMGFfcVB0Vk5iblJJaHk5ampFV1FhQmdvZzhFSThHQlRQbUdKUXByMXFhVWZGOUp2MGZnX2xBbDdaejRDekFvcnpoMGs3Y3hiYjRSWFpDbWlnamtaNGdHRHB4MHB3NXphU1R5M2wtUnYzNFYxY05UdzBnRzZmR0hLdGk4VU9JQWFpV0RIX3A5NFFXbDU1eUJmRDAtZ05xSWhHcXo2Rm1mLUxIS281cmo2SV9WdTE3LVk1VHBqN3B0bHNtRlB0U2RWOHF0dE5mdGZpQdIB9wFBVV95cUxNLXh5ZUEwQlExZHQ4blZPczl2b3htZjEzS1hfeUVJa1hLdTJhUl9wWFRZb3B3VnRpZE9aTkFPbjJGaDg2cFRRbVJJRXhySW8xelRpREVrcUhVbll3Ym4wMktHTEktYnRKZWYtTzVTeWp6UmZCODVtSE1kVjM2ek9iR2kwRXZhZUdRYk1Nc1pKWlFDUUQ1U25UU3VvVGQ1dXFBU0tlbk11LUFxdTdzdEpsRGM0S3BaYUZBS25wbUV2dG42dkJXV0c0NmhHRjQ1SmtwLWtvV0JTUExKTVFSRDlMbnlCcno3Q3ZRTEt2eVIzS0lnSmN3UTJr?oc=5"
+          }
+        ],
+        "wordCount": 449
+      },
+      "videoScript": {
+        "hook": "Are machine-speed cyber attacks threatening the security of your digital bank account?",
+        "beats": [
+          "Indian security agencies warned that automated attacks target payment systems at machine speed.",
+          "Fraudsters have already exploited network vulnerabilities to drain tens of millions of rupees from financial systems.",
+          "Here is the catch: central bank alerts highlight that third-party fintech connections create unchecked systemic vulnerabilities."
+        ],
+        "close": "Read our full analysis on global banking infrastructure risks at the link in bio."
+      },
+      "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1a26/live/1515cf40-f483-11f1-aca7-67635249aad1.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-14T00:55:24.730Z",
+      "cardImageUrl": "/news-cards/news-u3vhy6my6-1797209724730.jpg",
+      "reelCoverUrl": "/news-cards/news-u3vhy6my6-1797209725382-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-u3vhy6my6-1797209726214-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/indian-banking-infrastructure-confronts-automated-cyber-r99k/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-14T02:55:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-14T00:55:27.478Z"
   }
 ]
