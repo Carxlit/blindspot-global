@@ -25006,7 +25006,7 @@
       "threads": false,
       "youtube": true
     },
-    "scheduledFor": "2026-12-14T08:02:41.591Z",
+    "scheduledFor": "2026-12-14T08:30:11.091Z",
     "status": "queued",
     "attempts": 2,
     "maxAttempts": 3,
@@ -25175,7 +25175,7 @@
       "threads": false,
       "youtube": true
     },
-    "scheduledFor": "2026-12-14T06:47:41.591Z",
+    "scheduledFor": "2026-12-14T07:27:11.091Z",
     "status": "queued",
     "attempts": 2,
     "maxAttempts": 3,
