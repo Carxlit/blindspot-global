@@ -1,5 +1,108 @@
 [
   {
+    "slug": "bloomington-mall-shooting-triggers-campus-lockdown-i05n",
+    "path": "news/bloomington-mall-shooting-triggers-campus-lockdown-i05n/",
+    "title": "Bloomington Mall Shooting Triggers Campus Lockdown and Exposes Urban Security Vulnerabilities",
+    "headline": "INDIANA MALL SHOOTING PROMPTS UNIVERSITY LOCKDOWN AND MANHUNT",
+    "dek": "A fatal shooting at College Mall in Bloomington led to a suspect manhunt and an Indiana University lockdown. The crisis reveals how safety breaches in private retail hubs spill into public institutions.",
+    "category": "POWER & SOCIETY",
+    "sourceName": "AP News",
+    "image": "img/bloomington-mall-shooting-triggers-campus-lockdown-i05n.jpg",
+    "photo": "img/bloomington-mall-shooting-triggers-campus-lockdown-i05n-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "2k80UHZA-qA",
+      "title": "19-YEAR-OLD KILLED — INDIANA MALL SHOOTING, SUSPECT FLED #Shorts",
+      "channel": "EarthWire News"
+    },
+    "publishedAt": "2026-12-14T05:02:47.348Z",
+    "article": {
+      "slug": "bloomington-mall-shooting-triggers-campus-lockdown-i05n",
+      "title": "Bloomington Mall Shooting Triggers Campus Lockdown and Exposes Urban Security Vulnerabilities",
+      "dek": "A fatal shooting at College Mall in Bloomington led to a suspect manhunt and an Indiana University lockdown. The crisis reveals how safety breaches in private retail hubs spill into public institutions.",
+      "keyFacts": [
+        "One man was shot and killed at College Mall in Bloomington, Indiana.",
+        "The suspect fled the scene following the shooting, triggering an active police search.",
+        "Indiana University issued an emergency lockdown advisory for its campus community.",
+        "The incident was reported by AP News, WISH-TV, WKYT, The Seattle Times, and the Clinton Herald."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "A violent incident at a regional commercial hub in Bloomington, Indiana, resulted in a loss of life and a major public safety response. According to reports from AP News and local affiliate WISH-TV, a shooting inside College Mall left one man dead. The perpetrator fled the scene immediately after firing the shots, initiating a multi-agency law enforcement response.",
+            "In response to the unresolved threat, Indiana University issued an emergency notification directing students, faculty, and staff to shelter in place. Police units secured the immediate perimeter around the shopping center while tactical teams and investigators began searching for the suspect across the surrounding municipal area."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "College Mall serves as a primary commercial anchor for Bloomington, located in close geographic proximity to Indiana University's main campus. Because of this proximity, the physical and operational boundaries between the commercial center and the university are highly permeable, with thousands of students and residents moving between the two environments daily.",
+            "As reported by The Seattle Times and WKYT, emergency alerts were dispatched rapidly across university channels to clear adjacent streets and restrict movement. The event adds to a growing series of incidents where violent disruptions at private commercial properties trigger immediate emergency protocols at neighboring public institutions."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "The strategic blind spot highlighted by the Bloomington shooting involves the asymmetric burden of security governance between private real estate operators and public entities. Private shopping centers are designed for frictionless public access, generally prioritizing open consumer flow over perimeter defense or access verification.",
+            "When violent incidents occur within these commercial facilities, the resulting operational shockwave is absorbed by surrounding state infrastructure. Higher education institutions must deploy public safety resources, execute campus-wide lockdowns, and manage crisis communications for events originating on non-university property. This dynamic shifts the indirect financial and institutional costs of commercial security failures onto public taxpayers and university operational budgets."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The immediate entity bearing the operational cost is the local community and Indiana University, which must manage student safety, logistical disruptions, and psychological anxiety stemming from off-campus violence.",
+            "Private commercial landlords benefit from open-access business models without bearing the full externalized costs of emergency regional containment. Conversely, law enforcement agencies face heightened pressure to integrate real-time surveillance across public and private jurisdictions."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Investigators will focus on identifying and apprehending the fled suspect, while local officials evaluate the timeline of emergency notifications sent to the campus population.",
+            "Moving forward, analysts should monitor whether municipal authorities in university towns propose stricter security mandates or joint operational agreements between private commercial management and public campus safety departments."
+          ]
+        }
+      ],
+      "tags": [
+        "Public Safety",
+        "Indiana",
+        "Campus Security",
+        "Law Enforcement",
+        "Urban Risk",
+        "Blindspot"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "title": "Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkExYkJZTVBwSFl6aHZNWWloZEtsNE80NmtWdXdOcWIxUzhZREF3TFp1U3pRSWRiNHlvVWE3LVlDeFpqRFd5VGttdnFLaGVhbWtteUJMMGhUWFJ4Zk01MzBWX1hpeGE4ODJqVWJld0NET3ZRYmMyMmtYT19HU0JteWN0VkxoNFVXQ2JmRy1WeGRVODdfNm1JTy1WNTZIQ1F0?oc=5"
+        },
+        {
+          "name": "The Seattle Times",
+          "title": "Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVTAzR1A4TzRhcmd0cGxvQzlhOU9vTWVRejMwdGxRZHFrZ1MzcDVfdDAzcVpGNXlvcmFBRDRwSEFHQ0pKRjRGU1FSVGxrUzVSalUxRk84Qk1qaFFCc1BQRFdWcHF1VFZvLU9DVXhZX2xQUW1EclVuVXdkWmhMMFhBVDd1OE5Mb1hFSXVPeXRvSlRSVUJlcWx4d3FnQ2Z2bXd5SzZLN2hNSzdITmlRRGt2dzB2NEdOeFZoMzBzN09R?oc=5"
+        },
+        {
+          "name": "WKYT",
+          "title": "Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQkQySVJLSE5TUjlreFZzOVlfeU5HRC1BMURVblBwOFE5QnlvRW00V3V3T3hsM2FmdjUzUkdXeHlrbUNWZWh2LXlsVVQ4YW94TWVnUHB1YTNwRGNxQ0dYSWxaTjJ3c3I0WGVVMXhLeERWTG14RjgyemVjUU13cWZ6UF9HOUtaR1NQb25pRm12dnVHeU52TEVFZFZ0WQ?oc=5"
+        },
+        {
+          "name": "WISH-TV",
+          "title": "Man killed, suspect flees after College Mall shooting in Bloomington",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQkJrS20welBvUlUwdk5aVTVmeFQ3NmYtejgySGZGR1NXTTVGMXVteGduaVFmai1nWjQ0NjkxYThQZDg5bUdPWS1WTk10dkZnSnZOX3pkdjF5X3NBQVNsd2pKbHBLUU5xLVR4SExmV09BUjZQU0wwdGpLbkg5MU0xX3pka184bmtuV2otSklxTDhLaHY5MmU4MjhqYm5KMnotOW40SU85eERRR1dCSE5R?oc=5"
+        },
+        {
+          "name": "Clinton Herald",
+          "title": "Man killed, suspect flees after shooting at Indiana shopping mall prompts university lockdown",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNSWZ6WkNFWExMTzA0Uks1b2VQZE8zVWRXMUlySEREVUtHLW5FZUMtUnRBZS1UT0J0QVZJWXNkeEVFaFVmX1BCRjFwTENtNFBpSkgzbWRNQ3FMRDZKWjhhLS1fbS14RUU5SGlwUU9MckNJMHJaajhlNzhCNFRHa1VucWE1WjRDbVA3SzVqandrRlgxbXZNbzdsVy0tWHZ1ZG91QXJJOTVianR4TGNnR0U4THJ4WDhONDBUY0ptT1psMVJWRlZuZG43OUN1cWpzWFRMTUtPeUl0dFZKM2RTQ0poNzRjRndNOFVUNjlFeTB0VUxJMDZxX2l6cm9HTERlTkFwMGVvRGZNUFRlSjlwZFQxUU9DTlpWOGxfUWJV?oc=5"
+        }
+      ],
+      "wordCount": 451
+    },
+    "blindSpot": "While mainstream coverage focuses on the active law enforcement response, the event highlights the structural vulnerability of public academic infrastructure adjacent to private commercial nodes. Commercial retail centers operate as quasi-public spaces with minimal security perimeters, forcing neighboring educational institutions to bear the operational burdens and civic costs of emergency lockdowns when off-campus violence erupts."
+  },
+  {
     "slug": "paul-martin-g20-pioneer-former-canadian-y9fz",
     "path": "news/paul-martin-g20-pioneer-former-canadian-y9fz/",
     "title": "Paul Martin, G20 pioneer and former Canadian prime minister, dies at 88",
