@@ -404,6 +404,31 @@
   ],
   "processedSignatures": [
     {
+      "title": "UKRAINE MOUNTS BATTLEFIELD STRIKES WHILE UNDER RUSSIAN BOMBARDMENT",
+      "normalizedTokens": [
+        "ukraine",
+        "mounts",
+        "battlefield",
+        "strikes",
+        "russian",
+        "bombardment"
+      ],
+      "date": "2026-12-14T11:12:24.046Z"
+    },
+    {
+      "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
+      "normalizedTokens": [
+        "ukraine",
+        "hits",
+        "back",
+        "battlefield",
+        "suffering",
+        "russian",
+        "strikes"
+      ],
+      "date": "2026-12-14T11:12:24.043Z"
+    },
+    {
       "title": "EARTHQUAKE STRIKES NORTHWEST CHINA LEAVING DOZENS DEAD",
       "normalizedTokens": [
         "earthquake",
@@ -7310,35 +7335,6 @@
         "street"
       ],
       "date": "2026-11-22T05:02:04.887Z"
-    },
-    {
-      "title": "US CHARGES FOURTEEN IN TWENTY TWO MILLION DOLLAR TRAIN HEISTS",
-      "normalizedTokens": [
-        "charges",
-        "fourteen",
-        "twenty",
-        "two",
-        "million",
-        "dollar",
-        "train",
-        "heists"
-      ],
-      "date": "2026-11-22T03:00:06.928Z"
-    },
-    {
-      "title": "California train burglars carefully executed heists for ‘staggering’ $22m haul",
-      "normalizedTokens": [
-        "california",
-        "train",
-        "burglars",
-        "carefully",
-        "executed",
-        "heists",
-        "staggering",
-        "22m",
-        "haul"
-      ],
-      "date": "2026-11-22T03:00:06.926Z"
     }
   ]
 }
