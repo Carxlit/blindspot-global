@@ -394,9 +394,35 @@
     "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5",
-    "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "UKRAINE MOUNTS BATTLEFIELD STRIKES WHILE UNDER RUSSIAN BOMBARDMENT",
+      "normalizedTokens": [
+        "ukraine",
+        "mounts",
+        "battlefield",
+        "strikes",
+        "russian",
+        "bombardment"
+      ],
+      "date": "2026-12-14T01:53:20.912Z"
+    },
+    {
+      "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
+      "normalizedTokens": [
+        "ukraine",
+        "hits",
+        "back",
+        "battlefield",
+        "suffering",
+        "russian",
+        "strikes"
+      ],
+      "date": "2026-12-14T01:53:20.910Z"
+    },
     {
       "title": "INDIAN BANKS FACE AI CYBER THREATS AS REGULATORS TIGHTEN DEFENSES",
       "normalizedTokens": [
@@ -7301,36 +7327,6 @@
         "bessent"
       ],
       "date": "2026-11-21T12:21:23.043Z"
-    },
-    {
-      "title": "TWO SALVADORAN SOLDIERS KILLED IN HAITI EXPLOSION INCIDENT",
-      "normalizedTokens": [
-        "two",
-        "salvadoran",
-        "soldiers",
-        "killed",
-        "haiti",
-        "explosion",
-        "incident"
-      ],
-      "date": "2026-11-21T11:17:27.303Z"
-    },
-    {
-      "title": "Two Salvadorans killed in Haiti handling explosives in first official deaths since deployment",
-      "normalizedTokens": [
-        "two",
-        "salvadorans",
-        "killed",
-        "haiti",
-        "handling",
-        "explosives",
-        "first",
-        "official",
-        "deaths",
-        "since",
-        "deployment"
-      ],
-      "date": "2026-11-21T11:17:27.301Z"
     }
   ]
 }
