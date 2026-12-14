@@ -399,9 +399,36 @@
     "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkExYkJZTVBwSFl6aHZNWWloZEtsNE80NmtWdXdOcWIxUzhZREF3TFp1U3pRSWRiNHlvVWE3LVlDeFpqRFd5VGttdnFLaGVhbWtteUJMMGhUWFJ4Zk01MzBWX1hpeGE4ODJqVWJld0NET3ZRYmMyMmtYT19HU0JteWN0VkxoNFVXQ2JmRy1WeGRVODdfNm1JTy1WNTZIQ1F0?oc=5",
     "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi",
-    "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/"
+    "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/",
+    "https://www.dw.com/es/terremoto-sacude-china-y-deja-decenas-de-muertos-y-heridos/a-80214608?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "EARTHQUAKE STRIKES NORTHWEST CHINA LEAVING DOZENS DEAD",
+      "normalizedTokens": [
+        "earthquake",
+        "strikes",
+        "northwest",
+        "china",
+        "leaving",
+        "dozens",
+        "dead"
+      ],
+      "date": "2026-12-14T06:02:48.831Z"
+    },
+    {
+      "title": "Terremoto sacude China y deja decenas de muertos y heridos",
+      "normalizedTokens": [
+        "terremoto",
+        "sacude",
+        "china",
+        "deja",
+        "decenas",
+        "muertos",
+        "heridos"
+      ],
+      "date": "2026-12-14T06:02:48.826Z"
+    },
     {
       "title": "CHINA EARTHQUAKE IN GANSU TESTS RURAL INFRASTRUCTURE RESILIENCE",
       "normalizedTokens": [
@@ -7312,37 +7339,6 @@
         "haul"
       ],
       "date": "2026-11-22T03:00:06.926Z"
-    },
-    {
-      "title": "MICROSOFT OUTAGE REPORT REVEALS FAILED INTERNAL SAFEGUARDS AND INFRASTRUCTURE RISKS",
-      "normalizedTokens": [
-        "microsoft",
-        "outage",
-        "report",
-        "reveals",
-        "failed",
-        "internal",
-        "safeguards",
-        "infrastructure",
-        "risks"
-      ],
-      "date": "2026-11-22T02:07:27.903Z"
-    },
-    {
-      "title": "Microsoft’s final Outlook outage report details testing gaps and safeguards that backfired",
-      "normalizedTokens": [
-        "microsoft",
-        "final",
-        "outlook",
-        "outage",
-        "report",
-        "details",
-        "testing",
-        "gaps",
-        "safeguards",
-        "backfired"
-      ],
-      "date": "2026-11-22T02:07:27.896Z"
     }
   ]
 }
