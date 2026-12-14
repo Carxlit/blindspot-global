@@ -25006,11 +25006,32 @@
       "threads": false,
       "youtube": true
     },
-    "scheduledFor": "2026-12-14T05:02:47.542Z",
+    "scheduledFor": "2026-12-14T05:15:25.412Z",
     "status": "queued",
-    "attempts": 0,
+    "attempts": 1,
     "maxAttempts": 3,
     "createdAt": "2026-12-14T05:02:47.542Z",
-    "isBreaking": true
+    "isBreaking": true,
+    "lastAttemptAt": "2026-12-14T05:04:18.763Z",
+    "results": {
+      "facebook": {
+        "success": false,
+        "error": "An unexpected error has occurred. Please retry your request later."
+      },
+      "instagram": {
+        "success": false,
+        "error": "Reel de Instagram: subida: Request processing failed (se reintenta como Reel)"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: solo post con imagen"
+      },
+      "youtube": {
+        "success": true,
+        "url": "https://youtube.com/shorts/x2ufVH3tX6Q"
+      }
+    },
+    "error": "Reintento 1/3: instagram: Reel de Instagram: subida: Request processing failed (se reintenta como Reel)"
   }
 ]
