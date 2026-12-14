@@ -2353,5 +2353,10 @@
     "relevant": true,
     "reason": "The image clearly displays the Meta logo, which directly represents the company and platform infrastructure central to the outage news story.",
     "at": "2026-12-14T23:05:26.097Z"
+  },
+  "cb8679a45c66f592:o2t05lxh1": {
+    "relevant": true,
+    "reason": "The image clearly depicts Federal Reserve Governor Lisa Cook, who is the central subject of the headline.",
+    "at": "2026-12-14T23:55:54.195Z"
   }
 }

@@ -402,9 +402,52 @@
     "https://www.japantimes.co.jp/news/2026/12/14/asia-pacific/earthquake-in-northwest-china/",
     "https://www.dw.com/es/terremoto-sacude-china-y-deja-decenas-de-muertos-y-heridos/a-80214608?maca=spa-rss-sp-all-1122-rdf",
     "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5"
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNUNfY3ltLVV2eGpYOW5WOURwSTVKYXVuTmktSzFoZ0FuaGQtUVA0U0pqVkV6OXhnOHdLcm11aWs0U0pYMDBZY2RyZWpxcVNNQS02M1BvTm5BOERjbElWeGhNYThOejV4cGFXcHF5Y1dicUdWTHRwMmRZTTBMbVN3MzE5V1V4dEtfYmNUcmRPWXM2V2JtRU1fNHNOYzB2cWZ1Q3BXc01JTHd6TzhZdzEtN19CZ1lMLVQzdHJBcnBybmZHamJWM050VE9Ed1BGUGxiYlJqMWpzdlRFd3Zk?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "JUSTICE DEPARTMENT CONFIRMS NO CRIMINAL INVESTIGATION INTO FED GOVERNOR LISA COOK",
+      "normalizedTokens": [
+        "justice",
+        "department",
+        "confirms",
+        "criminal",
+        "investigation",
+        "fed",
+        "governor",
+        "lisa",
+        "cook"
+      ],
+      "date": "2026-12-14T23:55:56.545Z"
+    },
+    {
+      "title": "The Justice Department has no active criminal investigation into Federal Reserve governor Lisa Cook, the White House told her lawyers.\n\nCook’s attorney said that disclosure undercuts President Trump’s case against her.",
+      "normalizedTokens": [
+        "justice",
+        "department",
+        "active",
+        "criminal",
+        "investigation",
+        "federal",
+        "reserve",
+        "governor",
+        "lisa",
+        "cook",
+        "white",
+        "house",
+        "told",
+        "lawyers",
+        "cook",
+        "attorney",
+        "disclosure",
+        "undercuts",
+        "president",
+        "trump",
+        "case"
+      ],
+      "date": "2026-12-14T23:55:56.543Z"
+    },
     {
       "title": "META INFRASTRUCTURE OUTAGE EXPOSES FRAGILITY OF GLOBAL DIGITAL COMMERCE",
       "normalizedTokens": [
@@ -7307,34 +7350,6 @@
         "nigeria"
       ],
       "date": "2026-11-22T06:01:50.536Z"
-    },
-    {
-      "title": "MEXICAN CARTEL BOSS CAPTURE SPARKS DEADLY GUASAVE FIREFIGHT",
-      "normalizedTokens": [
-        "mexican",
-        "cartel",
-        "boss",
-        "capture",
-        "sparks",
-        "deadly",
-        "guasave",
-        "firefight"
-      ],
-      "date": "2026-11-22T05:46:50.593Z"
-    },
-    {
-      "title": "Eleven killed in burst of violence during Mexican cartel leader’s capture",
-      "normalizedTokens": [
-        "eleven",
-        "killed",
-        "burst",
-        "violence",
-        "mexican",
-        "cartel",
-        "leader",
-        "capture"
-      ],
-      "date": "2026-11-22T05:46:50.592Z"
     }
   ]
 }
