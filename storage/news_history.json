@@ -397,9 +397,42 @@
     "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
     "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkExYkJZTVBwSFl6aHZNWWloZEtsNE80NmtWdXdOcWIxUzhZREF3TFp1U3pRSWRiNHlvVWE3LVlDeFpqRFd5VGttdnFLaGVhbWtteUJMMGhUWFJ4Zk01MzBWX1hpeGE4ODJqVWJld0NET3ZRYmMyMmtYT19HU0JteWN0VkxoNFVXQ2JmRy1WeGRVODdfNm1JTy1WNTZIQ1F0?oc=5"
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkExYkJZTVBwSFl6aHZNWWloZEtsNE80NmtWdXdOcWIxUzhZREF3TFp1U3pRSWRiNHlvVWE3LVlDeFpqRFd5VGttdnFLaGVhbWtteUJMMGhUWFJ4Zk01MzBWX1hpeGE4ODJqVWJld0NET3ZRYmMyMmtYT19HU0JteWN0VkxoNFVXQ2JmRy1WeGRVODdfNm1JTy1WNTZIQ1F0?oc=5",
+    "https://www.euronews.com/2026/12/14/at-least-seven-palestinians-including-one-child-killed-in-israeli-attacks-across-gaza-civi"
   ],
   "processedSignatures": [
+    {
+      "title": "ISRAEL KILLS SEVEN IN GAZA DESPITE RECENT CEASEFIRE",
+      "normalizedTokens": [
+        "israel",
+        "kills",
+        "seven",
+        "gaza",
+        "despite",
+        "recent",
+        "ceasefire"
+      ],
+      "date": "2026-12-14T05:25:12.534Z"
+    },
+    {
+      "title": "At least seven Palestinians, including one child, killed in Israeli attacks across Gaza, civil defence says",
+      "normalizedTokens": [
+        "least",
+        "seven",
+        "palestinians",
+        "including",
+        "one",
+        "child",
+        "killed",
+        "israeli",
+        "attacks",
+        "across",
+        "gaza",
+        "civil",
+        "defence"
+      ],
+      "date": "2026-12-14T05:25:12.533Z"
+    },
     {
       "title": "INDIANA MALL SHOOTING PROMPTS UNIVERSITY LOCKDOWN AND MANHUNT",
       "normalizedTokens": [
@@ -7309,32 +7342,6 @@
         "congress"
       ],
       "date": "2026-11-22T01:02:15.515Z"
-    },
-    {
-      "title": "BITCOIN REBOUNDS AFTER SURGING EIGHT PERCENT FROM TWO YEAR LOW",
-      "normalizedTokens": [
-        "bitcoin",
-        "rebounds",
-        "surging",
-        "eight",
-        "percent",
-        "two",
-        "year",
-        "low"
-      ],
-      "date": "2026-11-22T00:04:24.501Z"
-    },
-    {
-      "title": "Bitcoin rises after falling to two-year low",
-      "normalizedTokens": [
-        "bitcoin",
-        "rises",
-        "falling",
-        "two",
-        "year",
-        "low"
-      ],
-      "date": "2026-11-22T00:04:24.499Z"
     }
   ]
 }
