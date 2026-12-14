@@ -25006,7 +25006,7 @@
       "threads": false,
       "youtube": true
     },
-    "scheduledFor": "2026-12-14T08:30:11.091Z",
+    "scheduledFor": "2026-12-14T09:42:04.439Z",
     "status": "queued",
     "attempts": 2,
     "maxAttempts": 3,
@@ -25175,7 +25175,7 @@
       "threads": false,
       "youtube": true
     },
-    "scheduledFor": "2026-12-14T07:27:11.091Z",
+    "scheduledFor": "2026-12-14T08:33:04.439Z",
     "status": "queued",
     "attempts": 2,
     "maxAttempts": 3,
@@ -25343,7 +25343,7 @@
       "threads": false,
       "youtube": true
     },
-    "scheduledFor": "2026-12-14T06:16:11.091Z",
+    "scheduledFor": "2026-12-14T07:27:04.439Z",
     "status": "queued",
     "attempts": 2,
     "maxAttempts": 3,
@@ -25509,11 +25509,34 @@
       "threads": false,
       "youtube": true
     },
-    "scheduledFor": "2026-12-14T06:02:48.816Z",
+    "scheduledFor": "2026-12-14T06:33:09.492Z",
     "status": "queued",
-    "attempts": 0,
+    "attempts": 2,
     "maxAttempts": 3,
     "createdAt": "2026-12-14T06:02:48.816Z",
-    "isBreaking": true
+    "isBreaking": true,
+    "lastAttemptAt": "2026-12-14T06:14:04.466Z",
+    "results": {
+      "facebook": {
+        "success": true,
+        "postId": "122120727099539825",
+        "simulated": false
+      },
+      "instagram": {
+        "success": false,
+        "error": "Reel de Instagram: subida: Request processing failed (se reintenta como Reel)"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: solo post con imagen"
+      },
+      "youtube": {
+        "success": false,
+        "skipped": true,
+        "error": "YouTube: tope diario de 3 Shorts alcanzado"
+      }
+    },
+    "error": "Reintento 2/3: instagram: Reel de Instagram: subida: Request processing failed (se reintenta como Reel)"
   }
 ]
