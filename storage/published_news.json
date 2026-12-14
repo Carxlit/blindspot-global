@@ -1,5 +1,132 @@
 [
   {
+    "id": "6vuvcglkd",
+    "originalUrl": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+    "originalTitle": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+    "sourceName": "Wired",
+    "category": "TECHNOLOGY & AI",
+    "urgencyScore": 96,
+    "headline": "THE POLITICAL COLLAPSE OF NVIDIA AND TRUMP ADMINISTRATION",
+    "subHeadline": "The Nvidia chips-for-China scandal exposes systemic regulatory failure and potential executive-level complicity in undermining US export controls. Nvidia’s market capitalization has cratered from a $5.7 trillion peak in October to $3.1 trillion following revelations of illicit technology diversion.",
+    "blindSpotAngle": "The narrative has shifted from corporate negligence to state-level corruption, mirroring the complexity of Iran-Contra rather than Watergate. The real story is the subversion of the 'small yard, high fence' policy by an administration that prioritized market access over national security, effectively weaponizing the AI race against US interests.",
+    "facebookPost": "The Nvidia scandal is no longer just a corporate crisis; it is a profound failure of the US regulatory apparatus. While the official narrative focuses on Jensen Huang’s leadership, the underlying reality reveals a systematic bypass of export controls that were specifically designed to prevent China from dominating the AI landscape.\n\nWe are witnessing a collision between hyper-capitalist expansion and national security mandates. The critical fracture lies in the Trump administration's active role in facilitating these sales, essentially trading long-term strategic advantage for short-term market stability. \n\nIf the state itself compromised the 'high fence' policy to protect a trillion-dollar company, what remains of American technological sovereignty?\n\nSource: Wired\n\n#Nvidia #AI #Blindspot",
+    "telegramPost": "<b>THE POLITICAL COLLAPSE OF NVIDIA AND TRUMP ADMINISTRATION</b>\n\n• <b>What happened:</b> Nvidia is facing a massive political scandal following allegations that its high-end AI chips were diverted to China, bypassing established US export controls.\n• <b>Why it matters:</b> The scandal has erased $2.6 trillion in market value and triggered bipartisan calls for impeachment investigations into the Trump administration's potential complicity.\n• <b>What is next:</b> Commerce Secretary Howard Lutnick is scheduled to testify before the Senate Banking Committee, marking a pivotal moment for the future of US semiconductor policy.",
+    "linkedInPost": "The rapid devaluation of Nvidia—from $5.7 trillion to $3.1 trillion in six weeks—serves as a case study in the risks of prioritizing corporate earnings over geopolitical export compliance. The current scrutiny of Nvidia’s 'Chips for China' strategy highlights a systemic failure in the 'small yard, high fence' policy framework. For institutional investors and policymakers, this represents a fundamental shift in country risk and regulatory stability. The upcoming testimony from Commerce Secretary Howard Lutnick will be the primary indicator of whether the US government can regain control over its critical semiconductor supply chain.\n\nSource: Wired\n\n#Semiconductors #Geopolitics #Blindspot",
+    "blueskyPost": "Nvidia’s $2.6 trillion market loss is the symptom; the systemic subversion of US export controls by the Trump administration is the disease. The AI race for national security just hit a wall. #Blindspot #Technology",
+    "copies": {
+      "facebook": "The Nvidia scandal is no longer just a corporate crisis; it is a profound failure of the US regulatory apparatus. While the official narrative focuses on Jensen Huang’s leadership, the underlying reality reveals a systematic bypass of export controls that were specifically designed to prevent China from dominating the AI landscape.\n\nWe are witnessing a collision between hyper-capitalist expansion and national security mandates. The critical fracture lies in the Trump administration's active role in facilitating these sales, essentially trading long-term strategic advantage for short-term market stability. \n\nIf the state itself compromised the 'high fence' policy to protect a trillion-dollar company, what remains of American technological sovereignty? #Nvidia #AI #Blindspot",
+      "telegram": "<b>THE POLITICAL COLLAPSE OF NVIDIA AND TRUMP ADMINISTRATION</b>\n\n• <b>What happened:</b> Nvidia is facing a massive political scandal following allegations that its high-end AI chips were diverted to China, bypassing established US export controls.\n• <b>Why it matters:</b> The scandal has erased $2.6 trillion in market value and triggered bipartisan calls for impeachment investigations into the Trump administration's potential complicity.\n• <b>What is next:</b> Commerce Secretary Howard Lutnick is scheduled to testify before the Senate Banking Committee, marking a pivotal moment for the future of US semiconductor policy.",
+      "bluesky": "Nvidia’s $2.6 trillion market loss is the symptom; the systemic subversion of US export controls by the Trump administration is the disease. The AI race for national security just hit a wall. #Blindspot #Technology",
+      "linkedIn": "The rapid devaluation of Nvidia—from $5.7 trillion to $3.1 trillion in six weeks—serves as a case study in the risks of prioritizing corporate earnings over geopolitical export compliance. The current scrutiny of Nvidia’s 'Chips for China' strategy highlights a systemic failure in the 'small yard, high fence' policy framework. For institutional investors and policymakers, this represents a fundamental shift in country risk and regulatory stability. The upcoming testimony from Commerce Secretary Howard Lutnick will be the primary indicator of whether the US government can regain control over its critical semiconductor supply chain. #Semiconductors #Geopolitics #Blindspot"
+    },
+    "article": {
+      "slug": "high-cost-silicon-diplomacy-how-nvidia-lm3n",
+      "title": "The high cost of silicon diplomacy: how Nvidia and the White House lost the edge",
+      "dek": "The collapse of Nvidia’s valuation masks a deeper national security crisis involving the diversion of critical AI chips to China. This scandal reveals how the Trump administration systematically dismantled the 'small yard, high fence' policy.",
+      "keyFacts": [
+        "Nvidia's market capitalization fell from a peak of $5.7 trillion in late October to $3.1 trillion.",
+        "The US 'small yard, high fence' policy was designed to restrict Chinese access to cutting-edge AI hardware including H20, H200, and Blackwell chips.",
+        "Nvidia reported a $4.5 billion quarterly charge in June 2025 due to export restrictions on H20 chips.",
+        "Commerce Secretary Howard Lutnick is scheduled to testify before the Senate Banking Committee regarding the scandal."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Nvidia, once the undisputed leader of the AI revolution, is currently embroiled in an existential scandal. As the company’s market valuation plummeted from a record high of $5.7 trillion in October to roughly $3.1 trillion today, evidence has surfaced suggesting that its most advanced AI hardware—specifically the H20, H200, and Blackwell chips—reached Chinese entities despite stringent US government restrictions.",
+            "The fallout has extended into the highest levels of the US government. Political analysts and lawmakers are drawing parallels to the Iran-Contra scandal, questioning the extent to which the Trump administration knowingly facilitated or ignored the diversion of this technology. With Commerce Secretary Howard Lutnick set to testify before the Senate Banking Committee, the focus has shifted from corporate malpractice to potential state-level complicity in undermining US national security."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The semiconductor industry is the backbone of the modern AI race. The production of advanced chips involves a complex global supply chain spanning software, chemicals, equipment, and design, with the US, Japan, and the Netherlands maintaining a near-total lock on the process. The Biden administration’s 'small yard, high fence' policy was explicitly designed to keep the most powerful GPUs out of Chinese hands to prevent the rapid advancement of their AI military capabilities.",
+            "Nvidia, which grew from a gaming-focused hardware designer into a trillion-dollar titan, found itself at odds with this technological patriotism. In June 2025, the company reported a $4.5 billion charge tied to the implementation of these export controls, signaling the friction between its revenue targets and federal security mandates."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "The mainstream coverage focuses on the criminal liability of CEO Jensen Huang and his company’s internal compliance failures. However, the true blind spot is the role of the Trump administration in this erosion of national security. By framing the scandal as a corporate failure, the political establishment avoids addressing the possibility that the administration effectively traded long-term strategic technological supremacy for short-term stock market stability.",
+            "The scandal suggests that the 'high fence' was intentionally lowered to accommodate the commercial interests of a company that had become too large to regulate. This is not merely a story of a CEO cutting corners; it is a story of a government that prioritized capital flows over the containment of a strategic rival."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The immediate losers are the shareholders who watched $2.6 trillion in value evaporate in less than two months. The broader US national security apparatus also loses, as the technological edge it spent years cultivating is now actively being utilized by Chinese developers to accelerate their AI programs.",
+            "Conversely, the winners remain difficult to identify, though China’s AI sector has gained access to hardware that was meant to be prohibited. While Nvidia attempts to retain talent through additional share grants, the company’s future remains tethered to the outcome of the Senate investigation."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "The testimony of Howard Lutnick will be the defining moment for the current administration's credibility. If the Senate Banking Committee uncovers evidence that the White House was aware of the chip diversion, the possibility of impeachment proceedings becomes a tangible threat to the administration’s survival. Analysts will also be monitoring Nvidia’s next quarterly filings to see if the company can stabilize its inventory and survive the loss of its Chinese market access."
+          ]
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Semiconductors",
+        "Export Controls",
+        "AI",
+        "Geopolitics"
+      ],
+      "sources": [
+        {
+          "name": "Wired",
+          "title": "The Jensen Huang Scandal Was Years in the Making—and Couldn’t Have Happened Without Trump",
+          "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/"
+        },
+        {
+          "name": "Nasdaq",
+          "title": "Is Nvidia Stock a Once-in-a-Decade Buying Opportunity Heading Into 2027?",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUkxjVVh1UkdtdnlLY2otOF9xMmlnT3ZqS2YyWmdvc3loYnlyMmZ4ek1zVTZ1WThtWG5ZMTdyUkZXeTk2Um9yVG1FeE5yOGM2WHZ4SEhZRHRCZEhmNEV4OHlUNkMzYmJid3A0WU5SMU1RdlNQU0xBa3haaGM5WGJTaEdOMHZkSUdJNjRvcl9aSGZGUQ?oc=5"
+        },
+        {
+          "name": "Crypto Briefing",
+          "title": "Nvidia faces scrutiny over alleged China chip diversion and Trump ties",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LSUplcUNtYVhtaGNMenlzaXVQS3QzcDVmNmVESWJZUDFON0FadkRSeGQ5WDJhU0Y1MERzR3NwbTk5TngwS2ltZUNOM0F0Q24ydG53eWl1Qk1LMFc2SnJSb3FxV0V2SWFTb3lsZXo1RTI1dmZuRjYxMmZB?oc=5"
+        },
+        {
+          "name": "WSJ",
+          "title": "Nvidia Scandal Puts Chip End User Challenges in Spotlight",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ25DelhXSmlfZERLN3dKWG12SjU1MWZsMzc0bVRDcE5seGFTUUFpUTB2a0E4MEhSZndQdUJNWTJkdmJTZHpHS0NXLWVkenVOZkdXcTlUUkZqYmM0SGtTZUxxaGpleElCOVlCT0VucnFXNXJpVnhIYzNOR3R2U0lmTUJ5b2dvQU80bHlLdk9TSTJrdHhxQWRmZ2JB?oc=5"
+        },
+        {
+          "name": "조선일보",
+          "title": "NVIDIA Grants Additional Shares to Retain Talent After Stock Plunge",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcDR0aVQ4R1VLaFVHTUFtU0ZJZkJFZ0ZmX1UwZUE4Y29Oa0ZxRXhrZmFRXzlyNUlieXlUb05fdDRkb2FhMFBxM2hfYlVMNlpuX0VPVFFrbDAtUzBkQWx1Y0d0NEo2b3F4ZjhzNXRzbFg4MUdhTDZ0cTBiWWl1RWNfSnA1WnI1R2xy?oc=5"
+        }
+      ],
+      "wordCount": 567
+    },
+    "videoScript": {
+      "hook": "Why did the world’s most valuable company just lose 2.6 trillion dollars in value?",
+      "beats": [
+        "Nvidia’s market cap crashed from 5.7 trillion to 3.1 trillion as evidence emerged that its advanced AI chips were diverted to China.",
+        "The scandal is now drawing comparisons to the Iran-Contra affair, with questions mounting about how much the Trump administration knew.",
+        "What nobody is talking about is how the government may have intentionally weakened export controls to protect corporate profits."
+      ],
+      "close": "Read the full investigation into the Nvidia scandal at the link in our bio."
+    },
+    "rawImageUrl": "https://media.wired.com/photos/6b1c84d83149b552e5f66d5c/master/pass/JensenFeature-1214-v7.jpg",
+    "sourceVideo": {
+      "provider": "youtube",
+      "id": "eflR6b8wGVs",
+      "title": "The Jensen Huang Scandal Is Worse Than You Think",
+      "channel": "The Coding Gopher",
+      "license": "cc-by"
+    },
+    "status": "published",
+    "createdAt": "2026-12-14T12:24:25.097Z",
+    "cardImageUrl": "/news-cards/news-6vuvcglkd-1797251065097.jpg",
+    "reelCoverUrl": "/news-cards/news-6vuvcglkd-1797251065683-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-6vuvcglkd-1797251066198-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/high-cost-silicon-diplomacy-how-nvidia-lm3n/",
+    "publishedAt": "2026-12-14T23:53:27.068Z"
+  },
+  {
     "id": "n0equvsar",
     "originalUrl": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
     "originalTitle": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
@@ -24227,110 +24354,5 @@
     "instagramCardUrl": "/news-cards/news-tpuhwsrgg-1795475090133-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/state-intervention-overrides-corporate-ethics-nvidia-ypqy/",
     "publishedAt": "2026-11-24T00:50:25.582Z"
-  },
-  {
-    "id": "na84sfv9z",
-    "originalUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1NktRWVM0S1dOeTU5MElMVWQwMk5jNGNDMVg0RFNhOGIxTTNrNHJSMFFfdWFPMUltZnUwd0g2THVpdWZzTk01M2lvejFCN0hDa1JIMEs1cUZtYjh3dzVLRXZ6aGlIOWNxdXRubnVxQWhueldfejdN?oc=5",
-    "originalTitle": "NATO Pledges to Defend Poland After Russian Missile Incursion",
-    "sourceName": "www.suaralandak.co.id",
-    "category": "SECURITY & DEFENSE",
-    "urgencyScore": 88,
-    "headline": "NATO PLEDGES FIRM DEFENSE OF POLAND AFTER MISSILE INCURSION",
-    "subHeadline": "The western military alliance has reiterated its mutual defense commitments following a Russian missile incursion into Polish airspace.",
-    "blindSpotAngle": "While public statements focus entirely on alliance solidarity and deterrence, the underlying vulnerability lies in reaction times and the precise threshold required to trigger collective kinetic responses. Mainstream coverage overlooks how repetitive airspace violations gradually normalize tactical probes, testing air defense readiness without crossing the line into open war.",
-    "facebookPost": "NATO has issued a firm pledge to defend Poland following a recent Russian missile incursion into its airspace, reinforcing the collective security framework of the alliance.\n\nYet beneath the diplomatic posture of absolute deterrence lies a quieter reality of incremental boundary testing, where repeated airspace incursions risk normalizing low-level escalations before defensive tripwires are ever formally tripped.\n\nHow many tactical probes can the alliance absorb before deterrence begins to erode from within?\n\nSource: www.suaralandak.co.id\n\n#Security #Defense #Blindspot",
-    "telegramPost": "<b>NATO PLEDGES FIRM DEFENSE OF POLAND AFTER MISSILE INCURSION</b>\n\n• <b>What happened:</b> NATO has reaffirmed its mutual defense commitments to Poland following an incursion by a Russian missile into Polish airspace.\n• <b>Why it matters:</b> Beyond the official declarations of solidarity, these repeated airspace violations serve as ongoing stress tests for allied radar networks and decision-making loops.\n• <b>What is next:</b> Frontline member states will likely demand accelerated deployments of advanced air defense systems along the eastern flank.",
-    "linkedInPost": "The recent missile incursion into Polish airspace and NATO's subsequent security pledges highlight the fragile equilibrium along the alliance's eastern flank. For risk analysts and institutional investors, these tactical incidents are not isolated anomalies but continuous stress tests of regional stability, supply chain continuity, and cross-border infrastructure security. Monitoring how defense frameworks adapt to chronic boundary testing is essential for assessing true sovereign risk.\n\nSource: www.suaralandak.co.id\n\n#Security #Defense #Blindspot",
-    "blueskyPost": "NATO pledges to defend Poland after a Russian missile incursion, but repeated airspace probes quietly test the alliance's reaction thresholds and deterrence limits. #Defense #Blindspot",
-    "copies": {
-      "facebook": "NATO has issued a firm pledge to defend Poland following a recent Russian missile incursion into its airspace, reinforcing the collective security framework of the alliance.\n\nYet beneath the diplomatic posture of absolute deterrence lies a quieter reality of incremental boundary testing, where repeated airspace incursions risk normalizing low-level escalations before defensive tripwires are ever formally tripped.\n\nHow many tactical probes can the alliance absorb before deterrence begins to erode from within?\n\n#Security #Defense #Blindspot",
-      "telegram": "<b>NATO PLEDGES FIRM DEFENSE OF POLAND AFTER MISSILE INCURSION</b>\n\n• <b>What happened:</b> NATO has reaffirmed its mutual defense commitments to Poland following an incursion by a Russian missile into Polish airspace.\n• <b>Why it matters:</b> Beyond the official declarations of solidarity, these repeated airspace violations serve as ongoing stress tests for allied radar networks and decision-making loops.\n• <b>What is next:</b> Frontline member states will likely demand accelerated deployments of advanced air defense systems along the eastern flank.",
-      "bluesky": "NATO pledges to defend Poland after a Russian missile incursion, but repeated airspace probes quietly test the alliance's reaction thresholds and deterrence limits. #Defense #Blindspot",
-      "linkedIn": "The recent missile incursion into Polish airspace and NATO's subsequent security pledges highlight the fragile equilibrium along the alliance's eastern flank. For risk analysts and institutional investors, these tactical incidents are not isolated anomalies but continuous stress tests of regional stability, supply chain continuity, and cross-border infrastructure security. Monitoring how defense frameworks adapt to chronic boundary testing is essential for assessing true sovereign risk.\n\n#Security #Defense #Blindspot"
-    },
-    "article": {
-      "slug": "nato-pledges-defend-poland-after-russian-in1n",
-      "title": "NATO pledges to defend Poland after a Russian missile incursion",
-      "dek": "The western alliance has reaffirmed its mutual defense guarantees following a Russian missile breach, exposing the quiet vulnerabilities of eastern border surveillance.",
-      "keyFacts": [
-        "NATO reaffirmed its mutual defense commitments to Poland.",
-        "The pledge follows an incursion by a Russian missile into Polish airspace.",
-        "The incident stresses the defensive readiness of the alliance's eastern flank."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "According to reports from www.suaralandak.co.id, NATO has issued a definitive pledge to defend Poland following a Russian missile incursion into its sovereign airspace. The event prompted immediate diplomatic consultations and heightened readiness states among allied commands stationed along the eastern border.",
-            "The breach underscores the persistent volatility of airspace management in eastern Europe, where ongoing military operations frequently skirt or cross international boundaries."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "The incident occurs within a broader landscape of heightened regional friction and constant strategic posturing between Moscow and the western alliance. Poland, serving as a critical logistical hub for western support and regional security, remains a primary focal point for deterrence operations.",
-            "Alliance leadership has repeatedly emphasized that Article 5 remains absolute, serving as the cornerstone of regional stability against external aggression."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "While public broadcasts concentrate on unity and defensive resolve, the analytical blind spot centers on the cumulative effect of low-threshold incursions. Continuous, limited-scale airspace violations allow external actors to map reaction times, test radar integration, and measure political hesitation without triggering a collective military response.",
-            "This gradual erosion of boundary norms creates a dangerous gray zone that traditional deterrence architectures struggle to address effectively."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "Frontline eastern European states bear the immediate security costs, absorbing the operational risks of proximity to ongoing conflicts while pressing for permanent air defense enhancements. Conversely, defense contractors and intelligence units gain crucial real-world data on electronic warfare and interception workflows.",
-            "Diplomatically, alliance leaders reinforce their internal cohesion, yet face lingering questions regarding the exact threshold required for kinetic engagement."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "Observers should monitor subsequent deployments of integrated air and missile defense assets to Poland and neighboring Baltic states. Further adjustments to NATO interception protocols will signal whether the alliance is moving toward a more aggressive forward-leaning posture."
-          ]
-        }
-      ],
-      "tags": [
-        "Security",
-        "Defense",
-        "NATO",
-        "Poland",
-        "Geopolitics"
-      ],
-      "sources": [
-        {
-          "name": "www.suaralandak.co.id",
-          "title": "NATO Pledges to Defend Poland After Russian Missile Incursion",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA1NktRWVM0S1dOeTU5MElMVWQwMk5jNGNDMVg0RFNhOGIxTTNrNHJSMFFfdWFPMUltZnUwd0g2THVpdWZzTk01M2lvejFCN0hDa1JIMEs1cUZtYjh3dzVLRXZ6aGlIOWNxdXRubnVxQWhueldfejdN?oc=5"
-        }
-      ],
-      "wordCount": 308
-    },
-    "videoScript": {
-      "hook": "NATO just pledged to defend Poland after a Russian missile incursion.",
-      "beats": [
-        "The western military alliance rushed to reaffirm its mutual defense commitments following the airspace breach.",
-        "Official statements emphasize absolute solidarity along the eastern European frontline.",
-        "What nobody is talking about is how these repeated probes test alliance reaction thresholds."
-      ],
-      "close": "Read the full analysis at the link in bio."
-    },
-    "rawImageUrl": "https://globalnation.inquirer.net/files/2026/11/AP26321506023864-1200x740.jpg",
-    "sourceVideo": {
-      "provider": "youtube",
-      "id": "foWOLOSbYyo",
-      "title": "Russian Missiles Strike Poland as NATO Vows Defense",
-      "channel": "EverydaySpy"
-    },
-    "status": "published",
-    "createdAt": "2026-11-23T03:02:08.708Z",
-    "cardImageUrl": "/news-cards/news-na84sfv9z-1795402928708.jpg",
-    "reelCoverUrl": "/news-cards/news-na84sfv9z-1795402929377-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-na84sfv9z-1795402930019-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/nato-pledges-defend-poland-after-russian-in1n/",
-    "publishedAt": "2026-11-23T12:20:22.569Z"
   }
 ]
