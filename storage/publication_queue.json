@@ -25006,13 +25006,13 @@
       "threads": false,
       "youtube": true
     },
-    "scheduledFor": "2026-12-14T05:15:25.412Z",
+    "scheduledFor": "2026-12-14T05:37:11.376Z",
     "status": "queued",
-    "attempts": 1,
+    "attempts": 2,
     "maxAttempts": 3,
     "createdAt": "2026-12-14T05:02:47.542Z",
     "isBreaking": true,
-    "lastAttemptAt": "2026-12-14T05:04:18.763Z",
+    "lastAttemptAt": "2026-12-14T05:15:40.539Z",
     "results": {
       "facebook": {
         "success": false,
@@ -25032,6 +25032,6 @@
         "url": "https://youtube.com/shorts/x2ufVH3tX6Q"
       }
     },
-    "error": "Reintento 1/3: instagram: Reel de Instagram: subida: Request processing failed (se reintenta como Reel)"
+    "error": "Reintento 2/3: instagram: Reel de Instagram: subida: Request processing failed (se reintenta como Reel)"
   }
 ]
