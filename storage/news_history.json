@@ -403,9 +403,35 @@
     "https://www.dw.com/es/terremoto-sacude-china-y-deja-decenas-de-muertos-y-heridos/a-80214608?maca=spa-rss-sp-all-1122-rdf",
     "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdVJmeHNVSlB6Y2U2U3M5eDFMOU9yS3pod0ZwVlVQLXNUNTJhODZNZERrQVExeXN3ZE5lUVJOZFdNc1dXUl9zVDRCNkNSb2hHbGFROUhSaHh1UFJacmhHVTM4SDJGTGVHSUdmeVQ2MmJIOFBQaG83MFl3MGJ1VHM0ckp0NTYyazlrTnFlcVBTTkVKMzJfM1hmNEh2NDhFa3diWWNlTjFOZVJMXzVEdWF6aWU4RERsU2gyNGcwaVI1UDY?oc=5",
-    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNUNfY3ltLVV2eGpYOW5WOURwSTVKYXVuTmktSzFoZ0FuaGQtUVA0U0pqVkV6OXhnOHdLcm11aWs0U0pYMDBZY2RyZWpxcVNNQS02M1BvTm5BOERjbElWeGhNYThOejV4cGFXcHF5Y1dicUdWTHRwMmRZTTBMbVN3MzE5V1V4dEtfYmNUcmRPWXM2V2JtRU1fNHNOYzB2cWZ1Q3BXc01JTHd6TzhZdzEtN19CZ1lMLVQzdHJBcnBybmZHamJWM050VE9Ed1BGUGxiYlJqMWpzdlRFd3Zk?oc=5"
+    "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNUNfY3ltLVV2eGpYOW5WOURwSTVKYXVuTmktSzFoZ0FuaGQtUVA0U0pqVkV6OXhnOHdLcm11aWs0U0pYMDBZY2RyZWpxcVNNQS02M1BvTm5BOERjbElWeGhNYThOejV4cGFXcHF5Y1dicUdWTHRwMmRZTTBMbVN3MzE5V1V4dEtfYmNUcmRPWXM2V2JtRU1fNHNOYzB2cWZ1Q3BXc01JTHd6TzhZdzEtN19CZ1lMLVQzdHJBcnBybmZHamJWM050VE9Ed1BGUGxiYlJqMWpzdlRFd3Zk?oc=5",
+    "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "NVIDIA CEO SCANDAL THREATENS DOMINANCE IN AI CHIP MARKET",
+      "normalizedTokens": [
+        "nvidia",
+        "ceo",
+        "scandal",
+        "threatens",
+        "dominance",
+        "chip",
+        "market"
+      ],
+      "date": "2026-12-15T00:48:41.682Z"
+    },
+    {
+      "title": "Will the Nvidia scandal help rival chip makers?",
+      "normalizedTokens": [
+        "nvidia",
+        "scandal",
+        "help",
+        "rival",
+        "chip",
+        "makers"
+      ],
+      "date": "2026-12-15T00:48:41.681Z"
+    },
     {
       "title": "JUSTICE DEPARTMENT CONFIRMS NO CRIMINAL INVESTIGATION INTO FED GOVERNOR LISA COOK",
       "normalizedTokens": [
@@ -7322,34 +7348,6 @@
         "backfired"
       ],
       "date": "2026-11-22T11:07:22.978Z"
-    },
-    {
-      "title": "NIGERIAN BOAT DISASTER EXPOSES NIGER DELTA INFRASTRUCTURE NEGLECT",
-      "normalizedTokens": [
-        "nigerian",
-        "boat",
-        "disaster",
-        "exposes",
-        "niger",
-        "delta",
-        "infrastructure",
-        "neglect"
-      ],
-      "date": "2026-11-22T06:01:50.538Z"
-    },
-    {
-      "title": "Overturned boat carrying mourners to funeral kills at least 24 in Nigeria",
-      "normalizedTokens": [
-        "overturned",
-        "boat",
-        "carrying",
-        "mourners",
-        "funeral",
-        "kills",
-        "least",
-        "nigeria"
-      ],
-      "date": "2026-11-22T06:01:50.536Z"
     }
   ]
 }

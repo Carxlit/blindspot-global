@@ -1,5 +1,108 @@
 [
   {
+    "slug": "nvidia-executive-scandal-exposes-market-vulnerability-nj9e",
+    "path": "news/nvidia-executive-scandal-exposes-market-vulnerability-nj9e/",
+    "title": "Nvidia Executive Scandal Exposes Market Vulnerability Amid Strategic Hardware Shift",
+    "headline": "NVIDIA CEO SCANDAL THREATENS DOMINANCE IN AI CHIP MARKET",
+    "dek": "Federal probes into CEO Jensen Huang come at a pivotal moment for the AI hardware giant. As inference spending reaches $23.3 billion, rivals are positioning to challenge Nvidia's 76% market share.",
+    "category": "GLOBAL ECONOMY",
+    "sourceName": "BBC Business",
+    "image": "img/nvidia-executive-scandal-exposes-market-vulnerability-nj9e.jpg",
+    "photo": "img/nvidia-executive-scandal-exposes-market-vulnerability-nj9e-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "pBnoKg8sgJU",
+      "title": "NVIDIA Scandal: AI Chip Export Controls Take Center Stage | #NVIDIA #AI #breakingnews",
+      "channel": "SPIN CITY NEWS",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-15T00:48:41.531Z",
+    "article": {
+      "slug": "nvidia-executive-scandal-exposes-market-vulnerability-nj9e",
+      "title": "Nvidia Executive Scandal Exposes Market Vulnerability Amid Strategic Hardware Shift",
+      "dek": "Federal probes into CEO Jensen Huang come at a pivotal moment for the AI hardware giant. As inference spending reaches $23.3 billion, rivals are positioning to challenge Nvidia's 76% market share.",
+      "keyFacts": [
+        "Nvidia holds over 76% of the global market for AI chips, according to analyst Hugo Antoine at research firm Yole Group.",
+        "Spending on computing for AI inference is projected to reach $23.3bn this year, outstripping spending on training, according to research firm Gartner.",
+        "Nvidia chief executive Jensen Huang admitted to extramarital affairs, including one with a suspected Chinese spy.",
+        "Multiple U.S. federal authorities are conducting external investigations into Nvidia's business dealings following Capitol Hill hearings."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Nvidia chief executive officer Jensen Huang has been questioned by lawmakers on Capitol Hill following disclosures regarding his personal conduct and business dealings. Huang admitted to extramarital affairs, including an relationship with a suspected Chinese intelligence operative.",
+            "Concurrently, multiple federal agencies have launched external investigations into Nvidia's business operations. The mounting legal and political scrutiny has forced company leadership to focus on defense strategies and congressional testimony during a critical market cycle."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Nvidia occupies a commanding position in global technology infrastructure. According to semiconductor analyst Hugo Antoine at research firm Yole Group, Nvidia commands over 76% of the market for chips used to train and operate artificial intelligence systems.",
+            "The firm's graphics processing units (GPUs) serve as the hardware foundation for major generative AI models, including OpenAI's ChatGPT, Google's Gemini, and Anthropic's Claude. These high-performance chips require immense power and capital investment, making Nvidia the principal beneficiary of the ongoing generative AI deployment wave."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While media coverage remains focused on executive sensationalism and national security intrigue, the primary structural vulnerability for Nvidia lies in management distraction. The industry is undergoing a critical transition from training large language models to running operational inference—the execution of AI workloads for commercial applications, customer support, and automated financial analysis.",
+            "According to figures from research firm Gartner, spending on inference computing will reach $23.3bn this year, exceeding total expenditure on model training. This structural shift alters hardware requirements, creating a window for custom silicon developers and competing chip designers to integrate their products into hyperscale data centers while Nvidia's executive team is tied up in federal inquiries."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Competing chip designers and specialized semiconductor start-ups stand to gain ground as enterprise customers seek to diversify supply risk away from a single provider under federal investigation. Cloud providers developing in-house silicon also gain leverage in contract negotiations.",
+            "Nvidia faces immediate headwinds regarding board focus and execution speed. Prolonged regulatory probes risk slowing product release cycles and hardware optimization, allowing nimble competitors to secure long-term data center allocations."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Key indicators include potential corporate governance changes within Nvidia's executive board and the outcome of federal agency reviews into the firm's commercial practices.",
+            "Market observers will monitor quarterly data center revenue shifts to determine whether alternative silicon providers succeed in capturing a larger share of the expanding $23.3bn inference market."
+          ]
+        }
+      ],
+      "tags": [
+        "Semiconductors",
+        "Nvidia",
+        "Artificial Intelligence",
+        "Supply Chains",
+        "Corporate Governance"
+      ],
+      "sources": [
+        {
+          "name": "BBC Business",
+          "title": "Will the Nvidia scandal help rival chip makers?",
+          "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "AOL.com",
+          "title": "Will the Nvidia scandal help rival chip makers?",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wZFhoOUJkbGJqdWowQUw4djhLQ0o5czZfZ1BlbUQ3TUVWdzdmYnBhSS1tbjRiQkxRODhBTGE1SjJtZG1jLWdsbFRSWDgxZ29HY2JTUk15emJualBfX2hnTC0tb0tKMjQ5c18yU1FKVjJ2QnA4c2tKSUd5RU9DVjA?oc=5"
+        },
+        {
+          "name": "CNN",
+          "title": "Turmoil in Trump’s Cabinet as Nvidia saga deepens",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd3FURC1rQ1VhclNzRDBDLUtaa0dMMXFudWF0ZDB1UFF2ejE3dk53Qk9QRVpjYUFHX2IxZmZLOGJ0TEtkbkt2eVRGczBxUEw3ODJ5X0RaV096b2tCYS1XMFZWVEZlODBncWctWFkwMGdENllEQVVwNlZSUG93ZzNmUENLUUUwdjQ?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "title": "Nvidia Should Lower Its Guidance In 2027 To Help Semiconductor Industry Bottom, Says Klay Group Analyst",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTUpNcXVxLURnU0dqMmFYWGE5QmNlQk10ZTE2UEZDanNhdFFkWWlfQUlybUVUWmh5WmN2eFA1UUh4eXBobmhEempYWWFaMm41Tm14UTFOSnA3ZENOQ2c5aGVCOGFiSVM2TUJTNjhPZVk1VW5NYTBKTmxHUWdLUGhEWW53ZDkyOVFlalJtVGJzSkJTbFJQQU90UzN5UTdKRUtGWVZtb283dUJoWWlPcjFJYjVubV80eHdxa0JQbzhlQ0N4akI4OU5KeHVqM25IZUhvOXczSThMemoxTVQ5NElCM1VtMkQtYVZFNGFLVTVzeUFDS0l4Umc?oc=5"
+        },
+        {
+          "name": "The Asian Age",
+          "title": "Sanjeev Ahluwalia | L’affaire Huang Shows US Too Loves A Winner",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUTNEV05wY0tPVFc1Y3dLU3VXUFZlLUlQd0tpWEJmblFKWUdEdkZHN2ZFOTNKS24zWl9scjM2XzJqUnpWS1pxYlNWS2R4a1QyY0l4VVV0c01KV2kxYzJFb1FvcG11YnAyclBEZXpPc1FoLTdzVWJleTBUMmRhMkdFWU5jMlBXZEdfX1U2SDFUQ3hWbWw5a1RPTG44bU1JR1ZsWU1la1F2WXk3ZmtUNG9kMGN30gG3AUFVX3lxTE9iZm9GUmN0QzNLdGQ5UHFCTW5jdzQ5WW5XRC15MlVnS21VZ1B2N2VmR1Bxbk5JeU1SRnI2X3hqT3FXNlY4UHpvQmpVNWdsa0dkXzd4WnN6T19EQkZlaklCY1lmb2VIRld6a3NJbnVRTDFWdDNqRlk3UEZZdm5kcXRJZFJDMnVma0FHU2FBbFpkaWR2QTcxenJ6dFhCaGgwdnRhbDctRFJWeGt5cWN2WFZkSmtmeWRMOA?oc=5"
+        }
+      ],
+      "wordCount": 411
+    },
+    "blindSpot": "While public coverage focuses on executive misconduct, the primary vulnerability for Nvidia is operational distraction during a structural shift in AI computing. As spending on inference hardware reaches $23.3bn, rival chipmakers and cloud vendors are executing aggressive moves to enter data centers while Nvidia's board is bogged down by federal inquiries."
+  },
+  {
     "slug": "white-house-admits-no-doj-probe-diqp",
     "path": "news/white-house-admits-no-doj-probe-diqp/",
     "title": "White House Admits No DOJ Probe Exists Against Fed Governor Lisa Cook",
