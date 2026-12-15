@@ -406,9 +406,38 @@
     "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNUNfY3ltLVV2eGpYOW5WOURwSTVKYXVuTmktSzFoZ0FuaGQtUVA0U0pqVkV6OXhnOHdLcm11aWs0U0pYMDBZY2RyZWpxcVNNQS02M1BvTm5BOERjbElWeGhNYThOejV4cGFXcHF5Y1dicUdWTHRwMmRZTTBMbVN3MzE5V1V4dEtfYmNUcmRPWXM2V2JtRU1fNHNOYzB2cWZ1Q3BXc01JTHd6TzhZdzEtN19CZ1lMLVQzdHJBcnBybmZHamJWM050VE9Ed1BGUGxiYlJqMWpzdlRFd3Zk?oc=5",
     "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
-    "https://www.nature.com/articles/d41586-026-04079-8"
+    "https://www.nature.com/articles/d41586-026-04079-8",
+    "https://www.bbc.com/mundo/articles/c6z0kzvm27dyo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "PUTIN DENIES UKRAINE INVASION IN DEFIANT G20 ADDRESS",
+      "normalizedTokens": [
+        "putin",
+        "denies",
+        "ukraine",
+        "invasion",
+        "defiant",
+        "g20",
+        "address"
+      ],
+      "date": "2026-12-15T05:03:31.726Z"
+    },
+    {
+      "title": "Putin asegura que la guerra de Ucrania \"no es una invasión ilegal\" en una desafiante intervención en la cumbre del G-20",
+      "normalizedTokens": [
+        "putin",
+        "asegura",
+        "guerra",
+        "ucrania",
+        "invasion",
+        "ilegal",
+        "desafiante",
+        "intervencion",
+        "cumbre"
+      ],
+      "date": "2026-12-15T05:03:31.724Z"
+    },
     {
       "title": "OPENAI MATH CLAIMS STUN RESEARCHERS AS MODELS SOLVE COMPLEX PROBLEMS",
       "normalizedTokens": [
@@ -7316,34 +7345,6 @@
         "deal"
       ],
       "date": "2026-11-22T23:57:02.683Z"
-    },
-    {
-      "title": "RUSSIA TOWS DRONE-DAMAGED CARGO VESSEL IN BALTIC SEA",
-      "normalizedTokens": [
-        "russia",
-        "tows",
-        "drone",
-        "damaged",
-        "cargo",
-        "vessel",
-        "baltic",
-        "sea"
-      ],
-      "date": "2026-11-22T23:04:33.361Z"
-    },
-    {
-      "title": "Russia starts towing ship hit by drones in Baltic, Finland says",
-      "normalizedTokens": [
-        "russia",
-        "starts",
-        "towing",
-        "ship",
-        "hit",
-        "drones",
-        "baltic",
-        "finland"
-      ],
-      "date": "2026-11-22T23:04:33.359Z"
     }
   ]
 }
