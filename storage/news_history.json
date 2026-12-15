@@ -407,9 +407,37 @@
     "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
     "https://www.nature.com/articles/d41586-026-04079-8",
-    "https://www.bbc.com/mundo/articles/c6z0kzvm27dyo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.com/mundo/articles/c6z0kzvm27dyo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "CHIEF RAONI METUKTIRE DIES LEAVING AMAZON PROTECTION VACUUM",
+      "normalizedTokens": [
+        "chief",
+        "raoni",
+        "metuktire",
+        "dies",
+        "leaving",
+        "amazon",
+        "protection",
+        "vacuum"
+      ],
+      "date": "2026-12-15T05:17:12.444Z"
+    },
+    {
+      "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+      "normalizedTokens": [
+        "guardian",
+        "amazon",
+        "chief",
+        "raoni",
+        "metuktire",
+        "dies",
+        "aged"
+      ],
+      "date": "2026-12-15T05:17:12.442Z"
+    },
     {
       "title": "PUTIN DENIES UKRAINE INVASION IN DEFIANT G20 ADDRESS",
       "normalizedTokens": [
@@ -7318,33 +7346,6 @@
         "outages"
       ],
       "date": "2026-11-23T01:03:39.437Z"
-    },
-    {
-      "title": "COP31 CLIMATE TALKS COLLAPSE OVER FOSSIL FUEL DISAGREEMENT",
-      "normalizedTokens": [
-        "cop31",
-        "climate",
-        "talks",
-        "collapse",
-        "fossil",
-        "fuel",
-        "disagreement"
-      ],
-      "date": "2026-11-22T23:57:02.685Z"
-    },
-    {
-      "title": "COP31 climate talks set to collapse without political deal",
-      "normalizedTokens": [
-        "cop31",
-        "climate",
-        "talks",
-        "set",
-        "collapse",
-        "without",
-        "political",
-        "deal"
-      ],
-      "date": "2026-11-22T23:57:02.683Z"
     }
   ]
 }
