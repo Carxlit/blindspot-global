@@ -1,5 +1,84 @@
 [
   {
+    "slug": "displaced-earthquake-northwestern-china-survivors-face-ctt8",
+    "path": "news/displaced-earthquake-northwestern-china-survivors-face-ctt8/",
+    "title": "Displaced by earthquake in northwestern china, survivors face freezing temperatures",
+    "headline": "NORTHWESTERN CHINA EARTHQUAKE LEAVES THOUSANDS BATTLING FREEZING TEMPERATURES",
+    "dek": "Thousands displaced by a 5.8 magnitude earthquake in Gansu province face sub-zero temperatures as authorities rush relief supplies. The disaster exposes structural vulnerabilities in rural China's remote interior.",
+    "category": "GEOPOLITICS",
+    "sourceName": "Euronews",
+    "image": "img/displaced-earthquake-northwestern-china-survivors-face-ctt8.jpg",
+    "photo": "img/displaced-earthquake-northwestern-china-survivors-face-ctt8-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "lvGOUnR8fxk",
+      "title": "Deadly Earthquake Hits Northwestern China",
+      "channel": "The Weather Channel"
+    },
+    "publishedAt": "2026-12-15T05:32:14.114Z",
+    "article": {
+      "slug": "displaced-earthquake-northwestern-china-survivors-face-ctt8",
+      "title": "Displaced by earthquake in northwestern china, survivors face freezing temperatures",
+      "dek": "Thousands displaced by a 5.8 magnitude earthquake in Gansu province face sub-zero temperatures as authorities rush relief supplies. The disaster exposes structural vulnerabilities in rural China's remote interior.",
+      "keyFacts": [
+        "At least 62 people were killed and over 150 injured by the earthquake.",
+        "The earthquake struck Huining County in Gansu at a depth of 10 kilometres with a magnitude of 5.8, according to state media.",
+        "More than 7,000 people were relocated after their homes were destroyed or damaged.",
+        "Temperatures in the affected rural area were around -4 degrees Celsius, with forecasts predicting a drop to -15 Celsius."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Thousands of people displaced by a deadly earthquake in northwestern China faced freezing temperatures on Tuesday as authorities rushed relief supplies to the area, according to Euronews. The earthquake that hit Gansu province early on Monday killed at least 62 people and injured over 150 others. Two of the people killed were in the neighbouring region of Ningxia.",
+            "Authorities stated that more than 7,000 people had been relocated after their homes were destroyed or damaged, with some staying in tents and others with relatives. The earthquake struck Huining County in Gansu at a depth of 10 kilometres. State media reported it had a magnitude of 5.8, while the US Geological Survey independently recorded it at 5.4."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The affected area is strictly rural, characterized by small villages dotting hillsides and deep ravines cutting through the landscape. Footage aired by local broadcasters showed clusters of single-story homes, some with collapsed roofs and walls covered in snow. Snow fell intermittently on Tuesday morning in the quake-hit zone, where temperatures hovered around -4 degrees Celsius.",
+            "Authorities established checkpoints to control access to the affected area, while ambulances and rescue vehicles maintained transit to and from the villages. A long line of trucks supporting rescue efforts moved slowly along icy roads and through checkpoints heading toward Huining County. Local officials announced that search and rescue operations were largely complete by Monday evening, shifting the focus to immediate relief."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While official reporting centers on the mechanical efficiency of relief convoys and state-managed logistics, mainstream coverage glosses over the structural realities of rural construction standards. Single-story vernacular homes across China's western interior remain acutely vulnerable to moderate seismic activity. The compounding hazard of winter weather transforms a localized tectonic event into an intense humanitarian test of endurance for marginalized rural populations."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "State apparatuses and emergency management bureaus absorb the operational focus, demonstrating rapid deployment capabilities to maintain public confidence. Conversely, rural residents in remote provinces bear the immediate physical and economic costs of structural collapse and extreme winter exposure without immediate alternative housing safeguards."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "State media indicated that snow is expected to continue falling in the area for the next three days, with temperatures projected to drop as low as -15 degrees Celsius and daytime highs remaining below freezing. Monitoring the logistical endurance of relief efforts and the adequacy of temporary shelter provisions will be critical as severe weather persists."
+          ]
+        }
+      ],
+      "tags": [
+        "China",
+        "Earthquake",
+        "Gansu",
+        "Infrastructure",
+        "Humanitarian"
+      ],
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "People displaced by earthquake in northwestern China face freezing temperatures as relief efforts continue",
+          "url": "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-"
+        }
+      ],
+      "wordCount": 421
+    },
+    "blindSpot": "While mainstream coverage focuses strictly on immediate humanitarian logistics and snow-impeded relief, the underlying vulnerability exposes the stark infrastructural disparities in rural western China. State-controlled narratives emphasize rapid administrative response, masking the structural fragility of single-story vernacular housing in remote regions exposed to recurring tectonic and climatic shocks."
+  },
+  {
     "slug": "amazon-advocate-chief-raoni-metuktire-dies-smkq",
     "path": "news/amazon-advocate-chief-raoni-metuktire-dies-smkq/",
     "title": "Amazon Advocate Chief Raoni Metuktire Dies Aged 94 Leaving Leadership Vacuum",

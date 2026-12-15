@@ -408,9 +408,41 @@
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxNTEZxcS0yaE4wN0FGZ3d0YWxHYnU1c2pGWjlWVzJkLWxhZWQxNlduVC1RZEJCSnZMWG42OW05b09DaXNQaU5rdXZhZTlGZDZTcWFUanE1WHM5Ymh5X2Z1aGJ4RE02OXlIc1FvM0Z2U0VheHY2dk94aklpNFpCVnFHa2FMeWZoUWhjamhyNUktUjVnLS13eHVhWFhQNE1CdTk4RFYwdHViTElSQzc4X0xCU3c3WVkwQ3prUG1MclpwUDNSdFdkRVE?oc=5",
     "https://www.nature.com/articles/d41586-026-04079-8",
     "https://www.bbc.com/mundo/articles/c6z0kzvm27dyo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+    "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-"
   ],
   "processedSignatures": [
+    {
+      "title": "NORTHWESTERN CHINA EARTHQUAKE LEAVES THOUSANDS BATTLING FREEZING TEMPERATURES",
+      "normalizedTokens": [
+        "northwestern",
+        "china",
+        "earthquake",
+        "leaves",
+        "thousands",
+        "battling",
+        "freezing",
+        "temperatures"
+      ],
+      "date": "2026-12-15T05:32:14.242Z"
+    },
+    {
+      "title": "People displaced by earthquake in northwestern China face freezing temperatures as relief efforts continue",
+      "normalizedTokens": [
+        "people",
+        "displaced",
+        "earthquake",
+        "northwestern",
+        "china",
+        "face",
+        "freezing",
+        "temperatures",
+        "relief",
+        "efforts",
+        "continue"
+      ],
+      "date": "2026-12-15T05:32:14.240Z"
+    },
     {
       "title": "CHIEF RAONI METUKTIRE DIES LEAVING AMAZON PROTECTION VACUUM",
       "normalizedTokens": [
@@ -7318,34 +7350,6 @@
         "appropriate"
       ],
       "date": "2026-11-23T02:02:08.553Z"
-    },
-    {
-      "title": "CRITICAL INFRASTRUCTURE FAILURES EXPOSE SYSTEMIC LEGACY DEBT ACROSS WESTERN TECH",
-      "normalizedTokens": [
-        "critical",
-        "infrastructure",
-        "failures",
-        "expose",
-        "systemic",
-        "legacy",
-        "debt",
-        "across",
-        "western",
-        "tech"
-      ],
-      "date": "2026-11-23T01:03:39.438Z"
-    },
-    {
-      "title": "Hacks, AI and conspiracy theories: why are we having so many outages?",
-      "normalizedTokens": [
-        "hacks",
-        "conspiracy",
-        "theories",
-        "having",
-        "many",
-        "outages"
-      ],
-      "date": "2026-11-23T01:03:39.437Z"
     }
   ]
 }
