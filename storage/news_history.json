@@ -414,6 +414,35 @@
   ],
   "processedSignatures": [
     {
+      "title": "OPENAI MATH CLAIMS STUN RESEARCHERS AS MODELS SOLVE COMPLEX PROBLEMS",
+      "normalizedTokens": [
+        "openai",
+        "math",
+        "claims",
+        "stun",
+        "researchers",
+        "models",
+        "solve",
+        "complex",
+        "problems"
+      ],
+      "date": "2026-12-15T12:30:23.750Z"
+    },
+    {
+      "title": "‘Alien genius’: OpenAI’s latest maths claims stun researchers",
+      "normalizedTokens": [
+        "alien",
+        "genius",
+        "openai",
+        "latest",
+        "maths",
+        "claims",
+        "stun",
+        "researchers"
+      ],
+      "date": "2026-12-15T12:30:23.747Z"
+    },
+    {
       "title": "RUSSIA ANNOUNCES CEASEFIRE IN UKRAINE FOR WESTERN CHRISTMAS",
       "normalizedTokens": [
         "russia",
@@ -7320,36 +7349,6 @@
         "attack"
       ],
       "date": "2026-11-23T05:16:54.998Z"
-    },
-    {
-      "title": "DENVER BRONCOS LEGEND AND ESPN ANALYST TOM JACKSON DIES AT 75",
-      "normalizedTokens": [
-        "denver",
-        "broncos",
-        "legend",
-        "espn",
-        "analyst",
-        "tom",
-        "jackson",
-        "dies"
-      ],
-      "date": "2026-11-23T05:02:20.314Z"
-    },
-    {
-      "title": "Tom Jackson, Broncos star and ESPN ‘Sunday NFL Countdown’ analyst, dead at 75",
-      "normalizedTokens": [
-        "tom",
-        "jackson",
-        "broncos",
-        "star",
-        "espn",
-        "sunday",
-        "nfl",
-        "countdown",
-        "analyst",
-        "dead"
-      ],
-      "date": "2026-11-23T05:02:20.303Z"
     }
   ]
 }
