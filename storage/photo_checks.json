@@ -2393,5 +2393,10 @@
     "relevant": true,
     "reason": "The image shows an aerial view of heavily damaged buildings and debris consistent with the aftermath of a major factory blast.",
     "at": "2026-12-15T05:46:47.757Z"
+  },
+  "ec79de8bbd0a9b30:zglsmqrn1": {
+    "relevant": true,
+    "reason": "The image displays an NVIDIA graphics card and logo, directly representing the main subject of the news story regarding NVIDIA AI chips.",
+    "at": "2026-12-15T23:05:06.860Z"
   }
 }

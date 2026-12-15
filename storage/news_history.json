@@ -410,9 +410,40 @@
     "https://www.bbc.com/mundo/articles/c6z0kzvm27dyo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
     "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-",
-    "https://www.dw.com/es/serbia-declara-estado-de-desastre-por-explosión-y-pide-ayuda-a-la-ue/a-80225219?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/serbia-declara-estado-de-desastre-por-explosión-y-pide-ayuda-a-la-ue/a-80225219?maca=spa-rss-sp-all-1122-rdf",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "NVIDIA HALTS COMPLIANT AI CHIP SHIPMENTS TO CHINA",
+      "normalizedTokens": [
+        "nvidia",
+        "halts",
+        "compliant",
+        "chip",
+        "shipments",
+        "china"
+      ],
+      "date": "2026-12-15T23:05:10.785Z"
+    },
+    {
+      "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+      "normalizedTokens": [
+        "exclusive",
+        "nvidia",
+        "halts",
+        "china",
+        "shipments",
+        "several",
+        "chips",
+        "meet",
+        "export",
+        "rules",
+        "sources",
+        "say"
+      ],
+      "date": "2026-12-15T23:05:10.783Z"
+    },
     {
       "title": "OPENAI MATH CLAIMS STUN RESEARCHERS AS MODELS SOLVE COMPLEX PROBLEMS",
       "normalizedTokens": [
@@ -7321,34 +7352,6 @@
         "surgeon"
       ],
       "date": "2026-11-23T05:31:50.633Z"
-    },
-    {
-      "title": "RUSSIAN WARSHIP SUNK IN LIBYA EXPANDS UKRAINE STRIKE RADIUS",
-      "normalizedTokens": [
-        "russian",
-        "warship",
-        "sunk",
-        "libya",
-        "expands",
-        "ukraine",
-        "strike",
-        "radius"
-      ],
-      "date": "2026-11-23T05:16:55.000Z"
-    },
-    {
-      "title": "Russian warship sinks in Benghazi after suspected Ukrainian drone attack",
-      "normalizedTokens": [
-        "russian",
-        "warship",
-        "sinks",
-        "benghazi",
-        "suspected",
-        "ukrainian",
-        "drone",
-        "attack"
-      ],
-      "date": "2026-11-23T05:16:54.998Z"
     }
   ]
 }
