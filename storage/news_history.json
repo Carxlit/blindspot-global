@@ -409,9 +409,36 @@
     "https://www.nature.com/articles/d41586-026-04079-8",
     "https://www.bbc.com/mundo/articles/c6z0kzvm27dyo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-    "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-"
+    "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-",
+    "https://www.dw.com/es/serbia-declara-estado-de-desastre-por-explosión-y-pide-ayuda-a-la-ue/a-80225219?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "SERBIA DECLARES STATE OF DISASTER AFTER MILITARY FACTORY BLAST",
+      "normalizedTokens": [
+        "serbia",
+        "declares",
+        "state",
+        "disaster",
+        "military",
+        "factory",
+        "blast"
+      ],
+      "date": "2026-12-15T05:46:51.871Z"
+    },
+    {
+      "title": "Serbia declara estado de desastre por explosión y pide ayuda a la UE",
+      "normalizedTokens": [
+        "serbia",
+        "declara",
+        "estado",
+        "desastre",
+        "explosion",
+        "pide",
+        "ayuda"
+      ],
+      "date": "2026-12-15T05:46:51.870Z"
+    },
     {
       "title": "NORTHWESTERN CHINA EARTHQUAKE LEAVES THOUSANDS BATTLING FREEZING TEMPERATURES",
       "normalizedTokens": [
@@ -7324,32 +7351,6 @@
         "incursion"
       ],
       "date": "2026-11-23T03:02:11.275Z"
-    },
-    {
-      "title": "US INTELLIGENCE CHIEF DEFENDS TRUMP FRIENDSHIP WITH PUTIN",
-      "normalizedTokens": [
-        "intelligence",
-        "chief",
-        "defends",
-        "trump",
-        "friendship",
-        "putin"
-      ],
-      "date": "2026-11-23T02:02:08.555Z"
-    },
-    {
-      "title": "US intelligence chief says Trump’s description of Putin as a ‘friend’ is ‘entirely appropriate’",
-      "normalizedTokens": [
-        "intelligence",
-        "chief",
-        "trump",
-        "description",
-        "putin",
-        "friend",
-        "entirely",
-        "appropriate"
-      ],
-      "date": "2026-11-23T02:02:08.553Z"
     }
   ]
 }
