@@ -2363,5 +2363,10 @@
     "relevant": true,
     "reason": "The image clearly shows Nvidia CEO Jensen Huang, who is the central figure mentioned in the headline and context.",
     "at": "2026-12-15T00:48:38.158Z"
+  },
+  "e53d432233d764d5:1s74c1b9r": {
+    "relevant": true,
+    "reason": "The image depicts Russian leadership reviewing military plans, which aligns with the context of military operations in Ukraine.",
+    "at": "2026-12-15T01:59:39.355Z"
   }
 }
