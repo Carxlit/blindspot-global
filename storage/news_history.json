@@ -413,9 +413,39 @@
     "https://www.dw.com/es/serbia-declara-estado-de-desastre-por-explosión-y-pide-ayuda-a-la-ue/a-80225219?maca=spa-rss-sp-all-1122-rdf",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
     "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
-    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc0V5eS1mVEdZaU02OExVOXpULU1KODktaElMb0VzVkJFdnY0dUVKNTN6Y256aDdUSUFmYWNIYWhfSjIwX0xXdEtlTkRpRFhQUi1JLWhlMGZaSFhMbE1GQWc0a0xDZ0M4bFVSMHIxbS1iVmxJUTFBZm9Xa2tIM0dnaFUwblNrUQ?oc=5"
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc0V5eS1mVEdZaU02OExVOXpULU1KODktaElMb0VzVkJFdnY0dUVKNTN6Y256aDdUSUFmYWNIYWhfSjIwX0xXdEtlTkRpRFhQUi1JLWhlMGZaSFhMbE1GQWc0a0xDZ0M4bFVSMHIxbS1iVmxJUTFBZm9Xa2tIM0dnaFUwblNrUQ?oc=5",
+    "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories"
   ],
   "processedSignatures": [
+    {
+      "title": "NVIDIA STOCK FALLS FIFTY PERCENT IN FIFTY TRADING DAYS",
+      "normalizedTokens": [
+        "nvidia",
+        "stock",
+        "falls",
+        "fifty",
+        "percent",
+        "fifty",
+        "trading",
+        "days"
+      ],
+      "date": "2026-12-16T02:11:10.783Z"
+    },
+    {
+      "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+      "normalizedTokens": [
+        "nvidia",
+        "stock",
+        "officially",
+        "shed",
+        "less",
+        "trading",
+        "days",
+        "think",
+        "hard"
+      ],
+      "date": "2026-12-16T02:11:10.779Z"
+    },
     {
       "title": "FATAL LANCAIR PLANE CRASH STRIKES CSX RAILWAY IN GEORGIA",
       "normalizedTokens": [
@@ -7323,32 +7353,6 @@
         "incursion"
       ],
       "date": "2026-11-23T12:20:22.532Z"
-    },
-    {
-      "title": "US INTELLIGENCE CHIEF DEFENDS TRUMP FRIENDSHIP WITH PUTIN",
-      "normalizedTokens": [
-        "intelligence",
-        "chief",
-        "defends",
-        "trump",
-        "friendship",
-        "putin"
-      ],
-      "date": "2026-11-23T11:17:24.092Z"
-    },
-    {
-      "title": "US intelligence chief says Trump’s description of Putin as a ‘friend’ is ‘entirely appropriate’",
-      "normalizedTokens": [
-        "intelligence",
-        "chief",
-        "trump",
-        "description",
-        "putin",
-        "friend",
-        "entirely",
-        "appropriate"
-      ],
-      "date": "2026-11-23T11:17:24.090Z"
     }
   ]
 }

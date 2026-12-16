@@ -24742,5 +24742,133 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-16T01:14:38.545Z"
+  },
+  {
+    "id": "queue-1797387070764-xymqt",
+    "news": {
+      "id": "eivupcan4",
+      "originalUrl": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+      "originalTitle": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+      "sourceName": "MarketWatch",
+      "category": "GLOBAL ECONOMY",
+      "urgencyScore": 84,
+      "headline": "NVIDIA STOCK FALLS FIFTY PERCENT IN FIFTY TRADING DAYS",
+      "subHeadline": "Nvidia has suffered a 50% drop from its peak valuation in under 50 trading days. Financial analysts warn of extended volatility as markets weigh tech spending against earnings returns.",
+      "blindSpotAngle": "Mainstream coverage frames the selloff as routine market volatility or temporary investor fatigue over tech valuations. The deeper reality is a structural repricing of the artificial intelligence hardware supply chain, where massive upfront infrastructure investments by tech giants are failing to yield proportional short-term software revenue returns, threatening future chip order momentum.",
+      "facebookPost": "Nvidia’s market valuation has plunged by more than 50% from its peak in fewer than 50 trading days, marking one of the fastest pullbacks for a megacap technology firm in market history. Financial commentators point to macroeconomic headwinds and broader equity corrections, advising long-term investors to maintain patience as business fundamentals realign with stock prices.\n\nYet the core fracture lies beyond technical market charts. Tech giants have spent tens of billions of dollars accumulating advanced graphic processing units without demonstrating a clear pathway to matching revenue returns from consumer AI applications. As cloud providers re-evaluate their capital expenditures for upcoming fiscal cycles, chip designers face an abrupt transition from supply-constrained hypergrowth to margin compression and demand normalization.\n\nWill major enterprise software providers prove immediate monetization to justify current silicon demand, or are markets pricing in a prolonged semiconductor expenditure freeze?\n\nSource: MarketWatch\n\n#GlobalEconomy #Semiconductors #Blindspot",
+      "telegramPost": "<b>NVIDIA STOCK FALLS FIFTY PERCENT IN FIFTY TRADING DAYS</b>\n\n• <b>What happened:</b> Nvidia has lost more than 50% of its equity value from peak levels within 50 trading days, driven by rapid investor repricing.\n• <b>Why it matters:</b> The selloff signals institutional skepticism over whether hyperscalers can monetize AI infrastructure rapidly enough to sustain historic hardware order volumes.\n• <b>What is next:</b> Big Tech quarterly capital expenditure guidance will determine if semiconductor order cancellations begin expanding across the broader supply chain.",
+      "linkedInPost": "Nvidia’s 50% valuation decline over less than 50 trading days highlights growing institutional anxiety over technology capital cycles. While baseline revenue figures remain high, equity markets are forcing a rapid recalibration of long-term return-on-investment expectations for artificial intelligence hardware deployments.\n\nFor enterprise leaders and institutional allocators, the broader risk involves supply chain overcapacity. Hyperscalers committed massive capital to acquire advanced accelerators in 2023 and 2024. If enterprise software adoption lags behind hardware deployment, chip vendors will face extended inventory digestion phases and pricing pressures.\n\nMonitoring capital expenditure commentary from major cloud providers will be vital for assessing sovereign technology investments and semiconductor supply chain stability through the coming fiscal quarters.\n\nSource: MarketWatch\n\n#GlobalEconomy #Semiconductors #Blindspot",
+      "blueskyPost": "Nvidia has shed 50% of its valuation in under 50 trading days as markets question AI capital spend efficiency over revenue output. #GlobalEconomy #Blindspot",
+      "copies": {
+        "facebook": "Nvidia’s market valuation has plunged by more than 50% from its peak in fewer than 50 trading days, marking one of the fastest pullbacks for a megacap technology firm in market history. Financial commentators point to macroeconomic headwinds and broader equity corrections, advising long-term investors to maintain patience as business fundamentals realign with stock prices.\n\nYet the core fracture lies beyond technical market charts. Tech giants have spent tens of billions of dollars accumulating advanced graphic processing units without demonstrating a clear pathway to matching revenue returns from consumer AI applications. As cloud providers re-evaluate their capital expenditures for upcoming fiscal cycles, chip designers face an abrupt transition from supply-constrained hypergrowth to margin compression and demand normalization.\n\nWill major enterprise software providers prove immediate monetization to justify current silicon demand, or are markets pricing in a prolonged semiconductor expenditure freeze? #GlobalEconomy #Semiconductors #Blindspot",
+        "telegram": "<b>NVIDIA STOCK FALLS FIFTY PERCENT IN FIFTY TRADING DAYS</b>\n\n• <b>What happened:</b> Nvidia has lost more than 50% of its equity value from peak levels within 50 trading days, driven by rapid investor repricing.\n• <b>Why it matters:</b> The selloff signals institutional skepticism over whether hyperscalers can monetize AI infrastructure rapidly enough to sustain historic hardware order volumes.\n• <b>What is next:</b> Big Tech quarterly capital expenditure guidance will determine if semiconductor order cancellations begin expanding across the broader supply chain.",
+        "bluesky": "Nvidia has shed 50% of its valuation in under 50 trading days as markets question AI capital spend efficiency over revenue output. #GlobalEconomy #Blindspot",
+        "linkedIn": "Nvidia’s 50% valuation decline over less than 50 trading days highlights growing institutional anxiety over technology capital cycles. While baseline revenue figures remain high, equity markets are forcing a rapid recalibration of long-term return-on-investment expectations for artificial intelligence hardware deployments.\n\nFor enterprise leaders and institutional allocators, the broader risk involves supply chain overcapacity. Hyperscalers committed massive capital to acquire advanced accelerators in 2023 and 2024. If enterprise software adoption lags behind hardware deployment, chip vendors will face extended inventory digestion phases and pricing pressures.\n\nMonitoring capital expenditure commentary from major cloud providers will be vital for assessing sovereign technology investments and semiconductor supply chain stability through the coming fiscal quarters.\n\n#GlobalEconomy #Semiconductors #Blindspot"
+      },
+      "article": {
+        "slug": "nvidia-shares-drop-fifty-percent-under-s126",
+        "title": "Nvidia Shares Drop Fifty Percent in Under Fifty Trading Days",
+        "dek": "The sudden loss of half Nvidia's market capitalization highlights deepening investor skepticism regarding tech hardware capital deployment. Behind the equity contraction lies a structural gap between massive AI infrastructure spending and lagging enterprise revenue.",
+        "keyFacts": [
+          "Nvidia's equity value dropped over 50% from its historic peak in under 50 trading days, according to MarketWatch and MLQ.ai.",
+          "Financial analysts at major brokerages note an intense market tug-of-war between elevated risks and long-term underlying core business metrics.",
+          "Major cloud infrastructure providers allocated tens of billions of dollars toward high-end graphics processors throughout 2023 and 2024."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "According to reports from MarketWatch and financial analytics firm MLQ.ai, Nvidia's stock has officially dropped more than 50% from its peak valuation in fewer than 50 trading days. The rapid contraction represents one of the steepest market cap declines for a dominant megacap technology entity in recent equity market history.",
+              "Wall Street analysts observing the move note that the equity is currently trapped in a fierce tug-of-war between immediate macroeconomic risks and core business metrics. Brokerage notes suggest that while baseline hardware demand remains intact for scheduled shipments, investor sentiment has shifted sharply toward risk mitigation and valuation discipline."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The rapid valuation decline follows two years of unprecedented expansion driven by the generative artificial intelligence boom. Big Tech firms and sovereign infrastructure funds rushed to secure advanced graphics processing units, treating advanced silicon as the indispensable bedrock of future computing power.",
+              "This massive procurement wave inflated order backlogs and elevated hardware gross margins to historical highs. However, financial markets operate on future expectations rather than past order performance. As macro liquidity conditions tighten and broader equity indexes experience volatility, institutional investors have begun scrutinizing the cash flows of major technology buyers."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While surface commentary attributes the decline to general market jitters and profit-taking, the underlying blind spot concerns the widening divergence between capital expenditure and enterprise software revenue. Hyperscalers have funneled massive capital reserves into server clusters without yet seeing commensurate, high-margin revenue from consumer or enterprise software platforms.",
+              "If primary cloud computing providers determine that end-user monetization cannot justify current hardware acquisition schedules, the industry faces an abrupt transition from chip shortages to server inventory digestion. The risk is not merely lower equity prices, but a structural slowdown in capital allocation across the entire semiconductor supply chain, impacting advanced packaging foundries and memory manufacturers."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Capital allocators holding cash reserves and short positions stand to gain from market recalibration, securing favorable entry points once hardware valuations stabilize. Conversely, retail investors who entered at peak valuations face substantial paper losses as market momentum reverses.",
+              "Enterprise buyers may ultimately benefit from reduced pricing power among top-tier silicon designers if supply constraint pressures ease. However, pure-play hardware suppliers, specialized assembly foundries, and leveraged AI infrastructure startups bear the brunt of capital contraction, as high debt servicing costs intersect with slowing venture funding."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "The critical variable over the coming fiscal quarters will be the capital expenditure disclosures from major public cloud operators. Statements regarding future GPU procurement timelines and data center expansion budgets will indicate whether chip demand is slowing or merely stabilizing.",
+              "Additionally, monitoring software monetization metrics among major enterprise platforms will reveal whether commercial utility is catching up with hardware infrastructure. If software revenues fail to accelerate, hardware procurement adjustments could extend well into subsequent fiscal cycles."
+            ]
+          }
+        ],
+        "tags": [
+          "Nvidia",
+          "Semiconductors",
+          "Global Economy",
+          "Stock Market",
+          "Tech Investment"
+        ],
+        "sources": [
+          {
+            "name": "MarketWatch",
+            "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+            "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories"
+          },
+          {
+            "name": "MLQ.ai",
+            "title": "Nvidia falls more than 50% from its peak in under 50 trading days",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ0xJOUZUcERLT1hPZndta0xxcGhWWXVrOTZ5ekZDQ1JTVEhTT3N6UDE3YmpHVm9mS05iR1JiU19pd1Q4cVRjSi1TZXctQjJUM1NGeGc4c3U4MFd5Q3Q1dXBJVUlNVnBHeWxIb3kyQ21ZYXpLeHhSS0dCT1lWMHdGazJTT2JTTGxPd1NFYTF0RUxRZGF5WWZhUkQ1UFF1Uk83ZlZoLXQ5N3J0SFN3ZmZKQjJ2aw?oc=5"
+          }
+        ],
+        "wordCount": 489
+      },
+      "videoScript": {
+        "hook": "Nvidia just lost half its market value in under two months.",
+        "beats": [
+          "The chipmaker's stock dropped over 50% from its peak in fewer than 50 trading days.",
+          "Wall Street is panicking over whether tech giants are spending too much money on AI hardware.",
+          "Here is the catch: software profits are not catching up to hardware spending."
+        ],
+        "close": "Read our full analysis on the AI capital bubble at the link in bio."
+      },
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "MPgXNnmw-kY",
+        "title": "Stocks Drop for Second Day; Nvidia Plunges 50% From High  | Closing Bell",
+        "channel": "Bloomberg Podcasts"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-16T02:11:08.597Z",
+      "cardImageUrl": "/news-cards/news-eivupcan4-1797387068597.jpg",
+      "reelCoverUrl": "/news-cards/news-eivupcan4-1797387069312-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-eivupcan4-1797387069951-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/nvidia-shares-drop-fifty-percent-under-s126/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-16T11:18:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-16T02:11:10.764Z"
   }
 ]
