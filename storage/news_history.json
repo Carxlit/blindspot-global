@@ -412,9 +412,35 @@
     "https://www.euronews.com/2026/12/15/people-displaced-by-earthquake-in-northwestern-china-face-freezing-temperatures-as-relief-",
     "https://www.dw.com/es/serbia-declara-estado-de-desastre-por-explosión-y-pide-ayuda-a-la-ue/a-80225219?maca=spa-rss-sp-all-1122-rdf",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
-    "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack"
+    "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc0V5eS1mVEdZaU02OExVOXpULU1KODktaElMb0VzVkJFdnY0dUVKNTN6Y256aDdUSUFmYWNIYWhfSjIwX0xXdEtlTkRpRFhQUi1JLWhlMGZaSFhMbE1GQWc0a0xDZ0M4bFVSMHIxbS1iVmxJUTFBZm9Xa2tIM0dnaFUwblNrUQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "FATAL LANCAIR PLANE CRASH STRIKES CSX RAILWAY IN GEORGIA",
+      "normalizedTokens": [
+        "fatal",
+        "lancair",
+        "plane",
+        "crash",
+        "strikes",
+        "csx",
+        "railway",
+        "georgia"
+      ],
+      "date": "2026-12-16T01:14:38.556Z"
+    },
+    {
+      "title": "1 killed in Coweta County plane crash",
+      "normalizedTokens": [
+        "killed",
+        "coweta",
+        "county",
+        "plane",
+        "crash"
+      ],
+      "date": "2026-12-16T01:14:38.554Z"
+    },
     {
       "title": "SAINSBURY'S CYBERATTACK EXPOSES CUSTOMER DATA IN CHRISTMAS SITE BREACH",
       "normalizedTokens": [
@@ -7323,34 +7349,6 @@
         "appropriate"
       ],
       "date": "2026-11-23T11:17:24.090Z"
-    },
-    {
-      "title": "RUSSIA STRIKES KYIV REGION LEAVING AT LEAST FOURTEEN DEAD",
-      "normalizedTokens": [
-        "russia",
-        "strikes",
-        "kyiv",
-        "region",
-        "leaving",
-        "least",
-        "fourteen",
-        "dead"
-      ],
-      "date": "2026-11-23T05:46:52.086Z"
-    },
-    {
-      "title": "Ucrania reporta al menos 14 muertos en bombardeos rusos sobre región de Kiev",
-      "normalizedTokens": [
-        "ucrania",
-        "reporta",
-        "menos",
-        "muertos",
-        "bombardeos",
-        "rusos",
-        "region",
-        "kiev"
-      ],
-      "date": "2026-11-23T05:46:52.082Z"
     }
   ]
 }
