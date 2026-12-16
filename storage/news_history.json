@@ -418,9 +418,39 @@
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5",
     "https://www.france24.com/es/video/20261216-el-salvador-denuncias-por-presos-muertos-en-c%C3%A1rceles-enterrados-sin-aviso-a-sus-familias",
     "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
-    "https://www.dw.com/es/ataque-ruso-con-misiles-balísticos-deja-7-muertos-en-ucrania/a-80234920?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/ataque-ruso-con-misiles-balísticos-deja-7-muertos-en-ucrania/a-80234920?maca=spa-rss-sp-all-1122-rdf",
+    "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "DEATH TOLL REACHES 18 IN ASANSOL COAL MINE BLAST",
+      "normalizedTokens": [
+        "death",
+        "toll",
+        "reaches",
+        "asansol",
+        "coal",
+        "mine",
+        "blast"
+      ],
+      "date": "2026-12-16T05:46:47.319Z"
+    },
+    {
+      "title": "India: Death toll in Asansol coal mine blast at 18, many still trapped",
+      "normalizedTokens": [
+        "india",
+        "death",
+        "toll",
+        "asansol",
+        "coal",
+        "mine",
+        "blast",
+        "many",
+        "still",
+        "trapped"
+      ],
+      "date": "2026-12-16T05:46:47.317Z"
+    },
     {
       "title": "RUSSIAN BALLISTIC STRIKE KILLS SEVEN IN KIEV",
       "normalizedTokens": [
@@ -7322,33 +7352,6 @@
         "trade"
       ],
       "date": "2026-11-24T02:47:15.847Z"
-    },
-    {
-      "title": "OIL RECOVERY MASKS A PERSISTENT DIESEL SHORTAGE",
-      "normalizedTokens": [
-        "oil",
-        "recovery",
-        "masks",
-        "persistent",
-        "diesel",
-        "shortage"
-      ],
-      "date": "2026-11-24T01:50:05.607Z"
-    },
-    {
-      "title": "COMMENTARY: Oil's Iran war recovery masks a stubborn diesel shortage",
-      "normalizedTokens": [
-        "commentary",
-        "oil",
-        "iran",
-        "war",
-        "recovery",
-        "masks",
-        "stubborn",
-        "diesel",
-        "shortage"
-      ],
-      "date": "2026-11-24T01:50:05.605Z"
     }
   ]
 }
