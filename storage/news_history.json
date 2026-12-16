@@ -423,6 +423,35 @@
   ],
   "processedSignatures": [
     {
+      "title": "RUSSIA AND UKRAINE SWAP 1000 PRISONERS IN RECORD EXCHANGE",
+      "normalizedTokens": [
+        "russia",
+        "ukraine",
+        "swap",
+        "1000",
+        "prisoners",
+        "record",
+        "exchange"
+      ],
+      "date": "2026-12-16T12:20:23.799Z"
+    },
+    {
+      "title": "Ukraine and Russia swap 500 POWs each in first day of major exchange",
+      "normalizedTokens": [
+        "ukraine",
+        "russia",
+        "swap",
+        "500",
+        "pows",
+        "each",
+        "first",
+        "day",
+        "major",
+        "exchange"
+      ],
+      "date": "2026-12-16T12:20:23.796Z"
+    },
+    {
       "title": "NVIDIA STOCK FALLS FIFTY PERCENT IN FIFTY TRADING DAYS",
       "normalizedTokens": [
         "nvidia",
@@ -7329,31 +7358,6 @@
         "rusos"
       ],
       "date": "2026-11-24T07:37:31.321Z"
-    },
-    {
-      "title": "SAUDI AIRSTRIKES IN YEMEN TARGET HOUTHI VEHICLES",
-      "normalizedTokens": [
-        "saudi",
-        "airstrikes",
-        "yemen",
-        "target",
-        "houthi",
-        "vehicles"
-      ],
-      "date": "2026-11-24T05:43:29.860Z"
-    },
-    {
-      "title": "Yemen: los hutíes reportan 25 muertos o desaparecidos tras ataques sauditas",
-      "normalizedTokens": [
-        "yemen",
-        "huties",
-        "reportan",
-        "muertos",
-        "desaparecidos",
-        "ataques",
-        "sauditas"
-      ],
-      "date": "2026-11-24T05:43:29.858Z"
     }
   ]
 }
