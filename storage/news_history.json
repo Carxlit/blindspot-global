@@ -420,9 +420,45 @@
     "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
     "https://www.dw.com/es/ataque-ruso-con-misiles-balísticos-deja-7-muertos-en-ucrania/a-80234920?maca=spa-rss-sp-all-1122-rdf",
     "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
-    "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
+    "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+    "https://www.eltiempo.com/mundo/eeuu-y-canada/videos-explosion-en-planta-petroquimica-de-texas-provoca-incendio-y-alerta-por-columna-de-humo-autoridades-piden-a-residentes-no-salir-de-sus-casas-3609840"
   ],
   "processedSignatures": [
+    {
+      "title": "TEXAS CHEMICAL PLANT EXPLOSION TRIGGERED LOCAL EMERGENCY SHELTERS",
+      "normalizedTokens": [
+        "texas",
+        "chemical",
+        "plant",
+        "explosion",
+        "triggered",
+        "local",
+        "emergency",
+        "shelters"
+      ],
+      "date": "2026-12-16T23:57:55.578Z"
+    },
+    {
+      "title": "Videos | Fuerte explosión en planta petroquímica en Estados Unidos provoca emergencia por incendio y gran columna de humo; colegios fueron confinados",
+      "normalizedTokens": [
+        "videos",
+        "fuerte",
+        "explosion",
+        "planta",
+        "petroquimica",
+        "estados",
+        "unidos",
+        "provoca",
+        "emergencia",
+        "incendio",
+        "gran",
+        "columna",
+        "humo",
+        "colegios",
+        "confinados"
+      ],
+      "date": "2026-12-16T23:57:55.576Z"
+    },
     {
       "title": "TRUMP AND XI DISCUSS CHIP COOPERATION AT MIAMI SUMMIT",
       "normalizedTokens": [
@@ -7320,37 +7356,6 @@
         "attack"
       ],
       "date": "2026-11-24T08:31:55.089Z"
-    },
-    {
-      "title": "CAR BOMB IN VILLAVICENCIO STRIKES COLOMBIAN GOVERNANCE SEAT",
-      "normalizedTokens": [
-        "car",
-        "bomb",
-        "villavicencio",
-        "strikes",
-        "colombian",
-        "governance",
-        "seat"
-      ],
-      "date": "2026-11-24T08:07:06.579Z"
-    },
-    {
-      "title": "Un cráter en el suelo y edificios destruidos: un atentado con un auto bomba sacudió Colombia y dejó al menos 23 heridos",
-      "normalizedTokens": [
-        "crater",
-        "suelo",
-        "edificios",
-        "destruidos",
-        "atentado",
-        "auto",
-        "bomba",
-        "sacudio",
-        "colombia",
-        "dejo",
-        "menos",
-        "heridos"
-      ],
-      "date": "2026-11-24T08:07:06.577Z"
     }
   ]
 }
