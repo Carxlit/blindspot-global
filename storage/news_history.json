@@ -423,6 +423,35 @@
   ],
   "processedSignatures": [
     {
+      "title": "NVIDIA STOCK FALLS FIFTY PERCENT IN FIFTY TRADING DAYS",
+      "normalizedTokens": [
+        "nvidia",
+        "stock",
+        "falls",
+        "fifty",
+        "percent",
+        "fifty",
+        "trading",
+        "days"
+      ],
+      "date": "2026-12-16T11:18:26.643Z"
+    },
+    {
+      "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+      "normalizedTokens": [
+        "nvidia",
+        "stock",
+        "officially",
+        "shed",
+        "less",
+        "trading",
+        "days",
+        "think",
+        "hard"
+      ],
+      "date": "2026-12-16T11:18:26.640Z"
+    },
+    {
       "title": "DEATH TOLL REACHES 18 IN ASANSOL COAL MINE BLAST",
       "normalizedTokens": [
         "death",
@@ -7325,33 +7354,6 @@
         "sauditas"
       ],
       "date": "2026-11-24T05:43:29.858Z"
-    },
-    {
-      "title": "HUANG RETURNS TO NVIDIA AFTER TRUMP INTERVENTION STABILIZES MARKETS",
-      "normalizedTokens": [
-        "huang",
-        "returns",
-        "nvidia",
-        "trump",
-        "intervention",
-        "stabilizes",
-        "markets"
-      ],
-      "date": "2026-11-24T02:47:15.849Z"
-    },
-    {
-      "title": "Huang's stunning Nvidia return sparks relief for battered AI trade",
-      "normalizedTokens": [
-        "huang",
-        "stunning",
-        "nvidia",
-        "return",
-        "sparks",
-        "relief",
-        "battered",
-        "trade"
-      ],
-      "date": "2026-11-24T02:47:15.847Z"
     }
   ]
 }
