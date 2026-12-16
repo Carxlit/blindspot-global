@@ -415,9 +415,37 @@
     "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc0V5eS1mVEdZaU02OExVOXpULU1KODktaElMb0VzVkJFdnY0dUVKNTN6Y256aDdUSUFmYWNIYWhfSjIwX0xXdEtlTkRpRFhQUi1JLWhlMGZaSFhMbE1GQWc0a0xDZ0M4bFVSMHIxbS1iVmxJUTFBZm9Xa2tIM0dnaFUwblNrUQ?oc=5",
     "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5"
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5",
+    "https://www.france24.com/es/video/20261216-el-salvador-denuncias-por-presos-muertos-en-c%C3%A1rceles-enterrados-sin-aviso-a-sus-familias"
   ],
   "processedSignatures": [
+    {
+      "title": "EL SALVADOR PRISON DEATHS EXPOSE CLANDESTINE BURIAL PRACTICES",
+      "normalizedTokens": [
+        "salvador",
+        "prison",
+        "deaths",
+        "expose",
+        "clandestine",
+        "burial",
+        "practices"
+      ],
+      "date": "2026-12-16T05:02:10.395Z"
+    },
+    {
+      "title": "El Salvador: denuncias por presos muertos en cárceles, enterrados sin aviso a sus familias",
+      "normalizedTokens": [
+        "salvador",
+        "denuncias",
+        "presos",
+        "muertos",
+        "carceles",
+        "enterrados",
+        "aviso",
+        "familias"
+      ],
+      "date": "2026-12-16T05:02:10.393Z"
+    },
     {
       "title": "RUSSIA AND UKRAINE SWAP 1000 PRISONERS IN RECORD EXCHANGE",
       "normalizedTokens": [
@@ -7330,33 +7358,6 @@
         "enthusiasm"
       ],
       "date": "2026-11-23T23:58:09.785Z"
-    },
-    {
-      "title": "WHITE HOUSE INTERVENTION REINSTATES NVIDIA CHIEF AFTER ESPIONAGE SCRUTINY",
-      "normalizedTokens": [
-        "white",
-        "house",
-        "intervention",
-        "reinstates",
-        "nvidia",
-        "chief",
-        "espionage",
-        "scrutiny"
-      ],
-      "date": "2026-11-23T23:04:50.748Z"
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang is back. What happens next?",
-      "normalizedTokens": [
-        "nvidia",
-        "ceo",
-        "jensen",
-        "huang",
-        "back",
-        "happens",
-        "next"
-      ],
-      "date": "2026-11-23T23:04:50.746Z"
     }
   ]
 }
