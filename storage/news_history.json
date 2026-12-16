@@ -416,9 +416,36 @@
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc0V5eS1mVEdZaU02OExVOXpULU1KODktaElMb0VzVkJFdnY0dUVKNTN6Y256aDdUSUFmYWNIYWhfSjIwX0xXdEtlTkRpRFhQUi1JLWhlMGZaSFhMbE1GQWc0a0xDZ0M4bFVSMHIxbS1iVmxJUTFBZm9Xa2tIM0dnaFUwblNrUQ?oc=5",
     "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5",
-    "https://www.france24.com/es/video/20261216-el-salvador-denuncias-por-presos-muertos-en-c%C3%A1rceles-enterrados-sin-aviso-a-sus-familias"
+    "https://www.france24.com/es/video/20261216-el-salvador-denuncias-por-presos-muertos-en-c%C3%A1rceles-enterrados-sin-aviso-a-sus-familias",
+    "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "SALVADORAN SOLDIERS KILLED IN HAITI GANG OFFENSIVE",
+      "normalizedTokens": [
+        "salvadoran",
+        "soldiers",
+        "killed",
+        "haiti",
+        "gang",
+        "offensive"
+      ],
+      "date": "2026-12-16T05:17:36.771Z"
+    },
+    {
+      "title": "Three Salvadoran soldiers killed in Haiti amid anti-gang offensive",
+      "normalizedTokens": [
+        "three",
+        "salvadoran",
+        "soldiers",
+        "killed",
+        "haiti",
+        "anti",
+        "gang",
+        "offensive"
+      ],
+      "date": "2026-12-16T05:17:36.769Z"
+    },
     {
       "title": "EL SALVADOR PRISON DEATHS EXPOSE CLANDESTINE BURIAL PRACTICES",
       "normalizedTokens": [
@@ -7325,39 +7352,6 @@
         "threat"
       ],
       "date": "2026-11-24T00:53:49.648Z"
-    },
-    {
-      "title": "JENSEN HUANG RETURN TRIGGERS NASDAQ SURGE IN RECORD SINGLE-DAY MARKET RALLY",
-      "normalizedTokens": [
-        "jensen",
-        "huang",
-        "return",
-        "triggers",
-        "nasdaq",
-        "surge",
-        "record",
-        "single",
-        "day",
-        "market",
-        "rally"
-      ],
-      "date": "2026-11-23T23:58:09.787Z"
-    },
-    {
-      "title": "U.S. stocks see best day in more than a year, as return of Jensen Huang revives AI enthusiasm",
-      "normalizedTokens": [
-        "stocks",
-        "see",
-        "best",
-        "day",
-        "year",
-        "return",
-        "jensen",
-        "huang",
-        "revives",
-        "enthusiasm"
-      ],
-      "date": "2026-11-23T23:58:09.785Z"
     }
   ]
 }

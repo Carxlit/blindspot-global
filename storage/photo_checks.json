@@ -2433,5 +2433,15 @@
     "relevant": true,
     "reason": "The image depicts a man uncovering a clandestine grave with a cross in El Salvador, directly illustrating the clandestine burial practices mentioned in the headline.",
     "at": "2026-12-16T05:02:08.104Z"
+  },
+  "9bfef3d7fe960545:zlqll6u9c": {
+    "relevant": false,
+    "reason": "The image shows migrants or passengers crowded on a boat, which does not depict Salvadoran soldiers or a gang offensive in Haiti.",
+    "at": "2026-12-16T05:16:47.260Z"
+  },
+  "1afa188e5cd3c268:zlqll6u9c": {
+    "relevant": true,
+    "reason": "The image displays a map of the Port-au-Prince metropolitan area (specifically highlighting Carrefour, Haiti) relevant to the reported clash between soldiers and gangs in Haiti.",
+    "at": "2026-12-16T05:17:30.454Z"
   }
 }
