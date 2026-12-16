@@ -419,9 +419,35 @@
     "https://www.france24.com/es/video/20261216-el-salvador-denuncias-por-presos-muertos-en-c%C3%A1rceles-enterrados-sin-aviso-a-sus-familias",
     "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
     "https://www.dw.com/es/ataque-ruso-con-misiles-balísticos-deja-7-muertos-en-ucrania/a-80234920?maca=spa-rss-sp-all-1122-rdf",
-    "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf"
+    "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
+    "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/"
   ],
   "processedSignatures": [
+    {
+      "title": "TRUMP AND XI DISCUSS CHIP COOPERATION AT MIAMI SUMMIT",
+      "normalizedTokens": [
+        "trump",
+        "discuss",
+        "chip",
+        "cooperation",
+        "miami",
+        "summit"
+      ],
+      "date": "2026-12-16T23:05:38.107Z"
+    },
+    {
+      "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+      "normalizedTokens": [
+        "china",
+        "donald",
+        "trump",
+        "jinping",
+        "agreed",
+        "cooperate",
+        "chips"
+      ],
+      "date": "2026-12-16T23:05:38.104Z"
+    },
     {
       "title": "RUSSIA AND UKRAINE SWAP 1000 PRISONERS IN RECORD EXCHANGE",
       "normalizedTokens": [
@@ -7325,39 +7351,6 @@
         "heridos"
       ],
       "date": "2026-11-24T08:07:06.577Z"
-    },
-    {
-      "title": "UKRAINIAN DRONE STRIKES OFF LIBYA TEST INTERNATIONAL WATERS",
-      "normalizedTokens": [
-        "ukrainian",
-        "drone",
-        "strikes",
-        "libya",
-        "test",
-        "international",
-        "waters"
-      ],
-      "date": "2026-11-24T07:37:31.323Z"
-    },
-    {
-      "title": "En directo: ataque ruso deja dos muertos en Zaporizhia; Trípoli pide explicaciones a Kiev por ataques contra buques rusos",
-      "normalizedTokens": [
-        "directo",
-        "ataque",
-        "ruso",
-        "deja",
-        "dos",
-        "muertos",
-        "zaporizhia",
-        "tripoli",
-        "pide",
-        "explicaciones",
-        "kiev",
-        "ataques",
-        "buques",
-        "rusos"
-      ],
-      "date": "2026-11-24T07:37:31.321Z"
     }
   ]
 }
