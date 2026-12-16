@@ -417,9 +417,35 @@
     "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
     "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5",
     "https://www.france24.com/es/video/20261216-el-salvador-denuncias-por-presos-muertos-en-c%C3%A1rceles-enterrados-sin-aviso-a-sus-familias",
-    "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/16/three-salvadoran-soldiers-killed-in-haiti-amid-anti-gang-offensive?traffic_source=rss",
+    "https://www.dw.com/es/ataque-ruso-con-misiles-balísticos-deja-7-muertos-en-ucrania/a-80234920?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "RUSSIAN BALLISTIC STRIKE KILLS SEVEN IN KIEV",
+      "normalizedTokens": [
+        "russian",
+        "ballistic",
+        "strike",
+        "kills",
+        "seven",
+        "kiev"
+      ],
+      "date": "2026-12-16T05:31:39.436Z"
+    },
+    {
+      "title": "Ataque ruso con misiles balísticos deja 7 muertos en Ucrania",
+      "normalizedTokens": [
+        "ataque",
+        "ruso",
+        "misiles",
+        "balisticos",
+        "deja",
+        "muertos",
+        "ucrania"
+      ],
+      "date": "2026-12-16T05:31:39.435Z"
+    },
     {
       "title": "SALVADORAN SOLDIERS KILLED IN HAITI GANG OFFENSIVE",
       "normalizedTokens": [
@@ -7323,35 +7349,6 @@
         "shortage"
       ],
       "date": "2026-11-24T01:50:05.605Z"
-    },
-    {
-      "title": "RUSSIA EXPANDS PRE-EMPTIVE NUCLEAR STRIKE DOCTRINE IN LEGAL ESSAY",
-      "normalizedTokens": [
-        "russia",
-        "expands",
-        "pre",
-        "emptive",
-        "nuclear",
-        "strike",
-        "doctrine",
-        "legal",
-        "essay"
-      ],
-      "date": "2026-11-24T00:53:49.649Z"
-    },
-    {
-      "title": "Russia Says It Could Launch Pre-Emptive Nuclear Strike Over Military Threat",
-      "normalizedTokens": [
-        "russia",
-        "launch",
-        "pre",
-        "emptive",
-        "nuclear",
-        "strike",
-        "military",
-        "threat"
-      ],
-      "date": "2026-11-24T00:53:49.648Z"
     }
   ]
 }
