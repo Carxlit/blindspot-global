@@ -2423,5 +2423,10 @@
     "relevant": false,
     "reason": "The image is a company logo rather than a photo illustrating the stock decline or news event.",
     "at": "2026-12-16T02:11:07.030Z"
+  },
+  "e3faea7f01a0b8b0:tx9alsg59": {
+    "relevant": true,
+    "reason": "The image shows Russian President Vladimir Putin, representing Russia, one of the key nations involved in the prisoner exchange.",
+    "at": "2026-12-16T03:19:04.726Z"
   }
 }

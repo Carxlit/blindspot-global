@@ -414,9 +414,39 @@
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
     "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc0V5eS1mVEdZaU02OExVOXpULU1KODktaElMb0VzVkJFdnY0dUVKNTN6Y256aDdUSUFmYWNIYWhfSjIwX0xXdEtlTkRpRFhQUi1JLWhlMGZaSFhMbE1GQWc0a0xDZ0M4bFVSMHIxbS1iVmxJUTFBZm9Xa2tIM0dnaFUwblNrUQ?oc=5",
-    "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories"
+    "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcjdaT0lIQjNYZUVweEVHWHlBMmU4aEdMNmU2RUFORUxfOUFpNHkxX2JfcDVFemNGSDlveGpEMkk0cjhtUS1MUFc3S05hNEpjdnNmMW5XQkF2eHlmUGp6Q0FNRmlaZXVkZlV2c1Z0NUF0RWVHWVNMaHdXanlUQWg4bjl4ZFQ0STJEWTRWNVlzNlFDY2pXd0M1RXRhdmZrbExETHhrekVfNjhTa1lBMm1XTFJSM1hkdkNVRXJ1cQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "RUSSIA AND UKRAINE SWAP 1000 PRISONERS IN RECORD EXCHANGE",
+      "normalizedTokens": [
+        "russia",
+        "ukraine",
+        "swap",
+        "1000",
+        "prisoners",
+        "record",
+        "exchange"
+      ],
+      "date": "2026-12-16T03:19:06.935Z"
+    },
+    {
+      "title": "Ukraine and Russia swap 500 POWs each in first day of major exchange",
+      "normalizedTokens": [
+        "ukraine",
+        "russia",
+        "swap",
+        "500",
+        "pows",
+        "each",
+        "first",
+        "day",
+        "major",
+        "exchange"
+      ],
+      "date": "2026-12-16T03:19:06.932Z"
+    },
     {
       "title": "NVIDIA STOCK FALLS FIFTY PERCENT IN FIFTY TRADING DAYS",
       "normalizedTokens": [
@@ -7327,32 +7357,6 @@
         "next"
       ],
       "date": "2026-11-23T23:04:50.746Z"
-    },
-    {
-      "title": "NATO PLEDGES FIRM DEFENSE OF POLAND AFTER MISSILE INCURSION",
-      "normalizedTokens": [
-        "nato",
-        "pledges",
-        "firm",
-        "defense",
-        "poland",
-        "missile",
-        "incursion"
-      ],
-      "date": "2026-11-23T12:20:22.534Z"
-    },
-    {
-      "title": "NATO Pledges to Defend Poland After Russian Missile Incursion",
-      "normalizedTokens": [
-        "nato",
-        "pledges",
-        "defend",
-        "poland",
-        "russian",
-        "missile",
-        "incursion"
-      ],
-      "date": "2026-11-23T12:20:22.532Z"
     }
   ]
 }
