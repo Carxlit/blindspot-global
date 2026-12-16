@@ -1,5 +1,130 @@
 [
   {
+    "id": "zglsmqrn1",
+    "originalUrl": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5",
+    "originalTitle": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+    "sourceName": "Reuters",
+    "category": "GLOBAL ECONOMY",
+    "urgencyScore": 88,
+    "headline": "NVIDIA HALTS COMPLIANT AI CHIP SHIPMENTS TO CHINA",
+    "subHeadline": "Nvidia has suspended deliveries of tailored AI silicon designed specifically to meet U.S. export controls, signaling a shift from statutory compliance to preemptive self-sanctioning.",
+    "blindSpotAngle": "Mainstream reporting treats this as a reaction to impending regulatory updates. In reality, Nvidia is executing a defensive retreat to protect its core U.S. licensing permissions. By freezing legally permissible shipments, Nvidia acknowledges that codified export limits no longer provide legal certainty against informal enforcement by Washington.",
+    "facebookPost": "Nvidia has halted shipments of several AI processors to China—chips that were explicitly modified to comply with existing U.S. export control rules, according to sources reported by Reuters.\n\nThe official narrative frames this freeze as a temporary pause pending regulatory clarity. The blind spot is far more alarming for international commerce: formal compliance is no longer a defense. Semiconductor firms now face an environment where following published export rules offers no protection against retroactive sanctions or informal political pressure.\n\nIs Washington's discretionary trade enforcement permanently fracturing the global market for high-performance hardware?\n\nSource: Reuters\n\n#Semiconductors #GlobalEconomy #Blindspot",
+    "telegramPost": "<b>NVIDIA HALTS COMPLIANT AI CHIP SHIPMENTS TO CHINA</b>\n\n• <b>What happened:</b> Nvidia suspended deliveries of custom AI processors to Chinese customers despite the hardware fully complying with existing U.S. export rules.\n• <b>Why it matters:</b> Published technical thresholds no longer guarantee market access. Corporate legal departments are now forced to preempt unwritten political mandates to avoid administrative retaliation.\n• <b>What is next:</b> Expect Chinese technology majors to accelerate order shifts toward domestic fabless designers like Huawei, permanentizing supply chain decoupling.",
+    "linkedInPost": "Nvidia's decision to halt shipments of U.S. export-compliant AI chips to China represents a structural change in tech supply chain risk management.\n\nHistorically, multinational corporations engineered product variants precisely to sit below legal regulatory ceilings. By preemptively freezing these compliant shipments, Nvidia is choosing market contraction over political friction with Washington regulators. \n\nFor enterprise risk officers, the message is clear: technical compliance is no longer sufficient to guarantee export continuity. Geopolitical exposure now requires accounting for informal policy shifts that outpace statutory frameworks.\n\nSource: Reuters\n\n#Semiconductors #TradePolicy #Blindspot",
+    "blueskyPost": "Nvidia halts export-compliant AI chips to China, proving legal limits no longer guarantee market access. Corporate self-censorship is now replacing statutory trade law. #Blindspot #GlobalEconomy",
+    "copies": {
+      "facebook": "Nvidia has halted shipments of several AI processors to China—chips that were explicitly modified to comply with existing U.S. export control rules, according to sources reported by Reuters.\n\nThe official narrative frames this freeze as a temporary pause pending regulatory clarity. The blind spot is far more alarming for international commerce: formal compliance is no longer a defense. Semiconductor firms now face an environment where following published export rules offers no protection against retroactive sanctions or informal political pressure.\n\nIs Washington's discretionary trade enforcement permanently fracturing the global market for high-performance hardware?\n\n#Semiconductors #GlobalEconomy #Blindspot",
+      "telegram": "<b>NVIDIA HALTS COMPLIANT AI CHIP SHIPMENTS TO CHINA</b>\n\n• <b>What happened:</b> Nvidia suspended deliveries of custom AI processors to Chinese customers despite the hardware fully complying with existing U.S. export rules.\n• <b>Why it matters:</b> Published technical thresholds no longer guarantee market access. Corporate legal departments are now forced to preempt unwritten political mandates to avoid administrative retaliation.\n• <b>What is next:</b> Expect Chinese technology majors to accelerate order shifts toward domestic fabless designers like Huawei, permanentizing supply chain decoupling.",
+      "bluesky": "Nvidia halts export-compliant AI chips to China, proving legal limits no longer guarantee market access. Corporate self-censorship is now replacing statutory trade law. #Blindspot #GlobalEconomy",
+      "linkedIn": "Nvidia's decision to halt shipments of U.S. export-compliant AI chips to China represents a structural change in tech supply chain risk management.\n\nHistorically, multinational corporations engineered product variants precisely to sit below legal regulatory ceilings. By preemptively freezing these compliant shipments, Nvidia is choosing market contraction over political friction with Washington regulators. \n\nFor enterprise risk officers, the message is clear: technical compliance is no longer sufficient to guarantee export continuity. Geopolitical exposure now requires accounting for informal policy shifts that outpace statutory frameworks.\n\n#Semiconductors #TradePolicy #Blindspot"
+    },
+    "article": {
+      "slug": "nvidia-halts-shipments-compliant-ai-chips-tce3",
+      "title": "Nvidia Halts Shipments of Compliant AI Chips to China Amid Export Uncertainty",
+      "dek": "Nvidia has suspended deliveries of tailored silicon designed to meet U.S. export limits. The self-imposed freeze underscores how regulatory unpredictability is rewriting global semiconductor supply chains.",
+      "keyFacts": [
+        "Nvidia halted shipments of several AI chips to Chinese clients despite full compliance with current U.S. export limits, according to Reuters.",
+        "The affected processors were specifically engineered to remain below technical performance caps established by the U.S. Department of Commerce.",
+        "Major reporting outlets including Reuters, CNBC, and Yahoo Finance corroborated the shipment suspension based on industry sources."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Nvidia has halted deliveries of several artificial intelligence processors destined for the Chinese market, according to sources cited by Reuters and corroborated across major financial news outlets. The move affects hardware that was expressly customized to satisfy U.S. export restrictions.",
+            "The decision impacts tailored microprocessors engineered specifically to stay under the processing speed and interconnect bandwidth limits established by the U.S. Bureau of Industry and Security. Neither Nvidia nor the U.S. Department of Commerce issued immediate official statements confirming the scope of the freeze."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Over the past two years, Washington has progressively tightened restrictions on the sale of advanced computing silicon to China, citing national security concerns regarding military AI applications. In response, American chipmakers developed scaled-down product lines designed to maintain commercial footprints in China without violating federal guidelines.",
+            "Nvidia's modified chips had served as a primary bridge, allowing Chinese technology firms to continue building AI infrastructure while remaining within the letter of U.S. law. The sudden halt of these compliant products signals an unprecedented disruption in that compromise."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While public analysis focuses on potential forthcoming adjustments to federal export rules, the core blind spot lies in the collapse of statutory certainty. Corporate legal compliance historically relied on clear, published metrics. By choosing to freeze legally permissible shipments, Nvidia demonstrates that formal rules have been superseded by administrative discretion and political posture.",
+            "This shift forces corporate leaders into preemptive self-sanctioning. Semiconductor manufacturers must now calculate corporate risk based not on existing legislation, but on the potential for informal administrative penalty. Operating within statutory boundaries no longer guarantees operational security."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The primary immediate loser is Nvidia's commercial segment in East Asia, which risks permanently losing high-value hardware accounts. Chinese cloud providers face immediate supply bottlenecks for AI model training infrastructure.",
+            "The strategic winners are domestic Chinese semiconductor designers and foundries. Forced disconnection from American supply chains eliminates any commercial incentive for Chinese firms to buy foreign hardware, guaranteeing domestic demand for native chipmakers regardless of initial performance gaps."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Key indicators include whether the U.S. Department of Commerce formalizes new rules codifying lower hardware performance thresholds, or if the freeze remains an informal corporate policy. Observers should also track capital allocation announcements from Chinese tech conglomerates directing procurement toward domestic silicon suppliers."
+          ]
+        }
+      ],
+      "tags": [
+        "Semiconductors",
+        "Nvidia",
+        "China Trade",
+        "Export Controls",
+        "Global Economy"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "EXCLUSIVE: Nvidia halts China shipments of several AI chips that meet US export rules, sources say",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmRoMWVWS1JkVGpidHRvV2FVclBnbktER1FTdUJkMXZGNlI0bDdFWExqRkZoSmUxR3RkNEJwaTEzUkNKenZzbEk4eTA1LTNFbUZSYTlLcHZkS2ZoLWhDbG1WSzE2QnVEeXNTb1ltXzdhOEZxRUNJRENkMTZnbGJiZ01icjZlR0dDdmhXeTgwRDUzWmwxc1I0ZjJsTmtZMVhHTm1WWDEzUkRSaTUwcThrME5aSEh1MVFfQlhwVTF0dmNPb3lr?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Exclusive-Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQkdvRmRFU21Qam9DZzF3M1dSM1ltS1VGWEN2STVTVDlzRENyOF91TjRRc3FhQWNjbmNKWVg4anBfWDM0X3dybzhzNE5kd21qWDFSV0hkNVVRM3d4QmVESFlvRHFwNzdCazhkWUFyX2JCbTlpbTRGRWFPOXZIa1pTd19FN0d0eFRrMl9ieVNNclZlNmFXclFpd0hxODdCV3F4OG1paQ?oc=5"
+        },
+        {
+          "name": "The Detroit News",
+          "title": "Nvidia halts AI chip shipments to China, sources say",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWHZ2Mm9XSEpGZnhJUVEtdXAwSTZ4bHB3NHNkZV9rVFhNYnBKU3hLTVpLZlZrald3S3BjME1MbzV1X1hCUEJvTVI0cWFoMERrZHRJNVNRQ25VejhUOEZCOWlSX3lKLS1OQmEwOXNhaVlYNW5HcTdQR0JmT3NkX3N0bjdEN3VxZ25MWGtZZWNkcHgtZmN1bmU5TXVMcW4zS1RvYWRrLU5UTy1KcEFaMFZlVzg4aVhSRG40OVZVWVpzbw?oc=5"
+        },
+        {
+          "name": "CNBC",
+          "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFNHdi16WDl1Z3Nna1V5dkZ1Nm03RnpoNzJHUTNNbHlBclFaY3NmWDA4MENtQjhyYzhYLUYxY0xIb0hOSFZLaUg4dWhEY2tLejBCY25NVlJKU3doc2pqREVCd1d1X1VXaWRfMzk0WnBkeWx3WGdYVHFLb0tfMXFkMksxaTBGNkRXZE5tQnFNQmtfZU1WQVdkVEdEVEFHa2ZRMWM3TmIzeU5lRTBUQm1PMFBZRVVrVWZZVlZXQmF0b9IBxAFBVV95cUxQUklSd1V0bW9iRWxtTFRWeTdQTW0zNkhCREVZUHJwSkVwWTJBNmQ0bWFCdE9SdW52b3BiMEpPYjUzeGJteURlWF9kRGNuUDdUVmFoZUU5Nk9HVDk5Sml1dkJYRW5qZ1VKUEo0TTNwRWNoRU0yLXpGdGRfU1UtRHk0Q1hKbXlvejlUVl8zODNjLVVPVmd0TkpoT1VJcndieWh4SGtoMjV5RVFKR05hM1RRakhFbHdmbVNIcU1XZXVGNkJIazlr?oc=5"
+        },
+        {
+          "name": "Decrypt",
+          "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ZWUQzVVFuUlJqQWNNbEhOaHJucy1kSHNyMEl3MVpoSEdpUDVaa0owcHRDUzVrYnprVGNxbHdkM292b1FTYkUtYURNWHBiNW1IajlLendMR19QYU5ELVpLWXZkQng1SF8xa0xkWmRiY04?oc=5"
+        }
+      ],
+      "wordCount": 397
+    },
+    "videoScript": {
+      "hook": "Nvidia just froze shipments of AI chips that were completely legal to export.",
+      "beats": [
+        "The company halted deliveries of custom processors built specifically to comply with U.S. export rules.",
+        "Here is the catch: corporate compliance officers can no longer rely on published law to do business.",
+        "What nobody is talking about is how corporate self-censorship is replacing official trade policy."
+      ],
+      "close": "Read our full strategic breakdown at the link in bio."
+    },
+    "rawImageUrl": "https://image.cnbcfm.com/api/v1/image/108553391-17949447362026-11-17t193939z_1286777315_rc2vpoa14paa_rtrmadp_0_nvidia-results.jpeg?v=1797312196&w=1920&h=1080",
+    "sourceVideo": {
+      "provider": "youtube",
+      "id": "McI1xuoTlfw",
+      "title": "WATCH: Nvidia Halts AI Chip Shipments to China Amid Growing Tech Tensions | RD15",
+      "channel": "DWS News"
+    },
+    "status": "published",
+    "createdAt": "2026-12-15T23:05:08.262Z",
+    "cardImageUrl": "/news-cards/news-zglsmqrn1-1797375908262.jpg",
+    "reelCoverUrl": "/news-cards/news-zglsmqrn1-1797375908926-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-zglsmqrn1-1797375909521-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/nvidia-halts-shipments-compliant-ai-chips-tce3/",
+    "publishedAt": "2026-12-16T01:11:23.411Z"
+  },
+  {
     "id": "vr7afbpm6",
     "originalUrl": "https://www.nature.com/articles/d41586-026-04079-8",
     "originalTitle": "‘Alien genius’: OpenAI’s latest maths claims stun researchers",
@@ -24232,125 +24357,5 @@
     "instagramCardUrl": "/news-cards/news-ariqx6zh2-1795565541600-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/us-blacklists-nvidia-customer-megaspeed-semiconductor-0okh/",
     "publishedAt": "2026-11-25T02:15:41.377Z"
-  },
-  {
-    "id": "fc9k0w0z8",
-    "originalUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSnk5dTVWekk1WFI4QlBiSW5nUWRtUXc5M2JqY2NtSGRUQktxTm51U1dGblZKdk1mWktkVGVFMEdhRzFYUXZxQmJZUWcyc1NQb25kc2FONXE4N3REb1RnTGduREV6cG9XUVJob1Qta2xGZEs2TFJkR3BsSGJGRmRSVWQ5cnpHOXNxV1VjREthM1pscG1Yd1dzM19tdjZWN0tTRTFralBqNE5ld2JDN1c5WG1aMFA5MmdTTVFrd3dMWnQ3OE9YMW5n?oc=5",
-    "originalTitle": "Russia warns of ‘preventive nuclear attack’ as Medvedev claims Ukraine, NATO crossed line",
-    "sourceName": "New York Post",
-    "category": "SECURITY & DEFENSE",
-    "urgencyScore": 88,
-    "headline": "MOSCOW THREATENS PREVENTIVE NUCLEAR STRIKE AMID ESCALATING TENSIONS",
-    "subHeadline": "Former Russian President Dmitry Medvedev warned that Western military support and potential nuclear supplies to Kyiv could trigger a preventive nuclear attack.",
-    "blindSpotAngle": "While mainstream coverage focuses on Medvedev's rhetorical escalation, the blind spot lies in how these legalistic formulations in the Moscow Journal of International Law quietly lay the domestic doctrinal groundwork for expanding operational thresholds without formally rewriting official presidential decrees.",
-    "facebookPost": "Former Russian President Dmitry Medvedev warned this week that Moscow could execute a preventive nuclear attack, asserting that Ukraine and NATO have crossed critical thresholds through military backing and potential weapon supplies. While Western capitals treat the statements as standard nuclear posturing, the underlying legal maneuvers in state journals suggest a calculated effort to expand the perceived operational boundaries of preemptive action.\n\nHow should Western defense planners calibrate their support for Kyiv when Moscow continually reinterprets the legal criteria for conventional catastrophes and nuclear escalation?\n\nSource: New York Post\n\n#Security #Geopolitics #Blindspot",
-    "telegramPost": "<b>MOSCOW THREATENS PREVENTIVE NUCLEAR STRIKE AMID ESCALATING TENSIONS</b>\n\n• <b>What happened:</b> Former Russian President Dmitry Medvedev published an article warning that conventional catastrophes or secret Western nuclear supplies to Kyiv could force Moscow to launch a preventive nuclear strike.\n• <b>Why it matters:</b> The statements formalize hardline justifications within state legal literature, signaling to NATO that allied military support approaches Moscow's defined thresholds for existential retaliation.\n• <b>What is next:</b> Western defense ministries will reassess intelligence regarding weapon transfers while monitoring whether these theoretical doctrines translate into official military policy changes.",
-    "linkedInPost": "Dmitry Medvedev's recent articulation of a potential preventive nuclear strike highlights the continuous degradation of strategic stability frameworks between Russia and NATO. Beyond the rhetorical signaling, the core issue centers on how sovereign risk and supply chain security for military aid are reassessed as deterrence thresholds shift. Institutional actors must account for heightened tail risks in Eastern European logistics and long-term geopolitical unpredictability.\n\nSource: New York Post\n\n#SecurityAndDefense #GlobalRisk #Blindspot",
-    "blueskyPost": "Medvedev's warnings of a preventive nuclear strike mask a deeper doctrinal shift, testing Western resolve without formally altering presidential decrees. #Security #Blindspot",
-    "copies": {
-      "facebook": "Former Russian President Dmitry Medvedev warned this week that Moscow could execute a preventive nuclear attack, asserting that Ukraine and NATO have crossed critical thresholds through military backing and potential weapon supplies. While Western capitals treat the statements as standard nuclear posturing, the underlying legal maneuvers in state journals suggest a calculated effort to expand the perceived operational boundaries of preemptive action.\n\nHow should Western defense planners calibrate their support for Kyiv when Moscow continually reinterprets the legal criteria for conventional catastrophes and nuclear escalation?\n\n#Security #Geopolitics #Blindspot",
-      "telegram": "<b>MOSCOW THREATENS PREVENTIVE NUCLEAR STRIKE AMID ESCALATING TENSIONS</b>\n\n• <b>What happened:</b> Former Russian President Dmitry Medvedev published an article warning that conventional catastrophes or secret Western nuclear supplies to Kyiv could force Moscow to launch a preventive nuclear strike.\n• <b>Why it matters:</b> The statements formalize hardline justifications within state legal literature, signaling to NATO that allied military support approaches Moscow's defined thresholds for existential retaliation.\n• <b>What is next:</b> Western defense ministries will reassess intelligence regarding weapon transfers while monitoring whether these theoretical doctrines translate into official military policy changes.",
-      "bluesky": "Medvedev's warnings of a preventive nuclear strike mask a deeper doctrinal shift, testing Western resolve without formally altering presidential decrees. #Security #Blindspot",
-      "linkedIn": "Dmitry Medvedev's recent articulation of a potential preventive nuclear strike highlights the continuous degradation of strategic stability frameworks between Russia and NATO. Beyond the rhetorical signaling, the core issue centers on how sovereign risk and supply chain security for military aid are reassessed as deterrence thresholds shift. Institutional actors must account for heightened tail risks in Eastern European logistics and long-term geopolitical unpredictability.\n\n#SecurityAndDefense #GlobalRisk #Blindspot"
-    },
-    "article": {
-      "slug": "decoding-dmitry-medvedev-s-warning-preventive-52ml",
-      "title": "Decoding Dmitry Medvedev's warning of a preventive Russian nuclear strike",
-      "dek": "Former Russian President Dmitry Medvedev warned that Western military support could provoke a preventive nuclear strike. Beneath the rhetoric lies a calculated legal maneuver to redefine Moscow's operational thresholds.",
-      "keyFacts": [
-        "Dmitry Medvedev published an article in the Moscow Journal of International Law on Monday.",
-        "The article is titled 'State Sovereignty and Nuclear Weapons: International Legal Aspects of Ensuring National Security'.",
-        "Medvedev warned that secret or hidden supplies of nuclear weapons from the West to Kyiv would provoke a preventive attack.",
-        "The conflict in Ukraine has continued for nearly five years."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "According to the New York Post and state news agency TASS, former Russian President Dmitry Medvedev warned on Monday that Moscow could carry out a preventive nuclear attack under specific circumstances. Writing in the Moscow Journal of International Law, Medvedev claimed that Ukraine and its NATO allies have already crossed thresholds that could compel Russia to consider using nuclear weapons.",
-            "Medvedev specifically cited the massive use of non-nuclear means causing catastrophes and potential secret Western supplies of nuclear arms to Kyiv as scenarios that would justify preemptive military action. He maintained that while current military developments have not yet created a direct necessity for nuclear deployment, the legal and strategic calculus remains fluid."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "The warning arrives amid intense friction between Moscow and Western capitals over the nearly five-year war in Ukraine. Medvedev asserted that parties collectively opposing Russia have already created situations where Moscow evaluates the viability of a nuclear strike.",
-            "However, he noted that Russian President Vladimir Putin remains guided by a comprehensive analysis of all factors, ensuring proportionality between actual damage inflicted and retaliatory measures. Medvedev emphasized that any final decision regarding nuclear deployment rests solely with the sitting president."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "Mainstream coverage has largely framed Medvedev's statements as predictable rhetoric designed to intimidate Western policymakers. However, publishing these arguments in an academic legal journal serves a more insidious bureaucratic function.",
-            "By codifying the concepts of conventional catastrophes and preventive necessity within specialized legal literature, Moscow is constructing an intellectual scaffolding. This framework allows the Kremlin to normalize escalation arguments domestically and lay the groundwork for future doctrinal shifts without immediately requiring a formal presidential decree."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "The primary beneficiaries of this signaling are hardliners within the Russian security apparatus who advocate for a more aggressive posture against Western military aid. By raising the perceived stakes of conventional escalation, Moscow attempts to induce caution among allied planners.",
-            "Conversely, Ukraine and its Western sponsors bear the psychological and strategic costs, forced to continually weigh the utility of advanced military assistance against the nebulous threat of preventive retaliation."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "Observers should monitor whether these academic legal arguments are formally integrated into updated Russian military doctrines or presidential directives. Furthermore, intelligence assessments regarding Western supply chains to Kyiv will dictate how seriously allied defense ministries take Medvedev's specific warnings about nuclear transfers."
-          ]
-        }
-      ],
-      "tags": [
-        "Russia",
-        "Ukraine",
-        "NATO",
-        "Nuclear Weapons",
-        "Security"
-      ],
-      "sources": [
-        {
-          "name": "New York Post",
-          "title": "Russia warns of ‘preventive nuclear attack’ as Medvedev claims Ukraine, NATO crossed line",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSnk5dTVWekk1WFI4QlBiSW5nUWRtUXc5M2JqY2NtSGRUQktxTm51U1dGblZKdk1mWktkVGVFMEdhRzFYUXZxQmJZUWcyc1NQb25kc2FONXE4N3REb1RnTGduREV6cG9XUVJob1Qta2xGZEs2TFJkR3BsSGJGRmRSVWQ5cnpHOXNxV1VjREthM1pscG1Yd1dzM19tdjZWN0tTRTFralBqNE5ld2JDN1c5WG1aMFA5MmdTTVFrd3dMWnQ3OE9YMW5n?oc=5"
-        },
-        {
-          "name": "Fox News",
-          "title": "Russia warns of 'preventive nuclear attack' as Medvedev claims Ukraine, NATO crossed line",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQLWFfSFY3aHR5WjRmRDN6eXY0OUdlVVQ2WlNNMmhMcS10R0M5eEJwZjBoUmJwYlhvdmRKTDhsVHZ6R1FsMWdVaEF2WXRCWVNNanBxbG5jcF9sSlJ6UXZMSGdpU2M3VnlqNWJTUTVnVDlhVVRSY2xVQk4xLS1rd0R3UjR1SWFNUEpsdVVzVmZiXzFKdTZWd2s1UHY4YWxGOE1FMnQ2WFBMVDhPY1dnSFhv0gG0AUFVX3lxTE1uOFhCRHZ1XzlkRzQ4cmxNYWRULW04TEtrLTdiMk5sNUQ3TWY5LVNoN19VU3A5MmtSRE1lYkVTdllzVkYtOURwM09DY1pFOUVmdFhxMFgwSl9STWtOLVFDa0t5SlpfMjJWTEZXTWlEV0hSdzU3S0ljWjlEVExZaXpiVUprbm1VYnJSUGhiSEctN3J2QWRzaS14cEJfb25wNU4xeEk2eDBWd3RTT3AxY05BU0RiZA?oc=5"
-        },
-        {
-          "name": "Ship & Bunker",
-          "title": "Oil Still Dropping, But Global Tensions Mount As Russia Warns of \"Preventative Nuclear Attack\"",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNY0VEVEpqd0lWYldkcUVEUnpiR0l0MW8xYlN2S3pYQkdPYVVGZkp0azJiMmcteER6ZGNMZHN5MDBLT1lBd01GdFg3WTlhcXlkaEJuTFk5dl9hckJRRVZOMmdUbTkyNFRFS2x4WmxpeTUxejM3NEJMeC1ySUVoZ0pkQ1FzbUI4OVFxakdZWVFyc0hKWDdQdFZhb1BPWlBLTEdYajY2cWF4M2FYdlVKd3ZibzBoYzZlN2FsRURuOHo4VGdxMFNpN04tWE80RGlyYk9r?oc=5"
-        },
-        {
-          "name": "The Times of India",
-          "title": "Ex-Russian president warns Ukraine of nuclear strike: What options does Moscow have",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQOHIyTmJjbzRfbGxPNG5admNOU3dCSFMzakhMcmFjcXRQX3RJeHlxYXZnNWx1TnlDM0IwclgtOHo3OFpidHlSbE9uR1NhM3RuTnFaaHhEVlJpMkdQRFB4WnN2MHFGdXA2Q1pralJWOEUyTDlWbHFmcHNOTFVuMmtEMlJPSkc4cGgxWmMwUUE0Mk44cjJBMU8wTFpZV0dfTTg1dU9Ubk9sSExjX0c0RDRSOTh2YXhld0tTX2ZCdWk1eVVYbE44ZVFaTHhyMUMwLWgwNE44SlFjOUZPc0d3VlhzX1htdUc3Z19xbkRtTi1n0gHzAUFVX3lxTE9aQ3ZpNjl1UkdVaXc2Y1NVRHNmOFlqR3JDNWlkUm51YnhWZ0xVbDZMRTNiVEVYMVZMdWlaNU1QcVQ2LUF6bnpGb0RpajlpMDZqNGJ5WkhzcENDeVNFemFneFQtQmFsdzJLTmNaOXk5U19FSXRpLWFMejNCMkZ6V0RKSDlHUjAxencwcDJrMU1TbTU4UmFiVDFGTGVuYVk5RFMxZ3FoZTNzcWRqTEF0WDZRMmJaci1xLTczcVV6cVFBaHpCTDBDbjBxRy1oanNMdC10czNsMm9leHFsN2Z2SjNWRXU4QjROU0U0SzJVd3hvd1VIWQ?oc=5"
-        },
-        {
-          "name": "Nacionale",
-          "title": "Is Russia threatening a nuclear strike? What Medvedev's 'preventive attack' article actually says",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVTN6NjVjdnB5Q2pmTy1GRjdtTmZqTHViell1LTB5VXg1VWZna2dUaEg5cnpyb1c3Q3JxZi1DRURqMkp0UFFsMGdZdEdxSTJhQkJpVl9IMWNkNlNqWHdZdVJ0YjhsLW1YcUFEMkVON1lLY085emp0VlQ3QVBnUzhodlFobU5ucWFISXVpdHhnaUx4TnlFem1fQUVRRk5pLVFnbGtkMlJqbEhFOE1xWDA0cENNdEVnNUFY?oc=5"
-        }
-      ],
-      "wordCount": 407
-    },
-    "videoScript": {
-      "hook": "Is Moscow quietly rewriting its rules for launching a preventive nuclear strike?",
-      "beats": [
-        "Former Russian President Dmitry Medvedev warned that Western support could trigger a preventive nuclear attack.",
-        "The conflict in Ukraine has already lasted nearly five years with no diplomatic resolution in sight.",
-        "While media focuses on the rhetoric, the real goal is laying legal groundwork for future escalation."
-      ],
-      "close": "Read the full analysis at the link in our bio."
-    },
-    "rawImageUrl": "https://nypost.com/wp-content/uploads/sites/2/2026/11/149893663.jpg?quality=75&strip=all&w=1200",
-    "status": "published",
-    "createdAt": "2026-11-24T23:04:49.378Z",
-    "cardImageUrl": "/news-cards/news-fc9k0w0z8-1795561489379.jpg",
-    "reelCoverUrl": "/news-cards/news-fc9k0w0z8-1795561489954-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-fc9k0w0z8-1795561490505-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/decoding-dmitry-medvedev-s-warning-preventive-52ml/",
-    "publishedAt": "2026-11-25T01:08:22.195Z"
   }
 ]
