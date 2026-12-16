@@ -24738,5 +24738,149 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-15T23:05:10.774Z"
+  },
+  {
+    "id": "queue-1797379949312-kjbkq",
+    "news": {
+      "id": "kf80qnntj",
+      "originalUrl": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack",
+      "originalTitle": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
+      "sourceName": "The Guardian Tech",
+      "category": "TECHNOLOGY & AI",
+      "urgencyScore": 82,
+      "headline": "SAINSBURY'S CYBERATTACK EXPOSES CUSTOMER DATA IN CHRISTMAS SITE BREACH",
+      "subHeadline": "Sainsbury's, the United Kingdom's second largest supermarket chain, confirmed thousands of customers had personal data compromised following a cyberattack on its seasonal food pre-ordering platform.",
+      "blindSpotAngle": "While mainstream coverage focuses on compromised customer names and addresses, the incident highlights how legacy seasonal subdomains create critical vulnerabilities in retail digital infrastructure. Third-party micro-sites operated for peak sales periods often bypass core corporate security standards, offering low-resistance entry points for cybercriminals.",
+      "facebookPost": "Sainsbury's confirmed a data breach affecting its Christmas food pre-ordering platform, exposing names and addresses of thousands of British shoppers ahead of peak holiday trading. The UK's second-largest supermarket chain stated that core transactional systems remained secure.\n\nThe critical vulnerability lies not in Sainsbury's core database infrastructure, but in the perimeter architecture of specialized seasonal micro-sites. Operational shortcuts taken to handle short-term traffic spikes frequently result in isolated, poorly monitored portals that become high-value targets for threat actors seeking consumer datasets.\n\nDoes the corporate reliance on external vendor platforms for seasonal retail spikes present an unmanageable security liability for essential consumer networks?\n\nSource: The Guardian Tech\n\n#Cybersecurity #RetailTech #Blindspot",
+      "telegramPost": "<b>SAINSBURY'S CYBERATTACK EXPOSES CUSTOMER DATA IN CHRISTMAS SITE BREACH</b>\n\n• <b>What happened:</b> Sainsbury's reported a cyberattack on its Christmas food pre-ordering platform, compromising personal details including names and addresses for thousands of customers.\n• <b>Why it matters:</b> The breach demonstrates how temporary seasonal sites bypass main enterprise security perimeters, creating vulnerable access vectors across consumer platforms.\n• <b>What is next:</b> Regulatory scrutiny from cybersecurity authorities will focus on third-party site integration and credential management protocols across the UK retail sector.",
+      "linkedInPost": "The data breach at Sainsbury's targeting its Christmas food pre-order platform underlines a persistent vulnerability in enterprise digital architecture: seasonal micro-site proliferation. As retailers deploy specialized third-party software to handle high-volume holiday demand, peripheral entry points frequently lag behind core systems in threat detection and identity controls.\n\nFrom a macro risk perspective, repeated cyber breaches across major UK retail networks signal growing operational exposure within essential consumer supply chains. Enterprise security leadership must re-evaluate third-party vendor access and integrate isolated promotional platforms into unified zero-trust frameworks.\n\nSource: The Guardian Tech\n\n#SupplyChainSecurity #CyberRisk #Blindspot",
+      "blueskyPost": "Sainsbury's data breach targets seasonal pre-order sites. Peak holiday micro-platforms remain the weakest security link in retail supply chains. #Cybersecurity #Blindspot",
+      "copies": {
+        "facebook": "Sainsbury's confirmed a data breach affecting its Christmas food pre-ordering platform, exposing names and addresses of thousands of British shoppers ahead of peak holiday trading. The UK's second-largest supermarket chain stated that core transactional systems remained secure.\n\nThe critical vulnerability lies not in Sainsbury's core database infrastructure, but in the perimeter architecture of specialized seasonal micro-sites. Operational shortcuts taken to handle short-term traffic spikes frequently result in isolated, poorly monitored portals that become high-value targets for threat actors seeking consumer datasets.\n\nDoes the corporate reliance on external vendor platforms for seasonal retail spikes present an unmanageable security liability for essential consumer networks? #Cybersecurity #RetailTech #Blindspot",
+        "telegram": "<b>SAINSBURY'S CYBERATTACK EXPOSES CUSTOMER DATA IN CHRISTMAS SITE BREACH</b>\n\n• <b>What happened:</b> Sainsbury's reported a cyberattack on its Christmas food pre-ordering platform, compromising personal details including names and addresses for thousands of customers.\n• <b>Why it matters:</b> The breach demonstrates how temporary seasonal sites bypass main enterprise security perimeters, creating vulnerable access vectors across consumer platforms.\n• <b>What is next:</b> Regulatory scrutiny from cybersecurity authorities will focus on third-party site integration and credential management protocols across the UK retail sector.",
+        "bluesky": "Sainsbury's data breach targets seasonal pre-order sites. Peak holiday micro-platforms remain the weakest security link in retail supply chains. #Cybersecurity #Blindspot",
+        "linkedIn": "The data breach at Sainsbury's targeting its Christmas food pre-order platform underlines a persistent vulnerability in enterprise digital architecture: seasonal micro-site proliferation. As retailers deploy specialized third-party software to handle high-volume holiday demand, peripheral entry points frequently lag behind core systems in threat detection and identity controls.\n\nFrom a macro risk perspective, repeated cyber breaches across major UK retail networks signal growing operational exposure within essential consumer supply chains. Enterprise security leadership must re-evaluate third-party vendor access and integrate isolated promotional platforms into unified zero-trust frameworks.\n\n#SupplyChainSecurity #CyberRisk #Blindspot"
+      },
+      "article": {
+        "slug": "sainsbury-s-data-breach-exposes-vulnerabilities-4h2c",
+        "title": "Sainsbury's Data Breach Exposes Vulnerabilities in Retail's Seasonal Digital Infrastructure",
+        "dek": "Hackers accessed customer details on the supermarket chain's Christmas pre-ordering platform. The breach highlights how temporary micro-sites represent structural weak links in corporate cybersecurity.",
+        "keyFacts": [
+          "Sainsbury's is the United Kingdom's second largest supermarket chain.",
+          "Thousands of customers had personal data, including names and addresses, accessed during the cyberattack.",
+          "The attack specifically targeted the retailer's Christmas food pre-ordering portal used for reserving holiday items for in-store pickup.",
+          "The incident forms part of a broader wave of recent cyber threats impacting major UK retail brands."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "The United Kingdom's second-largest supermarket chain, Sainsbury's, confirmed a cyberattack compromised customer data on its specialized Christmas food pre-ordering website. According to company disclosures and reporting by The Guardian and the BBC, unauthorized actors gained access to personal details, including names and residential addresses, of thousands of shoppers using the service to reserve holiday products for store pickup.",
+              "Sainsbury's stated that primary banking records and payment details were not compromised in the incident. However, affected customers were advised to remain alert to potential phishing attempts and fraudulent communications leveraging the exposed contact information."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The breach arrives amid a sequence of cyber security incidents affecting major British retailers and service providers over recent months. Commercial enterprises face sustained exposure from external threat actors seeking access to high-density consumer data environments.",
+              "Seasonal demand spikes force major retail networks to scale their public digital touchpoints rapidly. Infrastructure deployed for distinct promotional periods, such as holiday food reservations, often operates on segregated server environments to manage temporary traffic without impacting primary checkout portals."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "Mainstream reporting on enterprise data breaches routinely focuses on immediate consumer notification and potential financial fraud. The deeper structural issue rests in the architecture of temporary corporate micro-sites.",
+              "Organizations frequently deploy auxiliary vendor platforms without extending enterprise-grade security oversight, multi-factor authentication, or unified monitoring tools across these subdomains. Threat actors exploit this structural gap, targeting secondary seasonal assets rather than facing fortified primary corporate infrastructure."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Threat actors obtain targeted identity datasets, expanding their capacity for secondary social engineering and credential exploitation during high-volume consumer trading windows.",
+              "Sainsbury's faces legal scrutiny, reputational fallout, and oversight reviews from UK data protection regulators. Affected consumers absorb the immediate risk of targeted spam and identity misuse."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Data protection regulators are expected to evaluate whether Sainsbury's maintained appropriate technical standards and vendor oversight under statutory requirements. Competing retail groups will likely accelerate audits of legacy seasonal micro-sites to prevent similar perimeter breaches."
+            ]
+          }
+        ],
+        "tags": [
+          "cybersecurity",
+          "sainsburys",
+          "retail",
+          "uk news",
+          "data breach"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian Tech",
+            "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
+            "url": "https://www.theguardian.com/business/2026/dec/15/hackers-access-sainsburys-customers-personal-data-after-cyber-attack"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Hackers access Sainsbury’s customers’ personal data after cyber-attack",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMlBOdHRKSHRtZGxacy01azNZYXUyQnhaSXJxcDFWTERscjBVS3JGSmtzVmF0THVod3h6ZElCeUFhRmNjeWJZWUx1dmdvZXA2U3dUT2JmX0JjS2JhVjhYaFdST1Vxalo5MmptX1owcldIX200NFdvY243ZUxhc1BkdnFXVEM5WUpibE16ZGhjLVEzYUZxUEVoazFnaXdQRHl5czVYVzEtM1J1S0hoQ21EVVc5SS1WLWR0?oc=5"
+          },
+          {
+            "name": "BBC",
+            "title": "Sainsbury's hit by data breach as spate of cyber incidents continues",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MRkw0dkpOWmdFXzZOUENYVEdUcjh5Zl9ZR0dyeFBwanc4bFFpWjdHRGd0X2c0ZVJSRXZ0eFFZRWwzZTR1ZlBWd1NDa1RjbGRVLVA4emV1M1lfejg?oc=5"
+          },
+          {
+            "name": "www.the-independent.com",
+            "title": "Sainsbury’s reveals food to go customer data may have been accessed by hackers",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZEZGNUVWSkhlX3g2S3ZySWM0cmNMRGlXOWRzTGppVU5zX3B6VTJiNWk5dm85d3kxTDh6TXZZdC1KUGtTLXlZX0hpcS0xZkFGbDlqTm9oYTJqSk1pNncwSFJQUUV4bXN3czVtUlExSGo4MEZJeFR0Tmw2bzBtSHZ6Y3ZrUVZ6V29vZm9zd2FMOE0?oc=5"
+          },
+          {
+            "name": "Metro.co.uk",
+            "title": "Sainsbury’s customers warned ‘be on your guard’ after hackers ‘access personal details’",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQmg5bXowV3lELWRselJxVlBjRGF1Tl95QmpyRldyamU4WG5STWJ0SjQ3Skl6NC1QenJ5RjhQMlNkeVIyUmhNZmJQXzNwcjBpUW80ZGlUV3hhUkZCejZncFBqU0tYbU5Ha0R5V0JkR1M3SHhJZHJtTFhoNkhjZ1pHVS1EMVAxbXc4NHd4ZE1tblhOdjRKa2tXd0dNQ2wtZ9IBowFBVV95cUxQblEtQVh1WmhIaHdmR0pYOXBBZWJDVWI0UmZ1QjRybHRabUhQZDh0VU1zbko0dndiNjVyU19MRm9Mb2EzNkZxNlRXUGNpcmFNWkVtYmZDTkFKQm1uSDBOY1Y1by1DRnVzeVNOODFCM1R2LUlYbHBmRUdKNkt4ajhwUVE5LXJYMk9SMHBfXzhqSXZ6SkdLRy00UnBib016Z0NJVGdZ?oc=5"
+          }
+        ],
+        "wordCount": 340
+      },
+      "videoScript": {
+        "hook": "Sainsbury's Christmas ordering site was hit by a major data breach.",
+        "beats": [
+          "Thousands of customers had their names and addresses compromised in the cyberattack.",
+          "The breach targeted a specialized seasonal website used for holiday food pickup orders.",
+          "What nobody is talking about is how temporary holiday micro-sites create easy targets for hackers."
+        ],
+        "close": "Read our full analysis on retail cybersecurity vulnerabilities at the link in bio."
+      },
+      "rawImageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/d34d/live/0fdb5ba0-f88c-11f1-8c6e-a14b8e065084.jpg",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "Fh6cFTMTE0U",
+        "title": "Sainsbury’s Cyber Attack: Customer Data May Be Exposed",
+        "channel": "RandomRainbow74"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-16T00:12:25.856Z",
+      "cardImageUrl": "/news-cards/news-kf80qnntj-1797379945856.jpg",
+      "reelCoverUrl": "/news-cards/news-kf80qnntj-1797379946725-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-kf80qnntj-1797379947589-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/sainsbury-s-data-breach-exposes-vulnerabilities-4h2c/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-16T02:08:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-16T00:12:29.312Z"
   }
 ]

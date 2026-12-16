@@ -2398,5 +2398,10 @@
     "relevant": true,
     "reason": "The image displays an NVIDIA graphics card and logo, directly representing the main subject of the news story regarding NVIDIA AI chips.",
     "at": "2026-12-15T23:05:06.860Z"
+  },
+  "0822ba1af7a91d08:kf80qnntj": {
+    "relevant": true,
+    "reason": "The image shows the exterior of a Sainsbury's supermarket, representing the company mentioned in the headline about the cyberattack.",
+    "at": "2026-12-16T00:12:25.854Z"
   }
 }
