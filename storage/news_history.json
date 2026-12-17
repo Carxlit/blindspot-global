@@ -432,6 +432,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "ISRAELI STRIKE KILLS FOUR UN PEACEKEEPERS IN SYRIA",
+      "normalizedTokens": [
+        "israeli",
+        "strike",
+        "kills",
+        "four",
+        "peacekeepers",
+        "syria"
+      ],
+      "date": "2026-12-17T11:28:26.236Z"
+    },
+    {
+      "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
+      "normalizedTokens": [
+        "israeli",
+        "strike",
+        "kills",
+        "least",
+        "four",
+        "nepalese",
+        "peacekeepers",
+        "facility",
+        "syria"
+      ],
+      "date": "2026-12-17T11:28:26.232Z"
+    },
+    {
       "title": "RUSSIAN STRIKES HIT ZAPORIZHZHIA AHEAD OF PROPOSED HOLIDAY CEASEFIRE",
       "normalizedTokens": [
         "russian",
@@ -7338,35 +7365,6 @@
         "attack"
       ],
       "date": "2026-11-25T05:02:20.089Z"
-    },
-    {
-      "title": "LATVIAN PRESIDENT WARNS OF UKRAINE WAR TIPPING POINT",
-      "normalizedTokens": [
-        "latvian",
-        "president",
-        "warns",
-        "ukraine",
-        "war",
-        "tipping",
-        "point"
-      ],
-      "date": "2026-11-25T03:35:38.742Z"
-    },
-    {
-      "title": "Latvian president sees possible 'tipping point' in Ukraine war next year",
-      "normalizedTokens": [
-        "latvian",
-        "president",
-        "sees",
-        "possible",
-        "tipping",
-        "point",
-        "ukraine",
-        "war",
-        "next",
-        "year"
-      ],
-      "date": "2026-11-25T03:35:38.740Z"
     }
   ]
 }
