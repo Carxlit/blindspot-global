@@ -1,9 +1,4 @@
 {
-  "c37dd0ff15ff4b0d:v50b6puwa": {
-    "relevant": true,
-    "reason": "The image shows the main market square in Krakow, which is the exact location mentioned in the news story.",
-    "at": "2026-11-07T17:01:52.294Z"
-  },
   "b766caef16c68d00:raqy6if68": {
     "relevant": true,
     "reason": "The image shows an injured child being carried away following conflict in Yemen, illustrating the human toll of the airstrikes described in the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image depicts a UN peacekeeper and a UN blue helmet, which directly illustrates the subjects of the news story about UN peacekeepers in Syria.",
     "at": "2026-12-17T05:18:28.867Z"
+  },
+  "742e4c5ee0a14fde:745z50hhl": {
+    "relevant": true,
+    "reason": "The image shows a bereaved person praying at a memorial site with flowers and offerings, directly illustrating the commemoration of the Osaka clinic arson victims.",
+    "at": "2026-12-17T06:46:50.396Z"
   }
 }
