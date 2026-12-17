@@ -421,9 +421,39 @@
     "https://www.dw.com/es/ataque-ruso-con-misiles-balísticos-deja-7-muertos-en-ucrania/a-80234920?maca=spa-rss-sp-all-1122-rdf",
     "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
     "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
-    "https://www.eltiempo.com/mundo/eeuu-y-canada/videos-explosion-en-planta-petroquimica-de-texas-provoca-incendio-y-alerta-por-columna-de-humo-autoridades-piden-a-residentes-no-salir-de-sus-casas-3609840"
+    "https://www.eltiempo.com/mundo/eeuu-y-canada/videos-explosion-en-planta-petroquimica-de-texas-provoca-incendio-y-alerta-por-columna-de-humo-autoridades-piden-a-residentes-no-salir-de-sus-casas-3609840",
+    "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "NVIDIA CHIEF ADMITS ADDITIONAL FOREIGN ENCOUNTERS IN CLASSIFIED HEARING",
+      "normalizedTokens": [
+        "nvidia",
+        "chief",
+        "admits",
+        "additional",
+        "foreign",
+        "encounters",
+        "classified",
+        "hearing"
+      ],
+      "date": "2026-12-17T01:07:30.425Z"
+    },
+    {
+      "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+      "normalizedTokens": [
+        "nvidia",
+        "boss",
+        "huang",
+        "admitted",
+        "sexual",
+        "encounters",
+        "foreigners",
+        "members",
+        "congress"
+      ],
+      "date": "2026-12-17T01:07:30.423Z"
+    },
     {
       "title": "TEXAS CHEMICAL PLANT EXPLOSION TRIGGERED LOCAL EMERGENCY SHELTERS",
       "normalizedTokens": [
@@ -7326,36 +7356,6 @@
         "shortage"
       ],
       "date": "2026-11-24T11:00:23.648Z"
-    },
-    {
-      "title": "UKRAINIAN ATTACK ON RUSSIAN WARSHIP OFF LIBYA RISKS TRIPOLI DIPLOMACY",
-      "normalizedTokens": [
-        "ukrainian",
-        "attack",
-        "russian",
-        "warship",
-        "libya",
-        "risks",
-        "tripoli",
-        "diplomacy"
-      ],
-      "date": "2026-11-24T08:31:55.091Z"
-    },
-    {
-      "title": "ICG: \"It's hard to imagine\" Tripoli would risk its ties with Russia by approving a Ukrainian attack",
-      "normalizedTokens": [
-        "icg",
-        "hard",
-        "imagine",
-        "tripoli",
-        "risk",
-        "ties",
-        "russia",
-        "approving",
-        "ukrainian",
-        "attack"
-      ],
-      "date": "2026-11-24T08:31:55.089Z"
     }
   ]
 }

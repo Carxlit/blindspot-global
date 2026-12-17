@@ -2463,5 +2463,10 @@
     "relevant": true,
     "reason": "The image depicts a large industrial fire and explosion at a chemical facility, which directly illustrates the news story about the Texas chemical plant explosion.",
     "at": "2026-12-16T23:57:51.941Z"
+  },
+  "ec92817f9ad49848:ywvwf6x1u": {
+    "relevant": true,
+    "reason": "The image shows Jensen Huang, the CEO of Nvidia, who is the central subject of the news story.",
+    "at": "2026-12-17T01:07:27.519Z"
   }
 }
