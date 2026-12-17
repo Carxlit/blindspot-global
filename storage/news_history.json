@@ -422,9 +422,37 @@
     "https://www.dw.com/en/india-death-toll-in-asansol-coal-mine-blast-at-18-many-still-trapped/live-80235556?maca=en-rss-en-all-1573-rdf",
     "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
     "https://www.eltiempo.com/mundo/eeuu-y-canada/videos-explosion-en-planta-petroquimica-de-texas-provoca-incendio-y-alerta-por-columna-de-humo-autoridades-piden-a-residentes-no-salir-de-sus-casas-3609840",
-    "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "ISRAELI STRIKE KILLS FOUR UN PEACEKEEPERS IN SYRIA",
+      "normalizedTokens": [
+        "israeli",
+        "strike",
+        "kills",
+        "four",
+        "peacekeepers",
+        "syria"
+      ],
+      "date": "2026-12-17T02:21:34.239Z"
+    },
+    {
+      "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
+      "normalizedTokens": [
+        "israeli",
+        "strike",
+        "kills",
+        "least",
+        "four",
+        "nepalese",
+        "peacekeepers",
+        "facility",
+        "syria"
+      ],
+      "date": "2026-12-17T02:21:34.237Z"
+    },
     {
       "title": "NVIDIA CHIEF ADMITS ADDITIONAL FOREIGN ENCOUNTERS IN CLASSIFIED HEARING",
       "normalizedTokens": [
@@ -7329,33 +7357,6 @@
         "trade"
       ],
       "date": "2026-11-24T12:17:23.207Z"
-    },
-    {
-      "title": "OIL RECOVERY MASKS A PERSISTENT DIESEL SHORTAGE",
-      "normalizedTokens": [
-        "oil",
-        "recovery",
-        "masks",
-        "persistent",
-        "diesel",
-        "shortage"
-      ],
-      "date": "2026-11-24T11:00:23.650Z"
-    },
-    {
-      "title": "COMMENTARY: Oil's Iran war recovery masks a stubborn diesel shortage",
-      "normalizedTokens": [
-        "commentary",
-        "oil",
-        "iran",
-        "war",
-        "recovery",
-        "masks",
-        "stubborn",
-        "diesel",
-        "shortage"
-      ],
-      "date": "2026-11-24T11:00:23.648Z"
     }
   ]
 }

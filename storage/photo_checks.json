@@ -2468,5 +2468,20 @@
     "relevant": true,
     "reason": "The image shows Jensen Huang, the CEO of Nvidia, who is the central subject of the news story.",
     "at": "2026-12-17T01:07:27.519Z"
+  },
+  "40699b5c6ad193ed:j1ge3kdun": {
+    "relevant": false,
+    "reason": "The image shows Israeli soldiers and medics assisting wounded personnel near an ambulance, which depicts domestic military/medical events rather than UN peacekeepers killed in Syri",
+    "at": "2026-12-17T02:20:53.291Z"
+  },
+  "8f387267f844d2ca:j1ge3kdun": {
+    "relevant": false,
+    "reason": "The image depicts Israeli forces and emergency workers, likely related to operations in Gaza or Lebanon, but the news story is about a strike in Syria killing Nepalese peacekeepers",
+    "at": "2026-12-17T02:20:58.581Z"
+  },
+  "afe0e2e2f83d085c:j1ge3kdun": {
+    "relevant": false,
+    "reason": "The image depicts an Israeli paramedic and soldier evacuating a casualty on a stretcher, not the UN peacekeepers or the incident in Syria mentioned in the headline.",
+    "at": "2026-12-17T02:21:32.451Z"
   }
 }
