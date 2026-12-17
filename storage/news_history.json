@@ -425,9 +425,38 @@
     "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5",
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ?oc=5",
-    "https://www.bbc.com/mundo/articles/c67422ldpxw3o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.com/mundo/articles/c67422ldpxw3o?at_medium=RSS&at_campaign=rss",
+    "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says"
   ],
   "processedSignatures": [
+    {
+      "title": "UPDATE: ISRAELI STRIKE KILLS FOUR UN PEACEKEEPERS IN SYRIA",
+      "normalizedTokens": [
+        "update",
+        "israeli",
+        "strike",
+        "kills",
+        "four",
+        "peacekeepers",
+        "syria"
+      ],
+      "date": "2026-12-17T05:18:39.813Z"
+    },
+    {
+      "title": "Death toll from Israel's 'accidental strike' on UN outpost in Syria rises to four, UN says",
+      "normalizedTokens": [
+        "death",
+        "toll",
+        "israel",
+        "accidental",
+        "strike",
+        "outpost",
+        "syria",
+        "rises",
+        "four"
+      ],
+      "date": "2026-12-17T05:18:39.811Z"
+    },
     {
       "title": "ISRAELI ARTILLERY STRIKE KILLS FOUR UN PEACEKEEPERS IN SYRIA",
       "normalizedTokens": [
@@ -7337,29 +7366,6 @@
         "guard"
       ],
       "date": "2026-11-25T01:10:14.982Z"
-    },
-    {
-      "title": "US BLACKLISTS NVIDIA CUSTOMER MEGASPEED OVER ESPIONAGE SCANDAL",
-      "normalizedTokens": [
-        "blacklists",
-        "nvidia",
-        "customer",
-        "megaspeed",
-        "espionage",
-        "scandal"
-      ],
-      "date": "2026-11-25T00:12:22.800Z"
-    },
-    {
-      "title": "What we know about Megaspeed, the Nvidia customer blacklisted by US",
-      "normalizedTokens": [
-        "know",
-        "megaspeed",
-        "nvidia",
-        "customer",
-        "blacklisted"
-      ],
-      "date": "2026-11-25T00:12:22.798Z"
     }
   ]
 }

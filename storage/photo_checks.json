@@ -1,9 +1,4 @@
 {
-  "bf5ac34108a80038:anyyfkj17": {
-    "relevant": true,
-    "reason": "The image shows Guatemalan police officers investigating a crime scene next to a vehicle with bullet-shattered windows, directly illustrating the aftermath of the armed attack ment",
-    "at": "2026-11-07T17:01:28.163Z"
-  },
   "c37dd0ff15ff4b0d:v50b6puwa": {
     "relevant": true,
     "reason": "The image shows the main market square in Krakow, which is the exact location mentioned in the news story.",
@@ -2493,5 +2488,15 @@
     "relevant": true,
     "reason": "The image clearly shows UN vehicles and peacekeepers at night, directly illustrating the aftermath of the reported strike on a UN position in Syria.",
     "at": "2026-12-17T05:01:46.154Z"
+  },
+  "79ba7495bbad6c43:bc9hjppio": {
+    "relevant": false,
+    "reason": "The image shows Israeli soldiers carrying a stretcher at night, which does not depict UN peacekeepers or the strike mentioned in the headline.",
+    "at": "2026-12-17T05:18:10.692Z"
+  },
+  "4ac2f5f822d12c82:bc9hjppio": {
+    "relevant": true,
+    "reason": "The image depicts a UN peacekeeper and a UN blue helmet, which directly illustrates the subjects of the news story about UN peacekeepers in Syria.",
+    "at": "2026-12-17T05:18:28.867Z"
   }
 }
