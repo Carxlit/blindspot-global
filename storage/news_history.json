@@ -428,9 +428,37 @@
     "https://www.bbc.com/mundo/articles/c67422ldpxw3o?at_medium=RSS&at_campaign=rss",
     "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says",
     "https://www.japantimes.co.jp/news/2026/12/17/japan/osaka-clinic-arson-five-year-anniversary/",
-    "https://www.euronews.com/video/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured"
+    "https://www.euronews.com/video/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured",
+    "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
   ],
   "processedSignatures": [
+    {
+      "title": "ECB RAISES RATES TO 2.75 PERCENT AS INFLATION PERSISTS",
+      "normalizedTokens": [
+        "ecb",
+        "raises",
+        "rates",
+        "percent",
+        "inflation",
+        "persists"
+      ],
+      "date": "2026-12-17T23:05:16.889Z"
+    },
+    {
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "normalizedTokens": [
+        "european",
+        "central",
+        "bank",
+        "follows",
+        "fed",
+        "rate",
+        "hike",
+        "surprise",
+        "hold"
+      ],
+      "date": "2026-12-17T23:05:16.887Z"
+    },
     {
       "title": "CALIFORNIA POLICE CHASE EXPOSES HUNDREDS OF MILLIONS IN STOLEN NVIDIA HARDWARE",
       "normalizedTokens": [
@@ -7341,32 +7369,6 @@
         "colombia"
       ],
       "date": "2026-11-25T05:31:50.311Z"
-    },
-    {
-      "title": "ISRAELI AIRSTRIKE KILLS FOUR IN GAZA INCLUDING AID WORKER",
-      "normalizedTokens": [
-        "israeli",
-        "airstrike",
-        "kills",
-        "four",
-        "gaza",
-        "including",
-        "aid",
-        "worker"
-      ],
-      "date": "2026-11-25T05:16:50.459Z"
-    },
-    {
-      "title": "Israeli strike kills four people in Gaza",
-      "normalizedTokens": [
-        "israeli",
-        "strike",
-        "kills",
-        "four",
-        "people",
-        "gaza"
-      ],
-      "date": "2026-11-25T05:16:50.457Z"
     }
   ]
 }
