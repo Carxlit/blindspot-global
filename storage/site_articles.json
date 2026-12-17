@@ -1,5 +1,88 @@
 [
   {
+    "slug": "lethal-friction-israel-s-security-zone-6qn8",
+    "path": "news/lethal-friction-israel-s-security-zone-6qn8/",
+    "title": "The lethal friction of Israel's security zone in southern Syria",
+    "headline": "ISRAELI ARTILLERY STRIKE KILLS FOUR UN PEACEKEEPERS IN SYRIA",
+    "dek": "The deaths of four UN peacekeepers from Nepal highlight the dangerous overlap between Israeli military operations and international buffer zones. The incident raises questions about the long-term viability of peacekeeping in a region where demilitarized lines have been erased.",
+    "category": "GEOPOLITICS",
+    "sourceName": "BBC Mundo",
+    "image": "img/lethal-friction-israel-s-security-zone-6qn8.jpg",
+    "photo": "img/lethal-friction-israel-s-security-zone-6qn8-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "0r92_lFYu68",
+      "title": "🔴 4 cascos azules de la ONU mueren en los Altos del Golán por disparos | Geopolítica 16 Dec #Shorts",
+      "channel": "Ultimo Dia en Geopolítica"
+    },
+    "publishedAt": "2026-12-17T05:01:51.931Z",
+    "article": {
+      "slug": "lethal-friction-israel-s-security-zone-6qn8",
+      "title": "The lethal friction of Israel's security zone in southern Syria",
+      "dek": "The deaths of four UN peacekeepers from Nepal highlight the dangerous overlap between Israeli military operations and international buffer zones. The incident raises questions about the long-term viability of peacekeeping in a region where demilitarized lines have been erased.",
+      "keyFacts": [
+        "Four Nepalese peacekeepers were killed by Israeli artillery fire near Mount Hermon.",
+        "Twelve additional peacekeepers were wounded in the same incident on Wednesday.",
+        "The UNDOF (UN Disengagement Observer Force) mission operates in the buffer zone between the Golan Heights and Syria.",
+        "Israel has maintained a self-declared security zone in southern Syria since the fall of the Bashar al-Assad regime two years ago.",
+        "The IDF stated the strike was involuntary and has announced an immediate investigation."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Four Nepalese soldiers serving with the United Nations Disengagement Observer Force (UNDOF) were killed on Wednesday when their position near Mount Hermon was struck by Israeli artillery. According to the UN, 12 other peacekeepers were wounded in the same incident. The IDF confirmed that its artillery fire hit the UN position, describing the event as an involuntary attack that occurred during a military exercise.",
+            "Israeli military sources, cited by the broadcaster Kan, indicated that an artillery battery near Mount Hermon was intended to strike an unpopulated area in southern Syria. Instead, the projectile impacted position 12A of the UNDOF mission. Israeli forces later assisted in the evacuation of the wounded, transporting several to hospitals within Israel."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Since the collapse of the Bashar al-Assad regime two years ago, Israel has aggressively expanded its military footprint in southern Syria. This expansion includes the deployment of troops into what was previously a demilitarized separation zone between the Golan Heights and Syria, as well as the occupation of high-ground positions on Mount Hermon.",
+            "Israel has justified this presence by establishing a self-declared 'security zone' intended to preempt attacks by armed groups on Israeli civilians. This policy has led to frequent raids and strikes within Syrian territory, effectively transforming the buffer zone into an active front line for the Israeli military."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "The tragedy exposes a fundamental contradiction in Israel’s regional strategy. By treating a demilitarized UN-monitored zone as a legitimate area for live-fire military exercises, Israel has effectively nullified the protection afforded to international observers. The incident is not merely an operational failure, but a structural one.",
+            "When military forces operate in such close proximity to international mandates, the margin for error is non-existent. The incident suggests that the 'security zone' is now so saturated with military activity that the presence of peacekeeping forces has become a secondary concern to operational speed, increasing the probability of future collisions between state forces and international entities."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The Nepalese government has condemned the attack as a grave violation of international law, putting the mission's future in doubt. For the UN, the death of its personnel in such a manner undermines the perceived neutrality and safety of its peacekeeping operations in the Levant.",
+            "Israel faces a significant diplomatic setback, forced to balance its security objectives with the international backlash from the death of the peacekeepers. The IDF’s promise of an investigation and the provision of medical aid to the survivors represent an attempt to mitigate the immediate fallout, but the legitimacy of its long-term presence in the Syrian buffer zone has been severely compromised."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "The focus will now shift to the results of the promised Israeli investigation and the response from the UN Security Council. Observers should monitor whether the UNDOF mission will request a change in its rules of engagement or if the international community will demand a formal withdrawal from the Israeli-occupied buffer zone.",
+            "Furthermore, the incident will likely embolden Syria’s diplomatic efforts to highlight the illegality of the Israeli presence, adding a new layer of friction to the already volatile border region."
+          ]
+        }
+      ],
+      "tags": [
+        "Geopolitics",
+        "UNDOF",
+        "Syria",
+        "Israel",
+        "Peacekeeping"
+      ],
+      "sources": [
+        {
+          "name": "BBC Mundo",
+          "title": "The lethal friction of Israel's security zone in southern Syria",
+          "url": "https://www.bbc.com/mundo/articles/c67422ldpxw3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "wordCount": 545
+    },
+    "blindSpot": "The incident exposes the inherent instability of Israel's self-declared 'security zone' in post-Assad Syria, where the line between military operational necessity and civilian or international protection has effectively vanished. By deploying forces into a previously demilitarized zone, Israel has created a high-friction environment where the failure of deconfliction mechanisms is no longer a risk, but a statistical inevitability."
+  },
+  {
     "slug": "california-police-chase-uncovers-more-than-9gcz",
     "path": "news/california-police-chase-uncovers-more-than-9gcz/",
     "title": "California police chase uncovers more than $200 million in stolen Nvidia chips",
