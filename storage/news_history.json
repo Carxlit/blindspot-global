@@ -423,9 +423,40 @@
     "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
     "https://www.eltiempo.com/mundo/eeuu-y-canada/videos-explosion-en-planta-petroquimica-de-texas-provoca-incendio-y-alerta-por-columna-de-humo-autoridades-piden-a-residentes-no-salir-de-sus-casas-3609840",
     "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5"
+    "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWTk3SGdvU2NzQjVCTXJzbkJoVTRGbWlQOFJKenV2NUpHWUpDeVNmRFU5Nkd5ZEJGTTlCUjJ2RlJwUlI3QTBvSWlsbDdwTEFfWmpfNWN5WU5RRm1PZVlEMlVDX3RIZnIwN1ZqTEYxUHNQUFV3d0E2emZ2cW1aV1lXN2F0OFEzaDlXMW5LWmJNLW9STHVsOS1ORGpEeHdfN095SWI0MWZOVjBzQVNzOEhSdEViOHR5VElLUng2RmwtRlFHUlFJanpuUw?oc=5",
+    "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "CALIFORNIA POLICE CHASE EXPOSES HUNDREDS OF MILLIONS IN STOLEN NVIDIA HARDWARE",
+      "normalizedTokens": [
+        "california",
+        "police",
+        "chase",
+        "exposes",
+        "hundreds",
+        "millions",
+        "stolen",
+        "nvidia",
+        "hardware"
+      ],
+      "date": "2026-12-17T03:37:43.948Z"
+    },
+    {
+      "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
+      "normalizedTokens": [
+        "california",
+        "police",
+        "chase",
+        "uncovers",
+        "200m",
+        "worth",
+        "stolen",
+        "nvidia",
+        "chips"
+      ],
+      "date": "2026-12-17T03:37:43.946Z"
+    },
     {
       "title": "ISRAELI STRIKE KILLS FOUR UN PEACEKEEPERS IN SYRIA",
       "normalizedTokens": [
@@ -7330,33 +7361,6 @@
         "line"
       ],
       "date": "2026-11-24T23:04:51.594Z"
-    },
-    {
-      "title": "HUANG RETURNS TO NVIDIA AFTER TRUMP INTERVENTION STABILIZES MARKETS",
-      "normalizedTokens": [
-        "huang",
-        "returns",
-        "nvidia",
-        "trump",
-        "intervention",
-        "stabilizes",
-        "markets"
-      ],
-      "date": "2026-11-24T12:17:23.209Z"
-    },
-    {
-      "title": "Huang's stunning Nvidia return sparks relief for battered AI trade",
-      "normalizedTokens": [
-        "huang",
-        "stunning",
-        "nvidia",
-        "return",
-        "sparks",
-        "relief",
-        "battered",
-        "trade"
-      ],
-      "date": "2026-11-24T12:17:23.207Z"
     }
   ]
 }
