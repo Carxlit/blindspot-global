@@ -427,9 +427,37 @@
     "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHZENkZzMnlMd19ZTDM5dF94MmdNc3ZvRVB3dTlpQldFU0xrQ2tULVczMWpYUUp0UWptVG9UeDhkeVh3NFlxTUp6ZEhZY2JWbHVCc0tDbjBkaEhjTmhTb21DVGFrZHg4MzZ4Z1VxMHZuVmhGblRCQ2hmLUNvclpRdDhXcEtIQQ?oc=5",
     "https://www.bbc.com/mundo/articles/c67422ldpxw3o?at_medium=RSS&at_campaign=rss",
     "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says",
-    "https://www.japantimes.co.jp/news/2026/12/17/japan/osaka-clinic-arson-five-year-anniversary/"
+    "https://www.japantimes.co.jp/news/2026/12/17/japan/osaka-clinic-arson-five-year-anniversary/",
+    "https://www.euronews.com/video/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured"
   ],
   "processedSignatures": [
+    {
+      "title": "RUSSIAN STRIKES HIT ZAPORIZHZHIA AHEAD OF PROPOSED HOLIDAY CEASEFIRE",
+      "normalizedTokens": [
+        "russian",
+        "strikes",
+        "hit",
+        "zaporizhzhia",
+        "ahead",
+        "proposed",
+        "holiday",
+        "ceasefire"
+      ],
+      "date": "2026-12-17T09:03:01.512Z"
+    },
+    {
+      "title": "Russian attack on Zaporizhzhia leaves one dead and 23 injured",
+      "normalizedTokens": [
+        "russian",
+        "attack",
+        "zaporizhzhia",
+        "leaves",
+        "one",
+        "dead",
+        "injured"
+      ],
+      "date": "2026-12-17T09:03:01.510Z"
+    },
     {
       "title": "JAPAN MARKS FIVE YEARS SINCE DEADLY OSAKA CLINIC ARSON",
       "normalizedTokens": [
@@ -7339,32 +7367,6 @@
         "year"
       ],
       "date": "2026-11-25T03:35:38.740Z"
-    },
-    {
-      "title": "UK ENERGY BILLS PREDICTED TO SURGE 26 PERCENT IN JANUARY",
-      "normalizedTokens": [
-        "energy",
-        "bills",
-        "predicted",
-        "surge",
-        "percent",
-        "january"
-      ],
-      "date": "2026-11-25T02:18:10.551Z"
-    },
-    {
-      "title": "Households braced for soaring energy bills with new price cap to be announced",
-      "normalizedTokens": [
-        "households",
-        "braced",
-        "soaring",
-        "energy",
-        "bills",
-        "price",
-        "cap",
-        "announced"
-      ],
-      "date": "2026-11-25T02:18:10.548Z"
     }
   ]
 }
