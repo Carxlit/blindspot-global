@@ -432,6 +432,36 @@
   ],
   "processedSignatures": [
     {
+      "title": "CALIFORNIA POLICE CHASE EXPOSES HUNDREDS OF MILLIONS IN STOLEN NVIDIA HARDWARE",
+      "normalizedTokens": [
+        "california",
+        "police",
+        "chase",
+        "exposes",
+        "hundreds",
+        "millions",
+        "stolen",
+        "nvidia",
+        "hardware"
+      ],
+      "date": "2026-12-17T12:32:37.888Z"
+    },
+    {
+      "title": "California police chase uncovers more than $200M worth of stolen Nvidia chips",
+      "normalizedTokens": [
+        "california",
+        "police",
+        "chase",
+        "uncovers",
+        "200m",
+        "worth",
+        "stolen",
+        "nvidia",
+        "chips"
+      ],
+      "date": "2026-12-17T12:32:37.885Z"
+    },
+    {
       "title": "ISRAELI STRIKE KILLS FOUR UN PEACEKEEPERS IN SYRIA",
       "normalizedTokens": [
         "israeli",
@@ -7337,34 +7367,6 @@
         "gaza"
       ],
       "date": "2026-11-25T05:16:50.457Z"
-    },
-    {
-      "title": "UKRAINE STRIKES RUSSIAN SPACE SURVEILLANCE CENTER AND REFINERIES",
-      "normalizedTokens": [
-        "ukraine",
-        "strikes",
-        "russian",
-        "space",
-        "surveillance",
-        "center",
-        "refineries"
-      ],
-      "date": "2026-11-25T05:02:20.091Z"
-    },
-    {
-      "title": "Ukrainian drones reportedly strike 2 Russian oil refineries in massive attack",
-      "normalizedTokens": [
-        "ukrainian",
-        "drones",
-        "reportedly",
-        "strike",
-        "russian",
-        "oil",
-        "refineries",
-        "massive",
-        "attack"
-      ],
-      "date": "2026-11-25T05:02:20.089Z"
     }
   ]
 }
