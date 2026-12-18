@@ -435,9 +435,35 @@
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTm41OFlXZTBlWnlMeGtCdi1NTTBwSThwYkQ2RzZudGRWQnVCTnJtRndPR0hzRmx2NmdZd0U3X0hka1c4UUs3cEcwZC1MVDVOMHpWYlRkZXFpZFkxcU9HZzZhQ0RjUlBUdF9PTzF4TDZBV00zSUJwRVZHREp4ZlU2V3lJdjVEemFhZ3pSNkQ4czNMYTRHVy1RcndLOThlUnRDeWhSYkllUk5TV0lrcHF1OFFfLXBzSlE?oc=5",
     "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
     "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
-    "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the"
+    "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the",
+    "https://www.dw.com/es/descartan-fallo-de-inteligencia-en-atentado-antisemita-en-australia/a-80260385?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "AUSTRALIAN INQUIRY CLEARS INTELLIGENCE AGENCIES OVER BONDI ATTACK",
+      "normalizedTokens": [
+        "australian",
+        "inquiry",
+        "clears",
+        "intelligence",
+        "agencies",
+        "bondi",
+        "attack"
+      ],
+      "date": "2026-12-18T05:46:47.514Z"
+    },
+    {
+      "title": "Descartan fallo de inteligencia en atentado antisemita en Australia",
+      "normalizedTokens": [
+        "descartan",
+        "fallo",
+        "inteligencia",
+        "atentado",
+        "antisemita",
+        "australia"
+      ],
+      "date": "2026-12-18T05:46:47.512Z"
+    },
     {
       "title": "US MILITARY CARIBBEAN BOAT STRIKES PUSH DEATH TOLL TO 253",
       "normalizedTokens": [
@@ -7349,31 +7375,6 @@
         "factories"
       ],
       "date": "2026-11-26T02:21:53.127Z"
-    },
-    {
-      "title": "TRUMP PROPOSES SWEEPING NEW TARIFFS ON FOURTEEN TRADING PARTNERS",
-      "normalizedTokens": [
-        "trump",
-        "proposes",
-        "sweeping",
-        "tariffs",
-        "fourteen",
-        "trading",
-        "partners"
-      ],
-      "date": "2026-11-26T01:17:24.767Z"
-    },
-    {
-      "title": "Trump proposing new tariffs on 14 partners including China and EU",
-      "normalizedTokens": [
-        "trump",
-        "proposing",
-        "tariffs",
-        "partners",
-        "including",
-        "china"
-      ],
-      "date": "2026-11-26T01:17:24.764Z"
     }
   ]
 }
