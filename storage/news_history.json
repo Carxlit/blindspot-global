@@ -429,9 +429,37 @@
     "https://www.euronews.com/2026/12/17/death-toll-from-israels-accidental-strike-on-un-outpost-in-syria-rises-to-four-un-says",
     "https://www.japantimes.co.jp/news/2026/12/17/japan/osaka-clinic-arson-five-year-anniversary/",
     "https://www.euronews.com/video/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured",
-    "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+    "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+    "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
   ],
   "processedSignatures": [
+    {
+      "title": "SENATE REPRISAL EXPOSES COMMERCE SECRETARY OVER CHINA CHIP SMUGGLING",
+      "normalizedTokens": [
+        "senate",
+        "reprisal",
+        "exposes",
+        "commerce",
+        "secretary",
+        "china",
+        "chip",
+        "smuggling"
+      ],
+      "date": "2026-12-18T00:15:44.556Z"
+    },
+    {
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "normalizedTokens": [
+        "congress",
+        "found",
+        "guy",
+        "they",
+        "madder",
+        "jensen",
+        "huang"
+      ],
+      "date": "2026-12-18T00:15:44.553Z"
+    },
     {
       "title": "ECB RAISES RATES TO 2.75 PERCENT AS INFLATION PERSISTS",
       "normalizedTokens": [
@@ -7342,33 +7370,6 @@
         "dies"
       ],
       "date": "2026-11-25T05:46:38.856Z"
-    },
-    {
-      "title": "ARMED HOSTAGE SIEGE IN CARTAGENA EXPOSES LOCAL SECURITY GAPS",
-      "normalizedTokens": [
-        "armed",
-        "hostage",
-        "siege",
-        "cartagena",
-        "exposes",
-        "local",
-        "security",
-        "gaps"
-      ],
-      "date": "2026-11-25T05:31:50.312Z"
-    },
-    {
-      "title": "Hombres armados mantienen decenas de rehenes en un supermercado en Colombia",
-      "normalizedTokens": [
-        "hombres",
-        "armados",
-        "mantienen",
-        "decenas",
-        "rehenes",
-        "supermercado",
-        "colombia"
-      ],
-      "date": "2026-11-25T05:31:50.311Z"
     }
   ]
 }
