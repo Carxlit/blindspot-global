@@ -1,5 +1,114 @@
 [
   {
+    "id": "n9gmwqo65",
+    "originalUrl": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+    "originalTitle": "Congress found a guy they’re madder at than Jensen Huang",
+    "sourceName": "The Verge",
+    "category": "TECHNOLOGY & AI",
+    "urgencyScore": 88,
+    "headline": "SENATE REPRISAL EXPOSES COMMERCE SECRETARY OVER CHINA CHIP SMUGGLING",
+    "subHeadline": "Commerce Secretary Howard Lutnick faced intense bipartisan Senate questioning over delays in placing illicit distributors like Megaspeed on official export restriction lists. Advanced Nvidia Blackwell chips reached unauthorized Chinese entities despite federal export controls.",
+    "blindSpotAngle": "While political focus centers on Lutnick's public deflections, the core vulnerability lies in the structural rift between trade negotiators and enforcement agencies inside the Commerce Department. This bureaucratic lag created a seventeen-month window wherein high-end AI microprocessors entered adversary supply chains unchecked.",
+    "facebookPost": "Commerce Secretary Howard Lutnick endured three hours of severe bipartisan criticism from Senate lawmakers over his agency's failure to prevent advanced Nvidia AI hardware from reaching Chinese entities. Despite unsealing indictments against three individuals linked to illicit procurement network Megaspeed, officials faced hostile inquiry regarding deep administrative delays.\n\nWhile public oversight targets executive accountability, the strategic breakdown highlights a critical fracture inside Washington's export apparatus. Nvidia internally blocked sales to Megaspeed in June 2025, yet federal regulators waited until November 2026 to add the entity to official restriction registries, allowing cutting-edge Blackwell processors to breach national security perimeters.\n\nDoes this enforcement gap reveal administrative incompetence, or does economic diplomacy fundamentally undermine technical containment? Share your perspective below.\n\nSource: The Verge\n\n#Technology #Geopolitics #Blindspot",
+    "telegramPost": "<b>SENATE REPRISAL EXPOSES COMMERCE SECRETARY OVER CHINA CHIP SMUGGLING</b>\n\n• <b>What happened:</b> Commerce Secretary Howard Lutnick defended federal oversight in a hostile three-hour Senate hearing after advanced Nvidia Blackwell AI chips bypassed export bans into China.\n• <b>Why it matters:</b> Nvidia cut sales to intermediary Megaspeed in June 2025, but federal regulators delayed placing the firm on the Entity List until November 2026, leaving critical national security vulnerabilities exposed.\n• <b>What is next:</b> Justice Department prosecutors are advancing indictments against key operatives, while incoming Senate leadership prepares aggressive institutional reforms for the Bureau of Industry and Security.",
+    "linkedInPost": "The recent Senate Banking Committee testimony of Commerce Secretary Howard Lutnick highlights systemic risks in microelectronics export control mechanisms. As state actors attempt to bypass strategic technology bans, the delay between corporate compliance actions and state enforcement creates acute national security risks.\n\nData presented during the proceedings indicates that while Nvidia cut off intermediary Megaspeed in June 2025, official Commerce Department Entity List inclusion did not materialize until November 2026. This seventeen-month administrative vacuum permitted illicit channels to supply advanced Blackwell microchips to foreign adversaries.\n\nFor global supply chain executives and semiconductor manufacturers, regulatory enforcement delays now represent both a sovereign risk factor and a corporate governance priority. Heightened enforcement standards will inevitably force deeper end-user auditing across foreign distribution chains.\n\nSource: The Verge\n\n#GlobalEconomy #Semiconductors #Blindspot",
+    "blueskyPost": "Commerce chief Howard Lutnick faces Senate fury over illicit Nvidia chip flows to China. Nvidia blacklisted suspect vendor Megaspeed in June 2025, but federal bans lagged until November 2026. #Blindspot #Technology",
+    "copies": {
+      "facebook": "Commerce Secretary Howard Lutnick endured three hours of severe bipartisan criticism from Senate lawmakers over his agency's failure to prevent advanced Nvidia AI hardware from reaching Chinese entities. Despite unsealing indictments against three individuals linked to illicit procurement network Megaspeed, officials faced hostile inquiry regarding deep administrative delays.\n\nWhile public oversight targets executive accountability, the strategic breakdown highlights a critical fracture inside Washington's export apparatus. Nvidia internally blocked sales to Megaspeed in June 2025, yet federal regulators waited until November 2026 to add the entity to official restriction registries, allowing cutting-edge Blackwell processors to breach national security perimeters.\n\nDoes this enforcement gap reveal administrative incompetence, or does economic diplomacy fundamentally undermine technical containment? Share your perspective below.\n\n#Technology #Geopolitics #Blindspot",
+      "telegram": "<b>SENATE REPRISAL EXPOSES COMMERCE SECRETARY OVER CHINA CHIP SMUGGLING</b>\n\n• <b>What happened:</b> Commerce Secretary Howard Lutnick defended federal oversight in a hostile three-hour Senate hearing after advanced Nvidia Blackwell AI chips bypassed export bans into China.\n• <b>Why it matters:</b> Nvidia cut sales to intermediary Megaspeed in June 2025, but federal regulators delayed placing the firm on the Entity List until November 2026, leaving critical national security vulnerabilities exposed.\n• <b>What is next:</b> Justice Department prosecutors are advancing indictments against key operatives, while incoming Senate leadership prepares aggressive institutional reforms for the Bureau of Industry and Security.",
+      "bluesky": "Commerce chief Howard Lutnick faces Senate fury over illicit Nvidia chip flows to China. Nvidia blacklisted suspect vendor Megaspeed in June 2025, but federal bans lagged until November 2026. #Blindspot #Technology",
+      "linkedIn": "The recent Senate Banking Committee testimony of Commerce Secretary Howard Lutnick highlights systemic risks in microelectronics export control mechanisms. As state actors attempt to bypass strategic technology bans, the delay between corporate compliance actions and state enforcement creates acute national security risks.\n\nData presented during the proceedings indicates that while Nvidia cut off intermediary Megaspeed in June 2025, official Commerce Department Entity List inclusion did not materialize until November 2026. This seventeen-month administrative vacuum permitted illicit channels to supply advanced Blackwell microchips to foreign adversaries.\n\nFor global supply chain executives and semiconductor manufacturers, regulatory enforcement delays now represent both a sovereign risk factor and a corporate governance priority. Heightened enforcement standards will inevitably force deeper end-user auditing across foreign distribution chains.\n\n#GlobalEconomy #Semiconductors #Blindspot"
+    },
+    "article": {
+      "slug": "senate-scrutiny-exposes-deep-enforcement-gaps-mu05",
+      "title": "Senate Scrutiny Exposes Deep Enforcement Gaps in United States AI Chip Export Controls",
+      "dek": "Commerce Secretary Howard Lutnick faced relentless bipartisan criticism over delayed action against illicit semiconductor supply networks. Regulatory lags allowed restricted Nvidia microchips to reach Chinese buyers long after corporate red flags emerged.",
+      "keyFacts": [
+        "Commerce Secretary Howard Lutnick testified in a tense three-hour Senate hearing regarding illicit AI chip transfers to China.",
+        "Federal authorities unsealed an indictment against 3 people for allegedly diverting restricted Nvidia chips via distributor Megaspeed.",
+        "Nvidia placed Megaspeed on its internal no sell list in June 2025, but federal authorities delayed Entity List placement until November 2026.",
+        "Reporting confirmed that advanced Nvidia Blackwell AI chips reached unauthorized entities inside China despite federal restrictions."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Commerce Secretary Howard Lutnick faced three hours of scathing bipartisan questioning before a Senate panel reviewing federal export enforcement failures. Lawmakers pressed Lutnick on how advanced artificial intelligence hardware produced by Nvidia breached United States export controls and ended up in the hands of unauthorized Chinese entities. The hearing highlighted growing congressional frustration over the administration's handling of national security policy regarding high-end microelectronics.",
+            "During the proceedings, Lutnick rejected allegations of agency negligence, characterizing criticisms from lawmakers as unfair. However, senators on both sides of the aisle questioned his leadership of the Department of Commerce and its sub-agency, the Bureau of Industry and Security, which oversees national export restrictions and maintains the federal Entity List."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The scrutiny follows federal criminal proceedings in which authorities unsealed an indictment targeting 3 people accused of operating an illegal procurement chain. The network allegedly diverted restricted microprocessors to China through Megaspeed, a third-party intermediary. The controversy escalated further following revelations involving Nvidia Chief Executive Officer Jensen Huang and suspect intelligence ties surrounding Megaspeed operatives.",
+            "According to official statements, Nvidia voluntarily added Megaspeed to its internal corporate no sell list in June 2025 after identifying high-risk transaction patterns. Despite this corporate action, federal regulators took no public enforcement steps against the distributor for over a year, allowing illicit trade pipelines to persist."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "The underlying breakdown extends beyond individual administrative missteps to reveal structural disconnects inside the American trade apparatus. In his testimony, Lutnick argued that trade negotiators responsible for China policy—rather than export enforcement officials—delayed placing Megaspeed on the federal Entity List. This departmental firewall created a seventeen-month administrative lag between private corporate blacklisting in June 2025 and official government designation in November 2026.",
+            "During this multi-month enforcement window, state-backed foreign buyers exploited regulatory delays to procure Nvidia's flagship Blackwell AI chips. While public debate focuses on political blame, the structural flaw remains: trade negotiations were prioritized over rapid technology containment, permitting critical strategic assets to leak into competitor defense ecosystems."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Chinese technological procurement networks emerge as immediate beneficiaries, having secured cutting-edge computing hardware necessary to narrow the artificial intelligence gap. Illicit intermediaries capitalized on bureaucratic inaction to generate substantial profits while fulfilling strategic state mandates.",
+            "Conversely, the Department of Commerce and the Bureau of Industry and Security suffer severe institutional damage. Corporate exporters face heightened regulatory friction, while domestic national security architects absorb the cost of compromised technological containment strategies."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Attention now shifts to impending criminal indictments expected from the Department of Justice, including potential charges against key figures linked to Megaspeed. Incoming Senate Banking Committee leadership, headed by Senator Elizabeth Warren, has signaled intentions to pursue aggressive legislative overhauls of the Bureau of Industry and Security.",
+            "Observers will monitor whether Congress institutes mandatory, accelerated timelines for Entity List designations when private semiconductor firms flag potential compliance breaches."
+          ]
+        }
+      ],
+      "tags": [
+        "Semiconductors",
+        "Nvidia",
+        "Howard Lutnick",
+        "China",
+        "Export Controls",
+        "AI Infrastructure"
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "title": "Congress found a guy they’re madder at than Jensen Huang",
+          "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+        }
+      ],
+      "wordCount": 496
+    },
+    "videoScript": {
+      "hook": "Congress just turned its anger on the cabinet official overseeing AI chips.",
+      "beats": [
+        "Nvidia cut off suspect distributor Megaspeed in June 2025.",
+        "Yet federal regulators waited until November 2026 to officially ban the entity.",
+        "Here is the catch: bureaucratic delays allowed restricted Blackwell chips into China."
+      ],
+      "close": "Read the full strategic analysis at the link in our bio."
+    },
+    "rawImageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&strip=all&crop=0%2C10.737892056687%2C100%2C78.524215886627&w=1200",
+    "sourceVideo": {
+      "provider": "youtube",
+      "id": "ZLx3PWiM62w",
+      "title": "Jensen Huang's Brutal New Day In Congress Explained",
+      "channel": "EarnThatCash",
+      "license": "cc-by"
+    },
+    "status": "published",
+    "createdAt": "2026-12-18T00:15:42.125Z",
+    "cardImageUrl": "/news-cards/news-n9gmwqo65-1797552942125.jpg",
+    "reelCoverUrl": "/news-cards/news-n9gmwqo65-1797552942872-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-n9gmwqo65-1797552943395-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/senate-scrutiny-exposes-deep-enforcement-gaps-mu05/",
+    "publishedAt": "2026-12-18T02:15:24.810Z"
+  },
+  {
     "id": "cjzvceszz",
     "originalUrl": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
     "originalTitle": "European Central Bank follows Fed with rate hike after surprise UK hold",
@@ -24274,131 +24383,5 @@
     "instagramCardUrl": "/news-cards/news-5qau82bnf-1795740798637-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/how-digital-media-turned-black-friday-x017/",
     "publishedAt": "2026-11-27T02:41:24.937Z"
-  },
-  {
-    "id": "1ormbvppm",
-    "originalUrl": "https://www.npr.org/2026/11/26/g-s1-155955/north-korea-kim-nuclear-weapons-trump",
-    "originalTitle": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-    "sourceName": "NPR World",
-    "category": "GEOPOLITICS",
-    "urgencyScore": 84,
-    "headline": "NORTH KOREA EXPANDS NUCLEAR INFRASTRUCTURE AND REJECTS US DIPLOMACY",
-    "subHeadline": "Kim Jong Un inspected newly expanded uranium enrichment facilities days after ignoring diplomatic overtures from U.S. President Donald Trump during his trip to Asia.",
-    "blindSpotAngle": "Pyongyang is systematically raising the operational baseline for future diplomacy by establishing its status as an irreversible tactical nuclear power. By ignoring Washington's overtures while showcasing expanded centrifuge cascades, Kim aims to force the U.S. to accept containment and arms control rather than denuclearization.",
-    "facebookPost": "North Korean leader Kim Jong Un inspected newly expanded uranium enrichment factories and nuclear research facilities this week, calling for a rapid increase in tactical nuclear warhead production. The state media display comes directly after Pyongyang ignored diplomatic outreach from U.S. President Donald Trump during his visit to China for the APEC summit.\n\nWhile mainstream coverage frames this as standard saber-rattling, the real fracture lies in Pyongyang's shift toward operational battlefield capabilities. By showcasing rows of weapons-grade centrifuges, Kim is attempting to erase denuclearization from any future negotiation framework, effectively forcing Washington to accept North Korea as a permanent nuclear state.\n\nWill Western foreign policy eventually be forced to abandon total denuclearization in favor of pragmatic arms control?\n\nSource: NPR World\n\n#Geopolitics #NorthKorea #Blindspot",
-    "telegramPost": "<b>NORTH KOREA EXPANDS NUCLEAR INFRASTRUCTURE AND REJECTS US DIPLOMACY</b>\n\n• <b>What happened:</b> Kim Jong Un inspected expanded uranium enrichment facilities and nuclear weapons production sites, ordering an accelerated output of tactical nuclear warheads.\n• <b>Why it matters:</b> By ignoring diplomatic signals from U.S. President Donald Trump during his Asian tour, Pyongyang is signaling that its nuclear arsenal is non-negotiable and an irreversible reality.\n• <b>What is next:</b> North Korea is expected to formalize its expanded defense objectives at an upcoming year-end Workers' Party conference while reinforcing nuclear deployment along the South Korean border.",
-    "linkedInPost": "North Korea's latest revelation of expanded uranium enrichment infrastructure presents a critical recalculation for Indo-Pacific risk assessments. Kim Jong Un's high-profile inspection of nuclear production facilities—occurring almost simultaneously with U.S. diplomatic overtures at the APEC summit—underscores a structural refusal to engage in denuclearization talks.\n\nFrom a strategic perspective, Pyongyang is cementing its transition from strategic deterrence to deployable tactical nuclear weapons. This posture forces regional supply chains and sovereign security doctrines to adapt to permanent geopolitical volatility in the Korean Peninsula, escalating pressure on South Korean readiness and U.S. deterrence guarantees.\n\nSource: NPR World\n\n#Geopolitics #DefenseStrategy #Blindspot",
-    "blueskyPost": "Kim Jong Un toured expanded enrichment facilities after ignoring US meeting offers, cementing Pyongyang's shift toward low-yield battlefield warheads and ruling out denuclearization talks. #Blindspot #Geopolitics",
-    "copies": {
-      "facebook": "North Korean leader Kim Jong Un inspected newly expanded uranium enrichment factories and nuclear research facilities this week, calling for a rapid increase in tactical nuclear warhead production. The state media display comes directly after Pyongyang ignored diplomatic outreach from U.S. President Donald Trump during his visit to China for the APEC summit.\n\nWhile mainstream coverage frames this as standard saber-rattling, the real fracture lies in Pyongyang's shift toward operational battlefield capabilities. By showcasing rows of weapons-grade centrifuges, Kim is attempting to erase denuclearization from any future negotiation framework, effectively forcing Washington to accept North Korea as a permanent nuclear state.\n\nWill Western foreign policy eventually be forced to abandon total denuclearization in favor of pragmatic arms control?\n\n#Geopolitics #NorthKorea #Blindspot",
-      "telegram": "<b>NORTH KOREA EXPANDS NUCLEAR INFRASTRUCTURE AND REJECTS US DIPLOMACY</b>\n\n• <b>What happened:</b> Kim Jong Un inspected expanded uranium enrichment facilities and nuclear weapons production sites, ordering an accelerated output of tactical nuclear warheads.\n• <b>Why it matters:</b> By ignoring diplomatic signals from U.S. President Donald Trump during his Asian tour, Pyongyang is signaling that its nuclear arsenal is non-negotiable and an irreversible reality.\n• <b>What is next:</b> North Korea is expected to formalize its expanded defense objectives at an upcoming year-end Workers' Party conference while reinforcing nuclear deployment along the South Korean border.",
-      "bluesky": "Kim Jong Un toured expanded enrichment facilities after ignoring US meeting offers, cementing Pyongyang's shift toward low-yield battlefield warheads and ruling out denuclearization talks. #Blindspot #Geopolitics",
-      "linkedIn": "North Korea's latest revelation of expanded uranium enrichment infrastructure presents a critical recalculation for Indo-Pacific risk assessments. Kim Jong Un's high-profile inspection of nuclear production facilities—occurring almost simultaneously with U.S. diplomatic overtures at the APEC summit—underscores a structural refusal to engage in denuclearization talks.\n\nFrom a strategic perspective, Pyongyang is cementing its transition from strategic deterrence to deployable tactical nuclear weapons. This posture forces regional supply chains and sovereign security doctrines to adapt to permanent geopolitical volatility in the Korean Peninsula, escalating pressure on South Korean readiness and U.S. deterrence guarantees.\n\n#Geopolitics #DefenseStrategy #Blindspot"
-    },
-    "article": {
-      "slug": "north-korea-expands-uranium-enrichment-sites-dyre",
-      "title": "North Korea Expands Uranium Enrichment Sites as Kim Ignores Washington Diplomacy",
-      "dek": "Kim Jong Un inspected nuclear weapons facilities and ordered expanded warhead production after remaining silent on U.S. diplomatic overtures. The move highlights Pyongyang's strategy to solidify its status as a permanent nuclear state.",
-      "keyFacts": [
-        "Kim Jong Un inspected two nuclear materials production factories, including a newly inaugurated facility and an expanded site.",
-        "State news agency KCNA published photos showing rows of uranium enrichment centrifuges and assemblies of warheads.",
-        "The inspections occurred after Kim ignored diplomatic meeting offers from U.S. President Donald Trump during his visit to Asia.",
-        "South Korea's Defense Ministry stated it maintains firm military readiness against North Korean nuclear threats alongside the U.S."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "According to state news agency KCNA, North Korean leader Kim Jong Un conducted inspection tours of key nuclear facilities, including two nuclear materials production factories, a nuclear-powered equipment production base, and a nuclear research institute. During the visits, Kim called for an expanded output of weapons-grade nuclear materials and urged the deployment of low-yield battlefield nuclear weapons.",
-            "KCNA released photographs depicting Kim walking alongside military officials between rows of centrifuges utilized for uranium enrichment, as well as touring halls containing what appeared to be warheads. The location of the newly inaugurated and expanded facilities was not disclosed by North Korean authorities."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "The public disclosure followed a visit to China by U.S. President Donald Trump for the Asia-Pacific Economic Cooperation summit, during which Trump reiterated his interest in resuming direct diplomacy with Kim. Pyongyang did not publicly respond to the overture.",
-            "Addressing the visit, analyst Moon Seong Mook of the Korea Research Institute for National Strategy noted that Kim's actions aim to demonstrate expanding nuclear capabilities and reject denuclearization as a precondition for any future bilateral talks."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "While diplomatic attention remains focused on the absence of high-level summits, the structural reality is that North Korea has shifted its doctrine from long-range strategic deterrence toward deployable tactical nuclear warfare. By prioritizing low-yield battlefield warheads along its southern border, Pyongyang is creating an operational precedent that complicates allied defense planning.",
-            "Furthermore, Kim's site visits serve an internal function ahead of the year-end Workers' Party conference, establishing state goals that institutionalize nuclear expansion into national economic and defense planning beyond short-term diplomatic maneuvering."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "Pyongyang gains increased leverage by demonstrating irreversible production capacity, reducing the effectiveness of Western sanctions and diplomatic pressure. Meanwhile, regional security architectures face rising costs as Washington and Seoul must reinforce containment mechanisms against tactical threats."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "Observers will monitor the upcoming year-end Workers' Party conference for formal policy declarations regarding nuclear output targets. Additionally, intelligence agencies will assess whether Pyongyang conducts further testing of low-yield warheads or delivery systems tailored for battlefield deployment."
-          ]
-        }
-      ],
-      "tags": [
-        "North Korea",
-        "Kim Jong Un",
-        "Nuclear Weapons",
-        "Geopolitics",
-        "Indo-Pacific"
-      ],
-      "sources": [
-        {
-          "name": "NPR World",
-          "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-          "url": "https://www.npr.org/2026/11/26/g-s1-155955/north-korea-kim-nuclear-weapons-trump"
-        },
-        {
-          "name": "NPR",
-          "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOLUFTckJMcmM4c0l3Nm5hdjFjelhwNUdFM2p3a1pSVlFsR3ZhdWEzdlZnSi1scnFSd0YtWkxabXNBQzNqMjByT3psOVB6dEczWjkwenBpa0NxWndYX2tQWXJNWUp2SF9WT1pmUXR2dEl5cUJQYk5hRm5pRERCR0djcWttYWpRbGc?oc=5"
-        },
-        {
-          "name": "Euronews.com",
-          "title": "North Korea's Kim calls for more warheads in tour of nuclear plants",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQzdENkMwaUdvZy15T2xuaE9YbnFpTEpiY1hOb3BlOHY2MTlIdnZEdHFWbThVdV96a3hmUm5LcmhxekFqVVdTbXhXdmtrUUJ4YmdKWUE0bzZESGwzQWI4SVlUM2ZLSTRhdm81X1hwN0ZJUjI5dlNUekFaYlV3U2haQXNJdkxtUm1uRFFkZlMxQzlPSW9PRXM2LVZGSXFxNzNTbmZiazRzOTFZaFJaYlB0REt6Tm02VnNaLXc?oc=5"
-        },
-        {
-          "name": "DW.com",
-          "title": "Kim Jong Un tours nuclear material sites, urges wider use of tactical nuclear weapons",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa0IyZjg0YXFmTHV1YW9abHpoa24xV1JCSTFyRHFtM0E5b2pKcG1yZ3ZEQmRJN0JpTkpBRzhILWptTFEtaUo4dUs4bGZCSVYzNXRHTTBJcXhCX2JBQTdCLWdhdFB5cFRtOTkxSWZwd1kwR2gyN19xejV6NTVyWGpBVXVCbzVsbGhXUG1oa0Z4SXg5S29lLUt0em9kMm1WaVJYVkE5czhTWjhHQmVuNS1pMzlZd3pBU18w0gG4AUFVX3lxTFBrQjJmODRhcWZMdXVhb1psemhrbjFXUkJJMXJEcW0zQTlvakpwbXJndkRCZEk3QmlOSkFHOEgtam1MUS1pSjh1SzhsZkJJVjM1dEdNMElxeEJfYkFBN0ItZ2F0UHlwVG05OTFJZnB3WTBHaDI3X3F6NXo1NXJYakFVdUJvNWxsaFdQbWhrRnhJeDlLb2UtS3R6b2QybVZpUlhWQTlzOFNaOEdCZW41LWkzOVl3ekFTXzA?oc=5"
-        },
-        {
-          "name": "The Killeen Daily Herald",
-          "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNcHlVeXhDZlFvWTZDSVNTNTVyU3VwbnJXMi1VQXlqQmFLSnMta3FabDZtWkMwRUdiU3NlZk5vaV82VU9yRmozSzI5UXdvVUV6bXRrYXhPdUdzNTdUV25aRGg5VEgxZkUyX2VZRDE2eld1cTVBbzFxaFJGakZuVDlxaXpmZVBtYkxxTHloeXVpZTVvSjVDMEY3S1o0bUhzNVZiNnRZYmdLVjdTcElCT2tZeFZOc3p4amRXR1c2VEo1alp2ZDdLZGJlQTl2bkZXQjZBM2FfdFBtSkJkU0pxY0cxbTJMaENFb1UybkRZZTRydFZQMm14aVE?oc=5"
-        }
-      ],
-      "wordCount": 365
-    },
-    "videoScript": {
-      "hook": "North Korea just showcased new nuclear facilities while ignoring Washington's latest diplomatic overtures.",
-      "beats": [
-        "Kim Jong Un inspected 2 nuclear materials factories and called for expanded warhead production.",
-        "The tour came right after Pyongyang ignored Donald Trump's meeting offer during his trip to Asia.",
-        "Here is the catch: Pyongyang is systematically establishing battlefield nuclear weapons as an irreversible reality."
-      ],
-      "close": "Read the complete geopolitical analysis at the link in our bio."
-    },
-    "rawImageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2965x1668+0+149/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F54%2Fca%2Fa076c10a456fae30c7079d94f200%2Fap26330009741123.jpg",
-    "sourceVideo": {
-      "provider": "youtube",
-      "id": "W_hk57qnjNc",
-      "title": "Kim Shows Off Nuclear Warheads After Ignoring Trump",
-      "channel": "Daily News Explained",
-      "license": "cc-by"
-    },
-    "status": "published",
-    "createdAt": "2026-11-26T23:52:37.467Z",
-    "cardImageUrl": "/news-cards/news-1ormbvppm-1795737157468.jpg",
-    "reelCoverUrl": "/news-cards/news-1ormbvppm-1795737158338-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-1ormbvppm-1795737158905-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/north-korea-expands-uranium-enrichment-sites-dyre/",
-    "publishedAt": "2026-11-27T01:44:26.247Z"
   }
 ]
