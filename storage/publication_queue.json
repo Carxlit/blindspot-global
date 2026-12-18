@@ -1,169 +1,5 @@
 [
   {
-    "id": "queue-1796425539505-b43bl",
-    "news": {
-      "id": "t7iex1m4p",
-      "originalUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXp2cUpab09pWmJLajdlSWNBTjJOUGRjeWc1WERBQkRwMXU5clpDR0JmZmJvdXYtQUJIZUF0cDN1NkRjWlh2d2hSMGR1ckxNb0xPeVJTbTVYcVBxUVJ2d0FpSi1Wb2ZKM3BFUkY3blVCWUQ3UmRZajUxTTI3clctUzBBRHFlVnZJa3FxcGt4NWJQMjJieUpZaUxXZzI3WVlvdWIzbA?oc=5",
-      "originalTitle": "Wall Street gears up for 23/5 trading: What investors need to know",
-      "sourceName": "Reuters",
-      "category": "GLOBAL ECONOMY",
-      "urgencyScore": 82,
-      "headline": "WALL STREET PREPARES FOR 23-HOUR DAILY TRADING SYSTEM",
-      "subHeadline": "Major US stock exchanges are preparing to expand trading windows to 23 hours a day across five weekdays. The move aims to capture round-the-clock global retail demand and internalize off-hours trading volumes.",
-      "blindSpotAngle": "While framed as an advance in market access, continuous trading severely fragments off-hour liquidity and expands bid-ask spreads. High-frequency algorithmic market makers stand to capture substantial arbitrage profits during low-volume hours, while institutional clearinghouses face unprecedented overnight margin exposure.",
-      "facebookPost": "Major Wall Street exchanges are moving toward a 23-hour, five-day trading structure, dismantling the traditional closing bell. Driven by surging demand from international retail investors and competition from overnight trading venues, US equity markets are expanding to cover nearly every hour of the workweek.\n\nHowever, continuous trading carries structural risks that the official narrative overlooks. Off-hours trading traditionally suffers from thin market depth, causing sharp price distortions and wider bid-ask spreads. High-frequency market makers will profit off these inefficiencies, while retail traders absorb heightened risk without institutional counter-depth.\n\nDoes continuous trading improve overall capital efficiency, or does it merely expose retail market participants to volatile off-hour liquidity traps?\n\nSource: Reuters\n\n#GlobalEconomy #WallStreet #Blindspot",
-      "telegramPost": "<b>WALL STREET PREPARES FOR 23-HOUR DAILY TRADING SYSTEM</b>\n\n• <b>What happened:</b> Wall Street exchanges are expanding equity trading to 23 hours a day across five weekdays to capture global overnight order flow.\n• <b>Why it matters:</b> Shallow off-hours liquidity hands a structural advantage to high-frequency algorithms while retail investors absorb overnight price slippage.\n• <b>What is next:</b> Regulators and central clearinghouses will face pressure to adapt margin frameworks to manage continuous settlement risk.",
-      "linkedInPost": "The transition of US equity markets toward a 23-hour daily trading model represents a structural realignment of global capital architecture. By extending execution windows across European and Asian business hours, US exchanges seek to capture order flow currently routed through foreign venues and dark pools. However, institutional risk managers face significant operational hurdles. Overnight trading windows consistently exhibit thin order-book depth, amplifying price slippage and settlement risk for clearing members. Furthermore, this structural shift reinforces the primacy of US-denominated assets, placing competitive pressure on international exchanges to adjust their operating hours or cede market share. Market participants must re-evaluate algorithmic execution protocols and collateral management frameworks.\n\nSource: Reuters\n\n#GlobalEconomy #MarketStructure #Blindspot",
-      "blueskyPost": "Wall Street moving to 23/5 trading isn't just convenience; thin overnight liquidity exposes retail traders to wider spreads while high-frequency algorithms soak up arbitrage profits. #Blindspot #GlobalEconomy",
-      "copies": {
-        "facebook": "Major Wall Street exchanges are moving toward a 23-hour, five-day trading structure, dismantling the traditional closing bell. Driven by surging demand from international retail investors and competition from overnight trading venues, US equity markets are expanding to cover nearly every hour of the workweek.\n\nHowever, continuous trading carries structural risks that the official narrative overlooks. Off-hours trading traditionally suffers from thin market depth, causing sharp price distortions and wider bid-ask spreads. High-frequency market makers will profit off these inefficiencies, while retail traders absorb heightened risk without institutional counter-depth.\n\nDoes continuous trading improve overall capital efficiency, or does it merely expose retail market participants to volatile off-hour liquidity traps? #GlobalEconomy #WallStreet #Blindspot",
-        "telegram": "<b>WALL STREET PREPARES FOR 23-HOUR DAILY TRADING SYSTEM</b>\n\n• <b>What happened:</b> Wall Street exchanges are expanding equity trading to 23 hours a day across five weekdays to capture global overnight order flow.\n• <b>Why it matters:</b> Shallow off-hours liquidity hands a structural advantage to high-frequency algorithms while retail investors absorb overnight price slippage.\n• <b>What is next:</b> Regulators and central clearinghouses will face pressure to adapt margin frameworks to manage continuous settlement risk.",
-        "bluesky": "Wall Street moving to 23/5 trading isn't just convenience; thin overnight liquidity exposes retail traders to wider spreads while high-frequency algorithms soak up arbitrage profits. #Blindspot #GlobalEconomy",
-        "linkedIn": "The transition of US equity markets toward a 23-hour daily trading model represents a structural realignment of global capital architecture. By extending execution windows across European and Asian business hours, US exchanges seek to capture order flow currently routed through foreign venues and dark pools. However, institutional risk managers face significant operational hurdles. Overnight trading windows consistently exhibit thin order-book depth, amplifying price slippage and settlement risk for clearing members. Furthermore, this structural shift reinforces the primacy of US-denominated assets, placing competitive pressure on international exchanges to adjust their operating hours or cede market share. Market participants must re-evaluate algorithmic execution protocols and collateral management frameworks. #GlobalEconomy #MarketStructure #Blindspot"
-      },
-      "article": {
-        "slug": "wall-street-moves-23-hour-trading-global-tp2y",
-        "title": "Wall Street Moves to 23-Hour Trading as Global Capital Shifts",
-        "dek": "US equity exchanges are preparing to extend trading windows to 23 hours a day across weekdays. The structural shift threatens to drain liquidity from foreign exchanges while introducing severe off-hour volatility.",
-        "keyFacts": [
-          "Wall Street stock exchanges are gearing up to offer trading 23 hours a day, 5 days a week.",
-          "The operational shift targets growing retail investor demand across Asian and European time zones.",
-          "Exchanges and market infrastructure providers are developing overnight clearing and settlement capabilities."
-        ],
-        "sections": [
-          {
-            "heading": "What Happened",
-            "paragraphs": [
-              "US financial markets are preparing to dismantle the traditional operational trading day by extending equity trading to 23 hours a day, five days a week, according to reports from Reuters and Yahoo Finance. The structural shift allows investors to execute trades almost continuously from Sunday evening through Friday afternoon."
-            ]
-          },
-          {
-            "heading": "The Context",
-            "paragraphs": [
-              "For decades, standard Wall Street equity trading operated within defined daily hours, supported by limited pre-market and after-hours sessions. The rapid expansion of retail trading applications and sustained interest from European and Asian time zones have eroded the rationale for static market hours. Financial infrastructure providers and brokerages are now upgrading technical systems to handle continuous clearing and settlement functions."
-            ]
-          },
-          {
-            "heading": "The Blind Spot",
-            "paragraphs": [
-              "While industry proponents frame continuous trading as a modernization effort, critical structural vulnerabilities remain largely ignored. Overnight trading sessions characteristically suffer from shallow liquidity and restricted order-book depth. Under these low-volume conditions, bid-ask spreads widen significantly, leaving individual orders vulnerable to aggressive price slippage. High-frequency market-making firms stand to profit disproportionately by capturing wide spreads and executing statistical arbitrage against retail flow."
-            ]
-          },
-          {
-            "heading": "Winners and Losers",
-            "paragraphs": [
-              "The primary beneficiaries of round-the-clock trading are high-frequency market makers and major exchange operators, which will capture higher aggregate order volumes and transactional fees. Conversely, retail investors face elevated risk from sudden off-hour price fluctuations. Internationally, domestic stock exchanges in Europe and Asia risk losing market share as global capital routes directly into US equity markets during local business hours."
-            ]
-          },
-          {
-            "heading": "What to Watch",
-            "paragraphs": [
-              "Regulators and clearing agencies will face intense scrutiny regarding capital adequacy rules and overnight margin management. Market analysts will monitor whether off-hour price volatility triggers unexpected circuit breakers or destabilizes standard morning opening auctions when deep institutional liquidity returns."
-            ]
-          }
-        ],
-        "tags": [
-          "Wall Street",
-          "Financial Markets",
-          "Trading Infrastructure",
-          "Global Economy",
-          "Liquidity Risk"
-        ],
-        "sources": [
-          {
-            "name": "Reuters",
-            "title": "Wall Street gears up for 23/5 trading: What investors need to know",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPLXp2cUpab09pWmJLajdlSWNBTjJOUGRjeWc1WERBQkRwMXU5clpDR0JmZmJvdXYtQUJIZUF0cDN1NkRjWlh2d2hSMGR1ckxNb0xPeVJTbTVYcVBxUVJ2d0FpSi1Wb2ZKM3BFUkY3blVCWUQ3UmRZajUxTTI3clctUzBBRHFlVnZJa3FxcGt4NWJQMjJieUpZaUxXZzI3WVlvdWIzbA?oc=5"
-          },
-          {
-            "name": "Yahoo Finance",
-            "title": "Wall Street Is Moving to 23-Hour Trading. Why Patient Investors Can Shrug.",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUF9oa0xtcGdhMHB5Wk1ZVEExYS0tdG4zNkZqNVFvZXZIZnNnZkt0dm5UaFpLcEJHTEUxM0s4RzFSWXREaHJWN2dXTDV4OWZxRndyQ0dFYkl2VUk1LURWeFBXUmpjY0djVTRuQUNHZFJMRjN3R0N2UVJjWk84N180TC1hS0JDNFdrbmVrdWpvWDlfT3A5QUE?oc=5"
-          },
-          {
-            "name": "Bangkok Post",
-            "title": "Wall Street gears up for 23/5 trading",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWVAtSzBsam5mdDBYWldsTGxHaThSVS01NUlydTc2QXpIcDBDdWo4LU1abDlEa2ZzRUx1aXpPck1yc3YtM0ljUkVfNnE0a2RWWXdQbXI4OE50X2YyTTVxdFl1RmU4QU01TGdjS3c0OGtXUm1wcjduVlNHbHJlam1jLXo3N2Y4MGFCVEFYVDBvZ2JvRkE?oc=5"
-          },
-          {
-            "name": "Bloomberg.com",
-            "title": "OpenAI Revenue Slowdown Report Fuels Global AI Selloff",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZWY5am9ZcXo0aUhmcjVpY0haa0E3eVNHN3MtT0RFX2VjYVBaWUdZZjJvZjhwWF9Pa3hHYUxnREY4QjhZcnhDeExldlVCZzhMMnhhQXFLd01rMFI5REtFbTJBSmpqZ0VROXpVM3hCSy14NVcxd3NrLUlxRWtUZ2pHNlMtQXhUTDBXLU5IcUJabW56Y0ZNdDl3bVNDRQ?oc=5"
-          },
-          {
-            "name": "TradingView",
-            "title": "Wall Street gears up for 23/5 trading: What investors need to know",
-            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbjFSTmU5Y1VmY2ZxYWRYeTl4WEZTaDdtcHRGb25oVjE2MGFuRUNMSG9QcWowUk1UMDJrM2oyV2s1OUFHT09GVEpySXdRQVZycWd3QVFZVC1GdkxEVmZCMi1ka0RlcE5TUi1PQ0ljek83eEdNTFBXb0VRbEN0T25pR3RQV3dNTXNOM2dHM3BvcHBobUlWNTRlQklEaUNZZEx0QWVvUFNQcDU2bmpxc19GSzNsVFZPNHdkeS13Vk1UWXpxbDV0cXJSVUp0V0QtVUdE?oc=5"
-          }
-        ],
-        "wordCount": 301
-      },
-      "videoScript": {
-        "hook": "Wall Street is preparing to move to 23-hour daily trading.",
-        "beats": [
-          "Major exchanges plan to operate 23 hours a day to capture global retail demand.",
-          "Here is the catch: thin overnight liquidity leads to severe price slippage.",
-          "High-frequency algorithms will profit off wider spreads while retail traders absorb the risk."
-        ],
-        "close": "Read the full analysis at the link in our bio."
-      },
-      "rawImageUrl": "https://static.bangkokpost.com/media/content/20261204/c1_3366501_261204185751_700.jpg",
-      "sourceVideo": {
-        "provider": "youtube",
-        "id": "G2oEVARy2dM",
-        "title": "Nasdaq Trading: US Stock Market Moves To 23-Hour Trading From December 6",
-        "channel": "WION"
-      },
-      "status": "published",
-      "createdAt": "2026-12-04T23:05:36.826Z",
-      "cardImageUrl": "/news-cards/news-t7iex1m4p-1796425536826.jpg",
-      "reelCoverUrl": "/news-cards/news-t7iex1m4p-1796425537490-cover.jpg",
-      "instagramCardUrl": "/news-cards/news-t7iex1m4p-1796425538107-ig.jpg",
-      "articleUrl": "https://blindspotglobal.pages.dev/news/wall-street-moves-23-hour-trading-global-tp2y/",
-      "publishedAt": "2026-12-05T01:09:36.793Z"
-    },
-    "channels": {
-      "facebook": true,
-      "telegram": false,
-      "bluesky": false,
-      "linkedIn": false,
-      "instagram": true,
-      "facebookReel": true,
-      "mastodon": false,
-      "threads": false,
-      "youtube": true
-    },
-    "scheduledFor": "2026-12-05T01:09:15.345Z",
-    "status": "published",
-    "attempts": 1,
-    "maxAttempts": 3,
-    "createdAt": "2026-12-04T23:05:39.505Z",
-    "lastAttemptAt": "2026-12-05T01:09:30.751Z",
-    "results": {
-      "facebook": {
-        "success": true,
-        "postId": "122116919853539825",
-        "simulated": false
-      },
-      "instagram": {
-        "success": false,
-        "skipped": true,
-        "error": "Estrategia IG: límite diario de 5 Reels alcanzado"
-      },
-      "facebookReel": {
-        "success": false,
-        "skipped": true,
-        "error": "Noticia sin video libre: solo post con imagen"
-      },
-      "youtube": {
-        "success": false,
-        "skipped": true,
-        "error": "YouTube: tope diario de 3 Shorts alcanzado"
-      }
-    },
-    "publishedAt": "2026-12-05T01:09:36.793Z"
-  },
-  {
     "id": "queue-1796429450935-oldku",
     "news": {
       "id": "9rz9c4guc",
@@ -24066,12 +23902,13 @@
         "channel": "태글리쉬 TV",
         "license": "cc-by"
       },
-      "status": "pending",
+      "status": "published",
       "createdAt": "2026-12-18T02:17:19.151Z",
       "cardImageUrl": "/news-cards/news-ulyibgjdf-1797560239151.jpg",
       "reelCoverUrl": "/news-cards/news-ulyibgjdf-1797560239813-cover.jpg",
       "instagramCardUrl": "/news-cards/news-ulyibgjdf-1797560240434-ig.jpg",
-      "articleUrl": "https://blindspotglobal.pages.dev/news/zelenskiy-compares-european-response-first-war-pct1/"
+      "articleUrl": "https://blindspotglobal.pages.dev/news/zelenskiy-compares-european-response-first-war-pct1/",
+      "publishedAt": "2026-12-18T11:29:37.931Z"
     },
     "channels": {
       "facebook": true,
@@ -24085,10 +23922,34 @@
       "youtube": true
     },
     "scheduledFor": "2026-12-18T11:29:00.000Z",
-    "status": "queued",
-    "attempts": 0,
+    "status": "published",
+    "attempts": 1,
     "maxAttempts": 3,
-    "createdAt": "2026-12-18T02:17:21.224Z"
+    "createdAt": "2026-12-18T02:17:21.224Z",
+    "lastAttemptAt": "2026-12-18T11:29:15.204Z",
+    "results": {
+      "facebook": {
+        "success": true,
+        "postId": "122123803269539825",
+        "simulated": false
+      },
+      "instagram": {
+        "success": false,
+        "skipped": true,
+        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Reel no generado: no se pudo descargar el video libre: from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      "youtube": {
+        "success": false,
+        "skipped": true,
+        "error": "YouTube: tope diario de 3 Shorts alcanzado"
+      }
+    },
+    "publishedAt": "2026-12-18T11:29:37.931Z"
   },
   {
     "id": "queue-1797563816675-o7etb",
@@ -24888,5 +24749,151 @@
       }
     },
     "publishedAt": "2026-12-18T06:06:00.207Z"
+  },
+  {
+    "id": "queue-1797593364364-swjo0",
+    "news": {
+      "id": "ulyibgjdf",
+      "originalUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTm41OFlXZTBlWnlMeGtCdi1NTTBwSThwYkQ2RzZudGRWQnVCTnJtRndPR0hzRmx2NmdZd0U3X0hka1c4UUs3cEcwZC1MVDVOMHpWYlRkZXFpZFkxcU9HZzZhQ0RjUlBUdF9PTzF4TDZBV00zSUJwRVZHREp4ZlU2V3lJdjVEemFhZ3pSNkQ4czNMYTRHVy1RcndLOThlUnRDeWhSYkllUk5TV0lrcHF1OFFfLXBzSlE?oc=5",
+      "originalTitle": "Ukraine's Zelenskiy says European response this week was like first day of the war",
+      "sourceName": "Reuters",
+      "category": "SECURITY & DEFENSE",
+      "urgencyScore": 91,
+      "headline": "ZELENSKIY COMPARES EUROPEAN RESPONSE TO FIRST WAR DAYS",
+      "subHeadline": "Ukrainian President Volodymyr Zelenskiy likened Europe's diplomatic reaction this week to the initial hours of the full-scale invasion, following pointed remarks from Donald Trump questioning Kyiv's commitment to peace at the G20 summit.",
+      "blindSpotAngle": "While mainstream coverage focuses on public diplomatic friction between Washington and Kyiv, the underlying reality reveals a deeper European scramble to insulate continental defense architectures against sudden American disengagement. European leaders are publicly rallying behind Zelenskiy not merely out of solidarity, but to buy time while quietly auditing their own severely depleted conventional arsenals.",
+      "facebookPost": "Ukrainian President Volodymyr Zelenskiy stated this week that Europe's response to escalating geopolitical pressures felt reminiscent of the opening hours of the war. While public headlines fixate on Donald Trump labeling Vladimir Putin a friend at a summit and accusing Kyiv of resisting peace, European leaders have rushed to reassure Zelenskiy in a show of continental alignment.\n\nBeneath the diplomatic theater lies a starker operational panic. European capitals are privately confronting the prospect of an abrupt U.S. withdrawal from the security architecture of Eastern Europe, exposing massive gaps in conventional defense production and ammunition reserves.\n\nHow sustainable is European deterrence if the transatlantic security umbrella fractures completely?\n\nSource: Reuters\n\n📖 Full analysis & sources in the first comment 👇\n\n#SecurityDefense #Geopolitics #Blindspot",
+      "telegramPost": "<b>ZELENSKIY COMPARES EUROPEAN RESPONSE TO FIRST WAR DAYS</b>\n\n• <b>What happened:</b> Ukrainian President Volodymyr Zelenskiy stated that Europe's response this week mirrored the first day of the war, following friction with Donald Trump at the G20 summit over peace commitments and Washington's stance on Kyiv.\n• <b>Why it matters:</b> The public transatlantic fallout exposes a fracturing security consensus, forcing European leaders to rapidly rally around Ukraine while quietly preparing for potential U.S. disengagement.\n• <b>What is next:</b> European capitals will accelerate emergency defense integration talks to offset diminishing American military assurances.",
+      "linkedInPost": "The diplomatic friction witnessed at the G20 summit, characterized by sharp exchanges between Washington and Kyiv alongside renewed European displays of solidarity, underscores a structural shift in global security architecture. As leaders navigate competing diplomatic pressures and divergent stances on the ongoing conflict, corporate and sovereign risk profiles across Eastern and Central Europe must be re-evaluated. Supply chain resilience, defense manufacturing capacities, and sovereign debt exposures are increasingly tied to the speed at which European nations can decouple their security frameworks from shifting American political cycles.\n\nSource: Reuters\n\nFull analysis: https://blindspotglobal.pages.dev/news/zelenskiy-compares-european-response-first-war-pct1/\n\n#GlobalEconomy #SecurityDefense #Blindspot",
+      "blueskyPost": "Zelenskiy likened Europe's reaction this week to day one of the war amid G20 friction with Trump. Beneath the public solidarity lies a quiet European scramble to plug looming defense gaps. #SecurityDefense #Blindspot",
+      "copies": {
+        "facebook": "Ukrainian President Volodymyr Zelenskiy stated this week that Europe's response to escalating geopolitical pressures felt reminiscent of the opening hours of the war. While public headlines fixate on Donald Trump labeling Vladimir Putin a friend at a summit and accusing Kyiv of resisting peace, European leaders have rushed to reassure Zelenskiy in a show of continental alignment.\n\nBeneath the diplomatic theater lies a starker operational panic. European capitals are privately confronting the prospect of an abrupt U.S. withdrawal from the security architecture of Eastern Europe, exposing massive gaps in conventional defense production and ammunition reserves.\n\nHow sustainable is European deterrence if the transatlantic security umbrella fractures completely? #SecurityDefense #Geopolitics #Blindspot",
+        "telegram": "<b>ZELENSKIY COMPARES EUROPEAN RESPONSE TO FIRST WAR DAYS</b>\n\n• <b>What happened:</b> Ukrainian President Volodymyr Zelenskiy stated that Europe's response this week mirrored the first day of the war, following friction with Donald Trump at the G20 summit over peace commitments and Washington's stance on Kyiv.\n• <b>Why it matters:</b> The public transatlantic fallout exposes a fracturing security consensus, forcing European leaders to rapidly rally around Ukraine while quietly preparing for potential U.S. disengagement.\n• <b>What is next:</b> European capitals will accelerate emergency defense integration talks to offset diminishing American military assurances.",
+        "bluesky": "Zelenskiy likened Europe's reaction this week to day one of the war amid G20 friction with Trump. Beneath the public solidarity lies a quiet European scramble to plug looming defense gaps. #SecurityDefense #Blindspot",
+        "linkedIn": "The diplomatic friction witnessed at the G20 summit, characterized by sharp exchanges between Washington and Kyiv alongside renewed European displays of solidarity, underscores a structural shift in global security architecture. As leaders navigate competing diplomatic pressures and divergent stances on the ongoing conflict, corporate and sovereign risk profiles across Eastern and Central Europe must be re-evaluated. Supply chain resilience, defense manufacturing capacities, and sovereign debt exposures are increasingly tied to the speed at which European nations can decouple their security frameworks from shifting American political cycles. #GlobalEconomy #SecurityDefense #Blindspot"
+      },
+      "article": {
+        "slug": "zelenskiy-compares-european-response-first-war-pct1",
+        "title": "Zelenskiy compares European response to first war days amid G20 friction",
+        "dek": "Ukrainian President Volodymyr Zelenskiy drew parallels between Europe's current diplomatic posture and the opening hours of the war, following sharp public friction with Donald Trump at the G20 summit.",
+        "keyFacts": [
+          "Ukrainian President Volodymyr Zelenskiy stated that Europe's response this week felt like the first day of the war.",
+          "Donald Trump questioned Ukraine's commitment to peace and referred to Vladimir Putin as 'my friend' during summit engagements.",
+          "European leaders rallied behind Zelenskiy in the wake of Trump's closing shots at the G20 gathering.",
+          "Outlets covering the diplomatic fallout include Reuters, Kyiv Post, The Hill, Arise News, and ABC News."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "Ukrainian President Volodymyr Zelenskiy remarked this week that Europe's collective diplomatic reaction mirrored the profound uncertainty of the first day of the war. According to reporting from Reuters and the Kyiv Post, the statement followed a series of contentious remarks delivered by Donald Trump during international summit engagements.",
+              "Trump questioned Kyiv's commitment to peace, publicly referred to Russian President Vladimir Putin as a friend, and delivered closing criticisms directed at Zelenskiy that underscored deep divisions among major international actors regarding the trajectory of the conflict."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The friction at the G20 summit catalyzed an immediate diplomatic alignment across European capitals. According to Arise News and The Hill, European leaders moved swiftly to rally behind Zelenskiy, seeking to project transatlantic unity in the face of mounting political uncertainty from Washington.",
+              "This public display of support comes at a critical juncture in the armed conflict, where military exhaustion, attrition rates, and logistical bottlenecks continue to strain both Ukrainian defensive lines and Western industrial supply chains."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While mainstream coverage treats the public sparring between Washington and Kyiv as a standard diplomatic disagreement, the second-order consequences point to an acute operational panic inside European defense ministries.",
+              "European leaders are not merely offering moral support; they are urgently auditing their own conventional munitions stockpiles and defense manufacturing output. The realization that American security guarantees may shift dramatically following domestic political cycles has forced continental planners to contemplate a future where European defense must operate without Washington's logistical backbone."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Moscow gains immediate tactical advantage from any visible fracture in Western consensus, utilizing diplomatic divisions to undermine international sanctions resolve.",
+              "Meanwhile, European defense contractors stand to receive accelerated funding and long-term procurement mandates, even as European taxpayers bear the ultimate cost of rapidly re-arming the continent to cover potential gaps left by American disengagement."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Monitor emergency bilateral security agreements forged between Kyiv and individual European states outside the traditional NATO command structure.",
+              "Observe upcoming defense budget allocations in major European economies as an indicator of whether continental leaders are moving past rhetoric toward independent hard-power mobilization."
+            ]
+          }
+        ],
+        "tags": [
+          "Ukraine",
+          "Europe",
+          "Defense",
+          "Diplomacy",
+          "G20"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "title": "Ukraine's Zelenskiy says European response this week was like first day of the war",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTm41OFlXZTBlWnlMeGtCdi1NTTBwSThwYkQ2RzZudGRWQnVCTnJtRndPR0hzRmx2NmdZd0U3X0hka1c4UUs3cEcwZC1MVDVOMHpWYlRkZXFpZFkxcU9HZzZhQ0RjUlBUdF9PTzF4TDZBV00zSUJwRVZHREp4ZlU2V3lJdjVEemFhZ3pSNkQ4czNMYTRHVy1RcndLOThlUnRDeWhSYkllUk5TV0lrcHF1OFFfLXBzSlE?oc=5"
+          },
+          {
+            "name": "Arise News",
+            "title": "European Leaders Rally Behind Zelensky After Trump Questions Ukraine’s Commitment To Peace",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS2YyMlBlWkdqTW1QVEs3Vl9fVHlNVzdDemVHOV9rN1doTFRob0lReVpXMDFFcW5GOTJJTUhiUWZBM2o4X0dfREZfZHJvRGpnTjBrcFVhcDdzY3BJb1F2OGdBZ2ZDYy0xbXpPTXFETXBIR2VncHhIZDZaa0lVT3ZOYVdiNFlsRUJQQ19LQjl2RWhZOGwtVWl5T1VOX2l4cTdQN00yVmotU2pURW90OWtkZw?oc=5"
+          },
+          {
+            "name": "Breaking News, Latest News and Videos",
+            "title": "At China summit, Trump calls Putin 'my friend' amid Ukraine war - ABC News",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcnNoSzcxZmxzUHozZl9pd0I2ZF84bklmMjJHQVo4Vk1CWENZdWlhaXVYcE5ndXdoUmxwc3FWWGJFM1dLN2QwakE5cHN3NXhIeHVoU0RFT0l3Vk94WHhRTDBFV0ZYVlhRc29TLVpkX1BoV1Q4M0JBQ2VaQzhGTWV5WVB6SXZVNkZET1BDeDlUN0NGYWIzNF9QcVk1R2lRUFJ6bDdtQnpn0gGrAUFVX3lxTE9tUzNoaTJpa0tpSmFlQ09wZk13Qng2SlJXX2d2NldEYVdxdm5kQ09FTWRWWG5ycjdSNmxmU1VfUlA0eUZPb1ptanBxaGc1MEV6S3M5amxqRUlhMG95VE9FQmxLdVhja25lcWtsbFQxQXd1Nzlfdm5DOEhQNkpzdHV2R2JiVmtvbkRFSlJNOE9FSXROdHVuSVo1SUZSeXNfSVhsdFJKYkhjcnhtVQ?oc=5"
+          },
+          {
+            "name": "Kyiv Post",
+            "title": "‘Trump Is Taking Putin’s Side’: Zelensky Hits Back as Europe Rallies Behind Ukraine",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE02S0JISHVtZHBTbVFlSnJuWllSejk2dUROaFA4eVZtMEdvdmVXR2FITElaNnhsVjU2c1VQSWM1bkFoeXRkMXg5ZnJvcw?oc=5"
+          },
+          {
+            "name": "The Hill",
+            "title": "Trump underlines G20 divide over Ukraine with closing shots at Zelensky",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTlpCbG5JMlVBTDlpLXRMd19WNXh2enRLUXZNUEZFQjN5ZHdONG5JanlRRzRUM094QlhHNEMyX1VRR25kUzQtT3drbUdkeXFXeGJSd1ZTbHVzSjhhWTlKUzRnc2NLSnRXQk9XRjNqMmU0UzU0anJQOS00RTA1ZmRqTTZOUTUzVExWRXBUUC1kSdIBlAFBVV95cUxQOU1EZHJlNGpDVEpqRkRpc25xQ0p5UmFKd0g3YlFKckJzdloycWxGME1vbE9laERoUU5wZEZGaFhZYlNFUHNCNmNvdVBnZHBTT2FWTXc2QXo2ODU4aUpSOVY1WThMY2YxUlcxeTNNMVNmZHVLYU9fSnlVSUNERU1wQ3hWdjlQNVpCZnN1OWlWQ3JFaWtJ?oc=5"
+          }
+        ],
+        "wordCount": 367
+      },
+      "videoScript": {
+        "hook": "Zelenskiy said Europe's response this week felt like day one of the war.",
+        "beats": [
+          "Donald Trump questioned Kyiv's commitment to peace and called Putin a friend during the G20 summit.",
+          "European leaders quickly rallied behind Zelenskiy to project a united diplomatic front against the friction.",
+          "What nobody is talking about is the quiet panic inside European capitals over potential U.S. security withdrawal."
+        ],
+        "close": "Read the full analysis at the link in our bio."
+      },
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "WqZmWM-Yq8M",
+        "title": "젤렌스키 \"종전되면 사임\" 배수진…트럼프 \"그럼 그렇게 해\"",
+        "channel": "태글리쉬 TV",
+        "license": "cc-by"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-18T02:17:19.151Z",
+      "cardImageUrl": "/news-cards/news-ulyibgjdf-1797560239151.jpg",
+      "reelCoverUrl": "/news-cards/news-ulyibgjdf-1797560239813-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-ulyibgjdf-1797560240434-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/zelenskiy-compares-european-response-first-war-pct1/"
+    },
+    "channels": {
+      "facebook": false,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": false,
+      "mastodon": false,
+      "threads": false,
+      "youtube": false
+    },
+    "scheduledFor": "2026-12-18T23:00:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-18T11:29:24.364Z",
+    "igDeferred": true
   }
 ]
