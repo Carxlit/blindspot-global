@@ -1,9 +1,4 @@
 {
-  "927539d1c7da6b26:hm0epg68x": {
-    "relevant": true,
-    "reason": "The image shows high-end Nvidia AI hardware units, which are the central subject of the export control story.",
-    "at": "2026-11-07T18:01:36.603Z"
-  },
   "83e97aaeb26a703f:qimymvsx0": {
     "relevant": true,
     "reason": "The image displays the official AP Elections branding and a map of the United States, directly representing the context of U.S. Senate election results.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows Commerce Secretary Howard Lutnick speaking at a Senate hearing, directly representing the main protagonist and setting of the headline.",
     "at": "2026-12-18T00:15:42.122Z"
+  },
+  "7dcc8d2aada1c67d:d6p5v0ewb": {
+    "relevant": true,
+    "reason": "The image depicts Andy Burnham, the central subject of the headline regarding his plan to abolish the House of Lords.",
+    "at": "2026-12-18T01:16:55.979Z"
   }
 }

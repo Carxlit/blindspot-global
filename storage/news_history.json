@@ -430,9 +430,38 @@
     "https://www.japantimes.co.jp/news/2026/12/17/japan/osaka-clinic-arson-five-year-anniversary/",
     "https://www.euronews.com/video/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured",
     "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-    "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing"
+    "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+    "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "BURNHAM VOWS TO ABOLISH HOUSE OF LORDS IN NEW PLAN",
+      "normalizedTokens": [
+        "burnham",
+        "vows",
+        "abolish",
+        "house",
+        "lords",
+        "plan"
+      ],
+      "date": "2026-12-18T01:17:02.647Z"
+    },
+    {
+      "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+      "normalizedTokens": [
+        "house",
+        "lords",
+        "scrapped",
+        "burnham",
+        "year",
+        "plan",
+        "palace",
+        "seeks",
+        "assurances",
+        "details"
+      ],
+      "date": "2026-12-18T01:17:02.645Z"
+    },
     {
       "title": "SENATE REPRISAL EXPOSES COMMERCE SECRETARY OVER CHINA CHIP SMUGGLING",
       "normalizedTokens": [
@@ -7341,35 +7370,6 @@
         "announced"
       ],
       "date": "2026-11-25T11:24:21.920Z"
-    },
-    {
-      "title": "LONGTIME ASSOCIATED PRESS EDITOR ELLEN NIMMONS DIES AT 78",
-      "normalizedTokens": [
-        "longtime",
-        "associated",
-        "press",
-        "editor",
-        "ellen",
-        "nimmons",
-        "dies"
-      ],
-      "date": "2026-11-25T05:46:38.858Z"
-    },
-    {
-      "title": "Ellen Nimmons, longtime AP editor committed to quality and far-flung colleagues, dies at 78",
-      "normalizedTokens": [
-        "ellen",
-        "nimmons",
-        "longtime",
-        "editor",
-        "committed",
-        "quality",
-        "far",
-        "flung",
-        "colleagues",
-        "dies"
-      ],
-      "date": "2026-11-25T05:46:38.856Z"
     }
   ]
 }
