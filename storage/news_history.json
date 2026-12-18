@@ -438,9 +438,37 @@
     "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the",
     "https://www.dw.com/es/descartan-fallo-de-inteligencia-en-atentado-antisemita-en-australia/a-80260385?maca=spa-rss-sp-all-1122-rdf",
     "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
-    "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories"
+    "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzVndVeTF5QUdGV0FiRl94TDNKcUwxenkxQVItQTdhVElmSkExNUUtUDJpd01jWC0wSU5ZQk9ScGo1SGg4YUtKNE5VN1BzTHhBWkVqWGd2cVpNVkh3SVdlZjhzZmF2U3ItVHlwYi1QbnNvV3JWUzAzZXVBQQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "JAPAN ISSUES MEGAQUAKE ADVISORY AFTER HOKKAIDO SEISMIC EVENT",
+      "normalizedTokens": [
+        "japan",
+        "issues",
+        "megaquake",
+        "advisory",
+        "hokkaido",
+        "seismic",
+        "event"
+      ],
+      "date": "2026-12-18T23:57:27.675Z"
+    },
+    {
+      "title": "Japan warns of possible major earthquake after magnitude 7.2 quake off Hokkaido",
+      "normalizedTokens": [
+        "japan",
+        "warns",
+        "possible",
+        "major",
+        "earthquake",
+        "magnitude",
+        "quake",
+        "hokkaido"
+      ],
+      "date": "2026-12-18T23:57:27.673Z"
+    },
     {
       "title": "NVIGNIDIA STOCK FADES FROM HOTTEST AI TRADE TO LAGGARD",
       "normalizedTokens": [
@@ -7350,32 +7378,6 @@
         "dies"
       ],
       "date": "2026-11-26T05:31:41.062Z"
-    },
-    {
-      "title": "EGYPTIAN HIGHWAY TRAGEDY EXPOSES CHRONIC INFRASTRUCTURE FAILURE",
-      "normalizedTokens": [
-        "egyptian",
-        "highway",
-        "tragedy",
-        "exposes",
-        "chronic",
-        "infrastructure",
-        "failure"
-      ],
-      "date": "2026-11-26T05:24:26.699Z"
-    },
-    {
-      "title": "Egypt: At least 31 dead after fuel truck overturns on highway",
-      "normalizedTokens": [
-        "egypt",
-        "least",
-        "dead",
-        "fuel",
-        "truck",
-        "overturns",
-        "highway"
-      ],
-      "date": "2026-11-26T05:24:26.697Z"
     }
   ]
 }
