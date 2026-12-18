@@ -431,9 +431,38 @@
     "https://www.euronews.com/video/2026/12/17/russian-attack-on-zaporizhzhia-leaves-one-dead-and-23-injured",
     "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
     "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-    "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTm41OFlXZTBlWnlMeGtCdi1NTTBwSThwYkQ2RzZudGRWQnVCTnJtRndPR0hzRmx2NmdZd0U3X0hka1c4UUs3cEcwZC1MVDVOMHpWYlRkZXFpZFkxcU9HZzZhQ0RjUlBUdF9PTzF4TDZBV00zSUJwRVZHREp4ZlU2V3lJdjVEemFhZ3pSNkQ4czNMYTRHVy1RcndLOThlUnRDeWhSYkllUk5TV0lrcHF1OFFfLXBzSlE?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "ZELENSKIY COMPARES EUROPEAN RESPONSE TO FIRST WAR DAYS",
+      "normalizedTokens": [
+        "zelenskiy",
+        "compares",
+        "european",
+        "response",
+        "first",
+        "war",
+        "days"
+      ],
+      "date": "2026-12-18T02:17:21.238Z"
+    },
+    {
+      "title": "Ukraine's Zelenskiy says European response this week was like first day of the war",
+      "normalizedTokens": [
+        "ukraine",
+        "zelenskiy",
+        "european",
+        "response",
+        "week",
+        "like",
+        "first",
+        "day",
+        "war"
+      ],
+      "date": "2026-12-18T02:17:21.236Z"
+    },
     {
       "title": "BURNHAM VOWS TO ABOLISH HOUSE OF LORDS IN NEW PLAN",
       "normalizedTokens": [
@@ -7344,32 +7373,6 @@
         "year"
       ],
       "date": "2026-11-25T12:29:24.717Z"
-    },
-    {
-      "title": "UK ENERGY BILLS PREDICTED TO SURGE 26 PERCENT IN JANUARY",
-      "normalizedTokens": [
-        "energy",
-        "bills",
-        "predicted",
-        "surge",
-        "percent",
-        "january"
-      ],
-      "date": "2026-11-25T11:24:21.922Z"
-    },
-    {
-      "title": "Households braced for soaring energy bills with new price cap to be announced",
-      "normalizedTokens": [
-        "households",
-        "braced",
-        "soaring",
-        "energy",
-        "bills",
-        "price",
-        "cap",
-        "announced"
-      ],
-      "date": "2026-11-25T11:24:21.920Z"
     }
   ]
 }
