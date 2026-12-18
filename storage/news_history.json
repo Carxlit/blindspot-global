@@ -436,9 +436,36 @@
     "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
     "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
     "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the",
-    "https://www.dw.com/es/descartan-fallo-de-inteligencia-en-atentado-antisemita-en-australia/a-80260385?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/descartan-fallo-de-inteligencia-en-atentado-antisemita-en-australia/a-80260385?maca=spa-rss-sp-all-1122-rdf",
+    "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "MANGIONE FACES FEDERAL SENTENCING FOR HEALTH CHIEF KILLING",
+      "normalizedTokens": [
+        "mangione",
+        "faces",
+        "federal",
+        "sentencing",
+        "health",
+        "chief",
+        "killing"
+      ],
+      "date": "2026-12-18T06:02:48.542Z"
+    },
+    {
+      "title": "Luigi Mangione to be sentenced for killing US health chief: What to expect",
+      "normalizedTokens": [
+        "luigi",
+        "mangione",
+        "sentenced",
+        "killing",
+        "health",
+        "chief",
+        "expect"
+      ],
+      "date": "2026-12-18T06:02:48.540Z"
+    },
     {
       "title": "AUSTRALIAN INQUIRY CLEARS INTELLIGENCE AGENCIES OVER BONDI ATTACK",
       "normalizedTokens": [
@@ -7350,31 +7377,6 @@
         "investigation"
       ],
       "date": "2026-11-26T03:37:11.453Z"
-    },
-    {
-      "title": "US TO HIKE TARIFFS ON MULTIPLE NATIONS OVER SUBSIDIZED FACTORIES",
-      "normalizedTokens": [
-        "hike",
-        "tariffs",
-        "multiple",
-        "nations",
-        "subsidized",
-        "factories"
-      ],
-      "date": "2026-11-26T02:21:53.129Z"
-    },
-    {
-      "title": "US to hike tariffs on China, EU, Brazil and others over subsidized factories",
-      "normalizedTokens": [
-        "hike",
-        "tariffs",
-        "china",
-        "brazil",
-        "others",
-        "subsidized",
-        "factories"
-      ],
-      "date": "2026-11-26T02:21:53.127Z"
     }
   ]
 }
