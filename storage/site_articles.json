@@ -1,5 +1,79 @@
 [
   {
+    "slug": "how-nvidia-faded-market-s-hottest-79qn",
+    "path": "news/how-nvidia-faded-market-s-hottest-79qn/",
+    "title": "How Nvidia faded from the market's hottest AI trade to a laggard",
+    "headline": "NVIGNIDIA STOCK FADES FROM HOTTEST AI TRADE TO LAGGARD",
+    "dek": "Nvidia's stock performance has slipped to second-to-last in a major chip index, marking a sharp reversal from its peak dominance. Beneath the surface valuation debate lies a broader capital rotation away from concentrated artificial intelligence bets.",
+    "category": "GLOBAL ECONOMY",
+    "sourceName": "MarketWatch",
+    "image": "img/how-nvidia-faded-market-s-hottest-79qn.jpg",
+    "photo": "img/how-nvidia-faded-market-s-hottest-79qn-foto.jpg",
+    "publishedAt": "2026-12-18T23:06:13.627Z",
+    "article": {
+      "slug": "how-nvidia-faded-market-s-hottest-79qn",
+      "title": "How Nvidia faded from the market's hottest AI trade to a laggard",
+      "dek": "Nvidia's stock performance has slipped to second-to-last in a major chip index, marking a sharp reversal from its peak dominance. Beneath the surface valuation debate lies a broader capital rotation away from concentrated artificial intelligence bets.",
+      "keyFacts": [
+        "Nvidia's stock performance ranks second-to-last in a major chip index for the year.",
+        "Primary market coverage originates from MarketWatch analysis."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to MarketWatch data, Nvidia's stock performance has fallen to second-to-last place within a major chip index for the year. The shift marks a stark departure from the preceding periods when the company served as the undisputed barometer and engine of the global artificial intelligence equity rally.",
+            "The deceleration challenges the consensus view that hardware demand would maintain its linear trajectory without encountering severe valuation resistance or cyclical market cooling."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "For months, financial markets treated artificial intelligence hardware as a virtually insulated sector where supply constraints directly translated into endless revenue expansion. Nvidia captured the lion's share of capital inflows, driving broader technology index returns and commanding historic valuations.",
+            "However, as broader economic pressures mount and central bank policies influence liquidity, high-multiple growth equities face renewed scrutiny regarding their long-term earnings sustainability."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While public commentary fixates on quarterly earnings beats and immediate chip delivery schedules, the structural shift is far more fundamental. Institutional capital is beginning to rotate out of single-stock concentration, seeking shelter in diversified manufacturing and alternative segments of the semiconductor value chain.",
+            "The underlying story is not merely a temporary dip in investor sentiment, but a market recognition that the initial gold rush phase of artificial intelligence infrastructure deployment is maturing into a more capital-constrained reality."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Investors heavily concentrated in mega-cap artificial intelligence momentum trades bear the immediate cost of this sentiment shift, as portfolio rebalancing exposes them to heightened volatility.",
+            "Conversely, alternative asset managers, diversified semiconductor manufacturers, and institutional players focusing on risk mitigation stand to gain as capital redistributes across a wider technological landscape."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Market observers must monitor upcoming index rebalancing actions and capital flow metrics to determine whether this laggard status is a temporary correction or the beginning of a sustained trend away from mega-cap tech dominance.",
+            "The upcoming quarters will test whether hardware developers can maintain pricing power as corporate buyers scrutinize the return on investment for artificial intelligence deployments."
+          ]
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Semiconductors",
+        "Markets",
+        "Artificial Intelligence",
+        "Global Economy"
+      ],
+      "sources": [
+        {
+          "name": "MarketWatch",
+          "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+          "url": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories"
+        }
+      ],
+      "wordCount": 353
+    },
+    "blindSpot": "While retail and institutional investors obsess over quarterly hardware demand, the deeper structural rotation highlights capital moving away from concentrated mega-cap bets into broader semiconductor supply chain diversification. The market is beginning to price in margin saturation rather than perpetual exponential growth."
+  },
+  {
     "slug": "sentencing-luigi-mangione-exposes-deep-fractures-59eh",
     "path": "news/sentencing-luigi-mangione-exposes-deep-fractures-59eh/",
     "title": "Sentencing of Luigi Mangione exposes deep fractures in corporate security and health insurance grievance",

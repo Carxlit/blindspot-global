@@ -437,9 +437,37 @@
     "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
     "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the",
     "https://www.dw.com/es/descartan-fallo-de-inteligencia-en-atentado-antisemita-en-australia/a-80260385?maca=spa-rss-sp-all-1122-rdf",
-    "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
+    "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories"
   ],
   "processedSignatures": [
+    {
+      "title": "NVIGNIDIA STOCK FADES FROM HOTTEST AI TRADE TO LAGGARD",
+      "normalizedTokens": [
+        "nvignidia",
+        "stock",
+        "fades",
+        "hottest",
+        "trade",
+        "laggard"
+      ],
+      "date": "2026-12-18T23:06:13.781Z"
+    },
+    {
+      "title": "How Nvidia’s stock faded from the market’s hottest AI trade to one of its biggest laggards",
+      "normalizedTokens": [
+        "nvidia",
+        "stock",
+        "faded",
+        "market",
+        "hottest",
+        "trade",
+        "one",
+        "biggest",
+        "laggards"
+      ],
+      "date": "2026-12-18T23:06:13.779Z"
+    },
     {
       "title": "MET OFFICE DATA CONFIRMS 2026 AS UK WARMEST YEAR",
       "normalizedTokens": [
@@ -7348,34 +7376,6 @@
         "highway"
       ],
       "date": "2026-11-26T05:24:26.697Z"
-    },
-    {
-      "title": "UPDATE: MISSISSIPPI PLANE CRASH KILLS SIX, INVESTIGATION UNDERWAY",
-      "normalizedTokens": [
-        "update",
-        "mississippi",
-        "plane",
-        "crash",
-        "kills",
-        "six",
-        "investigation",
-        "underway"
-      ],
-      "date": "2026-11-26T05:16:46.311Z"
-    },
-    {
-      "title": "Six killed, including children, in plane crash off Mississippi coast",
-      "normalizedTokens": [
-        "six",
-        "killed",
-        "including",
-        "children",
-        "plane",
-        "crash",
-        "mississippi",
-        "coast"
-      ],
-      "date": "2026-11-26T05:16:46.309Z"
     }
   ]
 }

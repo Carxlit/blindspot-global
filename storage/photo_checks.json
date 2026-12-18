@@ -1,9 +1,4 @@
 {
-  "89543c84d79079fd:qf9p2c3bz": {
-    "relevant": true,
-    "reason": "The image visually represents digital attacks, code vulnerabilities, and automated threats using abstract computer motifs like binary code and cursor swarms, fitting a story about",
-    "at": "2026-11-08T01:35:47.495Z"
-  },
   "8dada8193aa1fae7:v9aqq2hs2": {
     "relevant": true,
     "reason": "The image displays the SoftBank logo, which directly represents one of the main companies involved in the transaction mentioned in the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows Luigi Mangione, the subject of the headline, in a courtroom setting.",
     "at": "2026-12-18T06:02:43.631Z"
+  },
+  "50c5e2ac93a0cd63:eoj5dabna": {
+    "relevant": true,
+    "reason": "The image displays the official Nvidia corporate headquarters and logo, which directly represents the company at the center of the stock performance news story.",
+    "at": "2026-12-18T23:06:07.467Z"
   }
 }
