@@ -441,6 +441,31 @@
   ],
   "processedSignatures": [
     {
+      "title": "MET OFFICE DATA CONFIRMS 2026 AS UK WARMEST YEAR",
+      "normalizedTokens": [
+        "met",
+        "office",
+        "data",
+        "confirms",
+        "2026",
+        "warmest",
+        "year"
+      ],
+      "date": "2026-12-18T12:32:23.175Z"
+    },
+    {
+      "title": "Why it matters that 2026 will become UK's warmest year on record",
+      "normalizedTokens": [
+        "matters",
+        "2026",
+        "become",
+        "warmest",
+        "year",
+        "record"
+      ],
+      "date": "2026-12-18T12:32:23.173Z"
+    },
+    {
       "title": "ZELENSKIY COMPARES EUROPEAN RESPONSE TO FIRST WAR DAYS",
       "normalizedTokens": [
         "zelenskiy",
@@ -7351,36 +7376,6 @@
         "coast"
       ],
       "date": "2026-11-26T05:16:46.309Z"
-    },
-    {
-      "title": "UPDATE: THIRTY-ONE KILLED IN CAIRO HIGHWAY TANKER EXPLOSION",
-      "normalizedTokens": [
-        "update",
-        "thirty",
-        "one",
-        "killed",
-        "cairo",
-        "highway",
-        "tanker",
-        "explosion"
-      ],
-      "date": "2026-11-26T05:02:02.402Z"
-    },
-    {
-      "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
-      "normalizedTokens": [
-        "thirty",
-        "one",
-        "killed",
-        "massive",
-        "fire",
-        "fuel",
-        "tanker",
-        "crashes",
-        "cairo",
-        "highway"
-      ],
-      "date": "2026-11-26T05:02:02.400Z"
     }
   ]
 }
