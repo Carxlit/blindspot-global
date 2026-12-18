@@ -1,5 +1,105 @@
 [
   {
+    "slug": "australia-inquiry-clears-intelligence-agencies-following-81qd",
+    "path": "news/australia-inquiry-clears-intelligence-agencies-following-81qd/",
+    "title": "Australia inquiry clears intelligence agencies following the Bondi Beach massacre",
+    "headline": "AUSTRALIA INQUIRY CLEARS INTELLIGENCE AGENCIES OVER BONDI ATTACK",
+    "dek": "An official royal commission has proposed broad regulatory reforms after the December 2025 attack while clearing security agencies of intelligence failures. The findings shift public attention from operational oversight to legislative compliance.",
+    "category": "GEOPOLITICS",
+    "sourceName": "France 24",
+    "image": "img/australia-inquiry-clears-intelligence-agencies-following-81qd.jpg",
+    "photo": "img/australia-inquiry-clears-intelligence-agencies-following-81qd-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "bRyoYu1D5oE",
+      "title": "Royal commission finds no intelligence failures before Bondi Hanukkah shooting",
+      "channel": "Market Hour"
+    },
+    "publishedAt": "2026-12-18T05:04:12.558Z",
+    "article": {
+      "slug": "australia-inquiry-clears-intelligence-agencies-following-81qd",
+      "title": "Australia inquiry clears intelligence agencies following the Bondi Beach massacre",
+      "dek": "An official royal commission has proposed broad regulatory reforms after the December 2025 attack while clearing security agencies of intelligence failures. The findings shift public attention from operational oversight to legislative compliance.",
+      "keyFacts": [
+        "The December 2025 Bondi Beach massacre prompted an official royal commission inquiry into antisemitism.",
+        "The inquiry concluded that no intelligence failure occurred prior to the Hanukkah shooting.",
+        "Recommended reforms include strict changes to gun licensing, hate-crime reporting, and education."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Australia’s royal commission has formally concluded its investigation into the December 2025 Bondi Beach massacre, delivering a set of sweeping recommendations aimed at combating antisemitism. According to international reports from outlets including France 24, PBS, CNN, Le Monde, and WTOP News, the inquiry examined the lead-up to the Hanukkah shooting.",
+            "Despite the severity of the attack, the commission explicitly found that there was no intelligence failure that could have allowed security agencies to prevent the tragedy. The inquiry instead directed its focus toward administrative, legislative, and social remedies."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The Bondi Beach shooting sent profound shockwaves through Australian society, triggering intense public scrutiny over how such a violent antisemitic incident could materialize. In response, the government established a royal commission to examine both the immediate precursors to the attack and the broader societal currents fueling antisemitism.",
+            "Royal commissions in Australia carry significant legal and political weight, functioning as independent investigative bodies designed to address major institutional or social crises. The resulting recommendations carry immense pressure for legislative adoption across federal and state jurisdictions."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While mainstream coverage has focused heavily on the proposed reforms to gun licensing, hate-crime reporting, and educational curricula, the commission's total absolution of intelligence services warrants closer scrutiny. Declaring that no intelligence failure occurred effectively seals off internal operational methods, threat assessment protocols, and inter-agency communication channels from external critique.",
+            "By framing the solution entirely around civilian regulatory measures and social education, the inquiry shifts the burden of prevention onto citizens and administrative compliance, insulating national security institutions from structural reform."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Australia's intelligence and domestic security agencies emerge from this inquiry largely unscathed, retaining their operational autonomy and avoiding institutional restructuring. Public trust in these bodies, however, remains a contested terrain.",
+            "Conversely, gun owners, civil liberties advocates, and organizations dealing with regulatory compliance face the immediate impact of tighter licensing frameworks and heightened hate-crime reporting mandates."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Legislative battles are set to unfold as federal and state parliaments begin drafting bills to incorporate the commission's recommendations on firearms and hate speech. Observers will monitor whether these legal adjustments translate into tangible security improvements or merely increase bureaucratic friction."
+          ]
+        }
+      ],
+      "tags": [
+        "Australia",
+        "Intelligence",
+        "Security",
+        "Antisemitism",
+        "Geopolitics"
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "Australia inquiry finds no intelligence failure before Bondi attack",
+          "url": "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack"
+        },
+        {
+          "name": "PBS",
+          "title": "Australian antisemitism inquiry finds no intelligence failures before Bondi Beach shooting",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX29tTlEwSGJWUFVSYzJ5OWttN3BwYUVVUnRWWm1kdXN5dGV6ajVvUkM1UmVaZjIwZ1pIUmNHQi1ta1dPQjNHaGZLLWVRdlBWNjljUFNyTDEyTlp4WWUtUVBYbS1vR0QxVzZzbEVCTWcwZm5PRnFwbGpaUURLa0RSVDdTWWFOanhmdEZJQy0xdDFYVWVseV9HeGdqc2JRRlpVOGM3RU80VVNkYXA4WEJkakF6aERvbzNCSm0yeFluSlA0eHM?oc=5"
+        },
+        {
+          "name": "CNN",
+          "title": "Australian antisemitism inquiry finds no intelligence failures before Bondi massacre",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS2xKQ1pDWFdZaXBua3llZXNmNVB1QUxwaHdpc1Q3MjIwRzVGYWZUVWo5RWc4djNFMzV3WHBpQ2h0MXRhM3p4a3d4M2wtdWlYNXJKSTUzb1FFT1hVVDhUaGR6bjBBemVic2tfcW05c2tOTVM0cFlvVDVIMThMczlDOE5SNzN1YVh2aE9RaXVn?oc=5"
+        },
+        {
+          "name": "Le Monde.fr",
+          "title": "Australian inquiry finds no intelligence failure behind Bondi Beach shootings",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSkk2WmtQaGFRZlFjb0tKTnF2UnQ5ZEhVT2RhbWEzcFQ4UjN1WUx6T05fRUxFVzFnNTBya1BlTHlCNFJfaGhDZTQxYVRQZU40TEdDMG9BUzVmUnNzZTEtWGdkVkw1Tkpld01QdkFLakJjZ1hfNkpoUURrM3Z1b0V0QkFjSmtub1VsQnhIUjd1UGVtY1FzRk5WeVpycm1FTTctOWpMcHhwcVNqR3A4RkozWkZ1V3VXWFNBc2Jsc2FQSFpQSWRla0pOWks0VVFwNHNHZ0JxdU14RGtDeXQzUU04ZXdhWnZMdw?oc=5"
+        },
+        {
+          "name": "WTOP News",
+          "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPQ1RYdlljUHNnd0tmbldSV1JLNGo1dlU1cTdEWGdHZGRCRHpvQ2lRNW1Yd1BiaWRFcC1wUUlXSWFLa0VpLXQ2Vk42Z1RybmtpTjM3LWpEX1BnXzcwVTVSVUloNFlqX0wtWDhvOUhRR3FXc2lUaDU4RDBCbUdqV2tQTnAtRGdnMk1wQUp2MmxxYTc2YWZ1LW9WaEkxSm5hdVlKNzZGNmVrWWFIakNrYjhXQlNxeFJfRlc3Zk04Mk83SG45TFN0bGI0?oc=5"
+        }
+      ],
+      "wordCount": 381
+    },
+    "blindSpot": "By focusing on systemic policy fixes like gun licensing and hate-crime reporting, the commission conveniently steers scrutiny away from the operational gaps of domestic surveillance and threat prioritization."
+  },
+  {
     "slug": "why-met-office-data-proving-2026-uo2h",
     "path": "news/why-met-office-data-proving-2026-uo2h/",
     "title": "Why the Met Office data proving 2026 is the UK's warmest year matters",

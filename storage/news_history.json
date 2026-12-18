@@ -433,9 +433,36 @@
     "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
     "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTm41OFlXZTBlWnlMeGtCdi1NTTBwSThwYkQ2RzZudGRWQnVCTnJtRndPR0hzRmx2NmdZd0U3X0hka1c4UUs3cEcwZC1MVDVOMHpWYlRkZXFpZFkxcU9HZzZhQ0RjUlBUdF9PTzF4TDZBV00zSUJwRVZHREp4ZlU2V3lJdjVEemFhZ3pSNkQ4czNMYTRHVy1RcndLOThlUnRDeWhSYkllUk5TV0lrcHF1OFFfLXBzSlE?oc=5",
-    "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
+    "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack"
   ],
   "processedSignatures": [
+    {
+      "title": "AUSTRALIA INQUIRY CLEARS INTELLIGENCE AGENCIES OVER BONDI ATTACK",
+      "normalizedTokens": [
+        "australia",
+        "inquiry",
+        "clears",
+        "intelligence",
+        "agencies",
+        "bondi",
+        "attack"
+      ],
+      "date": "2026-12-18T05:04:12.694Z"
+    },
+    {
+      "title": "Australia inquiry finds no intelligence failure before Bondi attack",
+      "normalizedTokens": [
+        "australia",
+        "inquiry",
+        "finds",
+        "intelligence",
+        "failure",
+        "bondi",
+        "attack"
+      ],
+      "date": "2026-12-18T05:04:12.692Z"
+    },
     {
       "title": "MET OFFICE DATA CONFIRMS 2026 AS UK WARMEST YEAR",
       "normalizedTokens": [
@@ -7341,35 +7368,6 @@
         "racketeering"
       ],
       "date": "2026-11-26T00:21:10.168Z"
-    },
-    {
-      "title": "US ARMY DETONATES TOXIC IOWA LEAD AZIDE STOCKPILE",
-      "normalizedTokens": [
-        "army",
-        "detonates",
-        "toxic",
-        "iowa",
-        "lead",
-        "azide",
-        "stockpile"
-      ],
-      "date": "2026-11-25T23:06:39.789Z"
-    },
-    {
-      "title": "EPA reports ‘zero’ airborne lead following controlled Army detonation in Iowa",
-      "normalizedTokens": [
-        "epa",
-        "reports",
-        "zero",
-        "airborne",
-        "lead",
-        "following",
-        "controlled",
-        "army",
-        "detonation",
-        "iowa"
-      ],
-      "date": "2026-11-25T23:06:39.787Z"
     }
   ]
 }

@@ -1,9 +1,4 @@
 {
-  "6fca7cd259b8f20b:hc227eda8": {
-    "relevant": false,
-    "reason": "The image depicts a scene in Zagreb, Croatia (as indicated by the street signs and license plates), not a mass shooting in Krakow, Poland.",
-    "at": "2026-11-07T20:22:20.090Z"
-  },
   "308e674e34133037:cycuny54c": {
     "relevant": true,
     "reason": "The photo shows Santiago Peña, the main subject of the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": false,
     "reason": "The image is a generic graphic of the globe overlaid with news network text and does not specifically illustrate UK temperature data for 2026.",
     "at": "2026-12-18T03:16:52.522Z"
+  },
+  "7bb63c0daf6e2ee1:w4toxw9tu": {
+    "relevant": true,
+    "reason": "The image shows a mourner standing over floral tributes, which visually represents the aftermath and grief associated with the Bondi Beach massacre inquiry mentioned in the headlin",
+    "at": "2026-12-18T05:04:07.938Z"
   }
 }
