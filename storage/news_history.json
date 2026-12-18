@@ -434,9 +434,42 @@
     "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTm41OFlXZTBlWnlMeGtCdi1NTTBwSThwYkQ2RzZudGRWQnVCTnJtRndPR0hzRmx2NmdZd0U3X0hka1c4UUs3cEcwZC1MVDVOMHpWYlRkZXFpZFkxcU9HZzZhQ0RjUlBUdF9PTzF4TDZBV00zSUJwRVZHREp4ZlU2V3lJdjVEemFhZ3pSNkQ4czNMYTRHVy1RcndLOThlUnRDeWhSYkllUk5TV0lrcHF1OFFfLXBzSlE?oc=5",
     "https://www.bbc.co.uk/weather/articles/cmrlgy65j52zo?at_medium=RSS&at_campaign=rss",
-    "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack"
+    "https://www.france24.com/en/australia/20261218-australia-inquiry-finds-no-intelligence-failure-before-bondi-attack",
+    "https://www.euronews.com/2026/12/18/three-people-killed-in-latest-us-military-strike-on-boat-accused-of-smuggling-drugs-in-the"
   ],
   "processedSignatures": [
+    {
+      "title": "US MILITARY CARIBBEAN BOAT STRIKES PUSH DEATH TOLL TO 253",
+      "normalizedTokens": [
+        "military",
+        "caribbean",
+        "boat",
+        "strikes",
+        "push",
+        "death",
+        "toll",
+        "253"
+      ],
+      "date": "2026-12-18T05:18:48.759Z"
+    },
+    {
+      "title": "Three people killed in latest US military strike on boat accused of smuggling drugs in the Caribbean Sea",
+      "normalizedTokens": [
+        "three",
+        "people",
+        "killed",
+        "latest",
+        "military",
+        "strike",
+        "boat",
+        "accused",
+        "smuggling",
+        "drugs",
+        "caribbean",
+        "sea"
+      ],
+      "date": "2026-12-18T05:18:48.756Z"
+    },
     {
       "title": "AUSTRALIA INQUIRY CLEARS INTELLIGENCE AGENCIES OVER BONDI ATTACK",
       "normalizedTokens": [
@@ -7341,33 +7374,6 @@
         "china"
       ],
       "date": "2026-11-26T01:17:24.764Z"
-    },
-    {
-      "title": "HUAWEI CONVICTED OF TRADE SECRET THEFT BUT CLEARED OF RACKETEERING",
-      "normalizedTokens": [
-        "huawei",
-        "convicted",
-        "trade",
-        "secret",
-        "theft",
-        "cleared",
-        "racketeering"
-      ],
-      "date": "2026-11-26T00:21:10.169Z"
-    },
-    {
-      "title": "Huawei found guilty of stealing US trade secrets but acquitted of racketeering",
-      "normalizedTokens": [
-        "huawei",
-        "found",
-        "guilty",
-        "stealing",
-        "trade",
-        "secrets",
-        "acquitted",
-        "racketeering"
-      ],
-      "date": "2026-11-26T00:21:10.168Z"
     }
   ]
 }
