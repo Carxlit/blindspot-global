@@ -440,9 +440,35 @@
     "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
     "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzVndVeTF5QUdGV0FiRl94TDNKcUwxenkxQVItQTdhVElmSkExNUUtUDJpd01jWC0wSU5ZQk9ScGo1SGg4YUtKNE5VN1BzTHhBWkVqWGd2cVpNVkh3SVdlZjhzZmF2U3ItVHlwYi1QbnNvV3JWUzAzZXVBQQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5"
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5",
+    "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "DEADLY PERUVIAN MUDSLIDE EXPOSES ANDEAN INFRASTRUCTURE RESILIENCE DEFICITS",
+      "normalizedTokens": [
+        "deadly",
+        "peruvian",
+        "mudslide",
+        "exposes",
+        "andean",
+        "infrastructure",
+        "resilience",
+        "deficits"
+      ],
+      "date": "2026-12-19T01:59:40.973Z"
+    },
+    {
+      "title": "At least 21 killed by mudslide in Peruvian Andes",
+      "normalizedTokens": [
+        "least",
+        "killed",
+        "mudslide",
+        "peruvian",
+        "andes"
+      ],
+      "date": "2026-12-19T01:59:40.971Z"
+    },
     {
       "title": "NVIDIA FACES TRANSITION FROM AI EUPHORIA TO ANXIETY",
       "normalizedTokens": [
@@ -7353,31 +7379,6 @@
         "investigation"
       ],
       "date": "2026-11-26T12:16:23.531Z"
-    },
-    {
-      "title": "US TO HIKE TARIFFS ON MULTIPLE NATIONS OVER SUBSIDIZED FACTORIES",
-      "normalizedTokens": [
-        "hike",
-        "tariffs",
-        "multiple",
-        "nations",
-        "subsidized",
-        "factories"
-      ],
-      "date": "2026-11-26T11:22:18.619Z"
-    },
-    {
-      "title": "US to hike tariffs on China, EU, Brazil and others over subsidized factories",
-      "normalizedTokens": [
-        "hike",
-        "tariffs",
-        "china",
-        "brazil",
-        "others",
-        "subsidized",
-        "factories"
-      ],
-      "date": "2026-11-26T11:22:18.618Z"
     }
   ]
 }

@@ -1,9 +1,4 @@
 {
-  "6dfb0c79057248d0:p1tnc87ac": {
-    "relevant": true,
-    "reason": "The image depicts the aftermath of airstrikes in Yemen, showing individuals with a wounded child, directly illustrating the casualties mentioned in the headline and context.",
-    "at": "2026-11-08T05:01:23.902Z"
-  },
   "277e16e810b806c7:hdb774xgx": {
     "relevant": true,
     "reason": "The image shows severe destruction and debris inside a damaged military facility, directly illustrating the aftermath of the attack on the base.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image visually captures the contrast between AI euphoria (bright green tech and servers) and market anxiety/turbulence (red stock chart, stormy skies, and black oil waves), ali",
     "at": "2026-12-19T00:55:07.825Z"
+  },
+  "280a2ff53e67db58:1nvbej14u": {
+    "relevant": true,
+    "reason": "The image clearly shows people and police responding to the mudslide disaster in Peru, directly illustrating the aftermath and rescue efforts mentioned in the story.",
+    "at": "2026-12-19T01:59:36.920Z"
   }
 }
