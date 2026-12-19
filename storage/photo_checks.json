@@ -1,9 +1,4 @@
 {
-  "45d4a6ee4667420f:57gkf78k0": {
-    "relevant": true,
-    "reason": "The image visually represents cyberattacks on connected infrastructure and networks through a smart refrigerator displaying a hacker alert screen.",
-    "at": "2026-11-08T12:34:10.695Z"
-  },
   "297c84b3277cbdd5:t6wvutu65": {
     "relevant": true,
     "reason": "The diagram illustrates climate change drivers, climate system changes, and resulting global ecosystem impacts like warming, melting ice, and biodiversity loss.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image clearly depicts people wading through floodwaters in a street, directly illustrating severe flooding mentioned in the headline and context.",
     "at": "2026-12-19T06:02:32.736Z"
+  },
+  "26376fb350d7ebf0:gst4w9abo": {
+    "relevant": true,
+    "reason": "The image depicts the devastating wildfires in Chile that are the central subject of the news story.",
+    "at": "2026-12-19T06:17:12.539Z"
   }
 }

@@ -445,9 +445,40 @@
     "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2VE51R0RLWGNfenJ2TzhvNzVJUzk4N0l1WC1xLUl0bUdIWDBzZFRKdTBscWdJZGM3ZUd0Rzl3S1psQzY0VG8tVUZGX0F1bjA1UERBc0Zqa3RJTElCWlFNXzJJbVhjcDZzdC1IQU9SUHhGemxB?oc=5",
     "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf",
     "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-    "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador"
+    "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
+    "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "CHILEAN FIREFIGHTERS CONVICTED FOR MASSIVE 2024 FATAL BLAZES",
+      "normalizedTokens": [
+        "chilean",
+        "firefighters",
+        "convicted",
+        "massive",
+        "2024",
+        "fatal",
+        "blazes"
+      ],
+      "date": "2026-12-19T06:17:20.118Z"
+    },
+    {
+      "title": "Condenan a prisión a 7 bomberos y funcionarios forestales por los incendios que dejaron más de 130 muertos en Chile en 2024",
+      "normalizedTokens": [
+        "condenan",
+        "prision",
+        "bomberos",
+        "funcionarios",
+        "forestales",
+        "incendios",
+        "dejaron",
+        "130",
+        "muertos",
+        "chile",
+        "2024"
+      ],
+      "date": "2026-12-19T06:17:20.116Z"
+    },
     {
       "title": "DEADLY FLOODS TRIGGER NATIONAL EMERGENCY IN ECUADOR",
       "normalizedTokens": [
@@ -7359,30 +7390,6 @@
         "source"
       ],
       "date": "2026-11-27T02:43:05.927Z"
-    },
-    {
-      "title": "ASIA MACRO EXPOSURE SWINGS ON NVIDIA AI DOMINANCE",
-      "normalizedTokens": [
-        "asia",
-        "macro",
-        "exposure",
-        "swings",
-        "nvidia",
-        "dominance"
-      ],
-      "date": "2026-11-27T01:48:28.176Z"
-    },
-    {
-      "title": "Asia made a big AI bet on Nvidia. What happens now?",
-      "normalizedTokens": [
-        "asia",
-        "made",
-        "big",
-        "bet",
-        "nvidia",
-        "happens"
-      ],
-      "date": "2026-11-27T01:48:28.174Z"
     }
   ]
 }
