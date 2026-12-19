@@ -447,9 +447,38 @@
     "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
     "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador",
     "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5"
+    "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGFacUlLbUtvYmRhU2NlcHRyaDNobGd1dGRnU2EwYnhQTUVERlhPOEhTT2ZVUEJKSkxmb0pBelkyakMxdl9kanBTbHdmM0tMR3cza05MU3h3eXF5VnJuS1d1QXFUc25HU0U1YU9Id3g3VVBGcVZZQ0F2cFNjVzdGZFBOam0wNjlrR2VTdEJSb0h6bF9jby1jeFk0Y2FwRFVTUS1DcU9PaWxBUDE2?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "ECUADOR FLOODS TRIGGER ECONOMIC AND INFRASTRUCTURE STRAIN",
+      "normalizedTokens": [
+        "ecuador",
+        "floods",
+        "trigger",
+        "economic",
+        "infrastructure",
+        "strain"
+      ],
+      "date": "2026-12-19T23:06:04.640Z"
+    },
+    {
+      "title": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding",
+      "normalizedTokens": [
+        "ecuador",
+        "searches",
+        "missing",
+        "heavy",
+        "rains",
+        "turbocharged",
+        "nino",
+        "unleash",
+        "deadly",
+        "flooding"
+      ],
+      "date": "2026-12-19T23:06:04.634Z"
+    },
     {
       "title": "TRUMP ADMINISTRATION ADVANCES SEVEN BILLION DOLLAR ARMS TRANSFER TO ISRAEL",
       "normalizedTokens": [
@@ -7371,30 +7400,6 @@
         "media"
       ],
       "date": "2026-11-27T13:04:06.313Z"
-    },
-    {
-      "title": "UK GOVERNMENT RESILIENCE CAMPAIGN SHIFTS CRISIS RESPONSIBILITY TO CITIZENS",
-      "normalizedTokens": [
-        "government",
-        "resilience",
-        "campaign",
-        "shifts",
-        "crisis",
-        "responsibility",
-        "citizens"
-      ],
-      "date": "2026-11-27T11:06:31.818Z"
-    },
-    {
-      "title": "The British Government is Turning Everyone Into a Prepper",
-      "normalizedTokens": [
-        "british",
-        "government",
-        "turning",
-        "everyone",
-        "prepper"
-      ],
-      "date": "2026-11-27T11:06:31.816Z"
     }
   ]
 }

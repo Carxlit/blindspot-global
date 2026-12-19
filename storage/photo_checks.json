@@ -1,9 +1,4 @@
 {
-  "1fd008820086c20b:ge81xg49g": {
-    "relevant": true,
-    "reason": "The image clearly shows a large data center, which directly illustrates the AI infrastructure boom mentioned in the headline.",
-    "at": "2026-11-08T14:40:18.595Z"
-  },
   "6cce8ac5e6298092:5qfovc8c1": {
     "relevant": true,
     "reason": "The illustration visually represents an AI/email overload via robotic tentacles bursting out of a monitor to overwhelm a stressed worker, capturing the concept of an AI clog.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows U.S. senators speaking at a press conference, representing the lawmakers pushing back against foreign arms transfers.",
     "at": "2026-12-19T11:28:35.245Z"
+  },
+  "733a8d919b727c75:jasduuohv": {
+    "relevant": true,
+    "reason": "The image clearly depicts people wading through severe floodwaters in a flooded street, directly illustrating the Ecuador floods and the resulting infrastructure impact mentioned i",
+    "at": "2026-12-19T23:06:00.091Z"
   }
 }
