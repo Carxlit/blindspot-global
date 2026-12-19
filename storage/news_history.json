@@ -451,6 +451,36 @@
   ],
   "processedSignatures": [
     {
+      "title": "TRUMP ADMINISTRATION ADVANCES SEVEN BILLION DOLLAR ARMS TRANSFER TO ISRAEL",
+      "normalizedTokens": [
+        "trump",
+        "administration",
+        "advances",
+        "seven",
+        "billion",
+        "dollar",
+        "arms",
+        "transfer",
+        "israel"
+      ],
+      "date": "2026-12-19T13:37:25.287Z"
+    },
+    {
+      "title": "Trump administration moves to send Israel $7 billion in arms, NY Times reports",
+      "normalizedTokens": [
+        "trump",
+        "administration",
+        "moves",
+        "send",
+        "israel",
+        "billion",
+        "arms",
+        "times",
+        "reports"
+      ],
+      "date": "2026-12-19T13:37:25.285Z"
+    },
+    {
       "title": "MICROSOFT INTERNAL SECURITY SCAN TRIGGERS MAJOR AZURE OUTAGE",
       "normalizedTokens": [
         "microsoft",
@@ -7365,34 +7395,6 @@
         "prepper"
       ],
       "date": "2026-11-27T11:06:31.816Z"
-    },
-    {
-      "title": "TWO ITALIAN WORKERS KILLED IN IRANIAN DRONE STRIKE IN KUWAIT",
-      "normalizedTokens": [
-        "two",
-        "italian",
-        "workers",
-        "killed",
-        "iranian",
-        "drone",
-        "strike",
-        "kuwait"
-      ],
-      "date": "2026-11-27T11:02:28.755Z"
-    },
-    {
-      "title": "Two Italian workers killed in Iranian strike in Kuwait, source says",
-      "normalizedTokens": [
-        "two",
-        "italian",
-        "workers",
-        "killed",
-        "iranian",
-        "strike",
-        "kuwait",
-        "source"
-      ],
-      "date": "2026-11-27T11:02:28.753Z"
     }
   ]
 }

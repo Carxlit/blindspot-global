@@ -1,175 +1,5 @@
 [
   {
-    "id": "queue-1796518604245-lfwlb",
-    "news": {
-      "id": "2mtecxqee",
-      "originalUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJERGFtMkVESU1rUzBhSWJSU251NExlMVFXNGMzcTB4dVZHQWxjdTJhWWZLZk02NGliVVBIVDg5MTJ1T2NzMkNFWjMwdmREZjZkQzRrcTNsV05oTnBkWmR0bElXY0hPVFE0ZVRZRVlHNm5CX0NQUnJleTFJNmJDVlE5Qy1MNzhpZWdUWS04c3Z0QzhBUzQ3OWFlMm1lS0Vh?oc=5",
-      "originalTitle": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
-      "sourceName": "AP News",
-      "category": "GLOBAL ECONOMY",
-      "urgencyScore": 82,
-      "headline": "FEDERAL RESERVE HOLDS RATES STEADY AS INFLATION RISES",
-      "subHeadline": "The Federal Reserve updated its interest rate policy this week, maintaining benchmark interest rates as inflation reports reached a 3-year high alongside upcoming national home sales data.",
-      "blindSpotAngle": "While central bank rhetoric frames the rate pause as a cautious measure to tame persistent inflation, elevated rates combined with stagnant real estate volume trap wage earners in high-borrowing limbo. Monetary authorities are effectively prioritizing bank liquidity and yield stability over consumer housing affordability, shifting the burden of fiscal adjustment directly onto household balance sheets.",
-      "facebookPost": "The Federal Reserve has opted to hold interest rates steady as economic reports confirm inflation reaching a 3-year high alongside new data on home sales. Official narratives frame this pause as a necessary defense against persistent cost pressures.\n\nYet behind the central bank's cautious messaging lies a structural fracture: keeping benchmark rates elevated while residential inventory remains constrained suppresses real estate liquidity and excludes prospective buyers from homeownership. By insulating institutional balance sheets from abrupt rate adjustments, monetary policy forces debt-burdened households to bear the brunt of ongoing inflation.\n\nCan monetary policy effectively curb price pressures without destabilizing structural consumer housing access?\n\nSource: AP News\n\n#GlobalEconomy #Inflation #Blindspot",
-      "telegramPost": "<b>FEDERAL RESERVE HOLDS RATES STEADY AS INFLATION RISES</b>\n\n• <b>What happened:</b> The Federal Reserve updated its interest rate policy, maintaining benchmark rates as inflation reached a 3-year high.\n• <b>Why it matters:</b> Sticky consumer prices paired with high borrowing costs reveal that monetary policy is failing to lower living costs without paralyzing housing market activity.\n• <b>What is next:</b> Analysts will monitor upcoming home sales releases to evaluate whether prolonged elevated rates risk creating broader credit stress in consumer real estate.",
-      "linkedInPost": "The Federal Reserve's decision to hold interest rates steady following reports of inflation reaching a 3-year high highlights a core macroeconomic challenge. As upcoming home sales data reflects constrained transaction activity, monetary policymakers face restricted operational room between managing inflation indices and maintaining housing market turnover.\n\nFor enterprise risk leaders and financial institutions, this prolonged high-rate regime implies elevated capital costs, delayed corporate debt refinancing, and shifting consumer expenditure patterns. Strategic planning must adapt to structural inflation resistance rather than near-term monetary easing.\n\nSource: AP News\n\n#GlobalEconomy #Macroeconomics #Blindspot",
-      "blueskyPost": "The Fed holds interest rates steady as inflation hits a 3-year high. Elevated borrowing costs insulate institutional balance sheets while locking real buyers out of housing. #GlobalEconomy #Blindspot",
-      "copies": {
-        "facebook": "The Federal Reserve has opted to hold interest rates steady as economic reports confirm inflation reaching a 3-year high alongside new data on home sales. Official narratives frame this pause as a necessary defense against persistent cost pressures.\n\nYet behind the central bank's cautious messaging lies a structural fracture: keeping benchmark rates elevated while residential inventory remains constrained suppresses real estate liquidity and excludes prospective buyers from homeownership. By insulating institutional balance sheets from abrupt rate adjustments, monetary policy forces debt-burdened households to bear the brunt of ongoing inflation.\n\nCan monetary policy effectively curb price pressures without destabilizing structural consumer housing access?\n\n#GlobalEconomy #Inflation #Blindspot",
-        "telegram": "<b>FEDERAL RESERVE HOLDS RATES STEADY AS INFLATION RISES</b>\n\n• <b>What happened:</b> The Federal Reserve updated its interest rate policy, maintaining benchmark rates as inflation reached a 3-year high.\n• <b>Why it matters:</b> Sticky consumer prices paired with high borrowing costs reveal that monetary policy is failing to lower living costs without paralyzing housing market activity.\n• <b>What is next:</b> Analysts will monitor upcoming home sales releases to evaluate whether prolonged elevated rates risk creating broader credit stress in consumer real estate.",
-        "bluesky": "The Fed holds interest rates steady as inflation hits a 3-year high. Elevated borrowing costs insulate institutional balance sheets while locking real buyers out of housing. #GlobalEconomy #Blindspot",
-        "linkedIn": "The Federal Reserve's decision to hold interest rates steady following reports of inflation reaching a 3-year high highlights a core macroeconomic challenge. As upcoming home sales data reflects constrained transaction activity, monetary policymakers face restricted operational room between managing inflation indices and maintaining housing market turnover.\n\nFor enterprise risk leaders and financial institutions, this prolonged high-rate regime implies elevated capital costs, delayed corporate debt refinancing, and shifting consumer expenditure patterns. Strategic planning must adapt to structural inflation resistance rather than near-term monetary easing.\n\n#GlobalEconomy #Macroeconomics #Blindspot"
-      },
-      "article": {
-        "slug": "federal-reserve-maintains-interest-rates-inflation-lnml",
-        "title": "Federal Reserve Maintains Interest Rates as Inflation Hits 3-Year High",
-        "dek": "The Federal Reserve updated its monetary policy, holding benchmark interest rates unchanged amidst rising inflation figures. Beneath the official caution lies a deepening divide between financial stability and household economic pressures.",
-        "keyFacts": [
-          "The Federal Reserve updated its policy, choosing to hold benchmark interest rates steady.",
-          "Latest economic reporting confirmed consumer inflation reached a 3-year high.",
-          "The policy update coincides with upcoming releases of national home sales data."
-        ],
-        "sections": [
-          {
-            "heading": "What Happened",
-            "paragraphs": [
-              "According to reporting from AP News and ABC News, the Federal Reserve updated its interest rate policy by maintaining current benchmark rates. The central bank decision arrived alongside economic datasets demonstrating that consumer inflation has climbed to a 3-year high.",
-              "The policy update occurs in tandem with scheduled reports on domestic home sales, underscoring the tightrope central bankers are walking between controlling price growth and managing real estate volume."
-            ]
-          },
-          {
-            "heading": "The Context",
-            "paragraphs": [
-              "Financial markets had spent months anticipating eventual monetary easing to reduce pressure on mortgage holders and commercial credit lines. However, persistent price indices across primary consumer sectors have restricted the central bank's operational flexibility.",
-              "Elevated interest rates directly sustain high borrowing costs for mortgage products and consumer loans, leading to suppressed transaction numbers across the housing sector while preserving yields in debt markets."
-            ]
-          },
-          {
-            "heading": "The Blind Spot",
-            "paragraphs": [
-              "While mainstream commentary focuses on whether high interest rates will trigger a formal recession, the unexamined consequence is the unequal distribution of financial pressure. Prolonged high rates protect bank net interest margins and institutional bond returns, but they lock middle-income families into persistent rental cycles and higher credit service costs.",
-              "Furthermore, persistent inflation combined with slowing transaction volumes suggests that cost pressures stem from structural supply constraints and energy costs rather than excess demand, limiting the effectiveness of standard interest rate mechanics."
-            ]
-          },
-          {
-            "heading": "Winners and Losers",
-            "paragraphs": [
-              "Institutional investors holding high-yield sovereign paper and well-capitalized banking institutions benefit from sustained interest margins and safe yields.",
-              "Conversely, prospective home buyers, variable-rate debt holders, and credit-dependent small businesses absorb the primary burden through restricted capital access and high cost-of-living expenditures."
-            ]
-          },
-          {
-            "heading": "What to Watch",
-            "paragraphs": [
-              "Key variables to monitor include upcoming monthly home sales reports, core consumer price index adjustments, and shifting treasury yield spreads. Observers should track potential credit stress within regional financial institutions exposed to real estate debt."
-            ]
-          }
-        ],
-        "tags": [
-          "Federal Reserve",
-          "Interest Rates",
-          "Inflation",
-          "Macroeconomics",
-          "Housing Market",
-          "Monetary Policy"
-        ],
-        "sources": [
-          {
-            "name": "AP News",
-            "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEJERGFtMkVESU1rUzBhSWJSU251NExlMVFXNGMzcTB4dVZHQWxjdTJhWWZLZk02NGliVVBIVDg5MTJ1T2NzMkNFWjMwdmREZjZkQzRrcTNsV05oTnBkWmR0bElXY0hPVFE0ZVRZRVlHNm5CX0NQUnJleTFJNmJDVlE5Qy1MNzhpZWdUWS04c3Z0QzhBUzQ3OWFlMm1lS0Vh?oc=5"
-          },
-          {
-            "name": "Breaking News, Latest News and Videos",
-            "title": "Fed holds interest rates steady as inflation hits 3-year high - ABC News",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5"
-          },
-          {
-            "name": "Henry Herald",
-            "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
-            "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPMExJUGo0VFJWbmNBcEFsX2UxUnF6RTRJcWNmWXF4bTVxNjhYSGtMOFY0V2hBMkFTWmNkQ0V4VWdXb2ZvZEl0Z1VmYlhiYnl6NlcyVlZDWUhtS25yN2FuaF9sUEY5OHpvdndSbGpONkRORFlmRktoWUU0WVdXV0dFVzZROS1DTExrdVctbFdITVlpdDA1eGNmQUg3V3J1RFVaallKaDk5MXR6bWVtdnZfZWtKTURvZ0tTUjhCRV85dXpyV3B2TndOV3ZDRHpuNjJSVTVDRGUyTWJKbjNJVUdNSGNhOUhDSGtQVVo5ZDFzR3dDdEpvb0d3aVczRWgzNjVHWEsya2tTSGZvU3g0UGdTanFNV0FUUVFmbWN3?oc=5"
-          },
-          {
-            "name": "Cherokee Tribune",
-            "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
-            "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPU0RqbGRJOVRKZXdsWXhUV1RmY19OakYwS0JQUWRfYXhZTkl1NEhwcE12b0FvckJCY2I5a2J2aVk0UENJRHROekxwdmNnMmhvYzVhOGl1aERpY1F5OGpDb3FEQjh3RFMtcDFiWjhWWUZTcjdZVy1MTkJQdTFWSW9CMkd4M3V2VWxQYldrYjJYNHZIOFFtWWJLWkc3UzJpNHZMcHlVbGM4VDBGMmVINmY2bi1aRDJiZUxWQkhOekRDdjFHVGVsV1JyYXREY2djcWdQMzZKeEFfek5YVDZMMUQ2b0VjMFEzTS0zR2RHbjVGMnRsOWdGOFg3MTlCd1J5RmlNUDBOclpYOHViZGJuWTJteUpsTnRjdjE0cDJj?oc=5"
-          },
-          {
-            "name": "thedailystar.com",
-            "title": "The Federal Reserve updates its interest rate policy amid inflation and home sales reports this week",
-            "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNU1pxNTl6TWw2QS1fLW05bklsZGhLNlhXMUczQjhvc0RzWUFXRDE2dEdQYzQ0S0o3Z1JxRHFnOFlnZmZlMjdTTGtUTkUzQnBhVmQ5YlNZRFVJaGY2SWJtZnhsX0Y3VHFjc2JtRDlLc0p1SXF0U3QtR3FZRDR0bzdLdHF3UWh4akpienBHcU51UzJpNFBOMGV2ZG5TRkprNENEX3dKZWtoZjdtRnhCV1R6NkFTVThRMXdoekhDNFpfWVpqalJ1M1ZRYlVZWUFocHRhVF9NWklrSURIWTJ2V0NDQVh0TFFndWgtSnExaDctYXgzaHg5NkRhbVZKdUQ4S1hTN1dZLWFSODZ0SjNtV2cxcTdmWEZzVFE?oc=5"
-          }
-        ],
-        "wordCount": 321
-      },
-      "videoScript": {
-        "hook": "The Fed held interest rates steady while inflation reached a 3-year high.",
-        "beats": [
-          "Official reports frame the rate decision as a necessary measure to curb persistent consumer prices.",
-          "What nobody is talking about is how high rates protect bank margins while trapping prospective homebuyers.",
-          "Here is the catch, holding rates elevated forces everyday wage earners to absorb systemic cost pressures."
-        ],
-        "close": "Read the full macro analysis on our website at the link in bio."
-      },
-      "rawImageUrl": "https://i.abcnewsfe.com/a/a517a115-5364-4d6f-9e77-a1ceb8481719/kevin-warsh-5-gty-gmh-260617_1781722852827_hpMain_16x9.jpg?w=1600",
-      "sourceVideo": {
-        "provider": "youtube",
-        "id": "J6tmZs_rZdU",
-        "title": "Fed set to hike rates December 8 as inflation hits 3.8%",
-        "channel": "Imago Now",
-        "license": "cc-by"
-      },
-      "status": "published",
-      "createdAt": "2026-12-06T00:56:41.681Z",
-      "cardImageUrl": "/news-cards/news-2mtecxqee-1796518601682.jpg",
-      "reelCoverUrl": "/news-cards/news-2mtecxqee-1796518602470-cover.jpg",
-      "instagramCardUrl": "/news-cards/news-2mtecxqee-1796518603121-ig.jpg",
-      "articleUrl": "https://blindspotglobal.pages.dev/news/federal-reserve-maintains-interest-rates-inflation-lnml/",
-      "publishedAt": "2026-12-06T02:57:40.196Z"
-    },
-    "channels": {
-      "facebook": true,
-      "telegram": false,
-      "bluesky": false,
-      "linkedIn": false,
-      "instagram": true,
-      "facebookReel": true,
-      "mastodon": false,
-      "threads": false,
-      "youtube": true
-    },
-    "scheduledFor": "2026-12-06T02:57:15.374Z",
-    "status": "published",
-    "attempts": 1,
-    "maxAttempts": 3,
-    "createdAt": "2026-12-06T00:56:44.245Z",
-    "lastAttemptAt": "2026-12-06T02:57:30.796Z",
-    "results": {
-      "facebook": {
-        "success": true,
-        "postId": "122117219001539825",
-        "simulated": false
-      },
-      "instagram": {
-        "success": false,
-        "skipped": true,
-        "error": "Estrategia IG: límite diario de 5 Reels alcanzado"
-      },
-      "facebookReel": {
-        "success": false,
-        "skipped": true,
-        "error": "Reel no generado: no se pudo descargar el video libre: from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
-      },
-      "youtube": {
-        "success": false,
-        "skipped": true,
-        "error": "YouTube: tope diario de 3 Shorts alcanzado"
-      }
-    },
-    "publishedAt": "2026-12-06T02:57:40.196Z"
-  },
-  {
     "id": "queue-1796522188038-gdw3v",
     "news": {
       "id": "mklj9fszr",
@@ -24691,12 +24521,13 @@
         "title": "Trump Moves Nearly $7 Billion in Weapons to Israel, NYT Reports",
         "channel": "The Global Report "
       },
-      "status": "pending",
+      "status": "published",
       "createdAt": "2026-12-19T11:28:36.545Z",
       "cardImageUrl": "/news-cards/news-u9svmhgif-1797679716545.jpg",
       "reelCoverUrl": "/news-cards/news-u9svmhgif-1797679717161-cover.jpg",
       "instagramCardUrl": "/news-cards/news-u9svmhgif-1797679717712-ig.jpg",
-      "articleUrl": "https://blindspotglobal.pages.dev/news/trump-administration-advances-seven-billion-dollar-gapb/"
+      "articleUrl": "https://blindspotglobal.pages.dev/news/trump-administration-advances-seven-billion-dollar-gapb/",
+      "publishedAt": "2026-12-19T13:37:25.320Z"
     },
     "channels": {
       "facebook": true,
@@ -24710,10 +24541,34 @@
       "youtube": true
     },
     "scheduledFor": "2026-12-19T13:37:00.000Z",
-    "status": "queued",
-    "attempts": 0,
+    "status": "published",
+    "attempts": 1,
     "maxAttempts": 3,
-    "createdAt": "2026-12-19T11:28:38.872Z"
+    "createdAt": "2026-12-19T11:28:38.872Z",
+    "lastAttemptAt": "2026-12-19T13:37:15.297Z",
+    "results": {
+      "facebook": {
+        "success": true,
+        "postId": "122124086169539825",
+        "simulated": false
+      },
+      "instagram": {
+        "success": false,
+        "skipped": true,
+        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: solo post con imagen"
+      },
+      "youtube": {
+        "success": false,
+        "skipped": true,
+        "error": "YouTube: tope diario de 3 Shorts alcanzado"
+      }
+    },
+    "publishedAt": "2026-12-19T13:37:25.320Z"
   },
   {
     "id": "queue-1797683484229-mfdbm",
@@ -24858,6 +24713,152 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-19T12:31:24.229Z",
+    "igDeferred": true
+  },
+  {
+    "id": "queue-1797687445270-6oete",
+    "news": {
+      "id": "u9svmhgif",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
+      "originalTitle": "Trump administration moves to send Israel $7 billion in arms, NY Times reports",
+      "sourceName": "Reuters",
+      "category": "SECURITY & DEFENSE",
+      "urgencyScore": 86,
+      "headline": "TRUMP ADMINISTRATION ADVANCES SEVEN BILLION DOLLAR ARMS TRANSFER TO ISRAEL",
+      "subHeadline": "The Trump administration has initiated procedures to transfer $7 billion in weapons and military equipment to Israel, according to reporting by The New York Times. The move proceeds despite growing pushback from lawmakers seeking to limit foreign arms transfers.",
+      "blindSpotAngle": "While mainstream coverage focuses on diplomatic pushback, the strategic subtext is the deliberate bypass of congressional oversight to lock in long-term defense production. By pushing the $7 billion package through executive channels, the administration insulates major defense contractors from prospective legislative restrictions and guarantees long-term military hardware pipelines.",
+      "facebookPost": "The Washington defense establishment has initiated a $7 billion arms transfer to Israel, advancing major weapons packages into the pipeline. Official narratives position the transaction as routine bilateral security commitments intended to maintain regional military parity.\n\nBeneath the official framing lies deliberate maneuvering around growing congressional pushback. By pushing the $7 billion package through executive channels, the administration effectively binds future legislative oversight and guarantees long-term supply lines for defense contractors regardless of Capitol Hill resistance.\n\nDoes executive circumvention of foreign arms oversight undermine congressional authority, or is it a vital tool for strategic alliance continuity?\n\nSource: Reuters\n\n📖 Full analysis & sources in the first comment 👇\n\n#Defense #Geopolitics #Blindspot",
+      "telegramPost": "<b>TRUMP ADMINISTRATION ADVANCES SEVEN BILLION DOLLAR ARMS TRANSFER TO ISRAEL</b>\n\n• <b>What happened:</b> The Trump administration moved to process a $7 billion weapons package for Israel, according to reporting by The New York Times.\n• <b>Why it matters:</b> The transaction bypasses intensifying congressional pushback, cementing strategic military hardware transfers and insulating defense supply pipelines from legislative intervention.\n• <b>What is next:</b> Lawmakers may attempt procedural delays, but executive authorization channels leave minimal room for Capitol Hill to block the deliveries.",
+      "linkedInPost": "The executive branch's move to advance a $7 billion weapons package to Israel underscores the growing divergence between executive foreign policy execution and legislative oversight mechanisms. For major defense contractors and aerospace supply chains, the transfer provides guaranteed long-term order books, insulating production lines from domestic political volatility.\n\nHowever, the strategy of advancing major defense transfers despite explicit congressional pushback increases institutional friction on Capitol Hill. As executive privilege continues to streamline international arms agreements, risk models for sovereign defense procurement must factor in potential legislative retaliation against future defense appropriations and regulatory frameworks.\n\nSource: Reuters\n\nFull analysis: https://blindspotglobal.pages.dev/news/trump-administration-advances-seven-billion-dollar-gapb/\n\n#DefenseIndustry #Geopolitics #Blindspot",
+      "blueskyPost": "The White House moves $7 billion in weapons to Israel, bypassing Capitol Hill pushback and locking in defense supply chains. #Blindspot #Defense",
+      "copies": {
+        "facebook": "The Washington defense establishment has initiated a $7 billion arms transfer to Israel, advancing major weapons packages into the pipeline. Official narratives position the transaction as routine bilateral security commitments intended to maintain regional military parity.\n\nBeneath the official framing lies deliberate maneuvering around growing congressional pushback. By pushing the $7 billion package through executive channels, the administration effectively binds future legislative oversight and guarantees long-term supply lines for defense contractors regardless of Capitol Hill resistance.\n\nDoes executive circumvention of foreign arms oversight undermine congressional authority, or is it a vital tool for strategic alliance continuity? #Defense #Geopolitics #Blindspot",
+        "telegram": "<b>TRUMP ADMINISTRATION ADVANCES SEVEN BILLION DOLLAR ARMS TRANSFER TO ISRAEL</b>\n\n• <b>What happened:</b> The Trump administration moved to process a $7 billion weapons package for Israel, according to reporting by The New York Times.\n• <b>Why it matters:</b> The transaction bypasses intensifying congressional pushback, cementing strategic military hardware transfers and insulating defense supply pipelines from legislative intervention.\n• <b>What is next:</b> Lawmakers may attempt procedural delays, but executive authorization channels leave minimal room for Capitol Hill to block the deliveries.",
+        "bluesky": "The White House moves $7 billion in weapons to Israel, bypassing Capitol Hill pushback and locking in defense supply chains. #Blindspot #Defense",
+        "linkedIn": "The executive branch's move to advance a $7 billion weapons package to Israel underscores the growing divergence between executive foreign policy execution and legislative oversight mechanisms. For major defense contractors and aerospace supply chains, the transfer provides guaranteed long-term order books, insulating production lines from domestic political volatility.\n\nHowever, the strategy of advancing major defense transfers despite explicit congressional pushback increases institutional friction on Capitol Hill. As executive privilege continues to streamline international arms agreements, risk models for sovereign defense procurement must factor in potential legislative retaliation against future defense appropriations and regulatory frameworks. #DefenseIndustry #Geopolitics #Blindspot"
+      },
+      "article": {
+        "slug": "trump-administration-advances-seven-billion-dollar-gapb",
+        "title": "Trump Administration Advances Seven Billion Dollar Israel Arms Transfer Amid Congressional Pushback",
+        "dek": "The White House is processing major arms transfers to Israel despite growing friction with lawmakers on Capitol Hill. The transaction secures long-term military supplies while bypassing potential legislative blockades.",
+        "keyFacts": [
+          "The Trump administration initiated procedures to send $7 billion in military hardware to Israel, according to reporting initially published by The New York Times.",
+          "The move comes despite explicit pushback from members of Congress seeking greater oversight of arms transfers.",
+          "Reporting was corroborated across multiple international news outlets, including Reuters, Al-Monitor, and The Jerusalem Post."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "According to reporting published by The New York Times and corroborated by Reuters, the Trump administration has taken concrete steps to execute a major $7 billion arms transaction with Israel. The initiative encompasses substantial packages of advanced weaponry and defense material designed to reinforce Israel's military inventory.",
+              "The timing of the authorization signals an aggressive push by the executive branch to complete foreign military sales while procedural pathways remain open. Sources familiar with the internal process indicate that foreign policy officials are moving the paperwork through administrative channels to finalize contractual agreements with defense manufacturers."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The announcement arrives amidst a fraught political climate in Washington, where foreign military assistance has become a flashpoint between the executive branch and lawmakers. Capitol Hill has seen rising scrutiny over executive authority regarding foreign weapons transfers, with several key representatives and senators advocating for stricter oversight mechanisms.",
+              "Despite these legislative warning shots, the administration has consistently maintained that long-term security commitments to strategic allies must take precedence over domestic political debates. Previous arms sales to the region have faced similar legislative hurdles, but executive fast-tracking mechanisms have repeatedly allowed major defense transfers to proceed unhindered."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While mainstream coverage focuses on diplomatic friction between Washington and Capitol Hill, the underlying structural reality is the institutional lock-in of multi-year defense production schedules. By expediting a $7 billion procurement order, the administration effectively insulates prime defense contractors from prospective legislative budget cuts or arms embargo proposals in upcoming legislative sessions.",
+              "Furthermore, executing large-scale transfers via executive discretion creates a precedent that incrementally dilutes congressional control over foreign policy. Once weapons contracts are finalized and financial obligations are committed to industrial suppliers, legislative efforts to reverse or condition arms flows become virtually impossible to enforce without incurring severe legal and financial penalties."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "The primary immediate beneficiary of this maneuver is the Israeli defense structure, which receives guaranteed access to advanced American munitions and technical support, bolstering regional deterrence. American defense contractors also secure substantial multi-billion-dollar backlog orders, stabilizing production capacity and supply chains across defense manufacturing hubs.",
+              "Conversely, the primary loser is congressional authority. Lawmakers seeking to assert statutory oversight under the Arms Export Control Act find their institutional leverage neutralized by executive maneuvers. Additionally, regional state actors opposing Israeli military expansion face a further shift in the strategic balance of power."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "In the coming weeks, attention will center on whether opposing members of Congress introduce joint resolutions of disapproval or attempt to attach restrictive amendments to upcoming defense appropriations bills. While such legislative maneuvers face formidable procedural hurdles and veto threats, they will test the cohesion of congressional opposition.",
+              "Observers should also monitor defense industrial procurement filings to identify the specific missile, aviation, or artillery systems included in the $7 billion package. The breakdown of specific hardware will indicate whether the transfer is aimed at immediate replenishment or long-term structural modernization."
+            ]
+          }
+        ],
+        "tags": [
+          "Israel",
+          "United States",
+          "Arms Sales",
+          "Defense Industry",
+          "Congress",
+          "Foreign Policy"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "title": "Trump administration moves to send Israel $7 billion in arms, NY Times reports",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5"
+          },
+          {
+            "name": "Al-Monitor",
+            "title": "Trump administration moved to send $7 billion in arms to Israel, NY Times reports",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGxvWmQ4Mm9pSmhuTTVSSXN6YkEtRkFUOW1neUh5WVNXNjZHZWlzQ3I5MEpxT2lvempsMDFkU2gycnJhVXlkeFA0b19aUE9xN0dTVHl6cVI4bmZSTDYwMzQ0VzE0eTk2UU5tYTczaTZQdnhYLUxtbklXc2xtSkdVVUd3TldqVlF3bU1zdFluNFdsbUhaUmtCTS03bnoyaVFtMVp1NlBrT2lhbjh4b2pOLS05MVBUQQ?oc=5"
+          },
+          {
+            "name": "The Jerusalem Post",
+            "title": "Trump admin. moves to send Israel $7 billion in arms despite congressional pushback - report",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nd3FqSFJPcHp6WXF0NmR6cXVlMi1qRWxjVUtWNEs0TG9hdnJBVnl4a3B6NFdoUkFJOXltNG1Jank0WHJNOHlNcEhtcDNFU2VFZkZINXprR2hPeV9CRnVV?oc=5"
+          },
+          {
+            "name": "Fresno Bee",
+            "title": "Trump administration moves to send Israel $7 billion in arms, NY Times reports",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0VDY5MmdmbmstOHFETFZrSG1na1oyOXl1ZEhUQVRzUDJFcEx6czAyZ3d0eTFQOS1EUk9jYi0zU2Rsb2U5ZW5wTWUwa1dEYlpjdXFrTnRwVHVGQzE2ZTc4aWNDOEVzVEZvX3RVX3JUZVVVN3plbXQ5UnNuaw?oc=5"
+          },
+          {
+            "name": "BusinessLine",
+            "title": "Trump administration moves to send $7 billion in arms to Israel",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPR3EzdV9IT0EyUE1rRW9NOUdGQUJLdmhpVFREWDJzdnRUNktvRC1hUDNWNHAzd0Y3R3ZDQ18yczFqdTdkVUJjRlVKbnItU2dpOWN4VWh5Ykc3UmhtbDhYdTh6U2tOWENtME5fWFNiYkxrZWgzUVNscTh5RXk3d3Bvc2pYcWVXak43eHU1YlVjb1VuQ3ExMDhzYUJYUzJRTk1KQlJsa3pudVdtUHdxODRYYkJ3eGFVUVJfNlZvc2o4cTgxR3ZWS2ZuZDVB0gHQAUFVX3lxTE8zenlVR0hHUUh2WG1lczFqd3Zndmd4QXJIQXZHRWx2Zm9YQU9FNW1hbkd2b1lwM01KUnVpNDktZkFOMlZIT0gtZDZWR2ZjbkNyMnF1MjdKa205cHJlX19sVFRsS3R6UnBYV2FjbUpOV0F6cjFfN3paLXlLc29ESUltVUpLTURzOUxsRnhJMFA0TGM0MUZZMkhfRTYwNmNpc2l4REdrYVVfbmRpa3htY1VxdHJGc3dXN1ROZmRTMUVXOW5OQlJwQTdTb29ScXFkaEs?oc=5"
+          }
+        ],
+        "wordCount": 503
+      },
+      "videoScript": {
+        "hook": "Washington is quietly fast-tracking a massive weapons deal despite fierce opposition in Congress.",
+        "beats": [
+          "The administration moved to send $7 billion in arms to Israel, according to major news reports.",
+          "Lawmakers on Capitol Hill have tried to slow down major foreign weapons transfers.",
+          "Here is the catch: pushing the deal through executive channels locks in defense supply chains before Congress can act."
+        ],
+        "close": "Read our full breakdown of the $7 billion arms transfer at the link in bio."
+      },
+      "rawImageUrl": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-19T023541Z_1_LYNXNPEMBI02A_RTROPTP_3_UKRAINE-CRISIS-USA-CONGRESS.JPG?h=c9f93661&itok=csKJi6nQ",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "rXlOAcolPdY",
+        "title": "Trump Moves Nearly $7 Billion in Weapons to Israel, NYT Reports",
+        "channel": "The Global Report "
+      },
+      "status": "pending",
+      "createdAt": "2026-12-19T11:28:36.545Z",
+      "cardImageUrl": "/news-cards/news-u9svmhgif-1797679716545.jpg",
+      "reelCoverUrl": "/news-cards/news-u9svmhgif-1797679717161-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-u9svmhgif-1797679717712-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/trump-administration-advances-seven-billion-dollar-gapb/"
+    },
+    "channels": {
+      "facebook": false,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": false,
+      "mastodon": false,
+      "threads": false,
+      "youtube": false
+    },
+    "scheduledFor": "2026-12-19T23:00:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-19T13:37:25.270Z",
     "igDeferred": true
   }
 ]
