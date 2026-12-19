@@ -444,9 +444,34 @@
     "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2VE51R0RLWGNfenJ2TzhvNzVJUzk4N0l1WC1xLUl0bUdIWDBzZFRKdTBscWdJZGM3ZUd0Rzl3S1psQzY0VG8tVUZGX0F1bjA1UERBc0Zqa3RJTElCWlFNXzJJbVhjcDZzdC1IQU9SUHhGemxB?oc=5",
     "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf",
-    "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+    "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+    "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador"
   ],
   "processedSignatures": [
+    {
+      "title": "DEADLY FLOODS TRIGGER NATIONAL EMERGENCY IN ECUADOR",
+      "normalizedTokens": [
+        "deadly",
+        "floods",
+        "trigger",
+        "national",
+        "emergency",
+        "ecuador"
+      ],
+      "date": "2026-12-19T06:02:37.449Z"
+    },
+    {
+      "title": "Several dead and many missing after floods in Ecuador",
+      "normalizedTokens": [
+        "several",
+        "dead",
+        "many",
+        "missing",
+        "floods",
+        "ecuador"
+      ],
+      "date": "2026-12-19T06:02:37.446Z"
+    },
     {
       "title": "HISTORIC EL NIÑO DEVASTATES LATIN AMERICA AS CASUALTIES MOUNT",
       "normalizedTokens": [
@@ -7358,32 +7383,6 @@
         "happens"
       ],
       "date": "2026-11-27T01:48:28.174Z"
-    },
-    {
-      "title": "DIGITAL PUBLISHERS PIVOT TO AFFILIATE REVENUE IN EARLY DISCOUNT BLITZ",
-      "normalizedTokens": [
-        "digital",
-        "publishers",
-        "pivot",
-        "affiliate",
-        "revenue",
-        "early",
-        "discount",
-        "blitz"
-      ],
-      "date": "2026-11-27T00:53:20.067Z"
-    },
-    {
-      "title": "The best Black Friday deals we’ve already found",
-      "normalizedTokens": [
-        "best",
-        "black",
-        "friday",
-        "deals",
-        "already",
-        "found"
-      ],
-      "date": "2026-11-27T00:53:20.064Z"
     }
   ]
 }

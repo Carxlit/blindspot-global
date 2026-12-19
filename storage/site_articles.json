@@ -1,5 +1,105 @@
 [
   {
+    "slug": "severe-floods-missing-persons-expose-structural-hfh8",
+    "path": "news/severe-floods-missing-persons-expose-structural-hfh8/",
+    "title": "Severe floods and missing persons expose structural vulnerabilities in Ecuador",
+    "headline": "DEADLY FLOODS TRIGGER NATIONAL EMERGENCY IN ECUADOR",
+    "dek": "At least 11 people have died and 12 are missing after floods in western Ecuador, forcing a presidential emergency declaration. The disaster reveals deep systemic failures in regional infrastructure planning.",
+    "category": "GEOPOLITICS",
+    "sourceName": "France 24",
+    "image": "img/severe-floods-missing-persons-expose-structural-hfh8.jpg",
+    "photo": "img/severe-floods-missing-persons-expose-structural-hfh8-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "QPi3aLTpeFY",
+      "title": "8 dead in Ecuador! 14 missing after El Niño rains in Manabí",
+      "channel": "Mundo al Día"
+    },
+    "publishedAt": "2026-12-19T06:02:37.222Z",
+    "article": {
+      "slug": "severe-floods-missing-persons-expose-structural-hfh8",
+      "title": "Severe floods and missing persons expose structural vulnerabilities in Ecuador",
+      "dek": "At least 11 people have died and 12 are missing after floods in western Ecuador, forcing a presidential emergency declaration. The disaster reveals deep systemic failures in regional infrastructure planning.",
+      "keyFacts": [
+        "At least 11 people have died following severe floods in western Ecuador.",
+        "About 12 people remain missing, according to rescue workers.",
+        "The intense downpour prompted the president of Ecuador to declare a national state of emergency."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to reports from France 24 and corroborated by international outlets, severe floods struck western Ecuador following intense downpours. Rescue workers confirmed that at least 11 people have lost their lives, while approximately 12 individuals remain missing.",
+            "The scale of the disaster prompted the country's president to enact a national state of emergency, deploying federal resources to manage rescue and relief operations in the worst-hit provinces."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The Andean and coastal regions of South America remain highly susceptible to extreme weather patterns. Recent regional events, including a separate mudslide in the Peruvian Andes that killed at least 21 people according to BBC reports, underscore a broader seasonal vulnerability across the continent.",
+            "Ecuadorian authorities have struggled with seasonal heavy rains that consistently test the limits of regional drainage systems and rural settlement patterns."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Mainstream coverage tends to frame these events strictly as unpredictable natural tragedies, overlooking the second-order governance failures at play. Relying on emergency decrees allows administrations to bypass long-term preventative planning.",
+            "Without sustained fiscal investment in modern watershed management and resilient urban infrastructure, each successive wet season guarantees a repeat of the same humanitarian and economic losses."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "In the immediate aftermath, centralized executive power expands as the state utilizes emergency decree authorities to bypass standard bureaucratic and legislative oversight. Conversely, local municipal governments and rural communities absorb the physical and economic costs.",
+            "Taxpayers and displaced families bear the ultimate burden of cyclical reconstruction without seeing a proportional increase in permanent infrastructural safeguards."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Observers should monitor the allocation of emergency funds following the presidential decree to determine whether resources reach grassroots mitigation projects or merely cover temporary relief. International aid flows and regional climate adaptation strategies will serve as key indicators of future resilience."
+          ]
+        }
+      ],
+      "tags": [
+        "Ecuador",
+        "Geopolitics",
+        "Floods",
+        "Emergency",
+        "Infrastructure"
+      ],
+      "sources": [
+        {
+          "name": "France 24",
+          "title": "Several dead and many missing after floods in Ecuador",
+          "url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador"
+        },
+        {
+          "name": "The New Indian Express",
+          "title": "Powerful floods leave 11 dead, 12 missing in Ecuador",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQLU9LZ0Z1Smh1aFV0bHkzdVBDc1dHYlpFQjBMUUZDLXBLNG0yaHFNVGdaRUtkQzBod1F6cF9Ea3VZdXAtME8zNko3cXdGTjh6U1hVMENwTVhGY1pCSlM1U0kyYXc5dGNxcDhPNEpVWmQtZXVYUGU3WEtTd1Z6SGxrN0NDWlRVVE5vWUFUTTQ5a1dJaWUyVks5QWRVZG5zbzhDZEtnNNIBsgFBVV95cUxOS0cwSHlEdkEyZl9vM2VOX3VXNVBYUThuTEE2VGdtaTZhODQxcVpQT0VrQ0JzVzcxNVZzd2JtSG13cFllSUVGMHNsWlZZYnZpOWZIQXdtcG1zZmZ3cTZveUxCMUJUUUNqc0piUFJyNThkdjdOaTBKbGR4YXktVVBvQzB2M3lGV2JiMlgyOGNUMGQyUHBRbXBlNUlNQ21WWDN3NjVGRzRYZEc4eHdXRmVBSlpB?oc=5"
+        },
+        {
+          "name": "Daily Sun",
+          "title": "Powerful floods leave nine dead, 12 missing in Ecuador",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWTJXZDRDWXc4ZXNTU0ZqcmNfVmdTcWRHVnNOV2drakttQ3ZIbHJIQU4zYm9pWXhtRWwxM2Y4Q0ZKZVBTZElzVjA2QjMtVW9GQ3lhYk1heGFxSnhoZW1UZVo1VFhVTl90NGs3eGw3d21abHczQ09XeTNSUEpyZXZROEZZRTBHSzhNRElCNDlCUEVkc1NBSXE4?oc=5"
+        },
+        {
+          "name": "BBC",
+          "title": "At least 21 killed by mudslide in Peruvian Andes",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YUzF0UzRKekM1VHprbXpvc00tTHFtWVZJZTV0eTEwSFNlVWtxbGtIWDAwYUt3Qm1SQTJHdEVIeHJxX1d3UHlZMVhVYWI1UjhxOEtVLUZhOHhrVEk?oc=5"
+        },
+        {
+          "name": "Kuwait Times",
+          "title": "Floods leave 11 dead, 12 missing in Ecuador",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcTdkMnl2QVVyWm1OcndoOE04RFhtdVhqSlN2NWpud3VTTFZHei1qRk8yQzdPOHNnY29vWTRTT3NJWnBzXy16UXBmTlF2dzFMZWNRZm5BakxMenQxSFZpMEoydjNMMzhyWGxjZG5sZGw4cF9ObXJBX2JKcjFnLTBOZ0V5NHZCekt0V21BTUNlNjLSAZQBQVVfeXFMUHV4eXJDSUhhM0tnVy13S0pUUlpmZ0Q4akpyNXI1N1FVQUd0OEFQNnpkSTZEUjBlVXFrcHZrc19YbjFwbWItM1Jray1SeUQ1VGpZNkNsUUdJWThSYnJIMGMyY01OTWNqaDcyZDNMenIxaHNWNG93WmtsOFh2cGNlZmtKR01fRFVFdm8wN1ZvQ1NmakZnRg?oc=5"
+        }
+      ],
+      "wordCount": 313
+    },
+    "blindSpot": "While media coverage focuses solely on the immediate humanitarian toll and rescue operations, the recurring climate disasters expose severe structural vulnerabilities in municipal infrastructure and emergency preparedness that successive governments have repeatedly underfunded."
+  },
+  {
     "slug": "historic-el-nino-unleashes-deadly-mudslides-0at8",
     "path": "news/historic-el-nino-unleashes-deadly-mudslides-0at8/",
     "title": "Historic El Niño unleashes deadly mudslides and mass displacement across South America",

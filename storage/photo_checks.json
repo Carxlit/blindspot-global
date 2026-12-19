@@ -1,9 +1,4 @@
 {
-  "445029612c2f5267:e0sjjoe0p": {
-    "relevant": true,
-    "reason": "The image clearly depicts Donald Trump and Dana White together at a presidential balcony, featuring the two key figures named in the main headline.",
-    "at": "2026-11-08T11:28:08.212Z"
-  },
   "45d4a6ee4667420f:57gkf78k0": {
     "relevant": true,
     "reason": "The image visually represents cyberattacks on connected infrastructure and networks through a smart refrigerator displaying a hacker alert screen.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows a landslide in the Peruvian Andes, which directly illustrates the severe weather and casualties mentioned in the context summary and headline.",
     "at": "2026-12-19T05:46:44.847Z"
+  },
+  "633b93ac729f426c:mjpgv2eol": {
+    "relevant": true,
+    "reason": "The image clearly depicts people wading through floodwaters in a street, directly illustrating severe flooding mentioned in the headline and context.",
+    "at": "2026-12-19T06:02:32.736Z"
   }
 }
