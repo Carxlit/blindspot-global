@@ -1,5 +1,108 @@
 [
   {
+    "slug": "new-york-subway-killing-exposes-deep-rife",
+    "path": "news/new-york-subway-killing-exposes-deep-rife/",
+    "title": "New York subway killing exposes deep fractures in juvenile justice laws",
+    "headline": "NEW YORK SUBWAY KILLING EXPOSES JUVENILE JUSTICE CRACK",
+    "dek": "The funeral of Liang Jiecai has intensified political pressure for tougher juvenile sentencing, laying bare the tension between public outrage and statutory rehabilitation limits.",
+    "category": "POWER & SOCIETY",
+    "sourceName": "DW News",
+    "image": "img/new-york-subway-killing-exposes-deep-rife.jpg",
+    "photo": "img/new-york-subway-killing-exposes-deep-rife-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "5pvuCnmUMzI",
+      "title": "The Brutal Killing of Jacky Liang (Community Matters)",
+      "channel": "ThinkTech Hawaii",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-19T05:17:07.201Z",
+    "article": {
+      "slug": "new-york-subway-killing-exposes-deep-rife",
+      "title": "New York subway killing exposes deep fractures in juvenile justice laws",
+      "dek": "The funeral of Liang Jiecai has intensified political pressure for tougher juvenile sentencing, laying bare the tension between public outrage and statutory rehabilitation limits.",
+      "keyFacts": [
+        "Liang Jiecai, a 42-year-old chef and Chinese citizen, died after being beaten on a Brooklyn subway platform on November 25.",
+        "A 17-year-old suspect is being tried as an adult for second-degree murder and manslaughter, having pleaded not guilty.",
+        "A 15-year-old female suspect was released by a Brooklyn judge on Thursday pending trial.",
+        "A younger male suspect, aged 12 at the time of the attack, could initially face 18 months in detention if convicted.",
+        "New York City Mayor Zohran Mamdani and Governor Kathy Hochul attended the funeral on Friday alongside hundreds of mourners."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Hundreds of mourners gathered on Friday for the funeral of Liang Jiecai, a 42-year-old cook who died after being fatally beaten by teenagers on a subway platform in New York City. Liang, who immigrated to the United States from China in 2022, was attacked on the evening of November 25 while returning home from work on a Brooklyn subway train.",
+            "According to video footage cited in reports, Liang was punched and kicked during an altercation instigated by a trio of teenagers. The incident has left behind his wife and an 11-year-old son, while triggering widespread grief and anger within the local community."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The killing quickly escalated beyond a localized violent crime, igniting protests and renewed calls for tougher juvenile sentencing laws, improved public safety, and greater protection against anti-Asian violence. High-profile political figures, including New York City Mayor Zohran Mamdani and New York Governor Kathy Hochul, attended the funeral service in Brooklyn.",
+            "Mamdani paid tribute to Liang's dedication to the city, while Hochul pledged concrete measures to improve subway safety, including an increased police presence and additional surveillance cameras on trains. Legal proceedings for the three suspects have diverged sharply, reflecting the complexities of the state's judicial system."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While official responses focus on visible security enhancements like cameras and patrols, the structural friction lies in the starkly different legal trajectories of the suspects. A 17-year-old suspect is being tried as an adult for second-degree murder and manslaughter, whereas two younger suspects—aged 15 and 12 at the time—are being prosecuted within the family court system.",
+            "The release of the 15-year-old girl by a Brooklyn judge pending trial prompted immediate pushback from the victim's family and supporters demanding legislative change. This divide highlights the inherent clash between public demands for retributive justice and a legal framework legally engineered around juvenile rehabilitation."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Elected officials and law enforcement agencies emerge with heightened mandates to expand surveillance and police deployment across public transit networks, capturing immediate political capital from public anxiety. Conversely, the family and advocacy groups demanding sweeping statutory changes face steep hurdles against entrenched legal protections for minors.",
+            "The juvenile defendants and their families navigate an unpredictable judicial glare, caught between intense public scrutiny and the confidentiality provisions of family court proceedings."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Observers should monitor upcoming legislative sessions in Albany for concrete proposals to amend juvenile offender statutes. Additionally, the progression of the adult trial for the 17-year-old suspect and the family court rulings for the younger co-defendants will set critical precedents for how municipal authorities handle violent youth crime moving forward."
+          ]
+        }
+      ],
+      "tags": [
+        "JuvenileJustice",
+        "NewYorkCity",
+        "PublicSafety",
+        "SubwayAttack",
+        "LegalReform"
+      ],
+      "sources": [
+        {
+          "name": "DW News",
+          "title": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
+          "url": "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Live Updates: Mamdani and Hochul Attend Jacky Liang’s Funeral in Brooklyn",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16QnRTLXVudDdEeXdSSkpMZ0x0RlNqWE9QWkZ1X2VYSzgxcEpHNXpxclRONlpfVk4tb3FHUl85MlNHNVVPOU9vdGxIaG1mRlY5eEtaeDdPZk5iaEVsRzdrdTlBNUlqOGkwcHc3MEZBMHJSNHNiUEVv?oc=5"
+        },
+        {
+          "name": "DW.com",
+          "title": "NYC subway killing: Mamdani and Hochul at funeral as Jacky Liang's family demands tougher juvenile laws",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR0JLYTdqVWRQZVhHdklWRk9WM01xRllPbWZnRC1oSVE4RHFPQkEwREh5aFN5aUo4Uk1kVkxPNFZITHpCUWtfZURYN01qbXlGVC1objkxb0hSUTdaLVJHVlJiajBjYm1aalllRUFxVUJ4alZLSFd6dlJHT1hFVWFwdVFiSnNrTlFkY1REbEZLSl8tVXNsNkdhS09NbUJqbjBpaS1n0gGjAUFVX3lxTE1vYzg2eW5DaGVIU2ZHLS1mQ2VwWkpTcVMtcVg0VjRvY0hkcURWNG04U2dNTDZqcURyQUZmb05HRmNFWV8tSkZWdElXUVdUYlRjRzlOTFRZekRESXlkUFIyT1pYdDVWcU8yQy1PbThzanpFR29UVURQS24zc1g0Zkl4NmwzYXhNSXp1T05NdWRKbWdmUV9pTEpsWWNyeDVETFVoZWc?oc=5"
+        },
+        {
+          "name": "BBC",
+          "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5REkyR0piNi1VLXJzUGwyWG8xbXk1VmhXeUswcjVfZFY4ajNDVWRYYlVUeWJmSGdOc0g4TDdPXzladWZoeTZGaC1pWjJWaGRwUXhTakxfZkVIc0E?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "15-year-old suspect in Liang ‘Jacky’ Jie Cai’s fatal beating is released",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTEtGemF5cnN2ZG03cy1ndmktUHY1NkFJTURHN011LTFuVVRXZm9JUkhFd2IwYUo4V01uVjAtMTRJckJEanBNLXcyVVVQNERJRUtBQ2F3QWQ2VVd1anZJVFpvcjJ0bWthQjFObVphc1F3Nl9qQmlhV2dMQTlRUG9QdTdKWUtGMlZfU19lUFdDSjVfeHhVekJvRVhrbkU0X0xjdGF1S3J3?oc=5"
+        }
+      ],
+      "wordCount": 443
+    },
+    "blindSpot": "While mainstream coverage fixates on the grief and political posturing at the funeral, the structural friction lies in the collision between rising demands for retributive public safety and a juvenile justice framework legally mandated to prioritize rehabilitation over extended detention."
+  },
+  {
     "slug": "unpacking-internal-software-flaw-sparked-recent-6b6j",
     "path": "news/unpacking-internal-software-flaw-sparked-recent-6b6j/",
     "title": "Unpacking the internal software flaw that sparked the recent Azure cloud outage",

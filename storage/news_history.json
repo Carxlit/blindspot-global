@@ -442,9 +442,39 @@
     "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzVndVeTF5QUdGV0FiRl94TDNKcUwxenkxQVItQTdhVElmSkExNUUtUDJpd01jWC0wSU5ZQk9ScGo1SGg4YUtKNE5VN1BzTHhBWkVqWGd2cVpNVkh3SVdlZjhzZmF2U3ItVHlwYi1QbnNvV3JWUzAzZXVBQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5",
     "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2VE51R0RLWGNfenJ2TzhvNzVJUzk4N0l1WC1xLUl0bUdIWDBzZFRKdTBscWdJZGM3ZUd0Rzl3S1psQzY0VG8tVUZGX0F1bjA1UERBc0Zqa3RJTElCWlFNXzJJbVhjcDZzdC1IQU9SUHhGemxB?oc=5"
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2VE51R0RLWGNfenJ2TzhvNzVJUzk4N0l1WC1xLUl0bUdIWDBzZFRKdTBscWdJZGM3ZUd0Rzl3S1psQzY0VG8tVUZGX0F1bjA1UERBc0Zqa3RJTElCWlFNXzJJbVhjcDZzdC1IQU9SUHhGemxB?oc=5",
+    "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "NEW YORK SUBWAY KILLING EXPOSES JUVENILE JUSTICE CRACK",
+      "normalizedTokens": [
+        "york",
+        "subway",
+        "killing",
+        "exposes",
+        "juvenile",
+        "justice",
+        "crack"
+      ],
+      "date": "2026-12-19T05:17:07.393Z"
+    },
+    {
+      "title": "NYC subway killing: Jacky Liang's family demands tougher juvenile laws",
+      "normalizedTokens": [
+        "nyc",
+        "subway",
+        "killing",
+        "jacky",
+        "liang",
+        "family",
+        "demands",
+        "tougher",
+        "juvenile",
+        "laws"
+      ],
+      "date": "2026-12-19T05:17:07.391Z"
+    },
     {
       "title": "MICROSOFT INTERNAL SECURITY SCAN TRIGGERS MAJOR AZURE OUTAGE",
       "normalizedTokens": [
@@ -7355,33 +7385,6 @@
         "overture"
       ],
       "date": "2026-11-26T23:52:40.140Z"
-    },
-    {
-      "title": "ALTRIA EXPLORES TAKEOVER OF UK RIVAL IMPERIAL BRANDS",
-      "normalizedTokens": [
-        "altria",
-        "explores",
-        "takeover",
-        "rival",
-        "imperial",
-        "brands"
-      ],
-      "date": "2026-11-26T23:04:25.448Z"
-    },
-    {
-      "title": "US Marlboro maker Altria explores Imperial cash bid, possible carve-up",
-      "normalizedTokens": [
-        "marlboro",
-        "maker",
-        "altria",
-        "explores",
-        "imperial",
-        "cash",
-        "bid",
-        "possible",
-        "carve"
-      ],
-      "date": "2026-11-26T23:04:25.446Z"
     }
   ]
 }

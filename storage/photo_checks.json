@@ -1,9 +1,4 @@
 {
-  "5f3e791ccb0a02c5:995ifrvnm": {
-    "relevant": true,
-    "reason": "The image shows emergency services, including a fire truck and police vehicles, at the scene of the incident in Krakow's historic area, directly illustrating the aftermath of the a",
-    "at": "2026-11-08T05:31:27.132Z"
-  },
   "ac718f5f933e7319:pe6ze2640": {
     "relevant": true,
     "reason": "Shows emergency response vehicles and personnel mobilized after the earthquake described in the context.",
@@ -2498,5 +2493,10 @@
     "relevant": false,
     "reason": "The image depicts a cartoon illustration about a cloud service outage and high costs caused by a retry bug, not Microsoft's specific internal security scan or Azure outage.",
     "at": "2026-12-19T03:00:19.599Z"
+  },
+  "8e72e07d78b46f26:kpowxuo2m": {
+    "relevant": true,
+    "reason": "The image depicts the funeral portrait and banner for Liang Jiecai, the victim of the New York subway killing central to the story.",
+    "at": "2026-12-19T05:17:05.205Z"
   }
 }
