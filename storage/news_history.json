@@ -441,9 +441,36 @@
     "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzVndVeTF5QUdGV0FiRl94TDNKcUwxenkxQVItQTdhVElmSkExNUUtUDJpd01jWC0wSU5ZQk9ScGo1SGg4YUtKNE5VN1BzTHhBWkVqWGd2cVpNVkh3SVdlZjhzZmF2U3ItVHlwYi1QbnNvV3JWUzAzZXVBQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5",
-    "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2VE51R0RLWGNfenJ2TzhvNzVJUzk4N0l1WC1xLUl0bUdIWDBzZFRKdTBscWdJZGM3ZUd0Rzl3S1psQzY0VG8tVUZGX0F1bjA1UERBc0Zqa3RJTElCWlFNXzJJbVhjcDZzdC1IQU9SUHhGemxB?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "MICROSOFT INTERNAL SECURITY SCAN TRIGGERS MAJOR AZURE OUTAGE",
+      "normalizedTokens": [
+        "microsoft",
+        "internal",
+        "security",
+        "scan",
+        "triggers",
+        "major",
+        "azure",
+        "outage"
+      ],
+      "date": "2026-12-19T03:00:21.330Z"
+    },
+    {
+      "title": "Microsoft explains what caused weekend Azure outage",
+      "normalizedTokens": [
+        "microsoft",
+        "explains",
+        "caused",
+        "weekend",
+        "azure",
+        "outage"
+      ],
+      "date": "2026-12-19T03:00:21.328Z"
+    },
     {
       "title": "DEADLY PERUVIAN MUDSLIDE EXPOSES ANDEAN INFRASTRUCTURE RESILIENCE DEFICITS",
       "normalizedTokens": [
@@ -7355,30 +7382,6 @@
         "carve"
       ],
       "date": "2026-11-26T23:04:25.446Z"
-    },
-    {
-      "title": "US ATTORNEY GENERAL DODGES INQUIRIES OVER NVIDIA INVESTIGATION",
-      "normalizedTokens": [
-        "attorney",
-        "general",
-        "dodges",
-        "inquiries",
-        "nvidia",
-        "investigation"
-      ],
-      "date": "2026-11-26T12:16:23.533Z"
-    },
-    {
-      "title": "US attorney general dodges questions about Nvidia investigation",
-      "normalizedTokens": [
-        "attorney",
-        "general",
-        "dodges",
-        "questions",
-        "nvidia",
-        "investigation"
-      ],
-      "date": "2026-11-26T12:16:23.531Z"
     }
   ]
 }
