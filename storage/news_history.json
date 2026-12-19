@@ -451,6 +451,32 @@
   ],
   "processedSignatures": [
     {
+      "title": "MICROSOFT INTERNAL SECURITY SCAN TRIGGERS MAJOR AZURE OUTAGE",
+      "normalizedTokens": [
+        "microsoft",
+        "internal",
+        "security",
+        "scan",
+        "triggers",
+        "major",
+        "azure",
+        "outage"
+      ],
+      "date": "2026-12-19T12:31:24.269Z"
+    },
+    {
+      "title": "Microsoft explains what caused weekend Azure outage",
+      "normalizedTokens": [
+        "microsoft",
+        "explains",
+        "caused",
+        "weekend",
+        "azure",
+        "outage"
+      ],
+      "date": "2026-12-19T12:31:24.261Z"
+    },
+    {
       "title": "TRUMP ADMINISTRATION ADVANCES SEVEN BILLION DOLLAR ARMS TRANSFER TO ISRAEL",
       "normalizedTokens": [
         "trump",
@@ -7367,32 +7393,6 @@
         "source"
       ],
       "date": "2026-11-27T11:02:28.753Z"
-    },
-    {
-      "title": "THIRTEEN NIGER SOLDIERS KILLED IN SANAM COMPOUND ASSAULT",
-      "normalizedTokens": [
-        "thirteen",
-        "niger",
-        "soldiers",
-        "killed",
-        "sanam",
-        "compound",
-        "assault"
-      ],
-      "date": "2026-11-27T05:01:35.665Z"
-    },
-    {
-      "title": "At least 13 Niger soldiers killed in Sanam armed attack",
-      "normalizedTokens": [
-        "least",
-        "niger",
-        "soldiers",
-        "killed",
-        "sanam",
-        "armed",
-        "attack"
-      ],
-      "date": "2026-11-27T05:01:35.664Z"
     }
   ]
 }
