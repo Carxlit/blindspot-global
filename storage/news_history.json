@@ -443,9 +443,37 @@
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5",
     "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2VE51R0RLWGNfenJ2TzhvNzVJUzk4N0l1WC1xLUl0bUdIWDBzZFRKdTBscWdJZGM3ZUd0Rzl3S1psQzY0VG8tVUZGX0F1bjA1UERBc0Zqa3RJTElCWlFNXzJJbVhjcDZzdC1IQU9SUHhGemxB?oc=5",
-    "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf"
+    "https://www.dw.com/en/nyc-subway-killing-jacky-liang-s-family-demands-tougher-juvenile-laws/a-80265465?maca=en-rss-en-all-1573-rdf",
+    "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
   ],
   "processedSignatures": [
+    {
+      "title": "HISTORIC EL NIÑO DEVASTATES LATIN AMERICA AS CASUALTIES MOUNT",
+      "normalizedTokens": [
+        "historic",
+        "nino",
+        "devastates",
+        "latin",
+        "america",
+        "casualties",
+        "mount"
+      ],
+      "date": "2026-12-19T05:46:51.101Z"
+    },
+    {
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "normalizedTokens": [
+        "landslide",
+        "kills",
+        "peru",
+        "nino",
+        "causes",
+        "havoc",
+        "latin",
+        "america"
+      ],
+      "date": "2026-12-19T05:46:51.099Z"
+    },
     {
       "title": "NEW YORK SUBWAY KILLING EXPOSES JUVENILE JUSTICE CRACK",
       "normalizedTokens": [
@@ -7356,35 +7384,6 @@
         "found"
       ],
       "date": "2026-11-27T00:53:20.064Z"
-    },
-    {
-      "title": "NORTH KOREA EXPANDS NUCLEAR INFRASTRUCTURE AND REJECTS US DIPLOMACY",
-      "normalizedTokens": [
-        "north",
-        "korea",
-        "expands",
-        "nuclear",
-        "infrastructure",
-        "rejects",
-        "diplomacy"
-      ],
-      "date": "2026-11-26T23:52:40.142Z"
-    },
-    {
-      "title": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
-      "normalizedTokens": [
-        "north",
-        "korea",
-        "kim",
-        "vows",
-        "build",
-        "nuclear",
-        "weapons",
-        "ignoring",
-        "trump",
-        "overture"
-      ],
-      "date": "2026-11-26T23:52:40.140Z"
     }
   ]
 }

@@ -1,9 +1,4 @@
 {
-  "ac718f5f933e7319:pe6ze2640": {
-    "relevant": true,
-    "reason": "Shows emergency response vehicles and personnel mobilized after the earthquake described in the context.",
-    "at": "2026-11-08T05:46:41.636Z"
-  },
   "445029612c2f5267:e0sjjoe0p": {
     "relevant": true,
     "reason": "The image clearly depicts Donald Trump and Dana White together at a presidential balcony, featuring the two key figures named in the main headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image depicts the funeral portrait and banner for Liang Jiecai, the victim of the New York subway killing central to the story.",
     "at": "2026-12-19T05:17:05.205Z"
+  },
+  "182bbfcab8286956:oak9qi3dt": {
+    "relevant": true,
+    "reason": "The image shows a landslide in the Peruvian Andes, which directly illustrates the severe weather and casualties mentioned in the context summary and headline.",
+    "at": "2026-12-19T05:46:44.847Z"
   }
 }
