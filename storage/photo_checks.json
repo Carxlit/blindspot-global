@@ -1,9 +1,4 @@
 {
-  "7903f681102f113f:3dzfqxjoy": {
-    "relevant": true,
-    "reason": "The image shows an Israeli political event featuring Gadi Eisenkot on the background screen and an Israeli flag.",
-    "at": "2026-11-08T03:40:49.001Z"
-  },
   "6dfb0c79057248d0:p1tnc87ac": {
     "relevant": true,
     "reason": "The image depicts the aftermath of airstrikes in Yemen, showing individuals with a wounded child, directly illustrating the casualties mentioned in the headline and context.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "A Japanese Meteorological Agency official is presenting information about earthquake advisories, directly relating to the news story.",
     "at": "2026-12-18T23:57:23.897Z"
+  },
+  "16d04048e86e16c8:rxmoel1mx": {
+    "relevant": true,
+    "reason": "The image visually captures the contrast between AI euphoria (bright green tech and servers) and market anxiety/turbulence (red stock chart, stormy skies, and black oil waves), ali",
+    "at": "2026-12-19T00:55:07.825Z"
   }
 }

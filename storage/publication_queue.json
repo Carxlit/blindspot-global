@@ -24704,5 +24704,128 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-18T23:57:27.663Z"
+  },
+  {
+    "id": "queue-1797641716946-f4bdb",
+    "news": {
+      "id": "rxmoel1mx",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5",
+      "originalTitle": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
+      "sourceName": "Reuters",
+      "category": "GLOBAL ECONOMY",
+      "urgencyScore": 88,
+      "headline": "NVIDIA FACES TRANSITION FROM AI EUPHORIA TO ANXIETY",
+      "subHeadline": "Market data reveals growing turbulence surrounding Nvidia's market dominance and valuation as the tech sector navigates structural shifts.",
+      "blindSpotAngle": "While mainstream coverage focuses on headline valuations and chip demand curves, the deeper structural risk lies in the shifting vendor financing loops and margin compression across secondary suppliers. The real vulnerability is not a sudden collapse in AI adoption, but diminishing capital efficiency for downstream enterprise buyers.",
+      "facebookPost": "Financial markets are beginning to reprice the artificial intelligence narrative as structural questions replace unchecked optimism around dominant hardware providers like Nvidia. Beneath the surface of high-volume chip sales lies a complex web of capital expenditure commitments and margin pressures that mainstream reports frequently overlook.\n\nHow sustainable are enterprise AI returns when the cost of infrastructure vastly outpaces short-term productivity gains?\n\nSource: Reuters\n\n#GlobalEconomy #Semiconductors #Blindspot",
+      "telegramPost": "<b>NVIDIA FACES TRANSITION FROM AI EUPHORIA TO ANXIETY</b>\n\n• <b>What happened:</b> Market analysis highlights growing turbulence and changing sentiment around Nvidia's unprecedented run through five key charts.\n• <b>Why it matters:</b> The shift signals a critical juncture where raw capital expenditure meets the hard reality of enterprise return on investment.\n• <b>What is next:</b> Expect heightened market volatility as supply chain dependencies and capital efficiency come under intense institutional scrutiny.",
+      "linkedInPost": "The valuation trajectory of key semiconductor entities reveals a broader macroeconomic reality: the transition from speculative AI enthusiasm to rigorous capital discipline. Institutional allocators must evaluate second-order risks in supply chain concentration and enterprise technology absorption rates.\n\nSource: Reuters\n\n#GlobalEconomy #Semiconductors #Blindspot",
+      "blueskyPost": "Beyond the headline euphoria, shifting market indicators reveal growing anxiety over semiconductor valuations and enterprise tech spending. #Blindspot #GlobalEconomy",
+      "copies": {
+        "facebook": "Financial markets are beginning to reprice the artificial intelligence narrative as structural questions replace unchecked optimism around dominant hardware providers like Nvidia. Beneath the surface of high-volume chip sales lies a complex web of capital expenditure commitments and margin pressures that mainstream reports frequently overlook.\n\nHow sustainable are enterprise AI returns when the cost of infrastructure vastly outpaces short-term productivity gains?\n\n#GlobalEconomy #Semiconductors #Blindspot",
+        "telegram": "<b>NVIDIA FACES TRANSITION FROM AI EUPHORIA TO ANXIETY</b>\n\n• <b>What happened:</b> Market analysis highlights growing turbulence and changing sentiment around Nvidia's unprecedented run through five key charts.\n• <b>Why it matters:</b> The shift signals a critical juncture where raw capital expenditure meets the hard reality of enterprise return on investment.\n• <b>What is next:</b> Expect heightened market volatility as supply chain dependencies and capital efficiency come under intense institutional scrutiny.",
+        "bluesky": "Beyond the headline euphoria, shifting market indicators reveal growing anxiety over semiconductor valuations and enterprise tech spending. #Blindspot #GlobalEconomy",
+        "linkedIn": "The valuation trajectory of key semiconductor entities reveals a broader macroeconomic reality: the transition from speculative AI enthusiasm to rigorous capital discipline. Institutional allocators must evaluate second-order risks in supply chain concentration and enterprise technology absorption rates. #GlobalEconomy #Semiconductors #Blindspot"
+      },
+      "article": {
+        "slug": "ai-euphoria-anxiety-navigating-nvidia-s-4px1",
+        "title": "From AI Euphoria to Anxiety: Navigating Nvidia's Turbulent Market Dynamics",
+        "dek": "Recent market analyses underscore a profound psychological and structural shift in how investors view semiconductor hegemony. The transition from unbridled growth to cautious scrutiny exposes deeper vulnerabilities in the global technology ecosystem.",
+        "keyFacts": [
+          "Source coverage tracks Nvidia's market performance through five distinct analytical charts.",
+          "Sentiment has shifted visibly from absolute AI euphoria to heightened financial anxiety.",
+          "Reporting originates from primary financial data provided by Reuters and TradingView."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "According to reports from Reuters and TradingView, market monitoring of Nvidia has entered a phase characterized by shifting sentiment and heightened volatility. Financial analysts are increasingly scrutinizing the sustainability of historical growth rates as the broader technology sector confronts new economic realities.",
+              "The narrative surrounding the undisputed leader of the artificial intelligence boom is no longer defined purely by unchecked expansion. Instead, market observers are attempting to map out the contours of a more complex and unpredictable financial landscape."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "For years, semiconductor manufacturers enjoyed an environment of aggressive capital expenditure by hyper-scalers and enterprise clients rushing to secure computing power. This dynamic fueled unprecedented valuations and cemented hardware dominance at the center of the global economy.",
+              "However, financial markets operate on forward-looking expectations rather than past triumphs. As cumulative investments reach staggering sums, stakeholders are beginning to demand clear pathways to profitability, putting pressure on tech valuations to justify their steep premiums."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While financial journalism frequently fixates on quarterly revenue beats and forward guidance figures, it routinely misses the structural friction occurring further down the supply and integration chain. The critical blind spot is the diminishing marginal return for secondary enterprise buyers who fund these multi-billion-dollar infrastructure builds.",
+              "When corporate clients struggle to monetize AI investments at a pace matching hardware expenditure, the capital expenditure cycle faces an inevitable ceiling. This dynamic threatens to transmit shockwaves backward from software users to foundational silicon producers."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "In this shifting environment, entities with diversified revenue streams and sovereign-backed technological reserves stand to retain strategic leverage. Conversely, pure-play hardware suppliers remain acutely vulnerable to sudden adjustments in institutional risk appetite.",
+              "Capital allocators who recognize the pivot from momentum trading to fundamental efficiency will be better positioned to weather upcoming market corrections."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Key indicators moving forward include enterprise capital expenditure budgets, supply chain delivery lead times, and shifts in institutional equity holdings.",
+              "Monitoring these metrics will provide early signals regarding whether the current anxiety is a temporary consolidation phase or the precursor to a wider structural contraction."
+            ]
+          }
+        ],
+        "tags": [
+          "Nvidia",
+          "Semiconductors",
+          "Artificial Intelligence",
+          "Global Economy",
+          "Tech Markets"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5"
+          },
+          {
+            "name": "TradingView",
+            "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
+            "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPczdJMVdvUDZlaEg2eFFoVjMyRlNpYXZsNkZBcFk5MnJ1dXZ2clZzeDZkOVAtYnUtWFhONkp5SFZPRjVhQURJZ1kzRFlSTjRsSWZGQmoxWGc3ZWdnZGw4bU9PbF82cFNVakNLbWFMYllzaGtPRkR0U3RDd1BYX3RJWXU3U1VBZ2dOU3I1YjRHU1BzbGNaMEVoOUFxQ3BYYUF5SU1UMHRCX2xqNkhCSmg4UGt5Z3hNWnVYSDg3RGpOeGlnR3lsTW0xMXdKQUhUbFZUZFllejEyZW8taTc4T0hMZGxyOUJRdVU5SURR?oc=5"
+          }
+        ],
+        "wordCount": 364
+      },
+      "videoScript": {
+        "hook": "Is the artificial intelligence market reaching a structural tipping point?",
+        "beats": [
+          "Recent financial data reveals a sharp shift from unbridled market euphoria to underlying anxiety.",
+          "Chart analysis points toward growing turbulence in valuation and enterprise tech spending.",
+          "What nobody is talking about is the shrinking return on investment for secondary buyers funding the hardware boom."
+        ],
+        "close": "Read the full analysis at the link in bio."
+      },
+      "rawImageUrl": "https://baptistaresearch.com/wp-content/uploads/2026/05/nvidia-earnings-ai-bull-market-bond-yields-macro-risk-cover-image.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-19T00:55:09.140Z",
+      "cardImageUrl": "/news-cards/news-rxmoel1mx-1797641709140.jpg",
+      "reelCoverUrl": "/news-cards/news-rxmoel1mx-1797641711062-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-rxmoel1mx-1797641712960-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/ai-euphoria-anxiety-navigating-nvidia-s-4px1/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-19T02:54:15.366Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-19T00:55:16.946Z"
   }
 ]

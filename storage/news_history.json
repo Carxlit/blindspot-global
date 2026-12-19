@@ -439,9 +439,34 @@
     "https://www.dw.com/es/descartan-fallo-de-inteligencia-en-atentado-antisemita-en-australia/a-80260385?maca=spa-rss-sp-all-1122-rdf",
     "https://www.aljazeera.com/news/2026/12/18/luigi-mangione-to-be-sentenced-for-killing-us-health-chief-what-to-expect?traffic_source=rss",
     "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzVndVeTF5QUdGV0FiRl94TDNKcUwxenkxQVItQTdhVElmSkExNUUtUDJpd01jWC0wSU5ZQk9ScGo1SGg4YUtKNE5VN1BzTHhBWkVqWGd2cVpNVkh3SVdlZjhzZmF2U3ItVHlwYi1QbnNvV3JWUzAzZXVBQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzVndVeTF5QUdGV0FiRl94TDNKcUwxenkxQVItQTdhVElmSkExNUUtUDJpd01jWC0wSU5ZQk9ScGo1SGg4YUtKNE5VN1BzTHhBWkVqWGd2cVpNVkh3SVdlZjhzZmF2U3ItVHlwYi1QbnNvV3JWUzAzZXVBQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "NVIDIA FACES TRANSITION FROM AI EUPHORIA TO ANXIETY",
+      "normalizedTokens": [
+        "nvidia",
+        "faces",
+        "transition",
+        "euphoria",
+        "anxiety"
+      ],
+      "date": "2026-12-19T00:55:16.956Z"
+    },
+    {
+      "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
+      "normalizedTokens": [
+        "euphoria",
+        "anxiety",
+        "nvidia",
+        "turbulent",
+        "2026",
+        "five",
+        "charts"
+      ],
+      "date": "2026-12-19T00:55:16.955Z"
+    },
     {
       "title": "JAPAN ISSUES MEGAQUAKE ADVISORY AFTER HOKKAIDO SEISMIC EVENT",
       "normalizedTokens": [
@@ -7353,31 +7378,6 @@
         "factories"
       ],
       "date": "2026-11-26T11:22:18.618Z"
-    },
-    {
-      "title": "DURAN DURAN GUITARIST ANDY TAYLOR DIES AT AGE 65",
-      "normalizedTokens": [
-        "duran",
-        "duran",
-        "guitarist",
-        "andy",
-        "taylor",
-        "dies",
-        "age"
-      ],
-      "date": "2026-11-26T05:31:41.063Z"
-    },
-    {
-      "title": "Duran Duran guitarist Andy Taylor dies at 65",
-      "normalizedTokens": [
-        "duran",
-        "duran",
-        "guitarist",
-        "andy",
-        "taylor",
-        "dies"
-      ],
-      "date": "2026-11-26T05:31:41.062Z"
     }
   ]
 }

@@ -1,5 +1,85 @@
 [
   {
+    "slug": "ai-euphoria-anxiety-navigating-nvidia-s-4px1",
+    "path": "news/ai-euphoria-anxiety-navigating-nvidia-s-4px1/",
+    "title": "From AI Euphoria to Anxiety: Navigating Nvidia's Turbulent Market Dynamics",
+    "headline": "NVIDIA FACES TRANSITION FROM AI EUPHORIA TO ANXIETY",
+    "dek": "Recent market analyses underscore a profound psychological and structural shift in how investors view semiconductor hegemony. The transition from unbridled growth to cautious scrutiny exposes deeper vulnerabilities in the global technology ecosystem.",
+    "category": "GLOBAL ECONOMY",
+    "sourceName": "Reuters",
+    "image": "img/ai-euphoria-anxiety-navigating-nvidia-s-4px1.jpg",
+    "photo": "img/ai-euphoria-anxiety-navigating-nvidia-s-4px1-foto.jpg",
+    "publishedAt": "2026-12-19T00:55:16.839Z",
+    "article": {
+      "slug": "ai-euphoria-anxiety-navigating-nvidia-s-4px1",
+      "title": "From AI Euphoria to Anxiety: Navigating Nvidia's Turbulent Market Dynamics",
+      "dek": "Recent market analyses underscore a profound psychological and structural shift in how investors view semiconductor hegemony. The transition from unbridled growth to cautious scrutiny exposes deeper vulnerabilities in the global technology ecosystem.",
+      "keyFacts": [
+        "Source coverage tracks Nvidia's market performance through five distinct analytical charts.",
+        "Sentiment has shifted visibly from absolute AI euphoria to heightened financial anxiety.",
+        "Reporting originates from primary financial data provided by Reuters and TradingView."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to reports from Reuters and TradingView, market monitoring of Nvidia has entered a phase characterized by shifting sentiment and heightened volatility. Financial analysts are increasingly scrutinizing the sustainability of historical growth rates as the broader technology sector confronts new economic realities.",
+            "The narrative surrounding the undisputed leader of the artificial intelligence boom is no longer defined purely by unchecked expansion. Instead, market observers are attempting to map out the contours of a more complex and unpredictable financial landscape."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "For years, semiconductor manufacturers enjoyed an environment of aggressive capital expenditure by hyper-scalers and enterprise clients rushing to secure computing power. This dynamic fueled unprecedented valuations and cemented hardware dominance at the center of the global economy.",
+            "However, financial markets operate on forward-looking expectations rather than past triumphs. As cumulative investments reach staggering sums, stakeholders are beginning to demand clear pathways to profitability, putting pressure on tech valuations to justify their steep premiums."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While financial journalism frequently fixates on quarterly revenue beats and forward guidance figures, it routinely misses the structural friction occurring further down the supply and integration chain. The critical blind spot is the diminishing marginal return for secondary enterprise buyers who fund these multi-billion-dollar infrastructure builds.",
+            "When corporate clients struggle to monetize AI investments at a pace matching hardware expenditure, the capital expenditure cycle faces an inevitable ceiling. This dynamic threatens to transmit shockwaves backward from software users to foundational silicon producers."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "In this shifting environment, entities with diversified revenue streams and sovereign-backed technological reserves stand to retain strategic leverage. Conversely, pure-play hardware suppliers remain acutely vulnerable to sudden adjustments in institutional risk appetite.",
+            "Capital allocators who recognize the pivot from momentum trading to fundamental efficiency will be better positioned to weather upcoming market corrections."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Key indicators moving forward include enterprise capital expenditure budgets, supply chain delivery lead times, and shifts in institutional equity holdings.",
+            "Monitoring these metrics will provide early signals regarding whether the current anxiety is a temporary consolidation phase or the precursor to a wider structural contraction."
+          ]
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "Semiconductors",
+        "Artificial Intelligence",
+        "Global Economy",
+        "Tech Markets"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPczdJMVdvUDZlaEg2eFFoVjMyRlNpYXZsNkZBcFk5MnJ1dXZ2clZzeDZkOVAtYnUtWFhONkp5SFZPRjVhQURJZ1kzRFlSTjRsSWZGQmoxWGc3ZWdnZGw4bU9PbF82cFNVakNLbWFMYllzaGtPRkR0U3RDd1BYX3RJWXU3U1VBZ2dOU3I1YjRHU1BzbGNaMEVoOUFxQ3BYYUF5SU1UMHRCX2xqNkhCSmg4UGt5Z3hNWnVYSDg3RGpOeGlnR3lsTW0xMXdKQUhUbFZUZFllejEyZW8taTc4T0hMZGxyOUJRdVU5SURR?oc=5"
+        }
+      ],
+      "wordCount": 364
+    },
+    "blindSpot": "While mainstream coverage focuses on headline valuations and chip demand curves, the deeper structural risk lies in the shifting vendor financing loops and margin compression across secondary suppliers. The real vulnerability is not a sudden collapse in AI adoption, but diminishing capital efficiency for downstream enterprise buyers."
+  },
+  {
     "slug": "japan-s-megaquake-advisory-tests-limits-fj2t",
     "path": "news/japan-s-megaquake-advisory-tests-limits-fj2t/",
     "title": "Japan's megaquake advisory tests the limits of institutional risk management",
