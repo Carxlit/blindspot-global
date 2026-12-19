@@ -1,9 +1,4 @@
 {
-  "297c84b3277cbdd5:t6wvutu65": {
-    "relevant": true,
-    "reason": "The diagram illustrates climate change drivers, climate system changes, and resulting global ecosystem impacts like warming, melting ice, and biodiversity loss.",
-    "at": "2026-11-08T13:27:01.662Z"
-  },
   "1fd008820086c20b:ge81xg49g": {
     "relevant": true,
     "reason": "The image clearly shows a large data center, which directly illustrates the AI infrastructure boom mentioned in the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image depicts the devastating wildfires in Chile that are the central subject of the news story.",
     "at": "2026-12-19T06:17:12.539Z"
+  },
+  "b60ae95cc39f9a48:u9svmhgif": {
+    "relevant": true,
+    "reason": "The image shows U.S. senators speaking at a press conference, representing the lawmakers pushing back against foreign arms transfers.",
+    "at": "2026-12-19T11:28:35.245Z"
   }
 }
