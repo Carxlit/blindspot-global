@@ -1,14 +1,4 @@
 {
-  "73d7b3d07b282199:noiunug1y": {
-    "relevant": true,
-    "reason": "People are queuing outside a voting station under an IEC (Independent Electoral Commission) South Africa banner to cast their ballots in the local municipal elections.",
-    "at": "2026-11-08T16:57:59.631Z"
-  },
-  "55c9561dac166961:f75bmn244": {
-    "relevant": true,
-    "reason": "The image clearly shows a severe train collision and wreckage with people gathered around, directly illustrating the news story about the Egyptian train crash.",
-    "at": "2026-11-08T17:57:07.232Z"
-  },
   "9cb0dcd2b8648c45:zuegg7x2e": {
     "relevant": false,
     "reason": "The image shows grieving individuals rather than Ukrainian emergency crews or the scene of the double-tap strike.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "The image shows a close-up of computer chips on a circuit board, which directly illustrates the semiconductor technology mentioned in the sanctions story.",
     "at": "2026-12-20T00:12:36.225Z"
+  },
+  "67785e04eb63f1c0:4p5uld54e": {
+    "relevant": false,
+    "reason": "The image shows a generic digital globe graphic rather than the WHO chief, the Ebola crisis, or Congo.",
+    "at": "2026-12-20T01:16:19.320Z"
+  },
+  "7ae96311ba7c9146:4p5uld54e": {
+    "relevant": true,
+    "reason": "The image shows the WHO chief arriving and greeting officials, directly illustrating the news story about the WHO leader in Congo.",
+    "at": "2026-12-20T01:16:27.036Z"
   }
 }

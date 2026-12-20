@@ -1,5 +1,90 @@
 [
   {
+    "slug": "who-chief-arrives-eastern-congo-push-z488",
+    "path": "news/who-chief-arrives-eastern-congo-push-z488/",
+    "title": "Who chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+    "headline": "WHO CHIEF ARRIVES IN CONGO AMID EBOLA CRISIS",
+    "dek": "The World Health Organization chief has traveled to eastern Congo to demand a truce as persistent violence stalls the regional Ebola response. Beneath the humanitarian appeal lies a complex struggle over resource-rich territories.",
+    "category": "GLOBAL ECONOMY",
+    "sourceName": "AP News",
+    "image": "img/who-chief-arrives-eastern-congo-push-z488.jpg",
+    "photo": "img/who-chief-arrives-eastern-congo-push-z488-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "2BsGlXqmaRk",
+      "title": "Ebola in Congo: Why the WHO Wants a 6-Month Truce",
+      "channel": "Global Triage"
+    },
+    "publishedAt": "2026-12-20T01:16:30.559Z",
+    "article": {
+      "slug": "who-chief-arrives-eastern-congo-push-z488",
+      "title": "Who chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+      "dek": "The World Health Organization chief has traveled to eastern Congo to demand a truce as persistent violence stalls the regional Ebola response. Beneath the humanitarian appeal lies a complex struggle over resource-rich territories.",
+      "keyFacts": [
+        "The WHO chief arrived in eastern Congo to push for a truce.",
+        "Ongoing violence in the region severely hampers the Ebola response.",
+        "Coverage spans multiple international outlets including AP News and La Nación."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "The head of the World Health Organization arrived in eastern Congo to press for an immediate truce. According to reports from AP News and La Nación, the high-level visit comes directly in response to escalating violence that has severely paralyzed containment and treatment efforts for the ongoing Ebola outbreak.",
+            "Medical teams on the ground face mounting security threats, restricting access to vulnerable populations and complicating the delivery of essential supplies."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Eastern Congo has long been a theater of overlapping conflicts involving various armed groups vying for territorial control and access to lucrative local resources. International health interventions frequently operate within these volatile zones, relying on precarious security arrangements to execute medical mandates.",
+            "Previous outbreaks in the region have similarly demonstrated how armed conflict acts as a primary vector for prolonged disease transmission by displacing populations and blocking health workers."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While mainstream reports frame the situation strictly through a humanitarian and epidemiological lens, the deeper reality involves a contest over economic corridors and administrative legitimacy. Armed factions frequently use humanitarian emergencies as leverage against both the central government and international actors.",
+            "The presence of international health authorities forces a de facto negotiation with non-state actors who control the ground, subtly shifting local power dynamics."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Local armed factions gain operational leverage and international visibility through the crisis, extracting concessions simply by dictating access terms. Conversely, local civilian populations bear the ultimate cost of both the disease and the militarized environment.",
+            "International bodies absorb heavy financial and reputational costs when interventions stall, while the central government faces renewed scrutiny over its inability to secure its eastern provinces."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Observers should monitor whether the proposed truce results in verifiable humanitarian corridors or merely provides tactical breathing room for local armed groups. The willingness of international organizations to condition aid on security guarantees will set a precedent for future interventions in unstable regions."
+          ]
+        }
+      ],
+      "tags": [
+        "Global Economy",
+        "Health Security",
+        "Congo",
+        "WHO",
+        "Blindspot"
+      ],
+      "sources": [
+        {
+          "name": "AP News",
+          "title": "WHO’s chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzAwMUUzbENUT0ZhSHBMcS1tQTN2aXZTakhqbV9SRDJta3dic0VQUkZFdjZsWWY1WVhnamVISVdoYWgzSXlTUW1XUFBPWHZMY2Z6T0htWERtSldZN0R1eU8xeWQwYmg1WGF2SzlRUzYwZWpXZHJjcElKZ0lYQ3h0dGgzV08?oc=5"
+        },
+        {
+          "name": "La Nación",
+          "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeENLRTdRVGhkZEFXWXJSSnhJb1NHblIwQUNSWFVQSUlhSGVTU2w4OTh1TTd0cW1qb2VJdUZ0aFVuTlVYU2ZWZzV4dWxrZnhUbjYydF81b1dSUGRCZ04tSlhpRHpSV09qTEpUNVVZWXJkN3lIYzR4d2JOa2NQa0NOR0JCdUhJYjlEYkR0Y2ZTS0lWX3o1STRQMEc5NzhzNUMzTkhndzlEUWZfT09PeUREb1RodlpRVDdZSmlzdWd0RzNhblR3bHZVVEF6TEI?oc=5"
+        }
+      ],
+      "wordCount": 340
+    },
+    "blindSpot": "While international attention focuses purely on the immediate health emergency, the security vacuum in eastern Congo exposes deep structural vulnerabilities in resource-rich transit corridors where foreign capital and aid agencies continuously collide."
+  },
+  {
     "slug": "ecuadorian-floods-expose-deep-infrastructural-vulnerabilities-vlp6",
     "path": "news/ecuadorian-floods-expose-deep-infrastructural-vulnerabilities-vlp6/",
     "title": "Ecuadorian floods expose deep infrastructural vulnerabilities amid El Niño rains",

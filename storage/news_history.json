@@ -449,9 +449,37 @@
     "https://www.bbc.com/mundo/articles/cxp808y98y8vo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcWRvRlhkeXZvWVA0aWNmRmpuMXZsQ1RoM08yQmhWZFBoQXE4UGZaTjlsWHk0NWJhMWEwNWFmVWpob0pYbFg1TEFYN2Jla2ZMeWpTNGlWR0tySnJwdy1mUWo3ZHBFbVdvcHk4MkpHUGlDcHhKWkoyY3FfMU1XVzdRMGZTUThLY1J1TTJrTVVsbno4NG41dlBiZFpseXVTc1I0WW51MFFLZmtMZk9HRFlGalhYNy1GYk9DRkxydzI3Z3I?oc=5",
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGFacUlLbUtvYmRhU2NlcHRyaDNobGd1dGRnU2EwYnhQTUVERlhPOEhTT2ZVUEJKSkxmb0pBelkyakMxdl9kanBTbHdmM0tMR3cza05MU3h3eXF5VnJuS1d1QXFUc25HU0U1YU9Id3g3VVBGcVZZQ0F2cFNjVzdGZFBOam0wNjlrR2VTdEJSb0h6bF9jby1jeFk0Y2FwRFVTUS1DcU9PaWxBUDE2?oc=5",
-    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWDgxY1NPLUlIWVZMcjFBQ1duVWNiSVFDYUdPN1poWFRjT1Nfbm1leDBkOVlVUHN6cEdNRm5QcmtGR0J2Z2dEOFE4TTVmTmlOWEFSdlB1OWNSWHlCbncwTUphWXdNN01Ibm5YN0VxVXVfaDBPNGFtcENMdzBiR3lmT244NVdEcnNUMXp0cFZ1QmtpYVQ0eEdKV2tQX3daZEZrSkItYjZQR3N1LTBMRzlqMQ?oc=5"
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWDgxY1NPLUlIWVZMcjFBQ1duVWNiSVFDYUdPN1poWFRjT1Nfbm1leDBkOVlVUHN6cEdNRm5QcmtGR0J2Z2dEOFE4TTVmTmlOWEFSdlB1OWNSWHlCbncwTUphWXdNN01Ibm5YN0VxVXVfaDBPNGFtcENMdzBiR3lmT244NVdEcnNUMXp0cFZ1QmtpYVQ0eEdKV2tQX3daZEZrSkItYjZQR3N1LTBMRzlqMQ?oc=5",
+    "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzAwMUUzbENUT0ZhSHBMcS1tQTN2aXZTakhqbV9SRDJta3dic0VQUkZFdjZsWWY1WVhnamVISVdoYWgzSXlTUW1XUFBPWHZMY2Z6T0htWERtSldZN0R1eU8xeWQwYmg1WGF2SzlRUzYwZWpXZHJjcElKZ0lYQ3h0dGgzV08?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "WHO CHIEF ARRIVES IN CONGO AMID EBOLA CRISIS",
+      "normalizedTokens": [
+        "chief",
+        "arrives",
+        "congo",
+        "ebola",
+        "crisis"
+      ],
+      "date": "2026-12-20T01:16:30.732Z"
+    },
+    {
+      "title": "WHO’s chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+      "normalizedTokens": [
+        "chief",
+        "arrives",
+        "eastern",
+        "congo",
+        "push",
+        "truce",
+        "violence",
+        "hampers",
+        "ebola",
+        "response"
+      ],
+      "date": "2026-12-20T01:16:30.730Z"
+    },
     {
       "title": "TAIWAN TO INVESTIGATE FIRMS ON NEW US TECH BLACKLIST",
       "normalizedTokens": [
@@ -7368,35 +7396,6 @@
         "week"
       ],
       "date": "2026-11-27T15:32:48.157Z"
-    },
-    {
-      "title": "RUSSIAN ATTACK ON CHERNIHIV WATER INFRASTRUCTURE KILLS TWO",
-      "normalizedTokens": [
-        "russian",
-        "attack",
-        "chernihiv",
-        "water",
-        "infrastructure",
-        "kills",
-        "two"
-      ],
-      "date": "2026-11-27T13:18:20.877Z"
-    },
-    {
-      "title": "Al menos dos muertos en un ataque ruso contra la red de suministro de agua en la provincia de Chernígov",
-      "normalizedTokens": [
-        "menos",
-        "dos",
-        "muertos",
-        "ataque",
-        "ruso",
-        "red",
-        "suministro",
-        "agua",
-        "provincia",
-        "chernigov"
-      ],
-      "date": "2026-11-27T13:18:20.874Z"
     }
   ]
 }
