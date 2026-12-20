@@ -460,6 +460,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "EXPLOSIONS REPORTED NEAR CRIMEAN BRIDGE AMID SUSPECTED RENEWED ATTACK",
+      "normalizedTokens": [
+        "explosions",
+        "reported",
+        "near",
+        "crimean",
+        "bridge",
+        "suspected",
+        "renewed",
+        "attack"
+      ],
+      "date": "2026-12-20T11:07:26.222Z"
+    },
+    {
+      "title": "Explosions reported near Crimean Bridge amid suspected renewed attack",
+      "normalizedTokens": [
+        "explosions",
+        "reported",
+        "near",
+        "crimean",
+        "bridge",
+        "suspected",
+        "renewed",
+        "attack"
+      ],
+      "date": "2026-12-20T11:07:26.219Z"
+    },
+    {
       "title": "US SOUTHERN COMMAND LETHAL STRIKE KILLS FOUR IN CARIBBEAN",
       "normalizedTokens": [
         "southern",
@@ -7387,32 +7415,6 @@
         "dies"
       ],
       "date": "2026-11-28T05:16:31.800Z"
-    },
-    {
-      "title": "PERUVIAN MILITARY HELICOPTER CRASHES IN NARCO-TRAFFICKING VRAEM REGION",
-      "normalizedTokens": [
-        "peruvian",
-        "military",
-        "helicopter",
-        "crashes",
-        "narco",
-        "trafficking",
-        "vraem",
-        "region"
-      ],
-      "date": "2026-11-28T05:01:56.959Z"
-    },
-    {
-      "title": "Eight killed in Peruvian military helicopter crash",
-      "normalizedTokens": [
-        "eight",
-        "killed",
-        "peruvian",
-        "military",
-        "helicopter",
-        "crash"
-      ],
-      "date": "2026-11-28T05:01:56.957Z"
     }
   ]
 }
