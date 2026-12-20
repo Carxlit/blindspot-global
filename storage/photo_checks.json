@@ -1,9 +1,4 @@
 {
-  "9cb0dcd2b8648c45:zuegg7x2e": {
-    "relevant": false,
-    "reason": "The image shows grieving individuals rather than Ukrainian emergency crews or the scene of the double-tap strike.",
-    "at": "2026-11-08T18:46:34.139Z"
-  },
   "bc064f2e5334034f:zuegg7x2e": {
     "relevant": false,
     "reason": "The image shows a funeral with caskets draped in Ukrainian flags and mourning relatives, whereas the headline refers to a specific military attack targeting emergency crews in sout",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows the WHO chief arriving and greeting officials, directly illustrating the news story about the WHO leader in Congo.",
     "at": "2026-12-20T01:16:27.036Z"
+  },
+  "0922c7bfa524a4ff:52gcyzuxv": {
+    "relevant": true,
+    "reason": "The image shows an aerial view of the Crimean Bridge, which is the central subject of the news story about attacks targeting the bridge.",
+    "at": "2026-12-20T02:12:49.898Z"
   }
 }
