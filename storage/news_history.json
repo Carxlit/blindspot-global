@@ -460,6 +460,37 @@
   ],
   "processedSignatures": [
     {
+      "title": "ISRAEL FACES MASSIVE DOMESTIC UNREST UNDER EISENKOT ADMINISTRATION",
+      "normalizedTokens": [
+        "israel",
+        "faces",
+        "massive",
+        "domestic",
+        "unrest",
+        "eisenkot",
+        "administration"
+      ],
+      "date": "2026-12-20T12:08:24.459Z"
+    },
+    {
+      "title": "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office",
+      "normalizedTokens": [
+        "thousands",
+        "gather",
+        "israel",
+        "biggest",
+        "protest",
+        "yet",
+        "since",
+        "prime",
+        "minister",
+        "eisenkot",
+        "took",
+        "office"
+      ],
+      "date": "2026-12-20T12:08:24.457Z"
+    },
+    {
       "title": "EXPLOSIONS REPORTED NEAR CRIMEAN BRIDGE AMID SUSPECTED RENEWED ATTACK",
       "normalizedTokens": [
         "explosions",
@@ -7387,34 +7418,6 @@
         "reports"
       ],
       "date": "2026-11-28T05:32:02.755Z"
-    },
-    {
-      "title": "WWE STAR JERMAINE HALEY KNOWN AS BRONSON REED DIES AT 38",
-      "normalizedTokens": [
-        "wwe",
-        "star",
-        "jermaine",
-        "haley",
-        "known",
-        "bronson",
-        "reed",
-        "dies"
-      ],
-      "date": "2026-11-28T05:16:31.802Z"
-    },
-    {
-      "title": "Jermaine Haley, known as WWE wrestler Bronson Reed, dies at 38",
-      "normalizedTokens": [
-        "jermaine",
-        "haley",
-        "known",
-        "wwe",
-        "wrestler",
-        "bronson",
-        "reed",
-        "dies"
-      ],
-      "date": "2026-11-28T05:16:31.800Z"
     }
   ]
 }
