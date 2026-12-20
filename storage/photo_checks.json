@@ -1,9 +1,4 @@
 {
-  "0e4e92822ee4703f:djmv2wis0": {
-    "relevant": true,
-    "reason": "The image depicts people lighting candles at a memorial site, which visually fits a news story about a tragedy and security response in a city.",
-    "at": "2026-11-09T05:16:44.116Z"
-  },
   "ddebfa2539ffc5b8:zni7cmgf7": {
     "relevant": true,
     "reason": "The image depicts traditional wooden fishing boats and migrants gathered near the water, directly illustrating the Atlantic migration crisis described in the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image directly shows the official Australian Department of Home Affairs website displaying a banner notice regarding a cyber incident affecting its services.",
     "at": "2026-12-20T05:32:03.735Z"
+  },
+  "d4463db3450079ef:qyq6wond5": {
+    "relevant": true,
+    "reason": "The image clearly depicts an overhead thermal or surveillance camera view of a go-fast vessel targeted in a strike, directly corresponding to the strike mentioned in the news story",
+    "at": "2026-12-20T06:46:49.269Z"
   }
 }

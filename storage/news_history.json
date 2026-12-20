@@ -455,9 +455,40 @@
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR?oc=5",
     "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5"
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5",
+    "https://www.eltiempo.com/mundo/ataque-de-estados-unidos-contra-una-lancha-en-el-caribe-deja-cuatro-muertos-esto-se-sabe-del-operativo-3610716"
   ],
   "processedSignatures": [
+    {
+      "title": "US SOUTHERN COMMAND LETHAL STRIKE KILLS FOUR IN CARIBBEAN",
+      "normalizedTokens": [
+        "southern",
+        "command",
+        "lethal",
+        "strike",
+        "kills",
+        "four",
+        "caribbean"
+      ],
+      "date": "2026-12-20T06:46:53.109Z"
+    },
+    {
+      "title": "Ataque de Estados Unidos contra una lancha en el Caribe deja cuatro muertos: esto se sabe del operativo",
+      "normalizedTokens": [
+        "ataque",
+        "estados",
+        "unidos",
+        "lancha",
+        "caribe",
+        "deja",
+        "cuatro",
+        "muertos",
+        "esto",
+        "sabe",
+        "operativo"
+      ],
+      "date": "2026-12-20T06:46:53.106Z"
+    },
     {
       "title": "AUSTRALIA HOME AFFAIRS HIT BY TARGETED CYBER ATTACK",
       "normalizedTokens": [
@@ -7382,34 +7413,6 @@
         "crash"
       ],
       "date": "2026-11-28T05:01:56.957Z"
-    },
-    {
-      "title": "SUPREME COURT TO DECIDE FATE OF TRUMP ASYLUM BAN",
-      "normalizedTokens": [
-        "supreme",
-        "court",
-        "decide",
-        "fate",
-        "trump",
-        "asylum",
-        "ban"
-      ],
-      "date": "2026-11-28T03:07:28.996Z"
-    },
-    {
-      "title": "Trump effectively ended asylum. Advocates look to the Supreme Court to restore it",
-      "normalizedTokens": [
-        "trump",
-        "effectively",
-        "ended",
-        "asylum",
-        "advocates",
-        "look",
-        "supreme",
-        "court",
-        "restore"
-      ],
-      "date": "2026-11-28T03:07:28.995Z"
     }
   ]
 }
