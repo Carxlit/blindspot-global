@@ -456,9 +456,36 @@
     "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5",
-    "https://www.eltiempo.com/mundo/ataque-de-estados-unidos-contra-una-lancha-en-el-caribe-deja-cuatro-muertos-esto-se-sabe-del-operativo-3610716"
+    "https://www.eltiempo.com/mundo/ataque-de-estados-unidos-contra-una-lancha-en-el-caribe-deja-cuatro-muertos-esto-se-sabe-del-operativo-3610716",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "OPENAI FACES HARSHER CREDIT TERMS AS FINANCIAL DOUBTS GROW",
+      "normalizedTokens": [
+        "openai",
+        "faces",
+        "harsher",
+        "credit",
+        "terms",
+        "financial",
+        "doubts",
+        "grow"
+      ],
+      "date": "2026-12-20T23:05:20.380Z"
+    },
+    {
+      "title": "OpenAI faces harsher demands from lenders, FT reports",
+      "normalizedTokens": [
+        "openai",
+        "faces",
+        "harsher",
+        "demands",
+        "lenders",
+        "reports"
+      ],
+      "date": "2026-12-20T23:05:20.377Z"
+    },
     {
       "title": "ISRAEL FACES MASSIVE DOMESTIC UNREST UNDER EISENKOT ADMINISTRATION",
       "normalizedTokens": [
@@ -7388,36 +7415,6 @@
         "staff"
       ],
       "date": "2026-11-28T06:02:15.998Z"
-    },
-    {
-      "title": "UPDATE: FIRST SOLDIER BORN UNDER MEDVEDEV KILLED IN UKRAINE",
-      "normalizedTokens": [
-        "update",
-        "first",
-        "soldier",
-        "born",
-        "medvedev",
-        "killed",
-        "ukraine"
-      ],
-      "date": "2026-11-28T05:32:02.757Z"
-    },
-    {
-      "title": "Russian soldier who was 13 when Russia launched full-scale invasion killed in Ukraine, media reports",
-      "normalizedTokens": [
-        "russian",
-        "soldier",
-        "russia",
-        "launched",
-        "full",
-        "scale",
-        "invasion",
-        "killed",
-        "ukraine",
-        "media",
-        "reports"
-      ],
-      "date": "2026-11-28T05:32:02.755Z"
     }
   ]
 }

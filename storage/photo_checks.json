@@ -1,9 +1,4 @@
 {
-  "ddebfa2539ffc5b8:zni7cmgf7": {
-    "relevant": true,
-    "reason": "The image depicts traditional wooden fishing boats and migrants gathered near the water, directly illustrating the Atlantic migration crisis described in the headline.",
-    "at": "2026-11-09T05:31:33.702Z"
-  },
   "a46ee38e6c0380bb:pk73408m4": {
     "relevant": true,
     "reason": "The image shows a major train crash scene with derailed carriages and crowds of people, directly matching the headline about a train crash near Cairo.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image clearly depicts an overhead thermal or surveillance camera view of a go-fast vessel targeted in a strike, directly corresponding to the strike mentioned in the news story",
     "at": "2026-12-20T06:46:49.269Z"
+  },
+  "6da8af90cdcb7aa2:zeg27lli2": {
+    "relevant": true,
+    "reason": "The image clearly displays the logo and name of OpenAI, which is the central subject of the headline.",
+    "at": "2026-12-20T23:05:17.205Z"
   }
 }
