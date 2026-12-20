@@ -1,14 +1,4 @@
 {
-  "bc064f2e5334034f:zuegg7x2e": {
-    "relevant": false,
-    "reason": "The image shows a funeral with caskets draped in Ukrainian flags and mourning relatives, whereas the headline refers to a specific military attack targeting emergency crews in sout",
-    "at": "2026-11-08T18:46:40.840Z"
-  },
-  "66eddc54deeeeb6d:zuegg7x2e": {
-    "relevant": true,
-    "reason": "The image depicts grieving people in Ukraine, which fits the context of casualties from an attack in the region.",
-    "at": "2026-11-08T18:46:47.542Z"
-  },
   "83a0600eee285fa7:bkturx8co": {
     "relevant": false,
     "reason": "The image shows war damage in Ukraine, but the story is about diplomatic peace talks in Abu Dhabi.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "The image shows an aerial view of the Crimean Bridge, which is the central subject of the news story about attacks targeting the bridge.",
     "at": "2026-12-20T02:12:49.898Z"
+  },
+  "18abc622344d07d0:as10wtimy": {
+    "relevant": false,
+    "reason": "The image shows a pro-Netanyahu Likud rally, whereas the headline refers to an Eisenkot administration.",
+    "at": "2026-12-20T03:25:08.983Z"
+  },
+  "ed6ddd3f986484f4:as10wtimy": {
+    "relevant": true,
+    "reason": "The image depicts a large protest in Israel featuring demonstrators and an Israeli flag, which visually aligns with the story about domestic unrest and mass protests during Eisenko",
+    "at": "2026-12-20T03:25:12.019Z"
   }
 }

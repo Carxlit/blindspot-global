@@ -451,9 +451,41 @@
     "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGFacUlLbUtvYmRhU2NlcHRyaDNobGd1dGRnU2EwYnhQTUVERlhPOEhTT2ZVUEJKSkxmb0pBelkyakMxdl9kanBTbHdmM0tMR3cza05MU3h3eXF5VnJuS1d1QXFUc25HU0U1YU9Id3g3VVBGcVZZQ0F2cFNjVzdGZFBOam0wNjlrR2VTdEJSb0h6bF9jby1jeFk0Y2FwRFVTUS1DcU9PaWxBUDE2?oc=5",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWDgxY1NPLUlIWVZMcjFBQ1duVWNiSVFDYUdPN1poWFRjT1Nfbm1leDBkOVlVUHN6cEdNRm5QcmtGR0J2Z2dEOFE4TTVmTmlOWEFSdlB1OWNSWHlCbncwTUphWXdNN01Ibm5YN0VxVXVfaDBPNGFtcENMdzBiR3lmT244NVdEcnNUMXp0cFZ1QmtpYVQ0eEdKV2tQX3daZEZrSkItYjZQR3N1LTBMRzlqMQ?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzAwMUUzbENUT0ZhSHBMcS1tQTN2aXZTakhqbV9SRDJta3dic0VQUkZFdjZsWWY1WVhnamVISVdoYWgzSXlTUW1XUFBPWHZMY2Z6T0htWERtSldZN0R1eU8xeWQwYmg1WGF2SzlRUzYwZWpXZHJjcElKZ0lYQ3h0dGgzV08?oc=5",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWDVlS0hmRkRmSU1wNDBEdUtmS251UGdUVWpvRXh0SGxYd18wM3VqT3E4cGNjTTdDeE9jc0ZPOURCdHRCRDhvbFdNYWxCV2tFSGhkVmMteE1lMkxlSUx4ZVdUVmNOYVVUUU01NWowZ1VKVGUyUEU5bVo4VmJYeVViV1VWbElKXzhQZnFIUkJwZmhjR1N2cUtqWjRwclI3bHc?oc=5"
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWDVlS0hmRkRmSU1wNDBEdUtmS251UGdUVWpvRXh0SGxYd18wM3VqT3E4cGNjTTdDeE9jc0ZPOURCdHRCRDhvbFdNYWxCV2tFSGhkVmMteE1lMkxlSUx4ZVdUVmNOYVVUUU01NWowZ1VKVGUyUEU5bVo4VmJYeVViV1VWbElKXzhQZnFIUkJwZmhjR1N2cUtqWjRwclI3bHc?oc=5",
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "ISRAEL FACES MASSIVE DOMESTIC UNREST UNDER EISENKOT ADMINISTRATION",
+      "normalizedTokens": [
+        "israel",
+        "faces",
+        "massive",
+        "domestic",
+        "unrest",
+        "eisenkot",
+        "administration"
+      ],
+      "date": "2026-12-20T03:25:15.967Z"
+    },
+    {
+      "title": "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office",
+      "normalizedTokens": [
+        "thousands",
+        "gather",
+        "israel",
+        "biggest",
+        "protest",
+        "yet",
+        "since",
+        "prime",
+        "minister",
+        "eisenkot",
+        "took",
+        "office"
+      ],
+      "date": "2026-12-20T03:25:15.965Z"
+    },
     {
       "title": "EXPLOSIONS REPORTED NEAR CRIMEAN BRIDGE AMID SUSPECTED RENEWED ATTACK",
       "normalizedTokens": [
@@ -7373,33 +7405,6 @@
         "masacre"
       ],
       "date": "2026-11-28T00:09:35.682Z"
-    },
-    {
-      "title": "LULA TAPS BRADESCO CHIEF TO SOOTHE MARKETS",
-      "normalizedTokens": [
-        "lula",
-        "taps",
-        "bradesco",
-        "chief",
-        "soothe",
-        "markets"
-      ],
-      "date": "2026-11-27T23:08:01.020Z"
-    },
-    {
-      "title": "Brazilian markets rally after Lula taps Bradesco chairman for finance chief",
-      "normalizedTokens": [
-        "brazilian",
-        "markets",
-        "rally",
-        "lula",
-        "taps",
-        "bradesco",
-        "chairman",
-        "finance",
-        "chief"
-      ],
-      "date": "2026-11-27T23:08:01.018Z"
     }
   ]
 }
