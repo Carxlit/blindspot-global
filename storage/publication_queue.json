@@ -24789,5 +24789,150 @@
       }
     },
     "publishedAt": "2026-12-20T05:21:55.836Z"
+  },
+  {
+    "id": "queue-1797744726791-glx6p",
+    "news": {
+      "id": "mdvc87cz7",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5",
+      "originalTitle": "Australia’s Home Affairs hit by cyber attack on online services",
+      "sourceName": "Reuters",
+      "category": "TECHNOLOGY & AI",
+      "urgencyScore": 84,
+      "headline": "AUSTRALIA HOME AFFAIRS HIT BY TARGETED CYBER ATTACK",
+      "subHeadline": "The Department of Home Affairs joins commercial giants Aldi and Kmart in a sweeping wave of digital intrusions targeting Australian critical infrastructure and online services.",
+      "blindSpotAngle": "While public attention focuses on the immediate operational disruption, the systemic vulnerability lies in the outsourcing of national security interfaces to third-party commercial vendors. This non-stop wave of attacks exposes a broader failure in defensive architecture that private-public partnerships have consistently failed to fortify.",
+      "facebookPost": "Australia’s Department of Home Affairs has confirmed a significant cyber attack impacting its online services, part of a broader wave that has recently struck major commercial retailers including Aldi and Kmart. The official narrative frames these incidents as isolated security challenges for IT teams to manage.\n\nYet the blind spot goes far deeper than corporate or departmental patch management. When government agencies and critical consumer choke points are breached simultaneously, it points to systemic supply chain vulnerabilities and systemic fatigue in national digital defense.\n\nHow can Canberra claim robust cyber deterrence when core state infrastructure shares the same brittle vendor ecosystems as discount supermarkets?\n\nSource: Reuters\n\n#CyberSecurity #Australia #Blindspot",
+      "telegramPost": "<b>AUSTRALIA HOME AFFAIRS HIT BY TARGETED CYBER ATTACK</b>\n\n• <b>What happened:</b> Australia's Department of Home Affairs and major retailers including Aldi and Kmart were hit by a severe wave of cyber attacks targeting online services.\n• <b>Why it matters:</b> The simultaneous targeting of government and commercial infrastructure reveals deep-seated vulnerabilities in the nation's digital supply chain and defense readiness.\n• <b>What is next:</b> Canberra faces mounting pressure to overhaul national cyber protocols and enforce stricter third-party vendor accountability.",
+      "linkedInPost": "The recent cyber attacks targeting Australia's Department of Home Affairs, alongside commercial giants like Aldi and Kmart, highlight a critical inflection point for enterprise risk and national security. Beyond the immediate operational friction, these incidents underscore the fragility of interconnected digital ecosystems where public agencies and private retail share vulnerable third-party dependencies. For corporate leadership and policymakers alike, the lesson is clear: perimeter defense is obsolete without comprehensive supply chain visibility and zero-trust architecture.\n\nSource: Reuters\n\n#CyberSecurity #GlobalEconomy #Blindspot",
+      "blueskyPost": "Australia's Home Affairs breach isn't just an IT glitch; it exposes the fragile overlap between state security and commercial retail supply chains. #Blindspot #Technology",
+      "copies": {
+        "facebook": "Australia’s Department of Home Affairs has confirmed a significant cyber attack impacting its online services, part of a broader wave that has recently struck major commercial retailers including Aldi and Kmart. The official narrative frames these incidents as isolated security challenges for IT teams to manage.\n\nYet the blind spot goes far deeper than corporate or departmental patch management. When government agencies and critical consumer choke points are breached simultaneously, it points to systemic supply chain vulnerabilities and systemic fatigue in national digital defense.\n\nHow can Canberra claim robust cyber deterrence when core state infrastructure shares the same brittle vendor ecosystems as discount supermarkets? #CyberSecurity #Australia #Blindspot",
+        "telegram": "<b>AUSTRALIA HOME AFFAIRS HIT BY TARGETED CYBER ATTACK</b>\n\n• <b>What happened:</b> Australia's Department of Home Affairs and major retailers including Aldi and Kmart were hit by a severe wave of cyber attacks targeting online services.\n• <b>Why it matters:</b> The simultaneous targeting of government and commercial infrastructure reveals deep-seated vulnerabilities in the nation's digital supply chain and defense readiness.\n• <b>What is next:</b> Canberra faces mounting pressure to overhaul national cyber protocols and enforce stricter third-party vendor accountability.",
+        "bluesky": "Australia's Home Affairs breach isn't just an IT glitch; it exposes the fragile overlap between state security and commercial retail supply chains. #Blindspot #Technology",
+        "linkedIn": "The recent cyber attacks targeting Australia's Department of Home Affairs, alongside commercial giants like Aldi and Kmart, highlight a critical inflection point for enterprise risk and national security. Beyond the immediate operational friction, these incidents underscore the fragility of interconnected digital ecosystems where public agencies and private retail share vulnerable third-party dependencies. For corporate leadership and policymakers alike, the lesson is clear: perimeter defense is obsolete without comprehensive supply chain visibility and zero-trust architecture. #CyberSecurity #GlobalEconomy #Blindspot"
+      },
+      "article": {
+        "slug": "australia-s-home-affairs-breach-exposes-ayzk",
+        "title": "Australia's Home Affairs Breach Exposes Deep Digital Supply Chain Vulnerabilities",
+        "dek": "The Department of Home Affairs has been hit by a sophisticated cyber attack alongside major retailers, laying bare systemic risks in national digital infrastructure. Canberra now faces an urgent reckoning over its reliance on vulnerable third-party networks.",
+        "keyFacts": [
+          "Australia's Department of Home Affairs was targeted in a cyber attack affecting online services.",
+          "Commercial entities Aldi and Kmart were also caught in the latest wave of attacks.",
+          "The incidents are part of a continuous, non-stop wave of cyber incursions hitting Australian institutions."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "According to reports from Reuters, Bloomberg, and the Australian Broadcasting Corporation, Australia’s Department of Home Affairs has been struck by a cyber attack targeting its online services. The incident forms part of a relentless wave of digital intrusions that have simultaneously compromised major commercial entities across the country, including retail chains Aldi and Kmart.",
+              "Authorities have scrambled to contain the digital fallout, while cybersecurity agencies grapple with the sheer volume of concurrent breaches affecting both public administration and private commerce."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The latest wave of attacks arrives as Australia braces for an intensification of malicious cyber activity targeting its domestic networks. For months, intelligence officials have warned of heightened threat levels from both state-sponsored actors and sophisticated criminal syndicates.",
+              "By striking both the Department of Home Affairs and high-volume retail operators, the attackers have highlighted the porous nature of Australia's digital perimeter. Critical government portals and commercial supply chains operate within tightly integrated digital ecosystems, creating cascading points of failure."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While mainstream coverage treats these intrusions as isolated tech failures requiring standard patch updates, the deeper vulnerability is structural. The modern Australian state relies heavily on commercial vendors and outsourced IT infrastructure to maintain public-facing online services.",
+              "When a state security apparatus and discount supermarkets share similar upstream digital vulnerabilities, national defense becomes constrained by corporate cybersecurity budgets. This convergence creates an invisible backdoor for foreign intelligence collection and economic disruption that traditional risk assessments consistently fail to model."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Commercial cybersecurity vendors and specialized defense contractors stand to gain substantial capital and advisory mandates as government agencies rush to overhaul their procurement and security standards.",
+              "Conversely, Australian taxpayers and consumers bear the ultimate cost. They face heightened exposure to data theft and institutional erosion while government agencies scramble to restore public trust in digital governance."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Observers should monitor upcoming legislative amendments regarding mandatory reporting for critical infrastructure providers and tighter oversight of third-party tech vendors.",
+              "Any shifts in Canberra's intelligence-sharing agreements with international partners will also signal how severely foreign allies view these systemic security gaps."
+            ]
+          }
+        ],
+        "tags": [
+          "Cybersecurity",
+          "Australia",
+          "Home Affairs",
+          "Technology",
+          "Intelligence"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "title": "Australia’s Home Affairs hit by cyber attack on online services",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more",
+            "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTGpuSF9qRmdDczB3M0FuaWNZN3RMV0lvSERQRFBGcnlueURySVVoYjJnQVVHdExHRDJDOFRHZ09XN01hRkw3N3lva3Y3TU9HU2xneU9HZ3hvWVcxZXNLMG8yT0FhNTREeS1IRkd2dnRTT2pQSXp0TW9fR0loNHZSaUk5anZ1TjV3WFlocm0xb2VNbHYwT25YTHFZSzVJWlpBbTY2ZTQybnNscEo4YXQ4VE5OMTNRSGR1Um50SVJfVzFUNEE4S0JjQ1JrRXFEMEZrdVdFMDF3ZHVrN3Bud1VF?oc=5"
+          },
+          {
+            "name": "ABC News & Headlines – Australian Broadcasting Corporation",
+            "title": "Australia's Home Affairs hit by cyber attack affecting online services",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUzJibk9kOG9uREhqOGJydDJLZEpSVTNRRUgzQzlSV2V5Zks1bmo5YWZ4MVJRMVRwTnRNYk1UN1FkelY5ckJwNnlKSHY1dkJOSDZNRV9aNHlCbXBYS29SckkyN3gtNWZWV2VsdzdqRkhnT05sa253RUZXSGdDaU1uOXRhbEo0azhxb2o2NEJFcmRqNlpjd25DbzIxZ1FDOE9BVnJsbGwxbFRGNmVKX0NMNA?oc=5"
+          },
+          {
+            "name": "Bloomberg.com",
+            "title": "Australia’s Home Affairs Unit Hacked in Non-Stop Wave of Attacks",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR0ZhNTdsdGJ5V1VVYlZjREl6UE1td2JLSF9ubEFSaURmNGFjMzJmWmxzRHNMRmtEQUpNcC1aYnBrb2d0cHZycmFpWGN5MGFWczJiUHhHbF90MVk4a0tzMTBiUXFfVThTbFB1b1NwNDRrR3hpYnlUU19yUUYybXdfcmR6V21YZzlZSjBOSF9raFpTY3UtaEplZ1ZoWTg4T29tbTlhQ0NscTg2SXAzYVVxWGEzLVQ1Zw?oc=5"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "Australia’s Department of Home Affairs hit by cyberattack",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQXVJajUwclhtSG14T0Z4bG1IdnJwcU0xSkFDbTVxb2Vlc0tMWlVzN2diazBHamdCNGlWZFRsM2pTWUozbm53YVV2TmhWSHl4Z3g0RTlYUVNTQ2pTMkhLQ1ZTLXFjdDFwX3B5S0NpOGxxMWFkdnJWZzdIWEZ0QmlnY2NQQnlJVUswVkUwQVJGQzFUTmE0Z2pyeElxVWo3X2dJVzE5c3pKY3pXRjJw0gGyAUFVX3lxTE5Jc1lHVTczSTNOTUs1ckE3Nllka3VTRlJZRW04UjhvakFYSWxDVktYd1FOUkZmT0tVdTZtOGhta1YxcV84WmtPdkJVYXRPbGlERkJDd3dneGpIcUdlZVhBRlRXU2pOdGZadVBST1FYQ1l6eXR5LWFkeWdQM1MwZC0wZXZudVRkTi1mMXFEMlRJdjRLblRQdjJPdEhybDJBWnlnZnVoakhrN1dGMVBDOVU5eHc?oc=5"
+          }
+        ],
+        "wordCount": 372
+      },
+      "videoScript": {
+        "hook": "Australia just suffered a major security breach at the highest level.",
+        "beats": [
+          "The Department of Home Affairs was hit by a targeted cyber attack on its online services.",
+          "Retail giants Aldi and Kmart were caught in the exact same wave of intrusions.",
+          "What nobody is talking about is how reliance on shared third-party vendors leaves national security wide open."
+        ],
+        "close": "Read the full investigation at the link in our bio."
+      },
+      "rawImageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/WIDE-THUMB-1797738779.png?resize=1920%2C1433",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "uI1C2mYUYEg",
+        "title": "Department of Home Affairs subject to cyber attack | ABC NEWS",
+        "channel": "ABC News (Australia)"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-20T05:32:03.739Z",
+      "cardImageUrl": "/news-cards/news-mdvc87cz7-1797744723739.jpg",
+      "reelCoverUrl": "/news-cards/news-mdvc87cz7-1797744724514-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-mdvc87cz7-1797744725288-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/australia-s-home-affairs-breach-exposes-ayzk/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-20T05:32:06.791Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-20T05:32:06.791Z",
+    "isBreaking": true
   }
 ]

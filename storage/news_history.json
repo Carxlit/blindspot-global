@@ -454,9 +454,37 @@
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWDVlS0hmRkRmSU1wNDBEdUtmS251UGdUVWpvRXh0SGxYd18wM3VqT3E4cGNjTTdDeE9jc0ZPOURCdHRCRDhvbFdNYWxCV2tFSGhkVmMteE1lMkxlSUx4ZVdUVmNOYVVUUU01NWowZ1VKVGUyUEU5bVo4VmJYeVViV1VWbElKXzhQZnFIUkJwZmhjR1N2cUtqWjRwclI3bHc?oc=5",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR?oc=5",
     "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "AUSTRALIA HOME AFFAIRS HIT BY TARGETED CYBER ATTACK",
+      "normalizedTokens": [
+        "australia",
+        "home",
+        "affairs",
+        "hit",
+        "targeted",
+        "cyber",
+        "attack"
+      ],
+      "date": "2026-12-20T05:32:06.813Z"
+    },
+    {
+      "title": "Australia’s Home Affairs hit by cyber attack on online services",
+      "normalizedTokens": [
+        "australia",
+        "home",
+        "affairs",
+        "hit",
+        "cyber",
+        "attack",
+        "online",
+        "services"
+      ],
+      "date": "2026-12-20T05:32:06.810Z"
+    },
     {
       "title": "SOUTH KOREAN EXAM SCANDAL EXPOSES AI INTEGRITY CRISIS",
       "normalizedTokens": [
@@ -7382,33 +7410,6 @@
         "restore"
       ],
       "date": "2026-11-28T03:07:28.995Z"
-    },
-    {
-      "title": "GLOBAL MICROSOFT OUTAGE PARALYZES DIPLOMATIC AND CORPORATE INFRASTRUCTURE",
-      "normalizedTokens": [
-        "global",
-        "microsoft",
-        "outage",
-        "paralyzes",
-        "diplomatic",
-        "corporate",
-        "infrastructure"
-      ],
-      "date": "2026-11-28T02:08:49.461Z"
-    },
-    {
-      "title": "Microsoft meltdown: Outlook, Teams and Copilot hit by global outage",
-      "normalizedTokens": [
-        "microsoft",
-        "meltdown",
-        "outlook",
-        "teams",
-        "copilot",
-        "hit",
-        "global",
-        "outage"
-      ],
-      "date": "2026-11-28T02:08:49.459Z"
     }
   ]
 }

@@ -1,9 +1,4 @@
 {
-  "ec2b927871a74bff:eze0pwrdt": {
-    "relevant": true,
-    "reason": "The image shows emergency responders and paramedics treating a victim on a stretcher in a Polish square, illustrating the medical intervention following the incident in Krakow.",
-    "at": "2026-11-09T05:01:09.276Z"
-  },
   "0e4e92822ee4703f:djmv2wis0": {
     "relevant": true,
     "reason": "The image depicts people lighting candles at a memorial site, which visually fits a news story about a tragedy and security response in a city.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The photo shows Lee Jin-woo, the exam tutor central to the AI-assisted cheating scandal described in the news story.",
     "at": "2026-12-20T05:17:07.702Z"
+  },
+  "239bd037660cf878:mdvc87cz7": {
+    "relevant": true,
+    "reason": "The image directly shows the official Australian Department of Home Affairs website displaying a banner notice regarding a cyber incident affecting its services.",
+    "at": "2026-12-20T05:32:03.735Z"
   }
 }
