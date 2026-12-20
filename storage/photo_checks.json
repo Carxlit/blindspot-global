@@ -1,14 +1,4 @@
 {
-  "83a0600eee285fa7:bkturx8co": {
-    "relevant": false,
-    "reason": "The image shows war damage in Ukraine, but the story is about diplomatic peace talks in Abu Dhabi.",
-    "at": "2026-11-08T19:50:22.106Z"
-  },
-  "3a911f27e763ef0e:bkturx8co": {
-    "relevant": true,
-    "reason": "The image displays a map centered on Abu Dhabi and explicitly mentions the Ukraine talks and European representation, directly matching the news context.",
-    "at": "2026-11-08T19:50:37.005Z"
-  },
   "50be25a6a3cadc61:o459i7zo8": {
     "relevant": true,
     "reason": "The image clearly portrays Donald Trump, who is the central subject of the news headline.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "The image depicts a large protest in Israel featuring demonstrators and an Israeli flag, which visually aligns with the story about domestic unrest and mass protests during Eisenko",
     "at": "2026-12-20T03:25:12.019Z"
+  },
+  "b80452f8e65450ab:t1yqqzfup": {
+    "relevant": false,
+    "reason": "The image depicts an industrial area with power plant chimneys in the background, but the context describes a deadly factory explosion in Serbia, and the image itself does not clea",
+    "at": "2026-12-20T05:02:25.244Z"
+  },
+  "ae1ce40154c8de9a:t1yqqzfup": {
+    "relevant": true,
+    "reason": "The image shows an industrial facility and factory area near Belgrade, Serbia, which directly illustrates the location of the factory explosion mentioned in the headline and contex",
+    "at": "2026-12-20T05:02:31.379Z"
   }
 }

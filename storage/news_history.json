@@ -452,9 +452,36 @@
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWDgxY1NPLUlIWVZMcjFBQ1duVWNiSVFDYUdPN1poWFRjT1Nfbm1leDBkOVlVUHN6cEdNRm5QcmtGR0J2Z2dEOFE4TTVmTmlOWEFSdlB1OWNSWHlCbncwTUphWXdNN01Ibm5YN0VxVXVfaDBPNGFtcENMdzBiR3lmT244NVdEcnNUMXp0cFZ1QmtpYVQ0eEdKV2tQX3daZEZrSkItYjZQR3N1LTBMRzlqMQ?oc=5",
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzAwMUUzbENUT0ZhSHBMcS1tQTN2aXZTakhqbV9SRDJta3dic0VQUkZFdjZsWWY1WVhnamVISVdoYWgzSXlTUW1XUFBPWHZMY2Z6T0htWERtSldZN0R1eU8xeWQwYmg1WGF2SzlRUzYwZWpXZHJjcElKZ0lYQ3h0dGgzV08?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWDVlS0hmRkRmSU1wNDBEdUtmS251UGdUVWpvRXh0SGxYd18wM3VqT3E4cGNjTTdDeE9jc0ZPOURCdHRCRDhvbFdNYWxCV2tFSGhkVmMteE1lMkxlSUx4ZVdUVmNOYVVUUU01NWowZ1VKVGUyUEU5bVo4VmJYeVViV1VWbElKXzhQZnFIUkJwZmhjR1N2cUtqWjRwclI3bHc?oc=5",
-    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR?oc=5"
+    "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR?oc=5",
+    "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "SERBIA SEEKS INTERNATIONAL HELP IN DEADLY FACTORY BLAST",
+      "normalizedTokens": [
+        "serbia",
+        "seeks",
+        "international",
+        "help",
+        "deadly",
+        "factory",
+        "blast"
+      ],
+      "date": "2026-12-20T05:02:34.477Z"
+    },
+    {
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "normalizedTokens": [
+        "serbia",
+        "seeks",
+        "international",
+        "help",
+        "investigate",
+        "factory",
+        "explosion"
+      ],
+      "date": "2026-12-20T05:02:34.475Z"
+    },
     {
       "title": "ISRAEL FACES MASSIVE DOMESTIC UNREST UNDER EISENKOT ADMINISTRATION",
       "normalizedTokens": [
@@ -7377,34 +7404,6 @@
         "2026"
       ],
       "date": "2026-11-28T01:12:18.346Z"
-    },
-    {
-      "title": "RUSSIAN HYBRID SABOTAGE IN EUROPE ESCALATES BY 16 PERCENT",
-      "normalizedTokens": [
-        "russian",
-        "hybrid",
-        "sabotage",
-        "europe",
-        "escalates",
-        "percent"
-      ],
-      "date": "2026-11-28T00:09:35.688Z"
-    },
-    {
-      "title": "Así es el mapa de ataques rusos en Europa: sabotajes, drones, incendios y el riesgo de una masacre",
-      "normalizedTokens": [
-        "asi",
-        "mapa",
-        "ataques",
-        "rusos",
-        "europa",
-        "sabotajes",
-        "drones",
-        "incendios",
-        "riesgo",
-        "masacre"
-      ],
-      "date": "2026-11-28T00:09:35.682Z"
     }
   ]
 }

@@ -24792,5 +24792,153 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-20T03:25:15.954Z"
+  },
+  {
+    "id": "queue-1797742954464-obie9",
+    "news": {
+      "id": "t1yqqzfup",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+      "originalTitle": "Serbia seeks international help to investigate factory explosion",
+      "sourceName": "BBC News",
+      "category": "GEOPOLITICS",
+      "urgencyScore": 88,
+      "headline": "SERBIA SEEKS INTERNATIONAL HELP IN DEADLY FACTORY BLAST",
+      "subHeadline": "Serbia requests foreign assistance following a massive factory explosion near Belgrade that killed 16 people and injured over 1,700.",
+      "blindSpotAngle": "While official focus remains on domestic investigation and foreign technical assistance, intelligence reports linking the blast to Russian sabotage highlight the high-stakes friction of Serbian arms indirectly reaching Ukraine. This exposes the deep vulnerability of Belgrade's balancing act between traditional ties to Moscow and covert defense manufacturing integration with the West.",
+      "facebookPost": "Serbia has officially sought international assistance to investigate the catastrophic December 12 explosion at the Prva Iskra factory in Barič, which killed 16 people, injured over 1,700, and displaced 6,000 residents.\n\nBeneath the official search for technical answers lies an explosive intelligence leak: US officials suggest Russia's GRU military spy agency was behind the blasts, retaliating against Serbian munitions quietly flowing to European intermediaries for use in Ukraine.\n\nHow long can Belgrade maintain its geopolitical neutrality while its industrial supply chain sits squarely in the crossfire of the war in Ukraine?\n\nSource: BBC News\n\n#Geopolitics #Serbia #Blindspot",
+      "telegramPost": "<b>SERBIA SEEKS INTERNATIONAL HELP IN DEADLY FACTORY BLAST</b>\n\n• <b>What happened:</b> Serbia has requested international expert assistance to investigate the December 12 explosion at the Prva Iskra factory near Belgrade, which left 16 dead and over 1,700 injured.\n• <b>Why it matters:</b> US intelligence assessments attribute the blast to Russian military sabotage, driven by Serbian weapons quietly shipping through European intermediaries to Ukraine.\n• <b>What is next:</b> As rescue operations conclude and prosecutors enter the site, the introduction of foreign investigators will test Belgrade's delicate diplomatic balancing act between Moscow and the West.",
+      "linkedInPost": "The catastrophic explosion at the Prva Iskra munitions facility near Belgrade highlights the severe geopolitical risks embedded within modern European defense supply chains. While official channels focus on forensic investigations and humanitarian relief after 16 fatalities and 1,700 injuries, intelligence disclosures point to state-sponsored sabotage targeting covert arms flows to Ukraine. For institutional stakeholders and market analysts, this incident underscores how secondary manufacturing hubs are increasingly vulnerable to asymmetric retaliation in the current security landscape.\n\nSource: BBC News\n\n#Geopolitics #GlobalEconomy #Blindspot",
+      "blueskyPost": "US intelligence links Russian sabotage to the deadly Barič factory blast as fallout from Serbian weapons quietly reaching Ukraine. #Blindspot #Geopolitics",
+      "copies": {
+        "facebook": "Serbia has officially sought international assistance to investigate the catastrophic December 12 explosion at the Prva Iskra factory in Barič, which killed 16 people, injured over 1,700, and displaced 6,000 residents.\n\nBeneath the official search for technical answers lies an explosive intelligence leak: US officials suggest Russia's GRU military spy agency was behind the blasts, retaliating against Serbian munitions quietly flowing to European intermediaries for use in Ukraine.\n\nHow long can Belgrade maintain its geopolitical neutrality while its industrial supply chain sits squarely in the crossfire of the war in Ukraine?\n\n#Geopolitics #Serbia #Blindspot",
+        "telegram": "<b>SERBIA SEEKS INTERNATIONAL HELP IN DEADLY FACTORY BLAST</b>\n\n• <b>What happened:</b> Serbia has requested international expert assistance to investigate the December 12 explosion at the Prva Iskra factory near Belgrade, which left 16 dead and over 1,700 injured.\n• <b>Why it matters:</b> US intelligence assessments attribute the blast to Russian military sabotage, driven by Serbian weapons quietly shipping through European intermediaries to Ukraine.\n• <b>What is next:</b> As rescue operations conclude and prosecutors enter the site, the introduction of foreign investigators will test Belgrade's delicate diplomatic balancing act between Moscow and the West.",
+        "bluesky": "US intelligence links Russian sabotage to the deadly Barič factory blast as fallout from Serbian weapons quietly reaching Ukraine. #Blindspot #Geopolitics",
+        "linkedIn": "The catastrophic explosion at the Prva Iskra munitions facility near Belgrade highlights the severe geopolitical risks embedded within modern European defense supply chains. While official channels focus on forensic investigations and humanitarian relief after 16 fatalities and 1,700 injuries, intelligence disclosures point to state-sponsored sabotage targeting covert arms flows to Ukraine. For institutional stakeholders and market analysts, this incident underscores how secondary manufacturing hubs are increasingly vulnerable to asymmetric retaliation in the current security landscape. #Geopolitics #GlobalEconomy #Blindspot"
+      },
+      "article": {
+        "slug": "serbia-seeks-international-help-factory-explosion-dkc0",
+        "title": "Serbia seeks international help for factory explosion amid Russian sabotage allegations",
+        "dek": "Serbia has requested foreign expertise to investigate a devastating munitions factory blast that killed 16 people, as intelligence reports point toward Russian sabotage over covert arms shipments to Ukraine.",
+        "keyFacts": [
+          "The explosion occurred on 12 December at the Prva Iskra factory in Barič, about 30km southwest of Belgrade.",
+          "The blast killed 16 people, injured more than 1,700, and left 6,000 people displaced.",
+          "US intelligence believes Russia's military intelligence agency, the GRU, was responsible for the explosion, according to reports citing unnamed US and allied officials.",
+          "Reports indicate Serbian factories have quietly shipped weapons to European intermediaries for use in Ukraine.",
+          "Interim President Aleksandar Čupić announced that Serbian prosecutors entered the site and the country is seeking international expert assistance."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "Serbia is seeking international assistance to investigate a massive explosion at the Prva Iskra factory in Barič, located approximately 30km southwest of Belgrade. The 12 December blast devastated the small town, leaving 16 people dead, over 1,700 injured, and 6,000 people displaced.",
+              "According to the interior ministry, the fire at the factory was finally extinguished after days of intense effort, allowing rescue teams to search the wreckage and destroyed homes. Authorities confirmed that 48 people have been rescued from the rubble, while prosecutors entered the destroyed site for the first time."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "Interim President Aleksandar Čupić announced the decision to internationalize the investigation following a session of the National Security Council, emphasizing that ensuring citizens' trust in establishing the truth is a top priority. Serbian prosecutors are reportedly not ruling out any possible cause for the catastrophe.",
+              "The disaster unfolds against a backdrop of domestic political transition in Serbia, following the defeat of former president Aleksandar Vucic's nationalist party by a student-led movement in an October snap parliamentary election."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While local authorities investigate the physical wreckage, foreign intelligence paints a far more contentious picture. According to reports quoting unnamed US officials and an allied intelligence figure, US intelligence believes Russia's military intelligence agency, the GRU, orchestrated the blasts.",
+              "The underlying catalyst appears to be industrial: Serbian factories have quietly been shipping weapons to European intermediaries for use in Ukraine's defense against Russia. If confirmed, the sabotage represents a direct attack by Moscow on one of its traditional European allies, signaling the severe cost of maintaining covert economic alignment with Western security interests."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Moscow faces mounting international suspicion and outrage over the alleged sabotage, further straining its traditional diplomatic leverage in the Balkans. Conversely, Serbian leadership is caught in an acute strategic squeeze, forced to navigate domestic public outrage while managing the industrial realities of a lucrative defense export market tied to the conflict in Ukraine.",
+              "European intermediaries and Kyiv maintain access to crucial munitions supplies, but at the cost of drawing the war's clandestine shadow conflict directly into Western Balkan industrial infrastructure."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Key indicators to monitor include the composition and scope of the international expert assistance requested by Serbian prosecutors, as well as any formal diplomatic or retaliatory moves from Belgrade following the US intelligence disclosures.",
+              "Further scrutiny will also focus on the security of other defense manufacturing facilities across the region as European supply chains remain under intense geopolitical pressure."
+            ]
+          }
+        ],
+        "tags": [
+          "Serbia",
+          "Russia",
+          "Ukraine",
+          "Geopolitics",
+          "Defense",
+          "Intelligence"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "Serbia seeks international help to investigate factory explosion",
+            "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "BBC",
+            "title": "Serbia seek help to investigate factory explosion near Belgrade",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lNGlfdjJwYzRMeFFxM1R4c1BoRjdvdEgwcnFyRW5vclBJakJ4a1pMM3lrMVBBTHdMb2xYQmVoNlJXRWlvR1BGWjBIQkJQTXI4QV9xNmZma1BXV1U?oc=5"
+          },
+          {
+            "name": "AP News",
+            "title": "Serbia seeks international help to investigate blasts at an explosives factory",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGgxVjJWOVBISEdPNVhJeDFVcE1XRVVMMkgzb1JfX19iamFQajhHS1hhTmVnTVZLbUljUFdoMWNBME5YS1hwV0QwUnNLaVBjWnR2cXFaZUZSa1dvbE92RUpyM1Y3Q05wUW5jQjFBbS0tX3F1LWsxaFd5TDFFSEJNVTdxSEZ4bkdwMnVaQTFFVTY4dGwyT2xQNTVPdWZxNEN3am1kQzVCVERyVWZjbkR3Zjd1bF8zdzVG?oc=5"
+          },
+          {
+            "name": "The Press Democrat",
+            "title": "Serbia seeks international help to investigate blasts at an explosives factory",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPUzgxVEotcU9mbC1CNmpwR1FYTTRvUDR2Nkc5SnlVVmE1QXkwRUtaY1RGM2wtd3IyS3VQY2JtZkJYdFBmT0EwVHJpMnhqNFFua3VycG5ORUkzdmNzWFhMaUVfcUZCZmx3ZmFSeHZCY2lYQzZxV2tWcnJQejd3UEh4N3ZlU3ByRTBsRXpkcDZKV2NUaEQ0QjFsU1RCWWR3WE8yT1FIbldOaEhfZU1wazhqSmlkS3BBcUVkU1hQNg?oc=5"
+          },
+          {
+            "name": "Henry Herald",
+            "title": "Serbia seeks international help to investigate blasts at an explosives factory",
+            "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNM05DR0RwT3dJTmNNUS1qakZNNmwtTldEYmFhYjNCN24zRmtoa25OTGExZmRoaW8wMkdKeklPdExlbDFfcXlZaWhmSnZld2tyeWpZcmlNcWhaY0Z6VjJsZlBBcUxJYWFLUVhPbjRtZFpWa1UtMHc3bi12WThPUENFNU5OSE44OU9qeEtPcGJiVFktdXRhbTJOTTFKU25Na1FJaGJ1Vl9JTklaS1UzbHk2MFcwWFFucDFoMk1kandqd0RJdGViUVk3OERRc2FDY0V6YVozOERQX1ROU2MzRlEwUlBOTkVpa1pTTDc4Y3BYWHM0YjNWZE5uNHo4NkZOM09Edmtzcw?oc=5"
+          }
+        ],
+        "wordCount": 429
+      },
+      "videoScript": {
+        "hook": "Who is really behind the deadly factory explosion near Belgrade?",
+        "beats": [
+          "The 12 December blast at the Prva Iskra factory killed 16 people and injured more than 1,700.",
+          "US intelligence links the disaster to Russian military sabotage over Serbian weapons reaching Ukraine.",
+          "Serbia is now seeking international investigators to uncover the truth behind the wreckage."
+        ],
+        "close": "Read the full analysis at the link in bio."
+      },
+      "rawImageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/7944/live/23d48cf0-fc0e-11f1-857b-116d6e26972c.jpg",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "LvpmGyo4f-I",
+        "title": "Serbia Explosion: U.S. Intelligence Links Deadly Barič Factory Blasts to Russia's GRU, NYT Reports",
+        "channel": "Meanwhile Desk"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-20T05:02:32.389Z",
+      "cardImageUrl": "/news-cards/news-t1yqqzfup-1797742952389.jpg",
+      "reelCoverUrl": "/news-cards/news-t1yqqzfup-1797742952914-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-t1yqqzfup-1797742953440-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/serbia-seeks-international-help-factory-explosion-dkc0/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-20T05:02:34.464Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-20T05:02:34.464Z",
+    "isBreaking": true
   }
 ]
