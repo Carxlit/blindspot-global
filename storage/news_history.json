@@ -453,9 +453,37 @@
     "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzAwMUUzbENUT0ZhSHBMcS1tQTN2aXZTakhqbV9SRDJta3dic0VQUkZFdjZsWWY1WVhnamVISVdoYWgzSXlTUW1XUFBPWHZMY2Z6T0htWERtSldZN0R1eU8xeWQwYmg1WGF2SzlRUzYwZWpXZHJjcElKZ0lYQ3h0dGgzV08?oc=5",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWDVlS0hmRkRmSU1wNDBEdUtmS251UGdUVWpvRXh0SGxYd18wM3VqT3E4cGNjTTdDeE9jc0ZPOURCdHRCRDhvbFdNYWxCV2tFSGhkVmMteE1lMkxlSUx4ZVdUVmNOYVVUUU01NWowZ1VKVGUyUEU5bVo4VmJYeVViV1VWbElKXzhQZnFIUkJwZmhjR1N2cUtqWjRwclI3bHc?oc=5",
     "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR?oc=5",
-    "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "SOUTH KOREAN EXAM SCANDAL EXPOSES AI INTEGRITY CRISIS",
+      "normalizedTokens": [
+        "south",
+        "korean",
+        "exam",
+        "scandal",
+        "exposes",
+        "integrity",
+        "crisis"
+      ],
+      "date": "2026-12-20T05:17:14.020Z"
+    },
+    {
+      "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+      "normalizedTokens": [
+        "stunning",
+        "exam",
+        "results",
+        "sparked",
+        "suspicions",
+        "cheating",
+        "found",
+        "dead"
+      ],
+      "date": "2026-12-20T05:17:14.018Z"
+    },
     {
       "title": "SERBIA SEEKS INTERNATIONAL HELP IN DEADLY FACTORY BLAST",
       "normalizedTokens": [
@@ -7381,29 +7409,6 @@
         "outage"
       ],
       "date": "2026-11-28T02:08:49.459Z"
-    },
-    {
-      "title": "YETI DISCOUNTS EXPOSE CONSUMER SPENDING SHIFTS",
-      "normalizedTokens": [
-        "yeti",
-        "discounts",
-        "expose",
-        "consumer",
-        "spending",
-        "shifts"
-      ],
-      "date": "2026-11-28T01:12:18.348Z"
-    },
-    {
-      "title": "Yeti Coolers Are up to 30% Off for Black Friday (2026)",
-      "normalizedTokens": [
-        "yeti",
-        "coolers",
-        "black",
-        "friday",
-        "2026"
-      ],
-      "date": "2026-11-28T01:12:18.346Z"
     }
   ]
 }

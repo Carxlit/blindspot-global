@@ -1,5 +1,90 @@
 [
   {
+    "slug": "high-cost-perfection-ai-cheating-allegations-x8ez",
+    "path": "news/high-cost-perfection-ai-cheating-allegations-x8ez/",
+    "title": "The high cost of perfection: AI cheating allegations and a tragic end in Seoul",
+    "headline": "SOUTH KOREAN EXAM SCANDAL EXPOSES AI INTEGRITY CRISIS",
+    "dek": "The death of a renowned exam strategist following accusations of AI-assisted cheating has exposed the volatile intersection of South Korea's hyper-competitive testing culture and the rise of illicit AI usage.",
+    "category": "TECHNOLOGY & AI",
+    "sourceName": "BBC Technology",
+    "image": "img/high-cost-perfection-ai-cheating-allegations-x8ez.jpg",
+    "photo": "img/high-cost-perfection-ai-cheating-allegations-x8ez-foto.jpg",
+    "publishedAt": "2026-12-20T05:17:13.876Z",
+    "article": {
+      "slug": "high-cost-perfection-ai-cheating-allegations-x8ez",
+      "title": "The high cost of perfection: AI cheating allegations and a tragic end in Seoul",
+      "dek": "The death of a renowned exam strategist following accusations of AI-assisted cheating has exposed the volatile intersection of South Korea's hyper-competitive testing culture and the rise of illicit AI usage.",
+      "keyFacts": [
+        "Lee Jin-woo, 32, achieved a near-perfect score on the LEET law school admission test in July.",
+        "Lee previously moved from Korea University to Seoul National University to study dentistry.",
+        "The LEET is a notoriously difficult five-hour law school admission test in South Korea.",
+        "Lee Jin-woo authored a self-help book titled 'Brain Accel' that promised to teach others how to ace national exams."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Lee Jin-woo, a 32-year-old self-styled exam expert, was found dead in July. His death occurred as he faced growing scrutiny over allegations that he utilized artificial intelligence to achieve exceptional results in South Korea's high-stakes national examinations.",
+            "Lee had cultivated a public persona as a master of academic success, having secured spots at prestigious institutions including Korea University and Seoul National University. His career as an exam guru was centered around his book, 'Brain Accel,' which claimed to offer a formula for acing the country's most difficult tests."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "In South Korea, standardized exams are more than academic hurdles; they are the primary gatekeepers for professional life. From civil service roles to specialized trades, the country relies on these tests to determine the career trajectories of its citizens.",
+            "The pressure is immense, driving thousands of students and professionals to seek any advantage possible. Lee’s own trajectory—moving from average grades in 2012 to near-perfect scores a decade later—served as a beacon of hope for those struggling to break into the elite."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "The scandal highlights a fundamental shift in the global education landscape: the total breakdown of trust in traditional testing. As AI capabilities evolve, the ability to 'game' the system has moved beyond human effort to algorithmic manipulation.",
+            "The tragedy is not just a personal loss, but a signal that the societal obsession with standardized testing has created a pressure-cooker environment where the temptation to use AI is overwhelming. The system is now faced with a paradox: as it demands higher levels of performance, it simultaneously incentivizes the very technologies that render those performance metrics meaningless."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The losers in this scenario are the institutions themselves, which are now forced to confront the potential invalidation of thousands of past and future certifications. The public's faith in the meritocratic nature of South Korean society is also being severely tested.",
+            "Conversely, there are no winners in this tragedy. The death of a high-profile figure underscores the psychological toll exacted by a system that leaves little room for failure, while the AI industry remains largely insulated from the consequences of how its tools are applied in high-stakes academic settings."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "The ongoing police investigation into Lee's death and the potential misuse of AI will likely trigger a nationwide debate on academic regulation. Watch for potential government mandates to overhaul testing security protocols and the introduction of AI-detection requirements in national examinations."
+          ]
+        }
+      ],
+      "tags": [
+        "South Korea",
+        "AI",
+        "Education",
+        "Meritocracy",
+        "Regulation"
+      ],
+      "sources": [
+        {
+          "name": "BBC Technology",
+          "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+          "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tY3RRem5TVVRiRXM2bndKbFJDZDNoODA0aF9IY1E4NWRFNTYwVVVtZnZCekh6Yk8yeWhmM25lcGJWUGFrWTVuMEx3UzJXYlRyMHJZQTEwWjhYaGs?oc=5"
+        },
+        {
+          "name": "London School of Business and Research (LSBR)",
+          "title": "His stunning exam results sparked suspicions of AI cheati...",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQlhGeFNKTE9hdnZKSWpTV1B5R3RoSEFXcUtuQU0xWlVzUE9aMnhGTnNfY0czUFVYeDlUaEJjdEJxS2tFenVLLVRVeGxMYUNjLS15UERnd0dkV1NTa093SS1wdmJDWERGdVdPek9wcXd0bldWMXEydkJxTk1ocTJOQV83UWx0Y2M1d0FrTlFkMzQ0dWRBWVF1dXFzeGxGeXpaejhTYTJGZEx5Nzg?oc=5"
+        }
+      ],
+      "wordCount": 424
+    },
+    "blindSpot": "The tragedy serves as a symptom of a systemic collapse where the obsession with standardized excellence meets the unregulated capabilities of AI. It reveals how the pressure to perform creates a vacuum that sophisticated digital tools are filling, forcing institutions to confront the reality that traditional testing methods may no longer distinguish between human intellect and algorithmic output."
+  },
+  {
     "slug": "serbia-seeks-international-help-factory-explosion-dkc0",
     "path": "news/serbia-seeks-international-help-factory-explosion-dkc0/",
     "title": "Serbia seeks international help for factory explosion amid Russian sabotage allegations",
