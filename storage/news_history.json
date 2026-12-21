@@ -470,6 +470,31 @@
   ],
   "processedSignatures": [
     {
+      "title": "US WINTER STORM THREATENS MASSIVE CHRISTMAS TRAVEL DISRUPTION",
+      "normalizedTokens": [
+        "winter",
+        "storm",
+        "threatens",
+        "massive",
+        "christmas",
+        "travel",
+        "disruption"
+      ],
+      "date": "2026-12-21T11:12:23.371Z"
+    },
+    {
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "normalizedTokens": [
+        "braces",
+        "storm",
+        "bring",
+        "christmas",
+        "travel",
+        "disruption"
+      ],
+      "date": "2026-12-21T11:12:23.369Z"
+    },
+    {
       "title": "ECUADOR REPORTS 85 DEAD AS EL NINO STRIKES",
       "normalizedTokens": [
         "ecuador",
@@ -7374,37 +7399,6 @@
         "award"
       ],
       "date": "2026-11-29T05:47:12.001Z"
-    },
-    {
-      "title": "ICC TRIAL OF FORMER PHILIPPINES PRESIDENT DUTERTE OPENS AT HAGUE",
-      "normalizedTokens": [
-        "icc",
-        "trial",
-        "former",
-        "philippines",
-        "president",
-        "duterte",
-        "opens",
-        "hague"
-      ],
-      "date": "2026-11-29T05:18:11.111Z"
-    },
-    {
-      "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
-      "normalizedTokens": [
-        "they",
-        "kept",
-        "killing",
-        "president",
-        "murder",
-        "trial",
-        "open",
-        "memories",
-        "violent",
-        "drug",
-        "war"
-      ],
-      "date": "2026-11-29T05:18:11.108Z"
     }
   ]
 }
