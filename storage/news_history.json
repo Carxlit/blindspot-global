@@ -458,9 +458,33 @@
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5",
     "https://www.eltiempo.com/mundo/ataque-de-estados-unidos-contra-una-lancha-en-el-caribe-deja-cuatro-muertos-esto-se-sabe-del-operativo-3610716",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
-    "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order"
+    "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "FOUR PAKISTANI NATIONALS KILLED IN SOUTHEAST IRAN",
+      "normalizedTokens": [
+        "four",
+        "pakistani",
+        "nationals",
+        "killed",
+        "southeast",
+        "iran"
+      ],
+      "date": "2026-12-21T01:04:51.828Z"
+    },
+    {
+      "title": "Pakistan says four nationals killed in Iran",
+      "normalizedTokens": [
+        "pakistan",
+        "four",
+        "nationals",
+        "killed",
+        "iran"
+      ],
+      "date": "2026-12-21T01:04:51.825Z"
+    },
     {
       "title": "NEW YORK LOCALITIES SUE TRUMP OVER LAKE ONTARIO RENAMING",
       "normalizedTokens": [
@@ -7387,33 +7411,6 @@
         "restore"
       ],
       "date": "2026-11-28T12:35:22.811Z"
-    },
-    {
-      "title": "GLOBAL MICROSOFT OUTAGE PARALYZES DIPLOMATIC AND CORPORATE INFRASTRUCTURE",
-      "normalizedTokens": [
-        "global",
-        "microsoft",
-        "outage",
-        "paralyzes",
-        "diplomatic",
-        "corporate",
-        "infrastructure"
-      ],
-      "date": "2026-11-28T11:26:21.768Z"
-    },
-    {
-      "title": "Microsoft meltdown: Outlook, Teams and Copilot hit by global outage",
-      "normalizedTokens": [
-        "microsoft",
-        "meltdown",
-        "outlook",
-        "teams",
-        "copilot",
-        "hit",
-        "global",
-        "outage"
-      ],
-      "date": "2026-11-28T11:26:21.767Z"
     }
   ]
 }

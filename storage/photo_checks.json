@@ -1,9 +1,4 @@
 {
-  "467cebcce5ec2daa:v3d5h2za9": {
-    "relevant": true,
-    "reason": "The image shows a customer selecting produce in a supermarket, which visually represents domestic consumer activity and shopping in China related to domestic consumption.",
-    "at": "2026-11-09T11:21:50.008Z"
-  },
   "5fbb9890963620ab:hxacggljs": {
     "relevant": true,
     "reason": "The image shows a UAE official speaking at a podium, directly representing the UAE government's stance mentioned in the headline regarding deterrence and diplomacy.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image clearly shows Lake Ontario, which is the central geographical subject of the news story regarding its renaming.",
     "at": "2026-12-21T00:12:41.681Z"
+  },
+  "81c0dbdd71b95168:swl5q5e32": {
+    "relevant": true,
+    "reason": "The image shows the flags of Pakistan and Iran, symbolizing the bilateral relationship and diplomatic context relevant to the incident involving Pakistani nationals in Iran.",
+    "at": "2026-12-21T01:04:47.611Z"
   }
 }
