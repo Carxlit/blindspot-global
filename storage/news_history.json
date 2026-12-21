@@ -464,9 +464,34 @@
     "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
     "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
-    "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf"
+    "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "IRANIAN SCIENTISTS ASSASSINATED NEAR TEHRAN IN SUSPECTED STRIKE",
+      "normalizedTokens": [
+        "iranian",
+        "scientists",
+        "assassinated",
+        "near",
+        "tehran",
+        "suspected",
+        "strike"
+      ],
+      "date": "2026-12-21T05:47:03.839Z"
+    },
+    {
+      "title": "Israel suspected in Iranian scientist assassination",
+      "normalizedTokens": [
+        "israel",
+        "suspected",
+        "iranian",
+        "scientist",
+        "assassination"
+      ],
+      "date": "2026-12-21T05:47:03.837Z"
+    },
     {
       "title": "COLOMBIAN MASS SHOOTING UNDERSCORES SURGE IN NATIONAL VIOLENCE",
       "normalizedTokens": [
@@ -7377,36 +7402,6 @@
         "school"
       ],
       "date": "2026-11-29T05:02:38.470Z"
-    },
-    {
-      "title": "TAIWANS OPPOSITION KEEPS TAIPEI CONTROL IN ELECTIONS WATCHED BY CHINA",
-      "normalizedTokens": [
-        "taiwans",
-        "opposition",
-        "keeps",
-        "taipei",
-        "control",
-        "elections",
-        "watched",
-        "china"
-      ],
-      "date": "2026-11-29T03:13:17.841Z"
-    },
-    {
-      "title": "Taiwan’s opposition keeps control of Taipei in local elections closely watched by China",
-      "normalizedTokens": [
-        "taiwan",
-        "opposition",
-        "keeps",
-        "control",
-        "taipei",
-        "local",
-        "elections",
-        "closely",
-        "watched",
-        "china"
-      ],
-      "date": "2026-11-29T03:13:17.832Z"
     }
   ]
 }

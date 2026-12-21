@@ -1,9 +1,4 @@
 {
-  "5beaf932e79df200:936vpyrh5": {
-    "relevant": true,
-    "reason": "The image depicts Russell Brand, the subject of the news story, appearing outside.",
-    "at": "2026-11-09T18:36:38.167Z"
-  },
   "0004401594893082:6xrm6ic4y": {
     "relevant": true,
     "reason": "The image clearly shows Pete Hegseth, the Pentagon chief mentioned in the headline, alongside Donald Trump.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image depicts heavily armed security forces in Colombia, matching the national violence context.",
     "at": "2026-12-21T05:16:32.658Z"
+  },
+  "7fc3864c92843b3b:y1qn3fxhp": {
+    "relevant": true,
+    "reason": "The image shows the immediate aftermath of an explosion and firefighters at the scene, which visually represents an attack on a vehicle carrying targets of a targeted strike near T",
+    "at": "2026-12-21T05:46:59.695Z"
   }
 }
