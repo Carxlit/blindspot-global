@@ -1,5 +1,119 @@
 [
   {
+    "id": "zeg27lli2",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
+    "originalTitle": "OpenAI faces harsher demands from lenders, FT reports",
+    "sourceName": "Reuters",
+    "category": "GLOBAL ECONOMY",
+    "urgencyScore": 82,
+    "headline": "OPENAI FACES HARSHER CREDIT TERMS AS FINANCIAL DOUBTS GROW",
+    "subHeadline": "Major financial institutions are tightening lending conditions for OpenAI as concerns mount over its burning cash flow and high compute costs. Reports from the Financial Times confirm that debt providers are demanding stricter covenants.",
+    "blindSpotAngle": "While public attention remains focused on model capabilities and commercial milestones, credit markets are quietly repricing the immense operational costs of generative AI infrastructure. As training and inference expenses outpace organic recurring revenue, lenders are shifting from growth-oriented flexibility to restrictive financial covenants and higher risk premiums.",
+    "facebookPost": "OpenAI is discovering that even the flagship enterprise of the generative AI boom cannot bypass the rules of corporate debt markets. According to reporting by the Financial Times, major lenders are imposing stricter loan covenants and tougher terms on the company as skepticism regarding its long-term financial sustainability intensifies. While equity valuations have surged on technological promises, institutional debt underwriters are focusing on the immense cash burn required to run frontier models. The underlying blind spot is the growing divide between speculative venture equity and debt market risk pricing. Venture investors can absorb long-dated bets, but debt syndicates require predictable cash flow and solid collateral. As compute costs escalate and operational margins remain thin, credit providers are capping OpenAI's unhedged burn rate. Will tightening credit markets force independent AI pioneers to fully surrender their financial autonomy to Big Tech infrastructure giants?\n\nSource: Reuters\n\n#GlobalEconomy #TechFinance #Blindspot",
+    "telegramPost": "<b>OPENAI FACES HARSHER CREDIT TERMS AS FINANCIAL DOUBTS GROW</b> • <b>What happened:</b> Financial institutions are imposing stricter lending terms and covenants on OpenAI following deeper scrutiny of its cash burn rate, according to the Financial Times. • <b>Why it matters:</b> Debt markets are demanding structural safeguards against the immense operational cost of high-end compute, ending an era of flexible credit for unhedged AI developers. • <b>What is next:</b> OpenAI will face pressure to restructure its corporate setup or expand reliance on equity partners to satisfy institutional debt covenants.",
+    "linkedInPost": "Capital market discipline is asserting itself in the frontier AI sector. Recent reporting by the Financial Times indicates that institutional lenders are demanding significantly tougher borrowing terms from OpenAI as concerns mount over its operational cash flow and long-term liquidity structure. For corporate decision-makers and technology strategists, this represents a structural shift. The capital expenditure required for data center capacity and compute has reached a scale where equity rounds alone cannot insulate balance sheets without severe dilution. As debt syndicates reprice credit risk and enforce stricter covenants, the overall cost of capital for AI development will rise substantially. This trend will accelerate market consolidation, favoring hyper-scale tech conglomerates with massive cash reserves while squeezing independent developers. Corporate leaders must account for potential counterparty and vendor concentration risks as compute suppliers come under financial pressure.\n\nSource: Reuters\n\n#GlobalEconomy #VentureCapital #Blindspot",
+    "blueskyPost": "Lenders are imposing tougher loan terms on OpenAI as doubts grow over its cash burn and operational model. Credit markets are finally repricing the real costs of frontier AI. #GlobalEconomy #Blindspot",
+    "copies": {
+      "facebook": "OpenAI is discovering that even the flagship enterprise of the generative AI boom cannot bypass the rules of corporate debt markets. According to reporting by the Financial Times, major lenders are imposing stricter loan covenants and tougher terms on the company as skepticism regarding its long-term financial sustainability intensifies. While equity valuations have surged on technological promises, institutional debt underwriters are focusing on the immense cash burn required to run frontier models. The underlying blind spot is the growing divide between speculative venture equity and debt market risk pricing. Venture investors can absorb long-dated bets, but debt syndicates require predictable cash flow and solid collateral. As compute costs escalate and operational margins remain thin, credit providers are capping OpenAI's unhedged burn rate. Will tightening credit markets force independent AI pioneers to fully surrender their financial autonomy to Big Tech infrastructure giants? #GlobalEconomy #TechFinance #Blindspot",
+      "telegram": "<b>OPENAI FACES HARSHER CREDIT TERMS AS FINANCIAL DOUBTS GROW</b> • <b>What happened:</b> Financial institutions are imposing stricter lending terms and covenants on OpenAI following deeper scrutiny of its cash burn rate, according to the Financial Times. • <b>Why it matters:</b> Debt markets are demanding structural safeguards against the immense operational cost of high-end compute, ending an era of flexible credit for unhedged AI developers. • <b>What is next:</b> OpenAI will face pressure to restructure its corporate setup or expand reliance on equity partners to satisfy institutional debt covenants.",
+      "bluesky": "Lenders are imposing tougher loan terms on OpenAI as doubts grow over its cash burn and operational model. Credit markets are finally repricing the real costs of frontier AI. #GlobalEconomy #Blindspot",
+      "linkedIn": "Capital market discipline is asserting itself in the frontier AI sector. Recent reporting by the Financial Times indicates that institutional lenders are demanding significantly tougher borrowing terms from OpenAI as concerns mount over its operational cash flow and long-term liquidity structure. For corporate decision-makers and technology strategists, this represents a structural shift. The capital expenditure required for data center capacity and compute has reached a scale where equity rounds alone cannot insulate balance sheets without severe dilution. As debt syndicates reprice credit risk and enforce stricter covenants, the overall cost of capital for AI development will rise substantially. This trend will accelerate market consolidation, favoring hyper-scale tech conglomerates with massive cash reserves while squeezing independent developers. Corporate leaders must account for potential counterparty and vendor concentration risks as compute suppliers come under financial pressure. #GlobalEconomy #VentureCapital #Blindspot"
+    },
+    "article": {
+      "slug": "openai-faces-stricter-credit-terms-lenders-c05c",
+      "title": "OpenAI faces stricter credit terms as lenders question compute cash burn",
+      "dek": "Major financial syndicates are tightening borrowing conditions on the leading artificial intelligence developer. The shift marks a key transition from speculative hype to hard credit market discipline.",
+      "keyFacts": [
+        "The Financial Times reported that lenders are imposing harsher borrowing demands on OpenAI.",
+        "Institutional credit providers are raising serious concerns over OpenAI's cash burn rate and long-term financial viability.",
+        "Corroborating reports across multiple financial news outlets confirm growing lender skepticism surrounding generative AI economics."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to reporting by the Financial Times and corroborated by international financial media, OpenAI is encountering significantly tougher demands from institutional lenders. Credit providers are imposing stricter borrowing terms as doubts grow surrounding the company's financial health and capital expenditure."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "OpenAI has previously enjoyed unprecedented access to capital, raising billions in equity from strategic corporate backers and venture capital firms. However, as the infrastructure costs needed to train and operate advanced large language models have surged into billions of dollars, the organization has turned to complex debt arrangements and credit facilities to sustain its operations."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While mainstream discourse remains focused on product launches and algorithmic progress, debt markets operate on cash flow realities rather than valuation multiples. Lenders recognize that software subscription revenue is currently insufficient to cover the staggering cost of data centers, power supply, and hardware. By tightening credit terms, debt syndicates are quietly imposing operational limits on frontier AI development."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The primary beneficiaries of this shift are legacy technology hyper-scalers whose diversified business models generate the free cash flow required to fund compute infrastructure internally. Conversely, independent AI laboratories face severe pressure as rising debt costs intersect with escalating operational expenses."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Market analysts are watching whether OpenAI will be forced to alter its corporate structure to satisfy institutional lenders. Furthermore, upcoming financing rounds across the artificial intelligence sector will reveal whether these stricter terms are isolated to OpenAI or signal a broad credit tightening across the entire industry."
+          ]
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "Artificial Intelligence",
+        "Debt Markets",
+        "Corporate Finance",
+        "Technology Economics"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "OpenAI faces harsher demands from lenders, FT reports",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5"
+        },
+        {
+          "name": "Financial Times",
+          "title": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTldDUXdEdzBLMDRtR1YxbDJzc0VVMkV6bGZYWjVVZ05XQjl3Q0Nzbnh6SDg4QTJZa2dPZnBnOTZIeS1iX29oVkNZczhfM3psN2JWbVc3SUdBQ0lTUG93ZllxRHRWaUl1LXpvREdta3QyM20zUjNHOG9WMC1XZ09XQzdLMHc?oc=5"
+        },
+        {
+          "name": "Anadolu Ajansı",
+          "title": "OpenAI faces tougher lending terms amid growing financial concerns: Report",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMkpTQ0FHT0dob3RQYkhFT0Y4VVlndkh6b1RIWlFiaXd1ZWFUclYwN2p6WDhZSmtnOXg0QkdfeUJCRmtFTGlMU2xqaTdPOERVVW91Ym5jeGFqeUJqV0xWdk5WS1lkMzFWMXlDcWhaTk53NGpPaTg4bXpTeUxMME1FaFBYNi1kelpJb0VlSzFvMllwdVozYTc1dmZpeE1Cd3ZuaDJjVjdUUURPMWJVbXprSWJXS1VGdkdETHQyaWVtOEVWYlVJ?oc=5"
+        },
+        {
+          "name": "ClashReport",
+          "title": "OpenAI Faces Stricter Loan Terms as Lenders Question Its Finances",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdFh3YjBWa1ZHRmRGUFlTbXNWX1NQbE5KYWhfbW4zLVhQT0hFNzRYWDhhTjVJcGFOcjRVbTNnS1diODBabTBYZGJNSmlUajE5Y1ZiR3FPdXFRNnlTZzU0ZlQ2NzIxdFhRTW5VY2JPbmlMWlgteXp3R0p1WVo3M2ttbVlfTWxaSzhLTkxxVWZrSUV1a3B4aXBTRmRIUUMyMUxNcklVYklwNTE5WUt3cXhZVzBYU19vdw?oc=5"
+        },
+        {
+          "name": "marketscreener.com",
+          "title": "OpenAI faces harsher demands from lenders as doubts about its future grow, according to the Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNSmp0dTFTaHcyVm4tTHlhSjRlb2prUDJuQmlGLVRHR25oZVhFWld2MFVCaDhlSFF4bmNGV0txeWVMRDVRTEJOb3hnenNIenJMNXVuaS1PZTVhM3JtTEVBRTYtUUF5MVlTSVZXeHl6ZkFUYWNHaXBFYVQzYlN4Yzg1Y0NfWFRMRUsxRF9rRHBVTmY2b0dTaUJzTWtVNmVvOEdJZWN1MGltVTRIMnBuaERIemVXbXJJeHVHU3g2cnc0Q0UySlJSX1Y1Z09ia2JESUZjekROenRHQlRzZHhQbDVjNzhHcU0tX2c?oc=5"
+        }
+      ],
+      "wordCount": 268
+    },
+    "videoScript": {
+      "hook": "Lenders are tightening the screws on OpenAI as financial doubts grow.",
+      "beats": [
+        "The Financial Times reports that banks are demanding much stricter loan terms from OpenAI.",
+        "Massive compute and training costs are burning through capital faster than subscription revenues can compensate.",
+        "Here is the catch credit markets are replacing venture hype with hard balance sheet discipline."
+      ],
+      "close": "Read our full financial and geopolitical analysis at the link in bio."
+    },
+    "rawImageUrl": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/20/thumbs_b_c_ba338ceee24e26ec3cc4db742d139637.jpg",
+    "status": "published",
+    "createdAt": "2026-12-20T23:05:18.851Z",
+    "cardImageUrl": "/news-cards/news-zeg27lli2-1797807918851.jpg",
+    "reelCoverUrl": "/news-cards/news-zeg27lli2-1797807919393-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-zeg27lli2-1797807919863-ig.jpg",
+    "publishedAt": "2026-12-21T01:01:19.787Z"
+  },
+  {
     "id": "as10wtimy",
     "originalUrl": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcUdweklsN3pabGVYcWYxMkl6UzhYaDBkSjJfOFlQX0pqSDAtOEFHV3NLcTFyVF9oQ0ZPY0dsZVJid2QxdUZRRm1IMTNQc05NMHVqQmswM2JXaHRlSlB1eHFGLVBZTERSU1lESThxaElscGltTFMtWnc4UThQRDF3WFZaZGRVSUphVHRaOGVLRTlWMU1jTlBBRzNKN1hON1pvWVFROF80RzU4dHV0cUJR?oc=5",
     "originalTitle": "Thousands gather for Israel’s biggest protest yet since Prime Minister Eisenkot took office",
@@ -24343,111 +24457,5 @@
     "instagramCardUrl": "/news-cards/news-c7e9oe1xe-1795993625883-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/behind-houthi-strike-jeddah-port-shifting-cn01/",
     "publishedAt": "2026-11-30T01:11:55.678Z"
-  },
-  {
-    "id": "kw85fmn9d",
-    "originalUrl": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack",
-    "originalTitle": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-    "sourceName": "The Guardian Tech",
-    "category": "TECHNOLOGY & AI",
-    "urgencyScore": 84,
-    "headline": "UK GOVERNMENT WARNS OF CONTINUED CYBER ATTACKS FOLLOWING DWP DISRUPTION",
-    "subHeadline": "The Department for Work and Pensions took online pension and benefit portals offline following a targeted attack detected on Thursday night. While ministers claim daily disbursements remain unaffected, millions of citizens remain locked out of primary digital services.",
-    "blindSpotAngle": "While Whitehall framing focuses on administrative resilience and incoming cybersecurity legislation, the blackout exposes acute vulnerabilities in centralized state digital infrastructure. Severing public welfare portals to contain breaches creates systemic operational bottlenecks, forcing civil servants into manual workarounds across public sector operations.",
-    "facebookPost": "A targeted cyber-attack on the UK Department for Work and Pensions forced the shutdown of major public service portals on Thursday night. Millions of citizens are currently unable to access online universal credit, state pension, or disability benefit accounts while officials attempt to contain the breach.\n\nWhitehall maintains that 2.5 million daily payments will proceed without interruption, framing the event as a test of institutional resilience ahead of new cybersecurity legislation. However, the blind spot lies in the operational fallout: shutting down digital entry points avoids data exfiltration but creates massive administrative backlogs and leaves vulnerable populations offline indefinitely.\n\nDoes isolating state systems to prevent data theft justify the severe operational paralysis of essential public services?\n\nSource: The Guardian Tech\n\n#CyberSecurity #DigitalSovereignty #Blindspot",
-    "telegramPost": "<b>UK CYBER DISRUPTION EXPOSES WELFARE INFRASTRUCTURE VULNERABILITIES</b>\n\n• <b>What happened:</b> The UK Department for Work and Pensions took state pension and Universal Credit portals offline following a targeted cyber-attack detected on Thursday night.\n• <b>Why it matters:</b> Although ministers state 2.5 million daily payments continue, shutting down public portals to contain intrusions exposes structural vulnerabilities in centralizing essential state services online.\n• <b>What is next:</b> Whitehall faces an accumulating backlog of manual welfare claims while fast-tracking its pending Cybersecurity and Resilience Bill.",
-    "linkedInPost": "The cyber intrusion targeting the UK Department for Work and Pensions highlights critical vulnerabilities in public sector digital transformation. While official communications emphasize that 2.5 million daily payments remain unaffected, disabling primary citizen portals demonstrates the systemic operational trade-offs required to contain modern cyber threats. Organizations relying on central government infrastructure face compounding delays in verification and processing, revealing how centralized service models multiply counterparty risk during incident response. As cyber resilience legislation advances through Parliament, enterprise leaders and risk managers must evaluate the resilience of sovereign digital pipelines under sustained cyber friction.\n\nSource: The Guardian Tech\n\n#CyberRisk #PublicSector #Blindspot",
-    "blueskyPost": "UK ministers claim 2.5 million daily benefit payments continue after a DWP cyber attack. But taking pension portals offline exposes the deep risks of centralized state digital infrastructure. #CyberSecurity #Blindspot",
-    "copies": {
-      "facebook": "A targeted cyber-attack on the UK Department for Work and Pensions forced the shutdown of major public service portals on Thursday night. Millions of citizens are currently unable to access online universal credit, state pension, or disability benefit accounts while officials attempt to contain the breach.\n\nWhitehall maintains that 2.5 million daily payments will proceed without interruption, framing the event as a test of institutional resilience ahead of new cybersecurity legislation. However, the blind spot lies in the operational fallout: shutting down digital entry points avoids data exfiltration but creates massive administrative backlogs and leaves vulnerable populations offline indefinitely.\n\nDoes isolating state systems to prevent data theft justify the severe operational paralysis of essential public services?\n\n#CyberSecurity #DigitalSovereignty #Blindspot",
-      "telegram": "<b>UK CYBER DISRUPTION EXPOSES WELFARE INFRASTRUCTURE VULNERABILITIES</b>\n\n• <b>What happened:</b> The UK Department for Work and Pensions took state pension and Universal Credit portals offline following a targeted cyber-attack detected on Thursday night.\n• <b>Why it matters:</b> Although ministers state 2.5 million daily payments continue, shutting down public portals to contain intrusions exposes structural vulnerabilities in centralizing essential state services online.\n• <b>What is next:</b> Whitehall faces an accumulating backlog of manual welfare claims while fast-tracking its pending Cybersecurity and Resilience Bill.",
-      "bluesky": "UK ministers claim 2.5 million daily benefit payments continue after a DWP cyber attack. But taking pension portals offline exposes the deep risks of centralized state digital infrastructure. #CyberSecurity #Blindspot",
-      "linkedIn": "The cyber intrusion targeting the UK Department for Work and Pensions highlights critical vulnerabilities in public sector digital transformation. While official communications emphasize that 2.5 million daily payments remain unaffected, disabling primary citizen portals demonstrates the systemic operational trade-offs required to contain modern cyber threats. Organizations relying on central government infrastructure face compounding delays in verification and processing, revealing how centralized service models multiply counterparty risk during incident response. As cyber resilience legislation advances through Parliament, enterprise leaders and risk managers must evaluate the resilience of sovereign digital pipelines under sustained cyber friction.\n\n#CyberRisk #PublicSector #Blindspot"
-    },
-    "article": {
-      "slug": "dwp-cyber-attack-disables-uk-welfare-vq10",
-      "title": "DWP Cyber Attack Disables UK Welfare Portals Amid Rising Infrastructure Threats",
-      "dek": "A cyber breach at the Department for Work and Pensions has taken critical public portals offline, affecting millions. While ministers claim daily payments continue, the shutdown reveals systemic flaws in digital state infrastructure.",
-      "keyFacts": [
-        "The Department for Work and Pensions took state pension, Universal Credit, and Personal Independence Payment portals offline after detecting a cyber-attack on Thursday night.",
-        "The DWP processes approximately 2.5 million benefit payments each working day.",
-        "Education Secretary Lucy Powell warned that cyber-attacks on UK government departments could become more frequent.",
-        "The UK government is preparing to enact its Cybersecurity and Resilience Bill in the coming weeks."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "The United Kingdom’s Department for Work and Pensions (DWP) suffered a major digital disruption after taking its online portals offline following a cyber-attack detected on Thursday night. Key public services, including portals for state pensions, Universal Credit, and Personal Independence Payments, became inaccessible to millions of citizens.",
-            "Education Secretary Lucy Powell confirmed that officials detected an attempt to gain unauthorized access to government systems. While DWP representatives stated there is currently no evidence of personal data compromise, online operations remain frozen while security teams assess the scope of the intrusion."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "The DWP is the UK’s largest public service delivery department, executing approximately 2.5 million payments every working day. The disruption has left individuals unable to submit new benefit claims, modify existing accounts, or complete mandatory job search updates ahead of scheduled December disbursements.",
-            "Appearing on Sky News, Powell declined to attribute the attack to foreign state actors, including Russia, while acknowledging that cyber disruptions targeting state infrastructure are likely to increase in frequency. The government pointed to its upcoming Cybersecurity and Resilience Bill and newly established cyber center of excellence as central pillars of its national defensive strategy."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "Official narrative emphasizes operational continuity, maintaining that automated benefit disbursements scheduled for standard delivery remain on track. However, the blind spot of this strategy lies in the severe friction created by defensive isolation. Severing public-facing portals to stop lateral network movement mitigates immediate exfiltration risk, but it transfers significant operational strain onto manual backlogs.",
-            "By cutting off digital interaction points, the government has created an administrative bottleneck involving tens of thousands of delayed claims. The incident underscores a fundamental vulnerability in centralized digital government: while server networks can be severed to contain breaches, the human infrastructure relying on those services cannot easily absorb sudden digital blackouts."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "Cyber adversaries and non-state threat actors gain strategic leverage by demonstrating that basic public functions can be paralyzed without requiring sophisticated, high-cost penetration. The disruption demonstrates how minimal tactical effort can induce widespread administrative paralysis across sovereign institutions.",
-            "The primary burden falls on welfare recipients and system administrators. Vulnerable claimants face financial uncertainty during system lockouts, while civil servants face a mounting backlog of manual processing tasks once access is partially restored."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "Attention turns to whether Monday payment processing cycles experience delays as manual verification workarounds are tested. Observers will also monitor whether legislative debate over the pending Cybersecurity and Resilience Bill introduces stricter mandatory reporting and baseline standards for public sector contractors.",
-            "Additionally, forensic investigations by the National Cyber Security Centre will reveal whether the breach resulted from credential harvesting, third-party software supply chain compromise, or unpatched legacy system vulnerabilities."
-          ]
-        }
-      ],
-      "tags": [
-        "Cybersecurity",
-        "United Kingdom",
-        "DWP",
-        "Digital Governance",
-        "Public Sector"
-      ],
-      "sources": [
-        {
-          "name": "The Guardian Tech",
-          "title": "Senior minister warns of risk of more cyber-attacks amid DWP hack fallout",
-          "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"
-        }
-      ],
-      "wordCount": 468
-    },
-    "videoScript": {
-      "hook": "A cyber attack just knocked the UK pension portal offline.",
-      "beats": [
-        "The government says 2.5 million payments each working day are still moving.",
-        "Here is the catch: taking portals offline to stop hackers leaves millions of citizens locked out.",
-        "What nobody is talking about is how easily state infrastructure can be paralyzed by defensive shutdowns."
-      ],
-      "close": "Read our full analysis on state cyber resilience at the link in bio."
-    },
-    "sourceVideo": {
-      "provider": "youtube",
-      "id": "B5wxt4ExBeg",
-      "title": "DWP Systems Taken Down After Cyber Attack",
-      "channel": "Disability Talk With Steve Podcast "
-    },
-    "status": "published",
-    "createdAt": "2026-11-29T12:32:54.036Z",
-    "cardImageUrl": "/news-cards/news-kw85fmn9d-1795955574036.jpg",
-    "reelCoverUrl": "/news-cards/news-kw85fmn9d-1795955576250-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-kw85fmn9d-1795955576724-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/dwp-cyber-attack-disables-uk-welfare-vq10/",
-    "publishedAt": "2026-11-30T00:15:38.642Z"
   }
 ]
