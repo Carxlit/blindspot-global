@@ -461,9 +461,34 @@
     "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5",
-    "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "US SENATE PASSES NEW CHIP EXPORT CONTROLS",
+      "normalizedTokens": [
+        "senate",
+        "passes",
+        "chip",
+        "export",
+        "controls"
+      ],
+      "date": "2026-12-21T04:00:01.161Z"
+    },
+    {
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "normalizedTokens": [
+        "senate",
+        "passes",
+        "export",
+        "control",
+        "legislation",
+        "nvidia",
+        "concerns"
+      ],
+      "date": "2026-12-21T04:00:01.159Z"
+    },
     {
       "title": "US WINTER STORM THREATENS MASSIVE CHRISTMAS TRAVEL DISRUPTION",
       "normalizedTokens": [
@@ -7382,38 +7407,6 @@
         "connected"
       ],
       "date": "2026-11-29T01:01:11.166Z"
-    },
-    {
-      "title": "IRANIAN RIAL PLUNGES TO RECORD LOW NEAR THREE MILLION",
-      "normalizedTokens": [
-        "iranian",
-        "rial",
-        "plunges",
-        "record",
-        "low",
-        "near",
-        "three",
-        "million"
-      ],
-      "date": "2026-11-28T23:56:57.393Z"
-    },
-    {
-      "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite",
-      "normalizedTokens": [
-        "iran",
-        "rial",
-        "hits",
-        "record",
-        "low",
-        "near",
-        "million",
-        "per",
-        "dollar",
-        "inflation",
-        "sanctions",
-        "bite"
-      ],
-      "date": "2026-11-28T23:56:57.391Z"
     }
   ]
 }

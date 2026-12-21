@@ -24614,5 +24614,150 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-21T02:52:54.956Z"
+  },
+  {
+    "id": "queue-1797825601148-v1dyl",
+    "news": {
+      "id": "ojgm0vj7m",
+      "originalUrl": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+      "originalTitle": "US Senate passes export-control legislation amid Nvidia concerns",
+      "sourceName": "Reuters",
+      "category": "TECHNOLOGY & AI",
+      "urgencyScore": 88,
+      "headline": "US SENATE PASSES NEW CHIP EXPORT CONTROLS",
+      "subHeadline": "The US Senate has passed sweeping export-control legislation targeting advanced semiconductors, spurred directly by growing regulatory concerns surrounding chipmaker Nvidia.",
+      "blindSpotAngle": "While public debate focuses on corporate compliance and national security leaks, the legislation effectively codifies government leverage over private semiconductor supply chains. This hands federal agencies unprecedented authority to dictate corporate export strategies under the guise of geopolitical defense.",
+      "facebookPost": "The US Senate has officially passed new chip export-control legislation following mounting scrutiny over Nvidia and advanced semiconductor shipments.\n\nWhile mainstream coverage frames this as a routine measure to protect national technology assets, the underlying reality is a major expansion of state control over private commerce. Lawmakers are permanently fusing industrial policy with national security.\n\nHow far can governments intervene in semiconductor supply chains before commercial innovation stalls?\n\nSource: Reuters\n\n#Technology #Semiconductors #Blindspot",
+      "telegramPost": "<b>US SENATE PASSES NEW CHIP EXPORT CONTROLS</b>\n\n• <b>What happened:</b> The US Senate passed export-control legislation targeting advanced semiconductors, driven by ongoing concerns regarding Nvidia.\n• <b>Why it matters:</b> It marks a structural shift where state apparatuses exert direct control over private high-tech supply chains and global trade vectors.\n• <b>What is next:</b> The package moves to the House, where lawmakers will face intense lobbying from tech conglomerates attempting to dilute enforcement mechanisms.",
+      "linkedInPost": "The US Senate's passage of new chip export-control legislation signals a permanent shift in how sovereign power intersects with global tech supply chains. Driven by concerns surrounding Nvidia, this bill is not merely a defensive posture; it is a structural mechanism that binds corporate technological output directly to state foreign policy objectives. For executives and institutional investors, regulatory compliance is no longer just about legal boundaries—it is the primary operational variable determining market access.\n\nSource: Reuters\n\n#Technology #Semiconductors #Blindspot",
+      "blueskyPost": "US Senate chip export controls driven by Nvidia concerns reveal a deeper truth: the state is permanently seizing command of global supply chains. #Technology #Blindspot",
+      "copies": {
+        "facebook": "The US Senate has officially passed new chip export-control legislation following mounting scrutiny over Nvidia and advanced semiconductor shipments.\n\nWhile mainstream coverage frames this as a routine measure to protect national technology assets, the underlying reality is a major expansion of state control over private commerce. Lawmakers are permanently fusing industrial policy with national security.\n\nHow far can governments intervene in semiconductor supply chains before commercial innovation stalls? \n\n#Technology #Semiconductors #Blindspot",
+        "telegram": "<b>US SENATE PASSES NEW CHIP EXPORT CONTROLS</b>\n\n• <b>What happened:</b> The US Senate passed export-control legislation targeting advanced semiconductors, driven by ongoing concerns regarding Nvidia.\n• <b>Why it matters:</b> It marks a structural shift where state apparatuses exert direct control over private high-tech supply chains and global trade vectors.\n• <b>What is next:</b> The package moves to the House, where lawmakers will face intense lobbying from tech conglomerates attempting to dilute enforcement mechanisms.",
+        "bluesky": "US Senate chip export controls driven by Nvidia concerns reveal a deeper truth: the state is permanently seizing command of global supply chains. #Technology #Blindspot",
+        "linkedIn": "The US Senate's passage of new chip export-control legislation signals a permanent shift in how sovereign power intersects with global tech supply chains. Driven by concerns surrounding Nvidia, this bill is not merely a defensive posture; it is a structural mechanism that binds corporate technological output directly to state foreign policy objectives. For executives and institutional investors, regulatory compliance is no longer just about legal boundaries—it is the primary operational variable determining market access.\n\n#Technology #Semiconductors #Blindspot"
+      },
+      "article": {
+        "slug": "us-senate-passes-chip-export-controls-3vmh",
+        "title": "US senate passes chip export controls amid mounting Nvidia scrutiny",
+        "dek": "The US Senate has advanced new semiconductor export-control legislation following intense concerns surrounding Nvidia. Beneath the national security rhetoric lies a profound consolidation of state power over global technology markets.",
+        "keyFacts": [
+          "The US Senate passed new chip export-control legislation.",
+          "The legislative push was driven by concerns and controversies surrounding Nvidia.",
+          "The bill has now been sent to the House for further consideration.",
+          "Multiple major outlets including Reuters, The Guardian, and The Washington Post confirmed the legislative movement."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "According to Reuters and corroborating reports from The Guardian and The Washington Post, the US Senate has successfully passed major export-control legislation targeting advanced semiconductors. The legislative action comes directly in the wake of mounting regulatory and political concerns involving semiconductor giant Nvidia.",
+              "The package, which quickly advanced through the upper chamber following intense scrutiny over chip shipments, has now been transmitted to the House of Representatives for further deliberation and final votes."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "For months, lawmakers have scrutinized the flow of high-performance artificial intelligence chips to foreign markets. Nvidia, sitting at the epicenter of the global AI boom, has faced relentless questions regarding how its advanced processors navigate existing export frameworks.",
+              "The legislative push reflects a broader, bipartisan consensus in Washington that commercial semiconductor trade must be aggressively constrained to maintain a technological edge against strategic rivals. Previous administrative rules lacked the permanent, statutory backing that lawmakers are now rushing to establish."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While mainstream financial and political commentary frames the bill as a necessary shield for national security, the second-order consequences are profound. This legislation effectively permanentizes government micromanagement of private enterprise under the expansive umbrella of national defense.",
+              "By using corporate controversies as a catalyst, state planners are institutionalizing a system where federal bureaucrats—not market demand or corporate boards—ultimately decide who participates in the global technology economy."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "The primary beneficiaries of this legislative shift are state security apparatuses and domestic defense-industrial lobbies, which gain permanent oversight tools over critical commercial sectors.",
+              "Conversely, multinational technology firms and global supply chain networks bear the heavy costs. Companies face constrained addressable markets, unpredictable regulatory compliance burdens, and an accelerated fragmentation of the global semiconductor ecosystem."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Attention now shifts to the House of Representatives, where industry lobbyists will attempt to water down the bill's most restrictive provisions.",
+              "Observers should monitor how quickly the House takes up the package and whether amendments are introduced that soften enforcement mechanisms or offer carve-outs for specific commercial partners."
+            ]
+          }
+        ],
+        "tags": [
+          "Technology",
+          "Semiconductors",
+          "Nvidia",
+          "Geopolitics",
+          "Economy"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "title": "US Senate passes export-control legislation amid Nvidia concerns",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5"
+          },
+          {
+            "name": "The Guardian",
+            "title": "US Senate passes export-control bill amid Nvidia concerns",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUt2VEpWMUllLXNPSXFCck5HV1BDWXljMGJmWlNobjZwUDMxODdoSENKc0FtYXo1cUpFOV9taHRUZ1BQdjVmVTVCVGRfN1YxeEYzVkNKTFM1b3U2elhFbl96YnhPYUZWNGhVUDV4NExiTjctLU1iQ3pQU3pkT2hOV1J6TWVvSmxuM1kyamxjU3ZOTjJ6azlGbg?oc=5"
+          },
+          {
+            "name": "Yahoo Finance",
+            "title": "Senate passes chip export control legislation, sends package to House",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGxDS2ZGczJxUjMyZ1hlc19FX05wMkJzLXM3ck5wdUFycXJoVVJDNE9IOTVLN1g4eWplR1BlZ09ENVFHNXBFeTlDRjVDVHQ4VmQ4ZUJTR2tCM2RfX2dJanZUMGY5cUpJWmhaUi1BU1BLaklsWVhubXY5MDRmUVh5VHVJVXBfZllKTlhtM2UyUjN3SDFSVzBzSDJDWkp0OHg2aE5wZ1h6SlRVYk40eUY1SEh3Z2tsZ1czcmRoMk5sRk5XdHM?oc=5"
+          },
+          {
+            "name": "Al Jazeera",
+            "title": "US Senate passes chip export controls amid Nvidia scandal",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWVoalNpLUtUM0t6aEJ4YWJHX1F4V0lCX0ZQQ0FDS1MwUDd1LVlrWEdBeTZiZzBMdURMS2dQdXAtMTBNWmpfVV9aYTh2M3FnU2FSVUJubmprSE5LSk1vSDRqWUNGZUdubGF5a2NESnhFdm0ydUdxcnRsbnJEeXhJRDdSYk80dGQxNUpvYmlBZWFldXpQcTdNQWZKY2poUTBv0gGmAUFVX3lxTFBBSjVKWEx1WG42djBaa3FsUmNHSU1xbHhNSUxrdlhfTDBxT2lSeWZQZVhVU2JVLVA0eHM1QzBRNTNTelJ3VGMxeG8yd0NFZ3M2QkpTdlUtTGktM1ZhalVod2V6cHBDaGU1NjJuNGtQV3lzc3RlZG9NX25fZ3dFWjZLdkdWOXJyd1JLTTBJaFM2eUVxWTlPT1ljRm1veF9MMXZMTTU5V2c?oc=5"
+          },
+          {
+            "name": "The Washington Post",
+            "title": "Senate passes chip export control bill in wake of Nvidia controversy",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSUFpS0l1SmV2b0laMEEtV0VYRjBieTBQcEllckFPWHBPc3ZXcVE5eXFZRzVtZFh3TURyLTY1UGtVQWRJZzVZQzlFdktYRGtIbHFCcmc4MUlQTlktSkZUWGJrUUhaWGs5S0llbjJLWUlFbms5RndWeWNDVk1uV2MyZVoyZFlVQktmdEExNlpmRXFadC1mamRuS3BydjUyaDJrMDMtc2x4LTI3RE9JaWY0ZXk2MUg?oc=5"
+          }
+        ],
+        "wordCount": 351
+      },
+      "videoScript": {
+        "hook": "The US Senate just passed strict new chip export controls.",
+        "beats": [
+          "The legislation was rushed through following intense controversy surrounding Nvidia.",
+          "Mainstream reports frame this as a routine defense measure for national security.",
+          "The blind spot is that the state is permanently seizing control of private supply chains."
+        ],
+        "close": "Read the full analysis at the link in our bio."
+      },
+      "rawImageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-16T223020Z_1918226891_RC2UCZ9WTK05_RTRMADP_3_NVIDIA-CEO-LUTNICK-CHINA-1797813528.jpg?resize=1920%2C1440",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "AXlXEWtqU0o",
+        "title": "Senate Unanimously Passes AI Chip Export Restrictions — What It Means for Nvidia and China",
+        "channel": "US Gazette"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-21T03:59:58.986Z",
+      "cardImageUrl": "/news-cards/news-ojgm0vj7m-1797825598986.jpg",
+      "reelCoverUrl": "/news-cards/news-ojgm0vj7m-1797825599568-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-ojgm0vj7m-1797825600062-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/us-senate-passes-chip-export-controls-3vmh/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-21T12:18:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-21T04:00:01.148Z"
   }
 ]
