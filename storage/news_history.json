@@ -463,9 +463,37 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5",
     "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-    "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19"
+    "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
+    "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "COLOMBIAN MASS SHOOTING UNDERSCORES SURGE IN NATIONAL VIOLENCE",
+      "normalizedTokens": [
+        "colombian",
+        "mass",
+        "shooting",
+        "underscores",
+        "surge",
+        "national",
+        "violence"
+      ],
+      "date": "2026-12-21T05:16:36.966Z"
+    },
+    {
+      "title": "Gunmen kill several in shooting as Colombia sees surge in violence",
+      "normalizedTokens": [
+        "gunmen",
+        "kill",
+        "several",
+        "shooting",
+        "colombia",
+        "sees",
+        "surge",
+        "violence"
+      ],
+      "date": "2026-12-21T05:16:36.955Z"
+    },
     {
       "title": "ECUADOR FLOOD DEATH TOLL DOUBLES TO 19",
       "normalizedTokens": [
@@ -7379,31 +7407,6 @@
         "china"
       ],
       "date": "2026-11-29T03:13:17.832Z"
-    },
-    {
-      "title": "UK PENSIONS DEPARTMENT TAKEN OFFLINE IN MAJOR CYBERATTACK",
-      "normalizedTokens": [
-        "pensions",
-        "department",
-        "taken",
-        "offline",
-        "major",
-        "cyberattack"
-      ],
-      "date": "2026-11-29T02:03:48.846Z"
-    },
-    {
-      "title": "UK pensions department says cyberattack hit services, payments unaffected",
-      "normalizedTokens": [
-        "pensions",
-        "department",
-        "cyberattack",
-        "hit",
-        "services",
-        "payments",
-        "unaffected"
-      ],
-      "date": "2026-11-29T02:03:48.845Z"
     }
   ]
 }
