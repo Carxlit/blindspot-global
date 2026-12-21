@@ -1,9 +1,4 @@
 {
-  "837856bb458fd942:egpdygjkg": {
-    "relevant": true,
-    "reason": "The image depicts physical gold bars, directly illustrating the subject of the news story about gold rallying.",
-    "at": "2026-11-09T14:05:39.228Z"
-  },
   "949d35860c8181a9:e4p0ky3mw": {
     "relevant": true,
     "reason": "The image is a courtroom sketch depicting Russell Brand, who is the subject of the news story.",
@@ -2498,5 +2493,10 @@
     "relevant": false,
     "reason": "The image shows firefighters battling a blaze at an icy industrial facility, not commercial ships or a maritime attack in the Black Sea.",
     "at": "2026-12-21T02:02:59.522Z"
+  },
+  "45aef59edcc17ed6:0xe7d4zb4": {
+    "relevant": true,
+    "reason": "The image depicts a crowded airport security line, illustrating potential Christmas holiday travel disruptions.",
+    "at": "2026-12-21T02:52:51.132Z"
   }
 }

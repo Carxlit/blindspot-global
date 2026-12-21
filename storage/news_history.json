@@ -460,9 +460,35 @@
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
     "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5"
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5",
+    "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "US WINTER STORM THREATENS MASSIVE CHRISTMAS TRAVEL DISRUPTION",
+      "normalizedTokens": [
+        "winter",
+        "storm",
+        "threatens",
+        "massive",
+        "christmas",
+        "travel",
+        "disruption"
+      ],
+      "date": "2026-12-21T02:52:54.969Z"
+    },
+    {
+      "title": "US braces for storm that could bring Christmas travel disruption",
+      "normalizedTokens": [
+        "braces",
+        "storm",
+        "bring",
+        "christmas",
+        "travel",
+        "disruption"
+      ],
+      "date": "2026-12-21T02:52:54.967Z"
+    },
     {
       "title": "RUSSIA ACCUSED OF BLACK SEA DRONE ATTACKS ON THREE SHIPS",
       "normalizedTokens": [
@@ -7388,31 +7414,6 @@
         "bite"
       ],
       "date": "2026-11-28T23:56:57.391Z"
-    },
-    {
-      "title": "RUSSIA CLAIMS DOWNING OF 1,246 UKRAINIAN DRONES OVERNIGHT",
-      "normalizedTokens": [
-        "russia",
-        "claims",
-        "downing",
-        "246",
-        "ukrainian",
-        "drones",
-        "overnight"
-      ],
-      "date": "2026-11-28T23:04:00.938Z"
-    },
-    {
-      "title": "Russia says it downed 1,246 Ukrainian drones overnight",
-      "normalizedTokens": [
-        "russia",
-        "downed",
-        "246",
-        "ukrainian",
-        "drones",
-        "overnight"
-      ],
-      "date": "2026-11-28T23:04:00.937Z"
     }
   ]
 }
