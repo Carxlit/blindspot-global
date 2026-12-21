@@ -1,19 +1,4 @@
 {
-  "5fbb9890963620ab:hxacggljs": {
-    "relevant": true,
-    "reason": "The image shows a UAE official speaking at a podium, directly representing the UAE government's stance mentioned in the headline regarding deterrence and diplomacy.",
-    "at": "2026-11-09T11:33:28.535Z"
-  },
-  "d1a1f073c1a27883:irm08a7s3": {
-    "relevant": true,
-    "reason": "The sign held by a voter explicitly reads VOTE FOR CHEAPER GROCERIES, directly representing the central issue of grocery prices highlighted in the headline.",
-    "at": "2026-11-09T12:09:45.374Z"
-  },
-  "288dbf7deb2948e7:px8skk9cb": {
-    "relevant": true,
-    "reason": "The image depicts the grand interior of the Library of Congress, which visually represents the concept of a massive library and archive preserving culture.",
-    "at": "2026-11-09T13:12:15.137Z"
-  },
   "837856bb458fd942:egpdygjkg": {
     "relevant": true,
     "reason": "The image depicts physical gold bars, directly illustrating the subject of the news story about gold rallying.",
@@ -2498,5 +2483,20 @@
     "relevant": true,
     "reason": "The image shows the flags of Pakistan and Iran, symbolizing the bilateral relationship and diplomatic context relevant to the incident involving Pakistani nationals in Iran.",
     "at": "2026-12-21T01:04:47.611Z"
+  },
+  "de215b695d78fde2:h2xrw6vcj": {
+    "relevant": false,
+    "reason": "The image shows a politician in a meeting room and does not visually represent the Black Sea, ships, or drone attacks mentioned in the main headline.",
+    "at": "2026-12-21T02:02:39.720Z"
+  },
+  "6b3d6647df66d490:h2xrw6vcj": {
+    "relevant": false,
+    "reason": "The image shows a Romanian politician speaking to reporters, which does not depict the Black Sea drone attacks or the commercial ships mentioned in the headline.",
+    "at": "2026-12-21T02:02:46.299Z"
+  },
+  "fec5001ddcc5ffde:h2xrw6vcj": {
+    "relevant": false,
+    "reason": "The image shows firefighters battling a blaze at an icy industrial facility, not commercial ships or a maritime attack in the Black Sea.",
+    "at": "2026-12-21T02:02:59.522Z"
   }
 }

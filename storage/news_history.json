@@ -459,9 +459,39 @@
     "https://www.eltiempo.com/mundo/ataque-de-estados-unidos-contra-una-lancha-en-el-caribe-deja-cuatro-muertos-esto-se-sabe-del-operativo-3610716",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
     "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order",
-    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5"
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "RUSSIA ACCUSED OF BLACK SEA DRONE ATTACKS ON THREE SHIPS",
+      "normalizedTokens": [
+        "russia",
+        "accused",
+        "black",
+        "sea",
+        "drone",
+        "attacks",
+        "three",
+        "ships"
+      ],
+      "date": "2026-12-21T02:03:01.514Z"
+    },
+    {
+      "title": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
+      "normalizedTokens": [
+        "romanian",
+        "president",
+        "blames",
+        "russia",
+        "drone",
+        "attacks",
+        "ships",
+        "black",
+        "sea"
+      ],
+      "date": "2026-12-21T02:03:01.512Z"
+    },
     {
       "title": "FOUR PAKISTANI NATIONALS KILLED IN SOUTHEAST IRAN",
       "normalizedTokens": [
@@ -7383,34 +7413,6 @@
         "overnight"
       ],
       "date": "2026-11-28T23:04:00.937Z"
-    },
-    {
-      "title": "SUPREME COURT TO DECIDE FATE OF TRUMP ASYLUM BAN",
-      "normalizedTokens": [
-        "supreme",
-        "court",
-        "decide",
-        "fate",
-        "trump",
-        "asylum",
-        "ban"
-      ],
-      "date": "2026-11-28T12:35:22.813Z"
-    },
-    {
-      "title": "Trump effectively ended asylum. Advocates look to the Supreme Court to restore it",
-      "normalizedTokens": [
-        "trump",
-        "effectively",
-        "ended",
-        "asylum",
-        "advocates",
-        "look",
-        "supreme",
-        "court",
-        "restore"
-      ],
-      "date": "2026-11-28T12:35:22.811Z"
     }
   ]
 }
