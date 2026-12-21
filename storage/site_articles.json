@@ -1,5 +1,86 @@
 [
   {
+    "slug": "security-council-recommends-catherine-pollard-interim-gzdl",
+    "path": "news/security-council-recommends-catherine-pollard-interim-gzdl/",
+    "title": "Security Council Recommends Catherine Pollard as Interim UN Secretary-General Amid Succession Gridlock",
+    "headline": "UN SECURITY COUNCIL RECOMMENDS CATHERINE POLLARD AS CARETAKER SECRETARY-GENERAL",
+    "dek": "The United Nations Security Council has recommended Catherine Pollard to serve as Caretaker Secretary-General. Beneath the procedural step lies an acute diplomatic impasse among permanent members over electing António Guterres’s permanent successor.",
+    "category": "POWER & SOCIETY",
+    "sourceName": "UN News",
+    "image": "img/security-council-recommends-catherine-pollard-interim-gzdl.jpg",
+    "photo": "img/security-council-recommends-catherine-pollard-interim-gzdl-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "xCnD-hrPrQE",
+      "title": "Recommendation for the appointment of the Secretary-General - Joint Security Council Media Stakeout",
+      "channel": "United Nations"
+    },
+    "publishedAt": "2026-12-21T23:04:13.792Z",
+    "article": {
+      "slug": "security-council-recommends-catherine-pollard-interim-gzdl",
+      "title": "Security Council Recommends Catherine Pollard as Interim UN Secretary-General Amid Succession Gridlock",
+      "dek": "The United Nations Security Council has recommended Catherine Pollard to serve as Caretaker Secretary-General. Beneath the procedural step lies an acute diplomatic impasse among permanent members over electing António Guterres’s permanent successor.",
+      "keyFacts": [
+        "The UN Security Council adopted a resolution recommending Catherine Pollard as Caretaker Secretary-General.",
+        "The decision provides interim executive leadership while the selection process for a permanent successor to António Guterres continues.",
+        "The recommendation will be transmitted to the UN General Assembly for consideration and formal appointment."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to UN News, the Security Council has officially adopted a resolution recommending that the General Assembly appoint Catherine Pollard as Caretaker Secretary-General of the United Nations. The decision comes as member states continue the selection process to identify a permanent successor to António Guterres.",
+            "The resolution formally establishes an interim leadership arrangement intended to ensure administrative continuity across the Secretariat while high-level diplomatic consultations proceed behind closed doors."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The selection of the United Nations Secretary-General is one of the most politically sensitive processes in international diplomacy. Candidates must secure the recommendation of the Security Council—requiring consensus among the five permanent members without a veto—before being submitted to the General Assembly for confirmation.",
+            "As António Guterres’s tenure nears its end, competing strategic priorities between major powers have complicated the search for a candidate capable of navigating current geopolitical divisions. Historical precedents show that when consensus proves elusive, interim measures are deployed to prevent an administrative gap."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Mainstream coverage frames Pollard’s recommendation as a standard operational mechanism designed to guarantee seamless governance. However, the reliance on a caretaker leader underscores a profound failure of the Security Council’s permanent members to reach consensus on the future direction of the organization.",
+            "A caretaker Secretary-General operates with a constrained mandate. Without the long-term political authority of a fully elected chief, an interim administrator is ill-equipped to launch major diplomatic initiatives, restructure operational budgets, or hold major powers accountable for violations of international norms. The arrangement effectively puts major multilateral decisions on hold."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Veto-wielding members of the Security Council gain tactical advantage from the delay, utilizing the interim period to leverage negotiations over key Secretariat appointments and policy directives before committing to a final candidate.",
+            "Conversely, international conflict resolution mechanisms and smaller member states bear the cost. An interim executive structure weakens the UN's immediate capacity for proactive crisis response, exacerbating institutional drift during critical global challenges."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Attention shifts to the UN General Assembly, which must formally act on the Security Council's recommendation. Meanwhile, diplomats will monitor subsequent Security Council straw polls to see whether major powers can bridge their divides or if interim management becomes an extended feature of UN governance."
+          ]
+        }
+      ],
+      "tags": [
+        "UN",
+        "Security Council",
+        "Catherine Pollard",
+        "António Guterres",
+        "Diplomacy",
+        "Global Governance"
+      ],
+      "sources": [
+        {
+          "name": "UN News",
+          "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169042"
+        }
+      ],
+      "wordCount": 389
+    },
+    "blindSpot": "While presented by official UN channels as a procedural bridge to maintain administrative continuity, resorting to a caretaker leader reflects deep diplomatic gridlock among the Security Council's permanent five members. An interim mandate weakens executive authority at a time when global crisis management and budgetary decisions require decisive leadership."
+  },
+  {
     "slug": "assassinations-near-tehran-expose-deep-cracks-28ca",
     "path": "news/assassinations-near-tehran-expose-deep-cracks-28ca/",
     "title": "Assassinations near Tehran expose deep cracks in Iran's internal security",

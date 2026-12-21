@@ -466,9 +466,38 @@
     "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
     "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
     "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
-    "https://www.france24.com/es/am%C3%A9rica-latina/20261221-ecuador-reporta-85-muertos-unos-300-000-afectados-y-varios-desaparecidos-por-el-fen%C3%B3meno-de-el-ni%C3%B1o"
+    "https://www.france24.com/es/am%C3%A9rica-latina/20261221-ecuador-reporta-85-muertos-unos-300-000-afectados-y-varios-desaparecidos-por-el-fen%C3%B3meno-de-el-ni%C3%B1o",
+    "https://news.un.org/feed/view/en/story/2026/12/1169042"
   ],
   "processedSignatures": [
+    {
+      "title": "UN SECURITY COUNCIL RECOMMENDS CATHERINE POLLARD AS CARETAKER SECRETARY-GENERAL",
+      "normalizedTokens": [
+        "security",
+        "council",
+        "recommends",
+        "catherine",
+        "pollard",
+        "caretaker",
+        "secretary",
+        "general"
+      ],
+      "date": "2026-12-21T23:04:13.980Z"
+    },
+    {
+      "title": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+      "normalizedTokens": [
+        "security",
+        "council",
+        "recommends",
+        "catherine",
+        "pollard",
+        "caretaker",
+        "secretary",
+        "general"
+      ],
+      "date": "2026-12-21T23:04:13.978Z"
+    },
     {
       "title": "US SENATE PASSES NEW CHIP EXPORT CONTROLS",
       "normalizedTokens": [
@@ -7368,34 +7397,6 @@
         "unaffected"
       ],
       "date": "2026-11-29T11:09:18.898Z"
-    },
-    {
-      "title": "MINNEAPOLIS UBER DRIVER DIES FOLLOWING FATAL CARJACKING ATTACK",
-      "normalizedTokens": [
-        "minneapolis",
-        "uber",
-        "driver",
-        "dies",
-        "following",
-        "fatal",
-        "carjacking",
-        "attack"
-      ],
-      "date": "2026-11-29T07:47:19.541Z"
-    },
-    {
-      "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
-      "normalizedTokens": [
-        "somali",
-        "american",
-        "uber",
-        "driver",
-        "attacked",
-        "minneapolis",
-        "dies",
-        "injuries"
-      ],
-      "date": "2026-11-29T07:47:19.539Z"
     }
   ]
 }
