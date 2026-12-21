@@ -1,14 +1,4 @@
 {
-  "a46ee38e6c0380bb:pk73408m4": {
-    "relevant": true,
-    "reason": "The image shows a major train crash scene with derailed carriages and crowds of people, directly matching the headline about a train crash near Cairo.",
-    "at": "2026-11-09T06:01:38.753Z"
-  },
-  "7b98fbd18ab0be96:rxyauwhvh": {
-    "relevant": true,
-    "reason": "The image clearly depicts Nvidia CEO Jensen Huang, who is the primary subject of the headline, against an Nvidia-branded background.",
-    "at": "2026-11-09T11:01:56.719Z"
-  },
   "467cebcce5ec2daa:v3d5h2za9": {
     "relevant": true,
     "reason": "The image shows a customer selecting produce in a supermarket, which visually represents domestic consumer activity and shopping in China related to domestic consumption.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "The image clearly displays the logo and name of OpenAI, which is the central subject of the headline.",
     "at": "2026-12-20T23:05:17.205Z"
+  },
+  "c05608f6ec152eda:afz6sf7dp": {
+    "relevant": false,
+    "reason": "The image is a satirical or altered photo showing Donald Trump with a mock map renaming a Great Lake, which does not depict an actual lawsuit or real event.",
+    "at": "2026-12-21T00:12:35.988Z"
+  },
+  "fc21d12960bea0db:afz6sf7dp": {
+    "relevant": true,
+    "reason": "The image clearly shows Lake Ontario, which is the central geographical subject of the news story regarding its renaming.",
+    "at": "2026-12-21T00:12:41.681Z"
   }
 }

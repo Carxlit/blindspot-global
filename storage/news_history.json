@@ -457,9 +457,38 @@
     "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5",
     "https://www.eltiempo.com/mundo/ataque-de-estados-unidos-contra-una-lancha-en-el-caribe-deja-cuatro-muertos-esto-se-sabe-del-operativo-3610716",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5"
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTDVfWlUtdzFEYWVJbFd2Mm5Sd0xhVFUtMkJ5ZXRLVkhET1Y4czRTTTBZcmRhZGtveHFiOUJqaVcxYlJ6RDFTZVBaNURCVy1teDFsdmhIY2JDa1pXNXprSmwtdk43aUl0OWF3amxfYzFybHFFQy1NRjhadzRib29LU2FpZ3FWYmtyZVdkV2FXZW5yVkM5ajdHTk9GMFJWVzdmS0E?oc=5",
+    "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order"
   ],
   "processedSignatures": [
+    {
+      "title": "NEW YORK LOCALITIES SUE TRUMP OVER LAKE ONTARIO RENAMING",
+      "normalizedTokens": [
+        "york",
+        "localities",
+        "sue",
+        "trump",
+        "lake",
+        "ontario",
+        "renaming"
+      ],
+      "date": "2026-12-21T00:12:44.003Z"
+    },
+    {
+      "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+      "normalizedTokens": [
+        "trump",
+        "sued",
+        "renaming",
+        "lake",
+        "ontario",
+        "lake",
+        "america",
+        "fit",
+        "pique"
+      ],
+      "date": "2026-12-21T00:12:44.001Z"
+    },
     {
       "title": "OPENAI FACES HARSHER CREDIT TERMS AS FINANCIAL DOUBTS GROW",
       "normalizedTokens": [
@@ -7385,36 +7414,6 @@
         "outage"
       ],
       "date": "2026-11-28T11:26:21.767Z"
-    },
-    {
-      "title": "ISRAELI STRIKE KILLS TWO DOCTORS WITHOUT BORDERS STAFF",
-      "normalizedTokens": [
-        "israeli",
-        "strike",
-        "kills",
-        "two",
-        "doctors",
-        "without",
-        "borders",
-        "staff"
-      ],
-      "date": "2026-11-28T06:02:16.000Z"
-    },
-    {
-      "title": "Israeli strike on Doctors Without Borders clinic in Gaza kills two staff",
-      "normalizedTokens": [
-        "israeli",
-        "strike",
-        "doctors",
-        "without",
-        "borders",
-        "clinic",
-        "gaza",
-        "kills",
-        "two",
-        "staff"
-      ],
-      "date": "2026-11-28T06:02:15.998Z"
     }
   ]
 }

@@ -1,5 +1,108 @@
 [
   {
+    "slug": "new-york-localities-sue-trump-administration-pu9e",
+    "path": "news/new-york-localities-sue-trump-administration-pu9e/",
+    "title": "New York Localities Sue Trump Administration Over Executive Order Renaming Lake Ontario",
+    "headline": "NEW YORK LOCALITIES SUE TRUMP OVER LAKE ONTARIO RENAMING",
+    "dek": "Local governments in New York have initiated legal action against an executive order renaming Lake Ontario to Lake America. The challenge highlights growing friction over executive authority, tribal consultation, and international cartography.",
+    "category": "GEOPOLITICS",
+    "sourceName": "The Guardian",
+    "image": "img/new-york-localities-sue-trump-administration-pu9e.jpg",
+    "photo": "img/new-york-localities-sue-trump-administration-pu9e-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "VarcG2KiRxA",
+      "title": "Trump changes name of Lake Ontario to Lake America in executive order",
+      "channel": "C-SPAN"
+    },
+    "publishedAt": "2026-12-21T00:12:43.837Z",
+    "article": {
+      "slug": "new-york-localities-sue-trump-administration-pu9e",
+      "title": "New York Localities Sue Trump Administration Over Executive Order Renaming Lake Ontario",
+      "dek": "Local governments in New York have initiated legal action against an executive order renaming Lake Ontario to Lake America. The challenge highlights growing friction over executive authority, tribal consultation, and international cartography.",
+      "keyFacts": [
+        "President Donald Trump signed an executive order in August directing the Department of the Interior to rename Lake Ontario to Lake America.",
+        "Monroe County and the city of Rochester filed a federal lawsuit against Trump and Interior Secretary Doug Burgum challenging the order.",
+        "A Reuters/Ipsos poll showed 64% of Americans opposed the name change, with 52% strongly opposing it.",
+        "Google Maps and Apple Maps updated their platforms to display 'Lake America', whereas MapQuest declined to make the change.",
+        "Canadian Prime Minister Mark Carney noted the name Lake Ontario originated from the Huron language and was documented in writing in 1641."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Two local governments in upstate New York filed a lawsuit on Friday challenging the federal government's attempt to rename Lake Ontario to Lake America. Monroe County and the city of Rochester submitted their complaint against President Donald Trump and Interior Secretary Doug Burgum in federal court, asking the judiciary to declare the executive order null and void.",
+            "The legal action stems from an executive order signed in August, in which Trump directed the Department of the Interior to change the body of water's official designation within 30 days. According to Reuters reporting, White House deputy press secretary Taylor Rogers defended the initiative, stating the administration was committed to celebrating national identity."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The executive order arrived during a period of heightened trade tension between Washington and Ottawa. Canadian Prime Minister Mark Carney released a public statement pointing out that the name Lake Ontario derives from the Huron word for 'lake of shining waters' and was recorded by French missionaries as early as 1641, long predating both sovereign nations.",
+            "Domestic reaction to the measure showed substantial public resistance. According to polling conducted by Reuters/Ipsos shortly after the announcement, 64% of Americans opposed the name change, with 52% indicating strong opposition. Only 14% of surveyed respondents expressed support for the directive."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Mainstream coverage has largely focused on political rhetoric, but the broader institutional issue centers on administrative procedure and digital platform power. Federal geographic designations are governed by established legal frameworks requiring public notice, consultation with indigenous tribal authorities, and coordination with foreign sovereigns sharing international waters.",
+            "Furthermore, the rapid compliance of major technology firms altered public perception before legal review could occur. Google Maps and Apple Maps modified their digital cartography shortly after the executive order was published, whereas independent platforms like MapQuest maintained the original historic naming. This structural shift demonstrates how private digital services can validate contested executive decisions ahead of judicial rulings."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The executive branch gains temporary political momentum among core constituents by projecting assertive national sovereignty through unilateral action. Private mapping platforms avoid federal regulatory friction by aligning their datasets with White House directives.",
+            "Conversely, local municipal authorities and border communities face legal ambiguity, administrative costs, and diplomatic complications. Indigenous tribal groups and international partners lose established consultative rights guaranteed under historical agreements and federal administrative rules."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "The primary indicator will be the federal district court's response to the motion for an injunction against the Interior Department. Legal analysts expect the defense to center on executive authority regarding national geographic registries.",
+            "Observers should also monitor whether the US Board on Geographic Names issues formal guidance or if Congress intervenes to clarify administrative standards for international water bodies."
+          ]
+        }
+      ],
+      "tags": [
+        "Geopolitics",
+        "Executive Power",
+        "US Policy",
+        "Canada",
+        "Cartography"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian",
+          "title": "Trump sued over renaming Lake Ontario ‘Lake America’ in a fit of pique",
+          "url": "https://www.theguardian.com/us-news/2026/dec/20/new-york-trump-lawsuit-lake-ontario-america-rename-order"
+        },
+        {
+          "name": "PBS",
+          "title": "Upstate New York governments sue Trump over renaming Lake Ontario",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd01yUl9fMEJldUhkbUJPX0VhcWphNGVjeVhkRm8wYjlCOHhSU1JZcFZLeVEyX3R6OTRqQU9kV1NTR2Z2aHp0VmM1MDd6ZDdubVpqXzFOa1Q0WE1FQ3c3YnJIOEFCcmF0NDl5N3lFdkpZOEdOWmo0VGFWcEZPMEtTMWczbmppTjktS19rYVBoanRmOXpTWHJObTRaS1ZpZ0t5RE1TVGJB?oc=5"
+        },
+        {
+          "name": "CBC",
+          "title": "Local governments in Upstate New York sue Trump over Lake Ontario name change",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVVZxSE9VQ2tqWHhvaEdpZ3ZGWmpzcE1WMU1OSnY4R1duLXk1SmhjMzhIYU50TG9vbjhqVFdvT3FrZGpVT1pWSEhySFNBbHd3bk1tQmV3ams0MFRmZU9LRWxqUFZvVVlSV3ZCT19DcHBDRzFsODk5UHJzdWZzTFJGZ0s2ZF9mS0dCUGZsMUxzcw?oc=5"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Local New York governments sue Trump over Lake Ontario name change",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOWxPcnBzRGE3WFU4TGFyX3BGLTBTWWItMnNtMkhDNzVYTzFuSzlhdVJNY2RiSHhZLXd2VnpPQXNFLWlWNHBDd3BvX3ZOMFpDZWlSdEpmSHk4bXU5QnlnV0RHVWUzMXNVaVFLUlI4QkNUbXJ0LUhpRU9qanpZWWFCbkZMZnVCbmJnVU8yMGhnLWc0NWNnUTRnbHpkRXlTMzRuX0xBLTJPM2hOYmNt0gGyAUFVX3lxTE1rR0htSFpNbW9jRExRSWotVk1TMEJoa3N4aDd3eHl6cWxMdk9USW1nS1I4Z09hRUlNd0thb3VDVnZDcmJPWlk0eXRNbTAwMWNjMnlpLTNaendCZ0lHNVRIeHpEeHljUW9wdG1IVXVBQzBFWEl1Zl9VUmFaOVNqbHRWVi1GLTFGZUNJVDV2ZGNZbzcycHpuVGhOY1JDQURXYTJ5UFZDZDZvZGFnUGhBd3I4ZHc?oc=5"
+        },
+        {
+          "name": "Law Commentary",
+          "title": "Trump Administration Sued Over Renaming Lake Ontario to ‘Lake America’",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmpUdVVhRl9jODNSMk0tNkZRNHpzN0FFbHdPSU0zUW5scHV5XzZzVGRJUnNxNmRYTmc4dWhsWjBUSzBrdElyU2hRLUNpRjdoRWUyWmVRaEFVMnYyYW0xQ2h0Q0dUazFvZ2xsalptV255d0NXUW9TaGVqOFVZQmtIaWtFNE9UWWk1dnA5X1JFX3o4bGdZS0hzM3F1aXF0RzRv?oc=5"
+        }
+      ],
+      "wordCount": 471
+    },
+    "blindSpot": "Beyond the symbolic trade posturing against Ottawa, the executive order deliberately bypassed statutory procedures mandated by the US Board on Geographic Names. The immediate compliance of major tech platforms like Google and Apple reveals how quickly private digital cartography can normalize unilateral executive decisions before judicial review."
+  },
+  {
     "slug": "inside-caribbean-kinetic-strike-expanding-footprint-xpe0",
     "path": "news/inside-caribbean-kinetic-strike-expanding-footprint-xpe0/",
     "title": "Inside the Caribbean kinetic strike and the expanding footprint of Southern Command",
