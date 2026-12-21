@@ -462,9 +462,34 @@
     "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejJiM2ZJREVSaUJJN3FPZFlwVW5qLTREMWJTTTZqRlM1Si1kSXNFYmJLLUlkSVlFVG00c2NvQ0JHM19JNGZWTlA3Vk5BWVNLYzM2c0hTdnhHNVNUeVY4QjZGQWY2LTRRTnJrU1llUF9WMjRKclhHbEdMSlFjUjhqdkRaX25HQ2xTZlhiS3VDQUo1UHBEc0VyakRWZw?oc=5",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbU1ldGJCSEctbDRfaUo2VEIwcFVpRUFMMVNha0p4ZnhWaU9HRElpdWZoWVN6cDEzaVVYdDhtQzFXektYRmIwUm9TZDdWSXBZNlQ2LW5MZWpiLWlfaFNKQUlIUHFjeFVsdS1lSFVDQWYydmMwdVRTOHhNTHJ5MUxUUWFRN0xTMW5sOG9KNzRtRFNxdmlkSFY3Wm4yU2M0XzlG?oc=5",
     "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5"
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+    "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19"
   ],
   "processedSignatures": [
+    {
+      "title": "ECUADOR FLOOD DEATH TOLL DOUBLES TO 19",
+      "normalizedTokens": [
+        "ecuador",
+        "flood",
+        "death",
+        "toll",
+        "doubles"
+      ],
+      "date": "2026-12-21T05:03:13.685Z"
+    },
+    {
+      "title": "Ecuador's El Niño-related flood death toll more than doubles to 19",
+      "normalizedTokens": [
+        "ecuador",
+        "nino",
+        "related",
+        "flood",
+        "death",
+        "toll",
+        "doubles"
+      ],
+      "date": "2026-12-21T05:03:13.684Z"
+    },
     {
       "title": "US SENATE PASSES NEW CHIP EXPORT CONTROLS",
       "normalizedTokens": [
@@ -7379,34 +7404,6 @@
         "unaffected"
       ],
       "date": "2026-11-29T02:03:48.845Z"
-    },
-    {
-      "title": "GLOBAL OUTLOOK OUTAGE EXPOSES ENTERPRISE DEPENDENCE ON MICROSOFT INFRASTRUCTURE",
-      "normalizedTokens": [
-        "global",
-        "outlook",
-        "outage",
-        "exposes",
-        "enterprise",
-        "dependence",
-        "microsoft",
-        "infrastructure"
-      ],
-      "date": "2026-11-29T01:01:11.168Z"
-    },
-    {
-      "title": "The Day The Email Died: How An Outlook Outage Helped Us Feel Connected",
-      "normalizedTokens": [
-        "day",
-        "email",
-        "died",
-        "outlook",
-        "outage",
-        "helped",
-        "feel",
-        "connected"
-      ],
-      "date": "2026-11-29T01:01:11.166Z"
     }
   ]
 }

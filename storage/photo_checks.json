@@ -1,9 +1,4 @@
 {
-  "01f2d90e6364a33c:tbjgzddaw": {
-    "relevant": true,
-    "reason": "The image depicts Donald Trump at the White House, who is the central protagonist mentioned in the headline regarding diplomatic talks.",
-    "at": "2026-11-09T16:10:00.098Z"
-  },
   "71448971d46b1453:9ezkz9jy2": {
     "relevant": true,
     "reason": "The image shows French government official Jean-Noël Barrot representing France, which is the entity accusing Iran in the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image visually represents the US-China conflict over semiconductor chips using their flags and a circuit board.",
     "at": "2026-12-21T03:59:57.846Z"
+  },
+  "3c045b7cb7f31e85:9osx7b4jr": {
+    "relevant": true,
+    "reason": "The image clearly shows a flooded cemetery affected by severe rains, directly illustrating the devastating impact of the weather described in the headline.",
+    "at": "2026-12-21T05:03:09.398Z"
   }
 }
