@@ -470,6 +470,30 @@
   ],
   "processedSignatures": [
     {
+      "title": "US SENATE PASSES NEW CHIP EXPORT CONTROLS",
+      "normalizedTokens": [
+        "senate",
+        "passes",
+        "chip",
+        "export",
+        "controls"
+      ],
+      "date": "2026-12-21T12:18:24.094Z"
+    },
+    {
+      "title": "US Senate passes export-control legislation amid Nvidia concerns",
+      "normalizedTokens": [
+        "senate",
+        "passes",
+        "export",
+        "control",
+        "legislation",
+        "nvidia",
+        "concerns"
+      ],
+      "date": "2026-12-21T12:18:24.090Z"
+    },
+    {
       "title": "US WINTER STORM THREATENS MASSIVE CHRISTMAS TRAVEL DISRUPTION",
       "normalizedTokens": [
         "winter",
@@ -7372,33 +7396,6 @@
         "injuries"
       ],
       "date": "2026-11-29T07:47:19.539Z"
-    },
-    {
-      "title": "SYRIAN IMMIGRANT HONORED FOR THARAWAY ATTACK DISARMAMENT",
-      "normalizedTokens": [
-        "syrian",
-        "immigrant",
-        "honored",
-        "tharaway",
-        "attack",
-        "disarmament"
-      ],
-      "date": "2026-11-29T05:47:12.003Z"
-    },
-    {
-      "title": "Bondi beach attack hero receives Australia's civilian bravery award",
-      "normalizedTokens": [
-        "bondi",
-        "beach",
-        "attack",
-        "hero",
-        "receives",
-        "australia",
-        "civilian",
-        "bravery",
-        "award"
-      ],
-      "date": "2026-11-29T05:47:12.001Z"
     }
   ]
 }
