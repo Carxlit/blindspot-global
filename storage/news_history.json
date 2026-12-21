@@ -465,9 +465,38 @@
     "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
     "https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19",
     "https://www.dw.com/en/gunmen-kill-several-in-shooting-as-colombia-sees-surge-in-violence/a-80268645?maca=en-rss-en-all-1573-rdf",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss"
+    "https://www.aljazeera.com/video/newsfeed/2026/12/21/israel-suspected-in-iranian-scientist-assassination?traffic_source=rss",
+    "https://www.france24.com/es/am%C3%A9rica-latina/20261221-ecuador-reporta-85-muertos-unos-300-000-afectados-y-varios-desaparecidos-por-el-fen%C3%B3meno-de-el-ni%C3%B1o"
   ],
   "processedSignatures": [
+    {
+      "title": "ECUADOR REPORTS 85 DEAD AS EL NINO STRIKES",
+      "normalizedTokens": [
+        "ecuador",
+        "reports",
+        "dead",
+        "nino",
+        "strikes"
+      ],
+      "date": "2026-12-21T06:01:59.436Z"
+    },
+    {
+      "title": "Ecuador reporta 85 muertos, unos 300.000 afectados y varios desaparecidos por el fenómeno de El Niño",
+      "normalizedTokens": [
+        "ecuador",
+        "reporta",
+        "muertos",
+        "unos",
+        "300",
+        "000",
+        "afectados",
+        "varios",
+        "desaparecidos",
+        "fenomeno",
+        "nino"
+      ],
+      "date": "2026-12-21T06:01:59.433Z"
+    },
     {
       "title": "IRANIAN SCIENTISTS ASSASSINATED NEAR TEHRAN IN SUSPECTED STRIKE",
       "normalizedTokens": [
@@ -7376,32 +7405,6 @@
         "war"
       ],
       "date": "2026-11-29T05:18:11.108Z"
-    },
-    {
-      "title": "EXPLOSION NEAR AFGHAN SCHOOL KILLS 10 AND INJURES 110",
-      "normalizedTokens": [
-        "explosion",
-        "near",
-        "afghan",
-        "school",
-        "kills",
-        "injures",
-        "110"
-      ],
-      "date": "2026-11-29T05:02:38.472Z"
-    },
-    {
-      "title": "Afghanistan: Several killed in blast near middle school",
-      "normalizedTokens": [
-        "afghanistan",
-        "several",
-        "killed",
-        "blast",
-        "near",
-        "middle",
-        "school"
-      ],
-      "date": "2026-11-29T05:02:38.470Z"
     }
   ]
 }

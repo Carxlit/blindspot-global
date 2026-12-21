@@ -1,9 +1,4 @@
 {
-  "0004401594893082:6xrm6ic4y": {
-    "relevant": true,
-    "reason": "The image clearly shows Pete Hegseth, the Pentagon chief mentioned in the headline, alongside Donald Trump.",
-    "at": "2026-11-09T19:47:05.700Z"
-  },
   "fedb551e749c366f:aaf8fute6": {
     "relevant": true,
     "reason": "The image visually represents the concept of inflation and economic pressure on the US dollar, which directly relates to the upcoming CPI inflation data mentioned in the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows the immediate aftermath of an explosion and firefighters at the scene, which visually represents an attack on a vehicle carrying targets of a targeted strike near T",
     "at": "2026-12-21T05:46:59.695Z"
+  },
+  "daf9d409dfa3aae1:fi2x0xjr5": {
+    "relevant": true,
+    "reason": "The image clearly depicts people being evacuated by boat during severe flooding in Ecuador caused by the El Niño weather phenomenon.",
+    "at": "2026-12-21T06:01:57.461Z"
   }
 }
