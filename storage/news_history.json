@@ -476,9 +476,39 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
     "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
     "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
-    "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office"
+    "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUxhLVdBbnNZazliUHNtNzZjRmNITzFRTzZ2SXlPQWhKQnM4VVNNejUyZzVFVUNYXzRmM3I0MlAwaG1tLUJuTlBRWE9zbzJsUG9SVXM5VjRnakZYMGE0UEtoaWEza25UaU9aRDRGckozTFVNRlhuMmVCNXRSaE8tVDg3ZHZOVGpDZS0zMHdENnBtLWpMMG5vUg?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "TRUMP TASK FORCE PLEDGES TO ENFORCE LAWS AMID AI FEARS",
+      "normalizedTokens": [
+        "trump",
+        "task",
+        "force",
+        "pledges",
+        "enforce",
+        "laws",
+        "fears"
+      ],
+      "date": "2026-12-22T23:07:17.054Z"
+    },
+    {
+      "title": "Facing AI fears, Trump task force says in new memo it will enforce laws to protect Americans",
+      "normalizedTokens": [
+        "facing",
+        "fears",
+        "trump",
+        "task",
+        "force",
+        "memo",
+        "enforce",
+        "laws",
+        "protect",
+        "americans"
+      ],
+      "date": "2026-12-22T23:07:17.051Z"
+    },
     {
       "title": "HMRC CONCEALED DATA THEFT AFFECTING 8.5 MILLION TAXPAYERS",
       "normalizedTokens": [
@@ -7376,36 +7406,6 @@
         "false"
       ],
       "date": "2026-11-30T12:27:34.472Z"
-    },
-    {
-      "title": "CYBER MONDAY SMARTPHONE DISCOUNTS MASK STRATEGIC INVENTORY CLEARANCE",
-      "normalizedTokens": [
-        "cyber",
-        "monday",
-        "smartphone",
-        "discounts",
-        "mask",
-        "strategic",
-        "inventory",
-        "clearance"
-      ],
-      "date": "2026-11-30T11:29:00.452Z"
-    },
-    {
-      "title": "I Found the Best Cyber Monday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off",
-      "normalizedTokens": [
-        "found",
-        "best",
-        "cyber",
-        "monday",
-        "deals",
-        "phones",
-        "2026",
-        "iphone",
-        "pixel",
-        "moto"
-      ],
-      "date": "2026-11-30T11:29:00.449Z"
     }
   ]
 }

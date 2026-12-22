@@ -1,19 +1,4 @@
 {
-  "513ae98b47a86255:zfog33ud2": {
-    "relevant": true,
-    "reason": "The image shows a severe multi-vehicle crash scene with heavily damaged and burned vehicles on a highway, directly representing the pile-up described in the headline.",
-    "at": "2026-11-10T17:57:11.489Z"
-  },
-  "31715c8b92451bae:vqqdud86p": {
-    "relevant": true,
-    "reason": "The image clearly shows individuals inside the cockpit of Xpeng's low-altitude flying vehicle, directly illustrating the core subject of the news story.",
-    "at": "2026-11-10T19:00:37.226Z"
-  },
-  "3e10308b220f5f88:alwl3bkfh": {
-    "relevant": false,
-    "reason": "The image shows a specific Taiwanese stock trading screen (TSMC 2330), whereas the headline is about US Treasury yields and inflation in US markets.",
-    "at": "2026-11-10T20:17:10.677Z"
-  },
   "7a3d46cfddeafd3f:alwl3bkfh": {
     "relevant": true,
     "reason": "The image depicts a financial trader on the stock exchange floor closely monitoring market data, which visually represents the market reaction to inflation and rate hike concerns m",
@@ -2498,5 +2483,20 @@
     "relevant": true,
     "reason": "The image shows the official signage of HM Revenue & Customs, the institution central to the headline.",
     "at": "2026-12-22T11:17:47.821Z"
+  },
+  "74332f88c89e425d:g1g6lutcz": {
+    "relevant": false,
+    "reason": "The image shows Donald Trump meeting with Chinese President Xi Jinping at a G20 summit, which concerns US-China relations rather than AI law enforcement.",
+    "at": "2026-12-22T23:06:23.443Z"
+  },
+  "cd90f7328aaa4dcb:g1g6lutcz": {
+    "relevant": false,
+    "reason": "The image shows a summit meeting between Donald Trump and Chinese President Xi Jinping, which is unrelated to an administration task force on artificial intelligence.",
+    "at": "2026-12-22T23:06:33.641Z"
+  },
+  "5b06c4f64c6a266e:g1g6lutcz": {
+    "relevant": false,
+    "reason": "The image is an unrelated historical photo of Donald Trump and Xi Jinping shaking hands at a G20 summit, which does not illustrate an AI enforcement task force.",
+    "at": "2026-12-22T23:07:14.969Z"
   }
 }
