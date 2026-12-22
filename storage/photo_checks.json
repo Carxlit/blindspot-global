@@ -1,9 +1,4 @@
 {
-  "c9c47e319964bf1f:01ple0ojc": {
-    "relevant": true,
-    "reason": "The image shows shoppers in a grocery store, effectively illustrating consumers facing widespread price increases on everyday items due to inflation.",
-    "at": "2026-11-10T16:48:41.927Z"
-  },
   "513ae98b47a86255:zfog33ud2": {
     "relevant": true,
     "reason": "The image shows a severe multi-vehicle crash scene with heavily damaged and burned vehicles on a highway, directly representing the pile-up described in the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image depicts a tribute to Diego Maradona, whose death and the medical liability trial are the central subjects of the headline.",
     "at": "2026-12-22T07:02:28.885Z"
+  },
+  "07480d71d00106b6:4pkt3tk81": {
+    "relevant": true,
+    "reason": "The image shows the official signage of HM Revenue & Customs, the institution central to the headline.",
+    "at": "2026-12-22T11:17:47.821Z"
   }
 }

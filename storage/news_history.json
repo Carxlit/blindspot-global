@@ -475,9 +475,36 @@
     "https://www.france24.com/es/video/20261222-explosi%C3%B3n-en-beirut-nuevos-avances-judiciales-tras-m%C3%A1s-de-seis-a%C3%B1os",
     "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
     "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
-    "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors"
+    "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
+    "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office"
   ],
   "processedSignatures": [
+    {
+      "title": "HMRC CONCEALED DATA THEFT AFFECTING 8.5 MILLION TAXPAYERS",
+      "normalizedTokens": [
+        "hmrc",
+        "concealed",
+        "data",
+        "theft",
+        "affecting",
+        "million",
+        "taxpayers"
+      ],
+      "date": "2026-12-22T11:17:51.213Z"
+    },
+    {
+      "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+      "normalizedTokens": [
+        "hmrc",
+        "failed",
+        "tell",
+        "taxpayers",
+        "hackers",
+        "stole",
+        "data"
+      ],
+      "date": "2026-12-22T11:17:51.211Z"
+    },
     {
       "title": "ARGENTINE COURT WEIGHS MEDICAL LIABILITY IN MARADONA DEATH",
       "normalizedTokens": [
@@ -7384,34 +7411,6 @@
         "somalia"
       ],
       "date": "2026-11-30T05:33:23.946Z"
-    },
-    {
-      "title": "MAGNITUDE 7.4 EARTHQUAKE STRIKES SOUTHWESTERN ALASKA TSUNAMI WARNING",
-      "normalizedTokens": [
-        "magnitude",
-        "earthquake",
-        "strikes",
-        "southwestern",
-        "alaska",
-        "tsunami",
-        "warning"
-      ],
-      "date": "2026-11-30T05:16:58.176Z"
-    },
-    {
-      "title": "A preliminary magnitude 7.4 earthquake shakes southwestern Alaska, prompting a tsunami warning",
-      "normalizedTokens": [
-        "preliminary",
-        "magnitude",
-        "earthquake",
-        "shakes",
-        "southwestern",
-        "alaska",
-        "prompting",
-        "tsunami",
-        "warning"
-      ],
-      "date": "2026-11-30T05:16:58.174Z"
     }
   ]
 }

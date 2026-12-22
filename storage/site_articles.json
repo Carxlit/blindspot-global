@@ -1,5 +1,106 @@
 [
   {
+    "slug": "inside-hmrc-data-breach-left-8-6pg5",
+    "path": "news/inside-hmrc-data-breach-left-8-6pg5/",
+    "title": "Inside the HMRC data breach that left 8.5 million taxpayer records exposed",
+    "headline": "HMRC CONCEALED DATA THEFT AFFECTING 8.5 MILLION TAXPAYERS",
+    "dek": "The UK tax office neglected a software patch for nearly six years before hackers extracted millions of records. Regulators accepted the silence, leaving citizens unaware of their exposure.",
+    "category": "TECHNOLOGY & AI",
+    "sourceName": "The Guardian Tech",
+    "image": "img/inside-hmrc-data-breach-left-8-6pg5.jpg",
+    "photo": "img/inside-hmrc-data-breach-left-8-6pg5-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "thUdVkQ8wgo",
+      "title": "HMRC Hack: 8.5 Million People's Data Stolen, and They Weren't Told Directly",
+      "channel": "Security Brief"
+    },
+    "publishedAt": "2026-12-22T11:17:51.042Z",
+    "article": {
+      "slug": "inside-hmrc-data-breach-left-8-6pg5",
+      "title": "Inside the HMRC data breach that left 8.5 million taxpayer records exposed",
+      "dek": "The UK tax office neglected a software patch for nearly six years before hackers extracted millions of records. Regulators accepted the silence, leaving citizens unaware of their exposure.",
+      "keyFacts": [
+        "8.5 million taxpayers had their names and addresses accessed by a threat actor in 2023.",
+        "The software patch for the exploited vulnerability had been available since October 2017.",
+        "HMRC was informed of the vulnerability by a third party in March 2023 but chose not to apply the patch.",
+        "The National Cyber Security Centre notified HMRC of a possible cyber-attack in January 2024."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "The UK’s tax authority, HM Revenue and Customs (HMRC), faced a formal reprimand from the Information Commissioner’s Office (ICO) after it was revealed that hackers accessed the personal data of 8.5 million individuals in 2023. The breach exploited an unpatched vulnerability in a server environment that had been known to cybersecurity experts for years.",
+            "According to the ICO’s investigation, one individual suffered a far more severe compromise of personal information, having their postcode, sex, date of birth, national insurance number, and phone number stolen by the threat actor."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The regulatory findings show a staggering timeline of administrative inaction. The software patch required to close the security flaw was released in October 2017, nearly six years before the 2023 cyber-attack took place.",
+            "When a third party alerted HMRC to the vulnerability in March 2023, agency leadership decided against applying the fix. Internal risk assessments deemed the threat acceptable because the agency maintained imminent plans to decommission the datacentre in question. However, environmental complexities unexpectedly delayed the migration, leaving the door wide open for malicious actors who remained active and undetected within the network until late October 2023."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While public attention centers on the technical failure of unpatched servers, the true blind spot lies in the calculus of institutional transparency. The ICO determined that HMRC’s decision not to notify the 8.5 million affected citizens was reasonable due to the perceived low sensitivity of names and addresses.",
+            "Yet this bureaucratic categorization ignores secondary risks. As HMRC itself acknowledged, compromised identities readily feed into targeted phishing campaigns and trade on dark web forums. By shielding the public from immediate notification to prevent panic, authorities transferred the long-term risk of identity exploitation directly onto the taxpayer without their consent."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The losers in this security failure are the millions of citizens whose personal data now sits in the hands of malicious operators, facing a heightened and unacknowledged risk of social engineering attacks.",
+            "Institutional leadership and bureaucratic project planners absorb the immediate operational friction, though HMRC permanent secretary John-Paul Marks noted that systems have since been strengthened and older technology is actively being replaced."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Observer focus must turn toward how public sector entities handle legacy infrastructure debt amidst delayed digital transformations. As state agencies accumulate vast repositories of citizen data, accountability frameworks must evolve beyond mere regulatory reprimands to address the systemic dangers of deferred maintenance."
+          ]
+        }
+      ],
+      "tags": [
+        "HMRC",
+        "DataPrivacy",
+        "CyberSecurity",
+        "UKPolitics",
+        "Technology"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian Tech",
+          "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+          "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office"
+        },
+        {
+          "name": "The Guardian",
+          "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOajE0MHlDMkM3Mk1yN1d0RktvMk9uMllNTDcyemdpd1A5Z0U5T1pKY1E3amlwbGY5NUhaN2tGS2FhWlI0MnRBU003cDVJenBBaXJMNldlYkpFUmhUc1hUUGEwMjJYY05HYkgyWE83SEhwZVRNU3I4eVNfdzBxWTJYQkhmZ3BkamtoM1hXLWw4NzMxUnhJ?oc=5"
+        },
+        {
+          "name": "Free Press Kashmir",
+          "title": "HMRC failed to tell 8.5 million taxpayers hackers stole their data",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOTZwckRZRy1kZ1BYRXVQZXdac3oyWWFjNGNwODd2OFJUd3pXV1YwTUVUMlRTeDB5cTJDVlRQVUVLZFRiWUtKbE5EUWItLWczR2JqS2FOTDByandmZ1ktaENsQjNSLW1wNDM0bUhiQ2phNDJlYWN1SmhfWVIyRWptd3NpbWJDX2lLUVlJdnNOU0pHeVREUFI0T2lNN3VzVFZ4TDdQbU9LV3g4M3Zy0gGyAUFVX3lxTE9FZ3F4V3MwOEE1Z0VUS1V5TFk4aTVJalpEV25qRW9XM3FHSklkbGM0V3Fady1YQkNCTjNfRXlhSWYyWk9sQWVKcmhENzY1V19hRlBLRmRid1FqdFZPNHJCNi1CREUybWVBd2txWUFCWHc2NV82V3dhRVJKNE9RSEtaVV9vWW5Id3dfRDVnM0FYdlBRbl8zWGY1bVRRdWNXRWxpaURPSHNEYTdoVXZpc3o3UWc?oc=5"
+        },
+        {
+          "name": "BBC",
+          "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqb0RvNkczWlhrQkl2amFlQ2p5OGJHT1YxRjhqUWFTZnRicDVBQVNYMGlNX29Tekt3RHQweEMtM2k2R3k1Vm44Mmx6S1lhQjdTcWx3ZE9Wc29lMFE?oc=5"
+        },
+        {
+          "name": "Around Prague",
+          "title": "HMRC data breach: what we know about the hack that hit 8.5 million taxpayers",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYlJmOUNFVFRSWnFCVkZaa2ctVHk4bldKQUdGZ0pwZjVGYWFGVWZPNTFxelVKRDR2UFhWLXZqZGs1ZHJBRnR5ZkhJcldpbjFzNkhtcXhxNGVvSkFQcXhwWkhwMWpZdzVhRlIzNjBaZS1OYTR2ZFZNeFpBN0l6WnNIRERXQXM3UzlkRzZRM2NOcVNUSE1rS3hNWFllZjhjalVsdjhGTnI0NVlJdE9qaXlz?oc=5"
+        }
+      ],
+      "wordCount": 417
+    },
+    "blindSpot": "While regulators focused on the technical negligence of leaving an old server unpatched, the deeper institutional failure lies in the risk calculus. HMRC deliberately accepted a known vulnerability under the guise of an imminent migration, prioritizing administrative convenience over millions of citizens' privacy."
+  },
+  {
     "slug": "argentine-court-rule-medical-liability-diego-wabn",
     "path": "news/argentine-court-rule-medical-liability-diego-wabn/",
     "title": "Argentine Court to Rule on Medical Liability in Diego Maradona Death",
