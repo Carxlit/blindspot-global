@@ -480,6 +480,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "IRANIAN FORCES CLAIM STRIKE ON US PATRIOT SYSTEM IN KUWAIT",
+      "normalizedTokens": [
+        "iranian",
+        "forces",
+        "claim",
+        "strike",
+        "patriot",
+        "system",
+        "kuwait"
+      ],
+      "date": "2026-12-22T12:20:25.156Z"
+    },
+    {
+      "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+      "normalizedTokens": [
+        "iran",
+        "revolutionary",
+        "guards",
+        "they",
+        "struck",
+        "patriot",
+        "system",
+        "kuwait",
+        "airbase"
+      ],
+      "date": "2026-12-22T12:20:25.154Z"
+    },
+    {
       "title": "HMRC CONCEALED DATA THEFT AFFECTING 8.5 MILLION TAXPAYERS",
       "normalizedTokens": [
         "hmrc",
@@ -7384,33 +7412,6 @@
         "year"
       ],
       "date": "2026-11-30T06:02:23.440Z"
-    },
-    {
-      "title": "COVERT UAE US DRONE STRIKES KILLED CIVILIANS IN SOMALIA",
-      "normalizedTokens": [
-        "covert",
-        "uae",
-        "drone",
-        "strikes",
-        "killed",
-        "civilians",
-        "somalia"
-      ],
-      "date": "2026-11-30T05:33:23.952Z"
-    },
-    {
-      "title": "Civilians reportedly killed in wave of covert UAE-US strikes in Somalia",
-      "normalizedTokens": [
-        "civilians",
-        "reportedly",
-        "killed",
-        "wave",
-        "covert",
-        "uae",
-        "strikes",
-        "somalia"
-      ],
-      "date": "2026-11-30T05:33:23.946Z"
     }
   ]
 }
