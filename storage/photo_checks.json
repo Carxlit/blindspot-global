@@ -1,19 +1,4 @@
 {
-  "f84e54c8dcb006f0:72xud7yq0": {
-    "relevant": true,
-    "reason": "The image shows an aerial view of an industrial steel plant with smoke, matching the context of a plant explosion and maintenance accident.",
-    "at": "2026-11-10T05:03:53.401Z"
-  },
-  "f193e36f10602aa6:v3l53n8jh": {
-    "relevant": true,
-    "reason": "The image shows emergency ambulances and personnel outside a Turkish industrial facility, matching the news story about an industrial disaster.",
-    "at": "2026-11-10T05:20:14.112Z"
-  },
-  "e1c7fe9018264447:ixfakcaac": {
-    "relevant": true,
-    "reason": "The image shows the skyline of Riyadh, Saudi Arabia, which is the capital city targeted in the news story.",
-    "at": "2026-11-10T05:31:10.164Z"
-  },
   "703bc639ccf10fa6:ak798vnnj": {
     "relevant": true,
     "reason": "The image shows severe earthquake rubble and a local citizen, visually representing the aftermath of the disaster described in the headline.",
@@ -2498,5 +2483,20 @@
     "relevant": true,
     "reason": "The image clearly depicts Catherine Pollard speaking in front of the United Nations emblem, directly matching the person and institution featured in the main headline.",
     "at": "2026-12-21T23:04:11.505Z"
+  },
+  "3eda9c630ea94a42:otl8ylzfh": {
+    "relevant": false,
+    "reason": "The image shows Turkish Foreign Minister Hakan Fidan, not Saddam Haftar or eastern Libyan military leadership.",
+    "at": "2026-12-22T00:17:27.586Z"
+  },
+  "0184d3ea4d3b26b9:otl8ylzfh": {
+    "relevant": false,
+    "reason": "The image shows a different individual (such as Libyan politician or official Bilal Bettaher or similar) standing in front of the Greek flag, not Saddam Haftar.",
+    "at": "2026-12-22T00:18:00.308Z"
+  },
+  "aebe49fb5b62a6f3:otl8ylzfh": {
+    "relevant": true,
+    "reason": "The image clearly shows Saddam Haftar in military context, matching the subject of the news headline.",
+    "at": "2026-12-22T00:18:08.989Z"
   }
 }
