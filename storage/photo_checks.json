@@ -1,9 +1,4 @@
 {
-  "f3b4fa3f2ccf7f22:ggjwaenax": {
-    "relevant": true,
-    "reason": "The image features Donald Trump at a White House podium, directly relating to US involvement in the reported Ukraine war negotiations.",
-    "at": "2026-11-10T13:40:22.562Z"
-  },
   "b9cf7d8d38036430:n8zqky39k": {
     "relevant": true,
     "reason": "The image features Clare Lombardelli, the Bank of England Deputy Governor whose warning about the stagnant labor market is the central subject of the news story.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image depicts the actual massive explosion at the Beirut port in 2020, which is the central subject of the news story.",
     "at": "2026-12-22T05:17:47.212Z"
+  },
+  "f08542eb5e3a2817:42j8fledh": {
+    "relevant": true,
+    "reason": "The image shows people wading through muddy floodwaters, directly illustrating the aftermath of the Manabi floods mentioned in the headline.",
+    "at": "2026-12-22T06:32:15.414Z"
   }
 }
