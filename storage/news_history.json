@@ -474,9 +474,36 @@
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5",
     "https://www.france24.com/es/video/20261222-explosi%C3%B3n-en-beirut-nuevos-avances-judiciales-tras-m%C3%A1s-de-seis-a%C3%B1os",
     "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
-    "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf"
+    "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
+    "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors"
   ],
   "processedSignatures": [
+    {
+      "title": "ARGENTINE COURT WEIGHS MEDICAL LIABILITY IN MARADONA DEATH",
+      "normalizedTokens": [
+        "argentine",
+        "court",
+        "weighs",
+        "medical",
+        "liability",
+        "maradona",
+        "death"
+      ],
+      "date": "2026-12-22T07:02:32.539Z"
+    },
+    {
+      "title": "Argentine court to rule if Maradona killed by negligent doctors",
+      "normalizedTokens": [
+        "argentine",
+        "court",
+        "rule",
+        "maradona",
+        "killed",
+        "negligent",
+        "doctors"
+      ],
+      "date": "2026-12-22T07:02:32.536Z"
+    },
     {
       "title": "US DRONE STRIKE KILLS KATAIB HEZBOLLAH COMMANDER IN IRAQ",
       "normalizedTokens": [
@@ -7385,35 +7412,6 @@
         "warning"
       ],
       "date": "2026-11-30T05:16:58.174Z"
-    },
-    {
-      "title": "CONGO EBOLA OUTBREAK SURPASSES 6,000 DEATHS AMID ONGOING CONFLICT",
-      "normalizedTokens": [
-        "congo",
-        "ebola",
-        "outbreak",
-        "surpasses",
-        "000",
-        "deaths",
-        "ongoing",
-        "conflict"
-      ],
-      "date": "2026-11-30T05:01:59.866Z"
-    },
-    {
-      "title": "Ebola death toll tops 6,000 in DR Congo’s worst outbreak on record",
-      "normalizedTokens": [
-        "ebola",
-        "death",
-        "toll",
-        "tops",
-        "000",
-        "congo",
-        "worst",
-        "outbreak",
-        "record"
-      ],
-      "date": "2026-11-30T05:01:59.864Z"
     }
   ]
 }
