@@ -1,14 +1,4 @@
 {
-  "a8369a76a598ee19:d53ejiez7": {
-    "relevant": true,
-    "reason": "The image shows a Russian attack helicopter fitted with a missile on its stub-wing hardpoint.",
-    "at": "2026-11-10T11:02:05.766Z"
-  },
-  "bb81e5582fb8d675:9zmfnybdc": {
-    "relevant": true,
-    "reason": "The image features Donald Trump, the central figure making the declaration mentioned in the headline, speaking at a podium with typical presidential styling.",
-    "at": "2026-11-10T11:18:38.615Z"
-  },
   "39f4a98a867a352b:dhbeg7r06": {
     "relevant": true,
     "reason": "The image shows a child inside a flooded temporary shelter, directly illustrating the severe impact of heavy rains in Gaza.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "The image displays the OpenAI logo set against computer hardware, directly reflecting the core subjects of the headline regarding OpenAI and chip optimization.",
     "at": "2026-12-22T01:08:57.269Z"
+  },
+  "9145060ce60071c1:hgwek7yt9": {
+    "relevant": false,
+    "reason": "The image depicts the U.S. House banning WhatsApp, whereas the headline is about banning prediction markets on war.",
+    "at": "2026-12-22T02:17:31.838Z"
+  },
+  "62ed6d0f7cc78eea:hgwek7yt9": {
+    "relevant": true,
+    "reason": "The image depicts silhouettes of figures in a formal, legislative-style setting, which effectively represents the context of federal officials and government action.",
+    "at": "2026-12-22T02:18:04.159Z"
   }
 }
