@@ -473,9 +473,37 @@
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRU12Q25wZkFJWVZfMEJKczlRR2JyRGtULXRCczZXLXNXaHNvaGNKWk5lTmJuaHBMd2p6a3FmNHk1eGY2bGZ3bmpsMFMySGNlWTdxeFNhbUhJRi12Ri1EaWZzTjlKbHd3anA3WTdnbGJNOXVrbkhLWU1nQTVOTnBmX0VWUm1JcUhmZkFZdFpkSmpia1JiR1U4WDNucG9ld3dYVDlMZXI0dFU?oc=5",
     "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5",
     "https://www.france24.com/es/video/20261222-explosi%C3%B3n-en-beirut-nuevos-avances-judiciales-tras-m%C3%A1s-de-seis-a%C3%B1os",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss"
+    "https://www.aljazeera.com/video/newsfeed/2026/12/22/death-toll-rises-to-19-as-search-for-ecuador-flood-victims-continues?traffic_source=rss",
+    "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "US DRONE STRIKE KILLS KATAIB HEZBOLLAH COMMANDER IN IRAQ",
+      "normalizedTokens": [
+        "drone",
+        "strike",
+        "kills",
+        "kataib",
+        "hezbollah",
+        "commander",
+        "iraq"
+      ],
+      "date": "2026-12-22T06:47:54.082Z"
+    },
+    {
+      "title": "Iraq: Kataib Hezbollah commander killed in drone strike — reports",
+      "normalizedTokens": [
+        "iraq",
+        "kataib",
+        "hezbollah",
+        "commander",
+        "killed",
+        "drone",
+        "strike",
+        "reports"
+      ],
+      "date": "2026-12-22T06:47:54.080Z"
+    },
     {
       "title": "UPDATE: DEATH TOLL REACHES 19 AMID MANABI FLOODS",
       "normalizedTokens": [
@@ -7386,33 +7414,6 @@
         "record"
       ],
       "date": "2026-11-30T05:01:59.864Z"
-    },
-    {
-      "title": "SPECTRUM TELECOM OUTAGE DISABLES NORFOLK CITY JAIL SYSTEMS",
-      "normalizedTokens": [
-        "spectrum",
-        "telecom",
-        "outage",
-        "disables",
-        "norfolk",
-        "city",
-        "jail",
-        "systems"
-      ],
-      "date": "2026-11-30T03:20:02.280Z"
-    },
-    {
-      "title": "Spectrum outage affects technology at the Norfolk City Jail",
-      "normalizedTokens": [
-        "spectrum",
-        "outage",
-        "affects",
-        "technology",
-        "norfolk",
-        "city",
-        "jail"
-      ],
-      "date": "2026-11-30T03:20:02.278Z"
     }
   ]
 }
