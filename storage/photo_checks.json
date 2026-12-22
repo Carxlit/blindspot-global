@@ -1,9 +1,4 @@
 {
-  "703bc639ccf10fa6:ak798vnnj": {
-    "relevant": true,
-    "reason": "The image shows severe earthquake rubble and a local citizen, visually representing the aftermath of the disaster described in the headline.",
-    "at": "2026-11-10T05:46:50.009Z"
-  },
   "a8369a76a598ee19:d53ejiez7": {
     "relevant": true,
     "reason": "The image shows a Russian attack helicopter fitted with a missile on its stub-wing hardpoint.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image clearly shows Saddam Haftar in military context, matching the subject of the news headline.",
     "at": "2026-12-22T00:18:08.989Z"
+  },
+  "c234fe901c38468a:kxj7oo8rt": {
+    "relevant": true,
+    "reason": "The image displays the OpenAI logo set against computer hardware, directly reflecting the core subjects of the headline regarding OpenAI and chip optimization.",
+    "at": "2026-12-22T01:08:57.269Z"
   }
 }
