@@ -1,9 +1,4 @@
 {
-  "39f4a98a867a352b:dhbeg7r06": {
-    "relevant": true,
-    "reason": "The image shows a child inside a flooded temporary shelter, directly illustrating the severe impact of heavy rains in Gaza.",
-    "at": "2026-11-10T11:32:48.269Z"
-  },
   "4f7ce8812178bb5d:kumh31mg9": {
     "relevant": true,
     "reason": "The image shows a busy container port with cargo ships and shipping containers, effectively representing international trade and exports.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image depicts silhouettes of figures in a formal, legislative-style setting, which effectively represents the context of federal officials and government action.",
     "at": "2026-12-22T02:18:04.159Z"
+  },
+  "bd231f8d00e479c0:y8npu9siv": {
+    "relevant": true,
+    "reason": "The image clearly depicts a US Patriot missile system, which is the central object of the news story.",
+    "at": "2026-12-22T03:12:53.086Z"
   }
 }
