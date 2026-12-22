@@ -1,9 +1,4 @@
 {
-  "4f7ce8812178bb5d:kumh31mg9": {
-    "relevant": true,
-    "reason": "The image shows a busy container port with cargo ships and shipping containers, effectively representing international trade and exports.",
-    "at": "2026-11-10T12:39:09.775Z"
-  },
   "f3b4fa3f2ccf7f22:ggjwaenax": {
     "relevant": true,
     "reason": "The image features Donald Trump at a White House podium, directly relating to US involvement in the reported Ukraine war negotiations.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image clearly depicts a US Patriot missile system, which is the central object of the news story.",
     "at": "2026-12-22T03:12:53.086Z"
+  },
+  "2398203e92d27968:tfsi4sc8y": {
+    "relevant": true,
+    "reason": "The image depicts the actual massive explosion at the Beirut port in 2020, which is the central subject of the news story.",
+    "at": "2026-12-22T05:17:47.212Z"
   }
 }
