@@ -1,9 +1,4 @@
 {
-  "b6993341f92a42ec:tmdgl1at2": {
-    "relevant": true,
-    "reason": "The image shows the CoreWeave logo on an office door, directly representing the company featured in the main headline.",
-    "at": "2026-11-11T11:24:57.968Z"
-  },
   "f38838885dda5f22:o83qa4hox": {
     "relevant": true,
     "reason": "The image prominently features Representative Jim Jordan (on the right) alongside other Republican leaders.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The infrared camera view shows an aerial perspective of a vessel at sea, matching the military strike context in the headline.",
     "at": "2026-12-23T09:18:10.512Z"
+  },
+  "783fb771c5e4cbcf:rp6jyn2d8": {
+    "relevant": true,
+    "reason": "The image shows Nepalese military personnel carrying the flag-draped coffins of peacekeepers killed in service, which matches the news story about the return of their bodies to Nep",
+    "at": "2026-12-23T09:48:56.082Z"
   }
 }
