@@ -1,9 +1,4 @@
 {
-  "42e75b243b184783:6iz9ofyao": {
-    "relevant": true,
-    "reason": "The image shows the wreckage of the capsized migrant boat on the beach in Senegal, directly illustrating the news story.",
-    "at": "2026-11-11T05:16:47.606Z"
-  },
   "ec96d45be7007c7a:lvyo01yib": {
     "relevant": false,
     "reason": "The image shows an unidentified man posing in front of a weapons display, which is not verified to be one of the indicted Iranian operatives mentioned in the headline regarding the",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image clearly shows Donald Trump shaking hands with an Israeli official flanked by the flags of the United States and Israel, directly illustrating the meeting described in the",
     "at": "2026-12-23T02:17:26.309Z"
+  },
+  "c5e47babcff145b8:seddnbf4u": {
+    "relevant": true,
+    "reason": "The image shows a close-up of computer microchips on a circuit board, which directly illustrates semiconductor technology referred to in the chip export controls news story.",
+    "at": "2026-12-23T03:25:00.067Z"
   }
 }

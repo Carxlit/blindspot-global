@@ -480,9 +480,38 @@
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUxhLVdBbnNZazliUHNtNzZjRmNITzFRTzZ2SXlPQWhKQnM4VVNNejUyZzVFVUNYXzRmM3I0MlAwaG1tLUJuTlBRWE9zbzJsUG9SVXM5VjRnakZYMGE0UEtoaWEza25UaU9aRDRGckozTFVNRlhuMmVCNXRSaE8tVDg3ZHZOVGpDZS0zMHdENnBtLWpMMG5vUg?oc=5",
     "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMF9WcmZSZkQySklDY1dnUVBuUWVuVGZ2NmExSFVLWkMtVU5JeURiRU1UeW5YUElpVzh1dkRpZzJ2Y3EyYnZlUU0yYTZfODNrZUxvbTYzQnNjbWNGWkwtWXdQWFFLZXhHTEw4X1M5X005RC13TVFCOTBsdm5JQmV6YzRoUEJjOVJGNERxZ3I0dWQxVms0YlU4ZHFDbFJOQVA0ZjlHaDE2b2trTl9CRmYwMA?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "US CHIP LEGISLATION EXTENDS EXPORT CONTROLS TO GLOBAL ALLIES",
+      "normalizedTokens": [
+        "chip",
+        "legislation",
+        "extends",
+        "export",
+        "controls",
+        "global",
+        "allies"
+      ],
+      "date": "2026-12-23T03:25:04.770Z"
+    },
+    {
+      "title": "New US chip bill threatens to widen tech war pain to suppliers, allies",
+      "normalizedTokens": [
+        "chip",
+        "bill",
+        "threatens",
+        "widen",
+        "tech",
+        "war",
+        "pain",
+        "suppliers",
+        "allies"
+      ],
+      "date": "2026-12-23T03:25:04.768Z"
+    },
     {
       "title": "TRUMP MEETS ISRAELI OFFICIAL EISENKOT TO DISCUSS REGIONAL STRATEGY",
       "normalizedTokens": [
@@ -7372,34 +7401,6 @@
         "china"
       ],
       "date": "2026-11-30T23:05:05.864Z"
-    },
-    {
-      "title": "UK DEFENCE FIRMS WAIT AS WAR READINESS CLOCK TICKS",
-      "normalizedTokens": [
-        "defence",
-        "firms",
-        "wait",
-        "war",
-        "readiness",
-        "clock",
-        "ticks"
-      ],
-      "date": "2026-11-30T15:54:38.554Z"
-    },
-    {
-      "title": "UK defence firms wait as 1,000-day war-readiness clock ticks",
-      "normalizedTokens": [
-        "defence",
-        "firms",
-        "wait",
-        "000",
-        "day",
-        "war",
-        "readiness",
-        "clock",
-        "ticks"
-      ],
-      "date": "2026-11-30T15:54:38.548Z"
     }
   ]
 }

@@ -24667,5 +24667,139 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-23T02:17:28.698Z"
+  },
+  {
+    "id": "queue-1797996304757-rdbbt",
+    "news": {
+      "id": "seddnbf4u",
+      "originalUrl": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMF9WcmZSZkQySklDY1dnUVBuUWVuVGZ2NmExSFVLWkMtVU5JeURiRU1UeW5YUElpVzh1dkRpZzJ2Y3EyYnZlUU0yYTZfODNrZUxvbTYzQnNjbWNGWkwtWXdQWFFLZXhHTEw4X1M5X005RC13TVFCOTBsdm5JQmV6YzRoUEJjOVJGNERxZ3I0dWQxVms0YlU4ZHFDbFJOQVA0ZjlHaDE2b2trTl9CRmYwMA?oc=5",
+      "originalTitle": "New US chip bill threatens to widen tech war pain to suppliers, allies",
+      "sourceName": "Reuters",
+      "category": "TECHNOLOGY & AI",
+      "urgencyScore": 85,
+      "headline": "US CHIP LEGISLATION EXTENDS EXPORT CONTROLS TO GLOBAL ALLIES",
+      "subHeadline": "US lawmakers passed legislative measures restricting advanced semiconductor exports to preserve technological superiority. The move expands regulatory oversight to foreign suppliers, impacting allied tech hubs across East Asia and Europe.",
+      "blindSpotAngle": "Washington presents export controls as targeted national security safeguards, yet the burden falls heavily on allied equipment vendors and fabricators outside the United States. Forced compliance cuts revenues for key partners while accelerating foreign investments in US-free manufacturing architectures.",
+      "facebookPost": "Washington has escalated its tech war by passing new legislation that restricts advanced semiconductor exports. Official statements emphasize the protection of critical national security assets and preventing hostile strategic access to cutting-edge chips. However, market reactions were immediate as chip stocks tumbled across major financial exchanges.\n\nThe unmentioned reality lies in the extraterritorial reach of US policy. Allied component manufacturers in Europe and East Asia now bear the burden of lost export revenues without offsetting subsidies. By enforcing compliance across secondary suppliers, Washington risks driving long-term strategic divergence as foreign partners seek supply chains free of US regulatory jurisdiction.\n\nWill unilateral US export restrictions strengthen Western technological leadership, or accelerate the fragmentation of global supply chains?\n\nSource: Reuters\n\n#Semiconductors #TechWar #Blindspot",
+      "telegramPost": "<b>US CHIP LEGISLATION EXTENDS EXPORT CONTROLS TO GLOBAL ALLIES</b>\n\n• <b>What happened:</b> Congress passed legislative controls curbing advanced semiconductor exports, causing chip stocks to drop sharply across markets.\n• <b>Why it matters:</b> The expanded regulations project US jurisdiction onto foreign suppliers and allied nations, threatening revenue streams for non-US chipmakers.\n• <b>What is next:</b> Allied governments will face pressure to reconcile domestic industrial interests with Washington's aggressive export regime.",
+      "linkedInPost": "The passage of new US semiconductor legislation marks a critical expansion of Washington's export control architecture. While framed as a defensive measure to safeguard critical technologies, the legislation extends regulatory liabilities to foreign component suppliers and equipment manufacturers.\n\nFor enterprise leaders and institutional investors, the implications extend beyond immediate equity market volatility. Allied tech hubs across East Asia and Europe face heightened regulatory compliance risks and revenue erosion in key overseas markets. This unilateral policy posture could accelerate international efforts to develop supply chain nodes decoupled from American intellectual property.\n\nOrganizations operating in the semiconductor sector must evaluate geopolitical exposure, supply chain dependencies, and emerging compliance standards.\n\nSource: Reuters\n\n#Semiconductors #SupplyChain #Blindspot",
+      "blueskyPost": "New US chip controls target strategic rivals, but foreign suppliers carry the collateral damage. As stock values fall, allies re-evaluate reliance on US technology. #Semiconductors #Blindspot",
+      "copies": {
+        "facebook": "Washington has escalated its tech war by passing new legislation that restricts advanced semiconductor exports. Official statements emphasize the protection of critical national security assets and preventing hostile strategic access to cutting-edge chips. However, market reactions were immediate as chip stocks tumbled across major financial exchanges.\n\nThe unmentioned reality lies in the extraterritorial reach of US policy. Allied component manufacturers in Europe and East Asia now bear the burden of lost export revenues without offsetting subsidies. By enforcing compliance across secondary suppliers, Washington risks driving long-term strategic divergence as foreign partners seek supply chains free of US regulatory jurisdiction.\n\nWill unilateral US export restrictions strengthen Western technological leadership, or accelerate the fragmentation of global supply chains? #Semiconductors #TechWar #Blindspot",
+        "telegram": "<b>US CHIP LEGISLATION EXTENDS EXPORT CONTROLS TO GLOBAL ALLIES</b>\n\n• <b>What happened:</b> Congress passed legislative controls curbing advanced semiconductor exports, causing chip stocks to drop sharply across markets.\n• <b>Why it matters:</b> The expanded regulations project US jurisdiction onto foreign suppliers and allied nations, threatening revenue streams for non-US chipmakers.\n• <b>What is next:</b> Allied governments will face pressure to reconcile domestic industrial interests with Washington's aggressive export regime.",
+        "bluesky": "New US chip controls target strategic rivals, but foreign suppliers carry the collateral damage. As stock values fall, allies re-evaluate reliance on US technology. #Semiconductors #Blindspot",
+        "linkedIn": "The passage of new US semiconductor legislation marks a critical expansion of Washington's export control architecture. While framed as a defensive measure to safeguard critical technologies, the legislation extends regulatory liabilities to foreign component suppliers and equipment manufacturers.\n\nFor enterprise leaders and institutional investors, the implications extend beyond immediate equity market volatility. Allied tech hubs across East Asia and Europe face heightened regulatory compliance risks and revenue erosion in key overseas markets. This unilateral policy posture could accelerate international efforts to develop supply chain nodes decoupled from American intellectual property.\n\nOrganizations operating in the semiconductor sector must evaluate geopolitical exposure, supply chain dependencies, and emerging compliance standards. #Semiconductors #SupplyChain #Blindspot"
+      },
+      "article": {
+        "slug": "new-us-semiconductor-legislation-escalates-export-b76k",
+        "title": "New US Semiconductor Legislation Escalates Export Restrictions Across Allied Tech Supply Chains",
+        "dek": "Congress has passed legislation tightening semiconductor export controls to safeguard critical technologies. The move expands regulatory exposure to foreign suppliers and threatens financial fallout across allied economies.",
+        "keyFacts": [
+          "Congress passed new legislative controls aimed at curbing advanced technology exports.",
+          "Chip stocks experienced sharp declines following the passage of the export restriction bill.",
+          "The new regulations apply expanded oversight to international component suppliers and vendors.",
+          "Foreign allies face revenue contraction due to restricted access to overseas semiconductor markets."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "According to Reuters, US lawmakers have enacted a new semiconductor bill designed to restrict the export of advanced microelectronics and semiconductor manufacturing equipment. The legislative action expands Washington's authority to limit foreign access to critical technologies deemed vital to strategic security. Following the passage of the bill, equity markets reacted promptly, with major chip stocks registering significant declines as investors weighed the financial impact of restricted trade channels."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The newly passed measure builds upon years of escalating trade and technology restrictions aimed at maintaining technological dominance over strategic rivals. Previous regulatory frameworks primarily focused on direct exports of high-end hardware manufactured within domestic borders. The recent legislative initiative reflects a broader strategy to close regulatory loopholes and extend enforcement mechanisms across complex multi-tier supply networks."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While official communications from Washington frame the legislation as a necessary defense of national security, the policy shifts financial and operational burdens onto international allies. Specialized equipment manufacturers and materials suppliers headquartered in Europe and East Asia rely heavily on global market access to fund capital-intensive research and development. By imposing extraterritorial controls, the US effectively caps the revenue potential of foreign partner firms, forcing them to navigate regulatory friction without federal assistance."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Domestic US firms aligned with national security funding streams stand to gain policy backing and targeted incentives. Conversely, allied component suppliers and international tech conglomerates incur immediate costs through lost purchase orders and heightened legal compliance requirements. Over the long term, foreign suppliers may face structural incentives to design out American components to avoid US regulatory jurisdiction entirely."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Observers should monitor formal responses from allied governments, particularly in East Asia and Western Europe, where semiconductor equipment vendors operate. Key indicators include whether foreign jurisdictions attempt to establish counter-measures, seek bilateral exemptions, or accelerate sovereign technology initiatives designed to lessen structural reliance on US intellectual property."
+            ]
+          }
+        ],
+        "tags": [
+          "Semiconductors",
+          "Supply Chain",
+          "Export Controls",
+          "Geopolitics",
+          "Tech Industry"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "title": "New US chip bill threatens to widen tech war pain to suppliers, allies",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMF9WcmZSZkQySklDY1dnUVBuUWVuVGZ2NmExSFVLWkMtVU5JeURiRU1UeW5YUElpVzh1dkRpZzJ2Y3EyYnZlUU0yYTZfODNrZUxvbTYzQnNjbWNGWkwtWXdQWFFLZXhHTEw4X1M5X005RC13TVFCOTBsdm5JQmV6YzRoUEJjOVJGNERxZ3I0dWQxVms0YlU4ZHFDbFJOQVA0ZjlHaDE2b2trTl9CRmYwMA?oc=5"
+          },
+          {
+            "name": "Yahoo News Canada",
+            "title": "Analysis-New US chip bill threatens to widen tech war pain to suppliers, allies",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zeHNmekw2ZzRjbWgyMTJ2ZTVrRWgxZTM4WFRpVUwyM09SR1dIS3VLdmM0VWYxMktpbUVLaHBLZmc1RTdfdHgxeHVTdlB6aDJET1lfUlRfaVlSM1Bic0FCRmV1ZXlDNU5xRFN0NjhpQ2FaNzhHTlFLOGlDTHk?oc=5"
+          },
+          {
+            "name": "The Lufkin Daily News",
+            "title": "Analysis-New US chip bill threatens to widen tech war pain to suppliers, allies",
+            "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVTQwY1BPYmxNMlUzZUJKeEpKV1BPMkEzd1Z1bGZMSjJPVkplcFBTNWtFNHRNZjhVLXN0V09xSE9JSGU1Y05TaGNKeXVFOVNjRkp3eVBvMGlwZ25IVVhQcU4xbXgzSl9GTHlQczQxRjRVTHU1WUZCd0xHZ3pLd2dsWVlJR096aXRPaDkzSnc5WEc3Y0F6ZG92ek9WR3JLb1AyclhYZVoxNk1zZzAyRGU1TXcwdXJEcFhuT2FuNWMzejlDSTYyRGlHZEk3UDlVSWNqQjc5dGVzOEFhMGRBQlkxZEdreGtnNEc0ZTZVUld2Z1pUVjQ5ZzYtUW9IMWUtY21uMTNQQ2hUelZaZw?oc=5"
+          },
+          {
+            "name": "TradingView",
+            "title": "New US chip bill threatens to widen tech war pain to suppliers, allies",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUlhHRDg3c2FZYlZSQ200SzdXSEE1ckx0bjZWQkIwQWFxS1dVWkZlTGZlaFU5SDRmckx1blZkaUNLNGY3X2NNT3ltYWlYRWJMbWF2azJHRk9sM3Q4R1Vadno5ODNNSmFORmZMWG9pYktrOFpzMDdoMFV3Z09ucTZCMTRnRXE1UUhTR0x5QTNFNHRJUzRpZ0Ywak5zSy1YcFdrQkNtM2JTTE81YUU5dERBd09Wck9NTDFiQzU0SFpkLTdEZXVWblo5bnNzTUhVZDljSVN2MExn?oc=5"
+          },
+          {
+            "name": "AOL.com",
+            "title": "Chip stocks tumble after Congress passes bill curbing exports",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQenRGaXhPWmk3VDhRWGplSTEyUmhjcjN4cW91eDNxZDAxbHh0Vjcyd1BFak1kbHRRM3hnaGU3VHVrY2dZZ2VLVEcydDR0R3ByQy1ZWmFTdF9FU0N0OHhkRzcwSlRETTZ3RzF4cEo0WHp3Y1VFVkJPb192TGNkRUw2SW9ScFMwbGN4?oc=5"
+          }
+        ],
+        "wordCount": 330
+      },
+      "videoScript": {
+        "hook": "Congress just passed a chip bill that hurts US allies more than intended.",
+        "beats": [
+          "The new law curbs advanced semiconductor exports to protect critical national security assets.",
+          "Stock markets plummeted as major chip companies faced immediate restrictions on key international sales.",
+          "But here is the catch, foreign suppliers across allied nations must absorb massive revenue losses."
+        ],
+        "close": "Read the full strategic breakdown on our website at the link in bio."
+      },
+      "rawImageUrl": "https://bloximages.chicago2.vip.townnews.com/lufkindailynews.com/content/tncms/assets/v3/editorial/9/7e/97e2a908-1d4c-5289-b8c5-4940e42d2085/6b2b1b40b0b1a.image.jpg?crop=1763%2C926%2C0%2C124&resize=1200%2C630&order=crop%2Cresize",
+      "status": "pending",
+      "createdAt": "2026-12-23T03:25:02.132Z",
+      "cardImageUrl": "/news-cards/news-seddnbf4u-1797996302132.jpg",
+      "reelCoverUrl": "/news-cards/news-seddnbf4u-1797996302808-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-seddnbf4u-1797996303495-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/new-us-semiconductor-legislation-escalates-export-b76k/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-23T12:12:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-23T03:25:04.757Z"
   }
 ]
