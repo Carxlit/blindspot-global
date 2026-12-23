@@ -1,9 +1,4 @@
 {
-  "ec96d45be7007c7a:lvyo01yib": {
-    "relevant": false,
-    "reason": "The image shows an unidentified man posing in front of a weapons display, which is not verified to be one of the indicted Iranian operatives mentioned in the headline regarding the",
-    "at": "2026-11-11T07:16:20.313Z"
-  },
   "06bf4c6dc3e7f2a1:lvyo01yib": {
     "relevant": true,
     "reason": "The image shows RAF Fairford airbase with a U.S. bomber, representing the UK airbase targeted in the alleged plot.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows a close-up of computer microchips on a circuit board, which directly illustrates semiconductor technology referred to in the chip export controls news story.",
     "at": "2026-12-23T03:25:00.067Z"
+  },
+  "8db9e392d5d7d334:9ajn0xnhv": {
+    "relevant": true,
+    "reason": "The image clearly shows Clint Eastwood, who is the central subject of the obituary headline.",
+    "at": "2026-12-23T05:03:34.916Z"
   }
 }
