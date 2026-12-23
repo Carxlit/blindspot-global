@@ -24658,5 +24658,144 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-23T00:06:42.619Z"
+  },
+  {
+    "id": "queue-1797988649366-xlhiy",
+    "news": {
+      "id": "6md1vt9tu",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+      "originalTitle": "Why TV prices are beating inflation",
+      "sourceName": "BBC Business",
+      "category": "GLOBAL ECONOMY",
+      "urgencyScore": 76,
+      "headline": "TV PRICES FALL 18 PERCENT AS HARDWARE MONETIZES DATA",
+      "subHeadline": "While global inflation eroded consumer purchasing power, television prices plummeted 18% between 2021 and 2025. Over the same four-year period, average display screen sizes increased by 8%.",
+      "blindSpotAngle": "The collapse in television prices is not a victory of manufacturing efficiency, but a structural pivot toward hardware-as-a-service. Manufacturers intentionally sell display units near production cost to embed software platforms that harvest viewer data, target advertising, and generate recurring post-sale revenue.",
+      "facebookPost": "While persistent inflation has driven up the cost of living across the globe, television prices have decoupled from macroeconomic trends. According to market research firm Omdia, global TV prices dropped 18% on average between 2021 and 2025, even as display sizes expanded by 8%.\n\nBehind this apparent consumer victory lies a fundamental transformation of the consumer electronics business model. Manufacturers no longer rely on hardware retail margins, which industry trade groups report have dwindled significantly. Instead, television screens function as loss leaders designed to anchor long-term revenue streams through consumer data harvesting, targeted advertising, and platform ecosystem fees.\n\nAs physical devices become subsidized gateways for continuous digital extraction, will consumers accept total domestic surveillance in exchange for cheaper hardware?\n\nSource: BBC Business\n\n#GlobalEconomy #TechTrends #Blindspot",
+      "telegramPost": "<b>TV PRICES FALL 18 PERCENT AS HARDWARE MONETIZES DATA</b>\n\n• <b>What happened:</b> Global TV prices dropped by an average of 18% between 2021 and 2025 while average screen sizes grew 8%, according to data from Omdia.\n• <b>Why it matters:</b> Retail hardware margins have eroded, forcing manufacturers to subsidize physical units by monetizing user viewing habits and ad data long after the point of sale.\n• <b>What is next:</b> Expect tighter regulatory scrutiny on smart TV data collection practices as hardware vendors double down on ad-tech integration to protect squeezed bottom lines.",
+      "linkedInPost": "The structural decline in television pricing offers a masterclass in business model migration. While central banks battled post-pandemic inflation, television set prices fell 18% between 2021 and 2025, according to Omdia data. Simultaneously, average screen dimensions expanded by 8%.\n\nFor traditional electronics retailers, this trend presents severe operational headwinds. As noted by the British Independent Retailers Association, profit margins on hardware sales have largely evaporated. Display technology innovations fail to command pricing premiums because consumers view large screens as commoditized displays.\n\nThe real strategy lies in post-sale monetization. Hardware manufacturers have essentially transitioned into digital advertising platforms. The physical TV is now an entry point to harvest behavioral data and run targeted advertising networks, shifting enterprise valuation metrics from unit shipments to active user monetization.\n\nSource: BBC Business\n\n#GlobalEconomy #BusinessStrategy #Blindspot",
+      "blueskyPost": "TV prices fell 18% from 2021 to 2025 while screen sizes grew 8%. The catch? Manufacturers subsidize cheap hardware by harvesting and selling your viewing data. #Blindspot #GlobalEconomy",
+      "copies": {
+        "facebook": "While persistent inflation has driven up the cost of living across the globe, television prices have decoupled from macroeconomic trends. According to market research firm Omdia, global TV prices dropped 18% on average between 2021 and 2025, even as display sizes expanded by 8%.\n\nBehind this apparent consumer victory lies a fundamental transformation of the consumer electronics business model. Manufacturers no longer rely on hardware retail margins, which industry trade groups report have dwindled significantly. Instead, television screens function as loss leaders designed to anchor long-term revenue streams through consumer data harvesting, targeted advertising, and platform ecosystem fees.\n\nAs physical devices become subsidized gateways for continuous digital extraction, will consumers accept total domestic surveillance in exchange for cheaper hardware? #GlobalEconomy #TechTrends #Blindspot",
+        "telegram": "<b>TV PRICES FALL 18 PERCENT AS HARDWARE MONETIZES DATA</b>\n\n• <b>What happened:</b> Global TV prices dropped by an average of 18% between 2021 and 2025 while average screen sizes grew 8%, according to data from Omdia.\n• <b>Why it matters:</b> Retail hardware margins have eroded, forcing manufacturers to subsidize physical units by monetizing user viewing habits and ad data long after the point of sale.\n• <b>What is next:</b> Expect tighter regulatory scrutiny on smart TV data collection practices as hardware vendors double down on ad-tech integration to protect squeezed bottom lines.",
+        "bluesky": "TV prices fell 18% from 2021 to 2025 while screen sizes grew 8%. The catch? Manufacturers subsidize cheap hardware by harvesting and selling your viewing data. #Blindspot #GlobalEconomy",
+        "linkedIn": "The structural decline in television pricing offers a masterclass in business model migration. While central banks battled post-pandemic inflation, television set prices fell 18% between 2021 and 2025, according to Omdia data. Simultaneously, average screen dimensions expanded by 8%.\n\nFor traditional electronics retailers, this trend presents severe operational headwinds. As noted by the British Independent Retailers Association, profit margins on hardware sales have largely evaporated. Display technology innovations fail to command pricing premiums because consumers view large screens as commoditized displays.\n\nThe real strategy lies in post-sale monetization. Hardware manufacturers have essentially transitioned into digital advertising platforms. The physical TV is now an entry point to harvest behavioral data and run targeted advertising networks, shifting enterprise valuation metrics from unit shipments to active user monetization.\n\n#GlobalEconomy #BusinessStrategy #Blindspot"
+      },
+      "article": {
+        "slug": "why-television-prices-falling-era-high-22nr",
+        "title": "Why Television Prices Are Falling in an Era of High Inflation",
+        "dek": "Global TV prices dropped 18 percent between 2021 and 2025 despite persistent macroeconomic inflation. Manufacturers offset paper-thin retail margins by transforming physical display screens into permanent data harvesting nodes.",
+        "keyFacts": [
+          "Global television prices fell by an average of 18% between 2021 and 2025, according to market research firm Omdia.",
+          "Average display sizes increased by 8% over the same four-year period.",
+          "Retail profit margins on hardware sales have dwindled substantially, according to the British Independent Retailers Association.",
+          "Manufacturers increasingly monetize post-purchase viewer behavior and data rather than relying solely on upfront hardware sales."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "While persistent global inflation has driven up the cost of groceries, vehicles, and housing, television prices have defied macroeconomic trends. According to figures from research firm Omdia, average global television set prices fell by 18% between 2021 and 2025. Over that exact same four-year timeframe, the average display screen size increased by 8%, giving consumers larger displays for significantly less money.",
+              "Longtime electronics sellers report that entry-level 100-inch screens, once financial anomalies reserved for high-income households, have become accessible to everyday buyers. Yet this pricing counter-trend stands virtually alone across the retail sector, where cost pressures have otherwise pushed consumer technology prices steadily upward."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "Historically, consumer electronics manufacturers relied on product innovation to justify high retail markups. Advances in cathode-ray tube displays gave way to flat plasma panels and high-definition light-emitting diode arrays, with each technological step generating substantial hardware margins for manufacturers and brick-and-mortar storefronts.",
+              "Today, however, display innovation has hit a wall of diminishing financial returns. According to Jeff Moody, chief commercial officer at the British Independent Retailers Association, advances such as True RGB display pixels fail to yield pricing power. Consumers increasingly perceive large high-definition screens as commoditized appliances, refusing to pay high premiums for technical nuances."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "The structural driver behind falling television prices is not supply chain efficiency, but a fundamental shift in corporate monetization strategy. As hardware margins have eroded, manufacturers have turned the television set into a long-term data collection infrastructure. The revenue model no longer ends when a buyer leaves the retail floor.",
+              "Modern smart televisions ship with integrated operating systems designed to track viewing habits, collect user demographic data, and deliver targeted programmatic advertising. By monetizing consumer activity over the multi-year lifecycle of the display, manufacturers can afford to sell physical hardware at or near cost, effectively using low prices to place data-gathering nodes directly into consumer living rooms."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "The primary winners in this structural realignment are hardware conglomerates and digital ad-tech networks capable of aggregating millions of active viewer profiles. Consumers also gain immediate access to large-screen hardware at historically low price points, provided they accept embedded platform software.",
+              "The main losers are independent brick-and-mortar retailers and hardware manufacturers without proprietary software platforms. As retail margins dwindle, storefronts gain little profitability from displaying inventory. Meanwhile, consumers unknowingly trade long-term data privacy for short-term discount hardware."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Moving forward, the primary friction point will center on regulatory oversight of connected device data practices. As privacy agencies in Europe and North America scrutinize smart device telemetry and default consent settings, hardware vendors may face restrictions on user tracking.",
+              "If regulators curb automatic content recognition and ad targeting on smart TVs, manufacturers will no longer be able to subsidize low unit costs, potentially forcing hardware prices back into alignment with broader inflationary trends."
+            ]
+          }
+        ],
+        "tags": [
+          "Global Economy",
+          "Consumer Electronics",
+          "Data Privacy",
+          "Retail Trends",
+          "Ad Tech"
+        ],
+        "sources": [
+          {
+            "name": "BBC Business",
+            "title": "Why TV prices are beating inflation",
+            "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "Yahoo Finance Singapore",
+            "title": "Why TV prices are beating inflation",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNDdUMnpOaUNRdnRyWk9LMHlIcWRlNldVYUpodHptNFJLNGh3VThLNlhfTWlOWXprMDk3TVpYZzlUdmU5OS1jQzZRQ1hlWGhRT0xoam9GZ3BQZUQ1cW1NcVhLRVpsY3JzcEt4aVNRMVRKU3JudmtNR0VIY2hnLXJfR2E5bHJ0MEU?oc=5"
+          },
+          {
+            "name": "VPM",
+            "title": "Demand skyrockets for Chesterfield food bank amid spiking inflation, fuel prices",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdDJIZnF2X1ZlWFVmbV9GWklZMFZ5VGVCRC1mMFMyZkZoX3JrdGFYMGQ4aGtHZWNsQkEzbUVuU3JJZ3F1ckJia09jQ0NvbUNjOHlqUTBDNkF6elctQ1BaUFFZaG9Sby1ra2FjS2NBcHZHSFBxNEE5d1VaQnBIbkNBNzcwek1MaUdDT2RVLU8wZzJab1RCcDFudFBRTWg?oc=5"
+          },
+          {
+            "name": "TradingView",
+            "title": "126 Years of Commodity Returns — Who Really Beat Inflation? for OANDA:XAUUSD by forexcitypro_leemeenal",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd3JFcVlFUnFqbnVELTR4U3IxTjFiRHc4eW82ejdveWU5d3ozWmd3djRRel9NUWg5OFgyYmU1U3F4aW5LNWlPOWhsRElhWm16MndnZ1JSNGYtVmEyWUIzWFdQLVg4WF91WmxxS3ljMmlybS1adUdabnJUb1hGVmNiOVRrWHZ1RDlDQldIYkxybHY0b052cU53MWVFY3FPb0RReUw0cGtIQ243eGc?oc=5"
+          },
+          {
+            "name": "المتداول العربي",
+            "title": "Gold prices are declining and facing a tough test ahead of US inflation data",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQOTY3Y1BoWEZtX1d0cGxsb2FSZWJVckttZWpQdDF2QzNIT19Fa19RNGxJcndyZC05U29odzA0NnZfaGxXbUppY0JKWEUzZi1EVVJJcVhEUW5fZi1pM0w4LWRuMm4zZmpTQmI1Z1lSSTE1Rm1EdjdyRjJFcmU4d1RMZFpwNmpqOFVfaXM2WjNESkZKcEFrREVaNVBSRF82UjlfRWcxT2VfR003QWlWY1QtMzd3NVBmY0lSd2R5VnJaSmNJTTBxUVg0NFpWMHY?oc=5"
+          }
+        ],
+        "wordCount": 487
+      },
+      "videoScript": {
+        "hook": "Why are high-tech TV screens getting cheaper while everything else gets expensive?",
+        "beats": [
+          "Global TV prices dropped by 18% between 2021 and 2025.",
+          "Here is the catch: manufacturers make their real profits by tracking display viewing habits.",
+          "Cheap screens are now loss leaders designed to sell your data to advertisers."
+        ],
+        "close": "Read our full economic intelligence report at the link in bio."
+      },
+      "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/0b75/live/2fda7430-f22a-11f1-a094-5fdc692f3e33.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-23T01:17:26.978Z",
+      "cardImageUrl": "/news-cards/news-6md1vt9tu-1797988646979.jpg",
+      "reelCoverUrl": "/news-cards/news-6md1vt9tu-1797988647588-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-6md1vt9tu-1797988648151-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/why-television-prices-falling-era-high-22nr/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-23T03:00:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-23T01:17:29.366Z"
   }
 ]

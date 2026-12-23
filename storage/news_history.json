@@ -478,9 +478,31 @@
     "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
     "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
     "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUxhLVdBbnNZazliUHNtNzZjRmNITzFRTzZ2SXlPQWhKQnM4VVNNejUyZzVFVUNYXzRmM3I0MlAwaG1tLUJuTlBRWE9zbzJsUG9SVXM5VjRnakZYMGE0UEtoaWEza25UaU9aRDRGckozTFVNRlhuMmVCNXRSaE8tVDg3ZHZOVGpDZS0zMHdENnBtLWpMMG5vUg?oc=5",
-    "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "TV PRICES FALL 18 PERCENT AS HARDWARE MONETIZES DATA",
+      "normalizedTokens": [
+        "prices",
+        "fall",
+        "percent",
+        "hardware",
+        "monetizes",
+        "data"
+      ],
+      "date": "2026-12-23T01:17:29.384Z"
+    },
+    {
+      "title": "Why TV prices are beating inflation",
+      "normalizedTokens": [
+        "prices",
+        "beating",
+        "inflation"
+      ],
+      "date": "2026-12-23T01:17:29.382Z"
+    },
     {
       "title": "FTC SUES ROBLOX AND CEO OVER ALLEGED CHILD SAFETY MISREPRESENTATIONS",
       "normalizedTokens": [
@@ -7373,38 +7395,6 @@
         "false"
       ],
       "date": "2026-11-30T14:26:38.518Z"
-    },
-    {
-      "title": "FIRED GEORGIA TECH COACH TAKES TITLE IX TO SUPREME COURT",
-      "normalizedTokens": [
-        "fired",
-        "georgia",
-        "tech",
-        "coach",
-        "takes",
-        "title",
-        "supreme",
-        "court"
-      ],
-      "date": "2026-11-30T13:38:17.844Z"
-    },
-    {
-      "title": "Women's basketball coach fired by Georgia Tech takes Title IX employment case to the Supreme Court",
-      "normalizedTokens": [
-        "women",
-        "basketball",
-        "coach",
-        "fired",
-        "georgia",
-        "tech",
-        "takes",
-        "title",
-        "employment",
-        "case",
-        "supreme",
-        "court"
-      ],
-      "date": "2026-11-30T13:38:17.842Z"
     }
   ]
 }

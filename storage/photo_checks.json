@@ -1,9 +1,4 @@
 {
-  "3a23443ca1e7cc46:d96a8fgnm": {
-    "relevant": true,
-    "reason": "The image shows the Union Flag of the United Kingdom, which is the country where the arrest took place.",
-    "at": "2026-11-10T21:18:29.203Z"
-  },
   "4513ab06a0adfd16:xyi147zg7": {
     "relevant": true,
     "reason": "The image shows a news broadcast featuring an aerial view of earthquake damage in Pereira, Colombia, alongside an interview with a local municipal official discussing the situation",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image clearly displays the Roblox logo and platform UI, which is the main subject of the lawsuit.",
     "at": "2026-12-23T00:06:39.075Z"
+  },
+  "c2493690faa98076:6md1vt9tu": {
+    "relevant": true,
+    "reason": "The image depicts a man carrying a large 55-inch TV purchased from a store, illustrating the trend of consumers buying larger televisions amid falling prices.",
+    "at": "2026-12-23T01:17:24.925Z"
   }
 }
