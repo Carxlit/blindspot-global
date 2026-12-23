@@ -1,9 +1,4 @@
 {
-  "f38838885dda5f22:o83qa4hox": {
-    "relevant": true,
-    "reason": "The image prominently features Representative Jim Jordan (on the right) alongside other Republican leaders.",
-    "at": "2026-11-11T11:32:09.576Z"
-  },
   "80934f587dbb73a9:885bqoycc": {
     "relevant": false,
     "reason": "The image shows the trading floor of the New York Stock Exchange (NYSE) rather than Nvidia or its CEO Jensen Huang.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows Nepalese military personnel carrying the flag-draped coffins of peacekeepers killed in service, which matches the news story about the return of their bodies to Nep",
     "at": "2026-12-23T09:48:56.082Z"
+  },
+  "cd588a242f3ddf43:7rb2cwoub": {
+    "relevant": true,
+    "reason": "The image depicts war damage in Ukraine, matching the report of Russian strikes on Kyiv and southern cities.",
+    "at": "2026-12-23T23:04:31.257Z"
   }
 }
