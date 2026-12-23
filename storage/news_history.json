@@ -483,9 +483,35 @@
     "https://news.google.com/rss/articles/CBMingFBVV95cUxQMzM0eEFlamJsZVN3d2lJZEljTjBBM2g4Z1BFRWZnbHBBdWdPeFp6NEIyZ1lWNFlzazRBMkN5S0FoVFlRR2NZdDQ5TTNQU05SSkh4eVh3SmlyS3hzMXJjNzBDcWpPQjlrVWlPWlNLMVhxbUdod25kNXduSXVSN291d3BHa0NtQjVXZFl1ZzZKZ0NzdEd0MWdIR1VlSl9QQQ?oc=5",
     "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMF9WcmZSZkQySklDY1dnUVBuUWVuVGZ2NmExSFVLWkMtVU5JeURiRU1UeW5YUElpVzh1dkRpZzJ2Y3EyYnZlUU0yYTZfODNrZUxvbTYzQnNjbWNGWkwtWXdQWFFLZXhHTEw4X1M5X005RC13TVFCOTBsdm5JQmV6YzRoUEJjOVJGNERxZ3I0dWQxVms0YlU4ZHFDbFJOQVA0ZjlHaDE2b2trTl9CRmYwMA?oc=5",
     "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss",
-    "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates"
+    "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
+    "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0JiMEpxbGVkRjRPbnAxUm5OYWJHWHB5VFcxQXFjSUpETEo2MTRiVEFBTm5Bd1ZpOHJlUGM3MDI3VlB5M1k1cGZfLWpwOUUxMmdCRExraDdJakZWUmlnZ2wza1JQTWFlLUlLZUFOX1l1MW02XzBmUy1jbEtWM1NpbF96c1R3Z05PSmxzM2FxNHFOQ2Q3VldvRndTZFJxQQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "US MILITARY STRIKES CARIBBEAN VESSEL KILLING TWO PEOPLE",
+      "normalizedTokens": [
+        "military",
+        "strikes",
+        "caribbean",
+        "vessel",
+        "killing",
+        "two",
+        "people"
+      ],
+      "date": "2026-12-23T09:18:15.097Z"
+    },
+    {
+      "title": "US military says it struck vessel in Caribbean, killing two",
+      "normalizedTokens": [
+        "military",
+        "struck",
+        "vessel",
+        "caribbean",
+        "killing",
+        "two"
+      ],
+      "date": "2026-12-23T09:18:15.096Z"
+    },
     {
       "title": "TECH FEARS DAMPEN SANTA RALLY AS OIL PRICES FALL",
       "normalizedTokens": [
@@ -7383,30 +7409,6 @@
         "charts"
       ],
       "date": "2026-12-01T02:04:27.967Z"
-    },
-    {
-      "title": "INTERNATIONAL CRIMINAL COURT MEETS UNDER US SANCTIONS THREAT",
-      "normalizedTokens": [
-        "international",
-        "criminal",
-        "court",
-        "meets",
-        "sanctions",
-        "threat"
-      ],
-      "date": "2026-12-01T00:56:36.122Z"
-    },
-    {
-      "title": "International Criminal Court meets under cloud of US sanctions",
-      "normalizedTokens": [
-        "international",
-        "criminal",
-        "court",
-        "meets",
-        "cloud",
-        "sanctions"
-      ],
-      "date": "2026-12-01T00:56:36.119Z"
     }
   ]
 }

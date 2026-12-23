@@ -1,14 +1,4 @@
 {
-  "e328f58c0eca0c12:gxa77j3tw": {
-    "relevant": true,
-    "reason": "The image shows medical staff and patients inside a treatment tent clinic, visually representing the healthcare response to an Ebola outbreak.",
-    "at": "2026-11-11T07:46:47.795Z"
-  },
-  "207bf84d91ef5bc1:e2jsm8w40": {
-    "relevant": true,
-    "reason": "The image depicts couriers handling stacks of packages in China, effectively representing the logistics and retail activity associated with the Singles' Day shopping festival.",
-    "at": "2026-11-11T11:02:02.408Z"
-  },
   "b6993341f92a42ec:tmdgl1at2": {
     "relevant": true,
     "reason": "The image shows the CoreWeave logo on an office door, directly representing the company featured in the main headline.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "The image displays a table of US chip restrictions affecting various countries, which directly illustrates the context summary about markets weighing tighter US chip export restric",
     "at": "2026-12-23T08:02:09.982Z"
+  },
+  "9cb3df727b33f1e5:6ete36bc5": {
+    "relevant": false,
+    "reason": "The image shows a targeting camera view from a military aircraft, which does not clearly depict a Caribbean vessel or the specific incident described in the headline.",
+    "at": "2026-12-23T09:17:49.079Z"
+  },
+  "5569bb3692c00d29:6ete36bc5": {
+    "relevant": true,
+    "reason": "The infrared camera view shows an aerial perspective of a vessel at sea, matching the military strike context in the headline.",
+    "at": "2026-12-23T09:18:10.512Z"
   }
 }
