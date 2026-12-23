@@ -477,9 +477,36 @@
     "https://www.dw.com/en/iraq-kataib-hezbollah-commander-killed-in-drone-strike-reports/a-80273048?maca=en-rss-en-all-1573-rdf",
     "https://www.france24.com/en/americas/20261222-argentine-court-to-rule-if-maradona-killed-by-negligent-doctors",
     "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
-    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUxhLVdBbnNZazliUHNtNzZjRmNITzFRTzZ2SXlPQWhKQnM4VVNNejUyZzVFVUNYXzRmM3I0MlAwaG1tLUJuTlBRWE9zbzJsUG9SVXM5VjRnakZYMGE0UEtoaWEza25UaU9aRDRGckozTFVNRlhuMmVCNXRSaE8tVDg3ZHZOVGpDZS0zMHdENnBtLWpMMG5vUg?oc=5"
+    "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYUxhLVdBbnNZazliUHNtNzZjRmNITzFRTzZ2SXlPQWhKQnM4VVNNejUyZzVFVUNYXzRmM3I0MlAwaG1tLUJuTlBRWE9zbzJsUG9SVXM5VjRnakZYMGE0UEtoaWEza25UaU9aRDRGckozTFVNRlhuMmVCNXRSaE8tVDg3ZHZOVGpDZS0zMHdENnBtLWpMMG5vUg?oc=5",
+    "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "FTC SUES ROBLOX AND CEO OVER ALLEGED CHILD SAFETY MISREPRESENTATIONS",
+      "normalizedTokens": [
+        "ftc",
+        "sues",
+        "roblox",
+        "ceo",
+        "alleged",
+        "child",
+        "safety",
+        "misrepresentations"
+      ],
+      "date": "2026-12-23T00:06:42.635Z"
+    },
+    {
+      "title": "Roblox sued for 'empty promises' over child safety",
+      "normalizedTokens": [
+        "roblox",
+        "sued",
+        "empty",
+        "promises",
+        "child",
+        "safety"
+      ],
+      "date": "2026-12-23T00:06:42.632Z"
+    },
     {
       "title": "TRUMP TASK FORCE PLEDGES TO ENFORCE LAWS AMID AI FEARS",
       "normalizedTokens": [
@@ -7378,34 +7405,6 @@
         "court"
       ],
       "date": "2026-11-30T13:38:17.842Z"
-    },
-    {
-      "title": "SPACEX DENIES IRANIAN FORCES USED STARLINK IN ATTACKS",
-      "normalizedTokens": [
-        "spacex",
-        "denies",
-        "iranian",
-        "forces",
-        "used",
-        "starlink",
-        "attacks"
-      ],
-      "date": "2026-11-30T12:27:34.475Z"
-    },
-    {
-      "title": "SpaceX says report Iran used Starlink to attack US forces is 'patently false'",
-      "normalizedTokens": [
-        "spacex",
-        "report",
-        "iran",
-        "used",
-        "starlink",
-        "attack",
-        "forces",
-        "patently",
-        "false"
-      ],
-      "date": "2026-11-30T12:27:34.472Z"
     }
   ]
 }

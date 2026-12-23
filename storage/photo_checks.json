@@ -1,9 +1,4 @@
 {
-  "7a3d46cfddeafd3f:alwl3bkfh": {
-    "relevant": true,
-    "reason": "The image depicts a financial trader on the stock exchange floor closely monitoring market data, which visually represents the market reaction to inflation and rate hike concerns m",
-    "at": "2026-11-10T20:17:26.210Z"
-  },
   "3a23443ca1e7cc46:d96a8fgnm": {
     "relevant": true,
     "reason": "The image shows the Union Flag of the United Kingdom, which is the country where the arrest took place.",
@@ -2498,5 +2493,10 @@
     "relevant": false,
     "reason": "The image is an unrelated historical photo of Donald Trump and Xi Jinping shaking hands at a G20 summit, which does not illustrate an AI enforcement task force.",
     "at": "2026-12-22T23:07:14.969Z"
+  },
+  "7d38ea2386fd3551:i6kisf3fz": {
+    "relevant": true,
+    "reason": "The image clearly displays the Roblox logo and platform UI, which is the main subject of the lawsuit.",
+    "at": "2026-12-23T00:06:39.075Z"
   }
 }

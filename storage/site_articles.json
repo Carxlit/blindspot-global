@@ -1,5 +1,108 @@
 [
   {
+    "slug": "ftc-sues-roblox-chief-executive-over-yw1x",
+    "path": "news/ftc-sues-roblox-chief-executive-over-yw1x/",
+    "title": "FTC Sues Roblox and Chief Executive Over Alleged Child Safety Failures",
+    "headline": "FTC SUES ROBLOX AND CEO OVER ALLEGED CHILD SAFETY MISREPRESENTATIONS",
+    "dek": "Federal and state regulators launch joint legal action alleging the platform misled parents while exposing minors to exploitation. The lawsuit targets platform architecture and executive accountability.",
+    "category": "TECHNOLOGY & AI",
+    "sourceName": "BBC Business",
+    "image": "img/ftc-sues-roblox-chief-executive-over-yw1x.jpg",
+    "photo": "img/ftc-sues-roblox-chief-executive-over-yw1x-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "oNswHtL7vI8",
+      "title": "FTC sues Roblox and CEO David Baszucki over child-safety claims made to parents",
+      "channel": "Flash Finance US"
+    },
+    "publishedAt": "2026-12-23T00:06:42.396Z",
+    "article": {
+      "slug": "ftc-sues-roblox-chief-executive-over-yw1x",
+      "title": "FTC Sues Roblox and Chief Executive Over Alleged Child Safety Failures",
+      "dek": "Federal and state regulators launch joint legal action alleging the platform misled parents while exposing minors to exploitation. The lawsuit targets platform architecture and executive accountability.",
+      "keyFacts": [
+        "The US Federal Trade Commission, alongside Utah and Pennsylvania, filed a partially redacted complaint in a Utah federal court against Roblox and CEO David Baszucki.",
+        "The complaint alleges violations of the Children's Online Privacy Protection Act (COPPA) for allowing children under 13 to share personal information without parental consent.",
+        "Roblox currently faces more than 200 lawsuits in the United States regarding child safety and grooming risks on its platform.",
+        "In January, Roblox expanded safety measures by implementing mandatory age checks to prevent minors from chatting with adult strangers."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "The US Federal Trade Commission, joined by state authorities in Utah and Pennsylvania, has initiated legal proceedings in a Utah federal court against Roblox Corporation and its chief executive officer, David Baszucki. According to court filings, the complaint alleges that the platform engaged in deceptive practices by making false assurances regarding child protection measures while making deliberate design choices that prioritized user interaction and revenue over child safety.",
+            "The regulators assert that Roblox violated the Children's Online Privacy Protection Act by allowing users under the age of 13 to publicly broadcast personal details through text and voice chat features without prior parental consent. The legal filing connects these systemic compliance failures to severe outcomes, alleging that child and teen users were exposed to grooming, sexual exploitation, and abduction risks."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Roblox operates as one of the largest digital entertainment platforms for children, allowing users to build and play games created by third-party developers. However, the company faces growing litigation, with more than 200 lawsuits currently pending across US jurisdictions alleging that its platform exposes minors to adult predators.",
+            "The FTC action follows formal petitions submitted in May by advocacy organizations, including Fairplay and the National Center on Sexual Exploitation. In response to the lawsuit, a Roblox spokesperson stated that the platform disagrees with the claims, pointing out that the platform maintains certification under an FTC-approved child privacy program and introduced mandatory age-verification technology in January to restrict contact between unverified accounts."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While mainstream coverage emphasizes isolated instances of inappropriate content, the underlying issue centers on the inherent design conflict of user-generated gaming economies. Roblox relies on continuous engagement and social features to drive its microtransaction ecosystem. Automated text filtering and age verification were implemented reactively, operating alongside algorithmic incentives that encourage unmonitored peer-to-peer interactions.",
+            "Furthermore, by explicitly naming chief executive David Baszucki in the complaint, federal regulators are shifting strategy. Instead of penalizing corporations with manageable financial forfeitures, enforcement bodies are pursuing direct executive liability for product design decisions that compromise user safety in pursuit of platform growth."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "State and federal regulatory bodies gain operational leverage, setting a regulatory precedent that standard privacy certifications no longer grant immunity from enforcement. Independent safety oversight groups and digital rights advocates clear a path toward mandatory structural redesigns across minor-oriented tech platforms.",
+            "Conversely, Roblox faces mounting legal expenditure and potential operational restrictions that could curb user engagement. Shareholders bear financial risk as the company confronts systemic legal challenges, while competing digital entertainment platforms face immediate pressure to audit their moderation architecture and parental consent protocols."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "The primary indicator to monitor will be whether the Utah federal court imposes structural remedies, such as mandatory third-party architectural audits or stricter consent gates, rather than simple monetary settlements. Observers will also track whether state attorneys general expand joint litigation strategies against other interactive platforms targeting young demographics.",
+            "Additionally, the industry will watch how Roblox adapts its monetization features if forced to limit chat capabilities for users under 13, evaluating whether strict child safety enforcement fundamentally alters the economic viability of user-generated content business models."
+          ]
+        }
+      ],
+      "tags": [
+        "Roblox",
+        "FTC",
+        "Big Tech",
+        "Child Safety",
+        "COPPA",
+        "Tech Regulation"
+      ],
+      "sources": [
+        {
+          "name": "BBC Business",
+          "title": "Roblox sued for 'empty promises' over child safety",
+          "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pdWFSV3NjZlVieDROMmhBOVpNTjRIWWFtODlERzhsc0RRaUxYcVBNZTR6UXZXZ1NGTGNtRVp0QlRpRDh6NFo0WVpZcFhMdHFPeXZXV1VLa1pzYTg?oc=5"
+        },
+        {
+          "name": "PC Gamer",
+          "title": "FTC sues Roblox over 'empty promises' about child safety",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT1NFWW9xVThFb2ZPNXhCcWhoUVZ5QndZM2VLQ0xpMFNpaG5LV2V3V0FKbWw0ajdldkYyT2gyM3JXQ2JqMFVZTkprd3NYZ0R3Ul90YVdWSm1WOVhKeWVwUzQ3WEpFQVNtMnBqSlZaXy03VmM0TTdCZjRJYlJNVEg1M2ZsN2pxUkRqQ3pHbGstZ1hTZTF3bk1LWlNuYUhEcGc?oc=5"
+        },
+        {
+          "name": "The Hill",
+          "title": "FTC, Utah, Pennsylvania file child safety lawsuit against Roblox",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcDc0dEFYbHZtQy1xc3EwZmxuNS1SMlJVdDlzYVg3MW5KUzcyVTJMcktXWFV3c2JfNi1xOHU4WVhUamJsdDVFOXlfZEVGa2hCS2w0a2Y3ZVpCMXJZSG1CdkE4clJfNmlLdE0yLTdwdEJVWGlWbUtiLUFoeTNxaEp4SzVtbFFBZWJQNVYyNDlFQXlWUWNIYXdMcWVWcThEd9IBowFBVV95cUxQek9hX2dlYW1USEFVbVhfdDZoUGR3MjBMSXoxei13eUx6NEdkU0lBSzF0UXdCTV9YQ3ZqYXVIVE1XSUJmakt3RHROYlJYYl9nY2NZT3lrTEx6MU5KLVpxREpDX3dGeHpBT1Y3MFZKN0pSX3I5RHVVWk16QmZLWlZ2NEttWXh1OTZkLU53TG1QTXRqR0xSdHY3ZUxtdWFsdVp4MHVN?oc=5"
+        },
+        {
+          "name": "NBC Bay Area",
+          "title": "FTC sues Roblox and its CEO, alleging they misled parents on child safety",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSDhaMFFZMUxMNUtJVFNSa0U0bEIzMW9NZGFMdGFXRDRzdWtCUDFmblkwUXUzUmRNbjVRUjk2Q2ZYalVIRUwtdHA0UVpfUTN3ZkdGVVNUUENUOTZoRmpnZVlETzA3TlVuUFNHSVo4TkRQU3lOMVozWkdTQ3FjcHdQUFdyMTNka0E2QWpxRlBUemZWYlZ5TnVkbWlsbHlDMjFMM0ktdmt1a2FjTUZvamNiNdIBuAFBVV95cUxQckhzdU9UbzdfV0NuMlNBUUVfVDlocFZMM1hiM256aEMtcUMyWF90WkloQmhScDRRSHJZX2VaRTFuZkxRTC1xdHUyejZlUTMyMWMybVZJdEJpSjVKdWtDWWNVR0wtMnp2UXlSUkktRnBsYl8tZkVva2Z6el83UFlyd3dqeVh4OHFHNnNRekZjZ3JQMl9OZ3lzSjFLS3VZTHJYNUdyVU5nRHFBMlRPMUc2blh1SlY1WUlT?oc=5"
+        }
+      ],
+      "wordCount": 533
+    },
+    "blindSpot": "While public attention focuses on content moderation failures, the broader regulatory shift targets the fundamental business model of user-generated platforms that monetize high-engagement loops among minors while outsourcing safety compliance to automated filters."
+  },
+  {
     "slug": "trump-task-force-memo-pledges-strict-k2jk",
     "path": "news/trump-task-force-memo-pledges-strict-k2jk/",
     "title": "Trump task force memo pledges strict enforcement of existing laws amid growing AI fears",
