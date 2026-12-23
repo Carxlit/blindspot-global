@@ -489,6 +489,38 @@
   ],
   "processedSignatures": [
     {
+      "title": "TRUMP MEETS ISRAELI OFFICIAL EISENKOT TO DISCUSS REGIONAL STRATEGY",
+      "normalizedTokens": [
+        "trump",
+        "meets",
+        "israeli",
+        "official",
+        "eisenkot",
+        "discuss",
+        "regional",
+        "strategy"
+      ],
+      "date": "2026-12-23T11:18:22.575Z"
+    },
+    {
+      "title": "Trump and Israel's Eisenkot meet to discuss Iran, Gaza and Syria in their first face-to-face talks",
+      "normalizedTokens": [
+        "trump",
+        "israel",
+        "eisenkot",
+        "meet",
+        "discuss",
+        "iran",
+        "gaza",
+        "syria",
+        "first",
+        "face",
+        "face",
+        "talks"
+      ],
+      "date": "2026-12-23T11:18:22.573Z"
+    },
+    {
       "title": "NEPAL RECEIVES PEACEKEEPERS KILLED BY ISRAELI ARTILLERY IN SYRIA",
       "normalizedTokens": [
         "nepal",
@@ -7382,34 +7414,6 @@
         "sea"
       ],
       "date": "2026-12-01T05:01:48.364Z"
-    },
-    {
-      "title": "NVIDIA CEO FACES CONGRESS OVER ALLEGED CHINESE CHIP LEAKS",
-      "normalizedTokens": [
-        "nvidia",
-        "ceo",
-        "faces",
-        "congress",
-        "alleged",
-        "chinese",
-        "chip",
-        "leaks"
-      ],
-      "date": "2026-12-01T03:12:16.074Z"
-    },
-    {
-      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-      "normalizedTokens": [
-        "three",
-        "questions",
-        "facing",
-        "nvidia",
-        "jensen",
-        "huang",
-        "appears",
-        "congress"
-      ],
-      "date": "2026-12-01T03:12:16.072Z"
     }
   ]
 }
