@@ -1,9 +1,4 @@
 {
-  "4513ab06a0adfd16:xyi147zg7": {
-    "relevant": true,
-    "reason": "The image shows a news broadcast featuring an aerial view of earthquake damage in Pereira, Colombia, alongside an interview with a local municipal official discussing the situation",
-    "at": "2026-11-11T05:02:32.528Z"
-  },
   "42e75b243b184783:6iz9ofyao": {
     "relevant": true,
     "reason": "The image shows the wreckage of the capsized migrant boat on the beach in Senegal, directly illustrating the news story.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image depicts a man carrying a large 55-inch TV purchased from a store, illustrating the trend of consumers buying larger televisions amid falling prices.",
     "at": "2026-12-23T01:17:24.925Z"
+  },
+  "631ce44364b4517e:d6bf6elso": {
+    "relevant": true,
+    "reason": "The image clearly shows Donald Trump shaking hands with an Israeli official flanked by the flags of the United States and Israel, directly illustrating the meeting described in the",
+    "at": "2026-12-23T02:17:26.309Z"
   }
 }
