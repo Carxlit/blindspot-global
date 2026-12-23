@@ -489,6 +489,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "US CHIP LEGISLATION EXTENDS EXPORT CONTROLS TO GLOBAL ALLIES",
+      "normalizedTokens": [
+        "chip",
+        "legislation",
+        "extends",
+        "export",
+        "controls",
+        "global",
+        "allies"
+      ],
+      "date": "2026-12-23T12:12:23.128Z"
+    },
+    {
+      "title": "New US chip bill threatens to widen tech war pain to suppliers, allies",
+      "normalizedTokens": [
+        "chip",
+        "bill",
+        "threatens",
+        "widen",
+        "tech",
+        "war",
+        "pain",
+        "suppliers",
+        "allies"
+      ],
+      "date": "2026-12-23T12:12:23.125Z"
+    },
+    {
       "title": "TRUMP MEETS ISRAELI OFFICIAL EISENKOT TO DISCUSS REGIONAL STRATEGY",
       "normalizedTokens": [
         "trump",
@@ -7388,32 +7416,6 @@
         "attack"
       ],
       "date": "2026-12-01T05:46:29.795Z"
-    },
-    {
-      "title": "US MILITARY KILLS SIX IN CARIBBEAN DRUG STRIKE",
-      "normalizedTokens": [
-        "military",
-        "kills",
-        "six",
-        "caribbean",
-        "drug",
-        "strike"
-      ],
-      "date": "2026-12-01T05:01:48.365Z"
-    },
-    {
-      "title": "US military kills 6 in strike on alleged drug boat in Caribbean Sea",
-      "normalizedTokens": [
-        "military",
-        "kills",
-        "strike",
-        "alleged",
-        "drug",
-        "boat",
-        "caribbean",
-        "sea"
-      ],
-      "date": "2026-12-01T05:01:48.364Z"
     }
   ]
 }
