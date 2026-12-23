@@ -1,9 +1,4 @@
 {
-  "06bf4c6dc3e7f2a1:lvyo01yib": {
-    "relevant": true,
-    "reason": "The image shows RAF Fairford airbase with a U.S. bomber, representing the UK airbase targeted in the alleged plot.",
-    "at": "2026-11-11T07:16:30.287Z"
-  },
   "e328f58c0eca0c12:gxa77j3tw": {
     "relevant": true,
     "reason": "The image shows medical staff and patients inside a treatment tent clinic, visually representing the healthcare response to an Ebola outbreak.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image clearly shows Clint Eastwood, who is the central subject of the obituary headline.",
     "at": "2026-12-23T05:03:34.916Z"
+  },
+  "b1a6f059f328b841:cxuqt4u0x": {
+    "relevant": true,
+    "reason": "The image displays a table of US chip restrictions affecting various countries, which directly illustrates the context summary about markets weighing tighter US chip export restric",
+    "at": "2026-12-23T08:02:09.982Z"
   }
 }
