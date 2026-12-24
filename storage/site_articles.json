@@ -1,5 +1,101 @@
 [
   {
+    "slug": "december-supermoon-highlights-changing-dynamics-global-uz3e",
+    "path": "news/december-supermoon-highlights-changing-dynamics-global-uz3e/",
+    "title": "December Supermoon Highlights Changing Dynamics in Global Space Domain Observation",
+    "headline": "DECEMBER SUPERMOON REACHES CLOSEST EARTH APPROACH SINCE 2018",
+    "dek": "The 2026 Cold Moon brought the closest lunar approach since 2018 to skies across the United Kingdom. Beneath the visual spectacle lies a growing operational burden for ground-based optical tracking systems.",
+    "category": "TECHNOLOGY & AI",
+    "sourceName": "BBC Science",
+    "image": "img/december-supermoon-highlights-changing-dynamics-global-uz3e.jpg",
+    "photo": "img/december-supermoon-highlights-changing-dynamics-global-uz3e-foto.jpg",
+    "publishedAt": "2026-12-24T12:24:13.042Z",
+    "article": {
+      "slug": "december-supermoon-highlights-changing-dynamics-global-uz3e",
+      "title": "December Supermoon Highlights Changing Dynamics in Global Space Domain Observation",
+      "dek": "The 2026 Cold Moon brought the closest lunar approach since 2018 to skies across the United Kingdom. Beneath the visual spectacle lies a growing operational burden for ground-based optical tracking systems.",
+      "keyFacts": [
+        "The Cold Moon reached peak fullness in the early hours of Christmas Eve 2026.",
+        "The Moon approached within approximately 221,830 miles (357,000 kilometers) of Earth.",
+        "The Met Office confirmed it was the largest supermoon visible from the UK since 2018.",
+        "Cloud cover limited optimal viewing in Scotland while south-eastern England recorded clear conditions."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "In the early hours of Christmas Eve 2026, the final supermoon of the year reached peak fullness above the northern hemisphere. According to BBC Science and the UK Met Office, the celestial body passed within approximately 221,830 miles (357,000 kilometers) of Earth, making it the closest lunar approach recorded since 2018. Known traditionally as the Cold Moon, the event coincided with the onset of winter conditions across Europe.",
+            "Despite persistent cloud cover across much of Scotland, observers in eastern and south-eastern England captured detailed imagery of the lunar surface. Astronomer Dr. Jenifer Millard noted to BBC News that while historical societies relied on lunar cycles for timekeeping, contemporary populations view such supermoons primarily as accessible natural phenomena requiring no special optical equipment."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Supermoons occur when a full Moon coincides with perigee, the point in the Moon's elliptical orbit closest to Earth. Around the winter solstice, the Moon follows a higher path across the night sky in the northern hemisphere, remaining visible for extended durations. The December 2026 event represented the apex of the year's orbital cycle, delivering greater apparent size and relative brightness than previous supermoons in 2026.",
+            "While public attention focused on scenic views over landmark structures such as Linlithgow Palace and the Forth bridges in Scotland, the event highlighted the dependence of modern observational science on clear sky conditions. The juxtaposition of intense natural moonlight with atmospheric weather patterns underscored recurring limitations in ground-based astronomical telemetry."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Behind the seasonal coverage of skywatchers lies a critical technical reality: extreme lunar luminosity significantly alters backscatter radiation in the upper atmosphere. For modern optical space surveillance systems, intense moonlight generates optical noise that degrades automated detection algorithms used to track space debris and active satellite constellations.",
+            "As thousands of commercial satellites enter low-Earth orbit, ground-based tracking networks must maintain continuous telemetry. During perigee events like the 2026 Cold Moon, high ambient light reduces signal-to-noise ratios for passive optical telescopes, forcing reliance on higher-cost radar systems or orbital sensors. This operational strain remains largely absent from mainstream discussions of astronomical events."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Commercial space tracking firms utilizing active radar telemetry gain strategic advantage during high-luminosity events, as passive optical observatories suffer reduced sensitivity. Conversely, independent astronomical research institutions bear the financial burden of adjusting image processing pipelines and recalibrating ground-based sensor arrays.",
+            "Public appreciation for accessible astronomy remains high, providing educational institutions with engagement opportunities. However, optical surveillance networks and orbital management agencies face temporary blind spots in detecting faint high-altitude orbital debris against intense lunar backgrounds."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "In the coming years, space agencies and private tracking operators will increasingly integrate artificial intelligence filtering into ground-based telescopes to mitigate ambient moonlight distortion. Monitoring how next-generation orbital tracking systems adapt to predictable lunar perigee cycles will indicate the resilience of global space situational awareness.",
+            "Observers should monitor regulatory discussions regarding light pollution standards and satellite reflectivity regulations. As orbital density expands, managing the intersection between natural celestial events and man-made space infrastructure will emerge as a central priority for technological space governance."
+          ]
+        }
+      ],
+      "tags": [
+        "Space Technology",
+        "Astronomy",
+        "Orbital Tracking",
+        "Atmospheric Observation",
+        "Cold Moon 2026"
+      ],
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "Final supermoon of 2026 lights up sky across Scotland",
+          "url": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Final supermoon of 2026 lights up sky across Scotland",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53cl9YbUVkdGNaR1hRWWc3WmhzT1RYYVd1aDVzRFl5UTV6Q1JjQTFwc09lVzNxbHdGbmtjVjhGbkJWVWNQMlZHR3VyeXdWZzQtM1AwMjZxZlIzYWs?oc=5"
+        },
+        {
+          "name": "Yahoo Tech",
+          "title": "Final supermoon of 2026 lights up sky across Scotland",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM2pEVC1Yb3d0by1VVWNvZEVscHZaRG9hdDlFb2NiNUl0OEhCdmx4ZG41cjY2dnBnYXhTZ2lJZk95RTVlNjdGMXpIMl9VYVlKT1F3YXgxTnIxSVNkQklqZDBqaWlXaWM1ZUlMN1E0Q1RFVGlRTEd0OVVPNFpUSGFXdzFPSUg1YkNZYUVJYThJUQ?oc=5"
+        },
+        {
+          "name": "France 24",
+          "title": "The last supermoon of the year lights up skies around the world",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZDJ3TmJXTmhBb3B5WmFqaGxRZVhSZVJ6RlFzTVVzNmpXOThhdEJVVUJVT2thNTBDTE5Xd1hOc0VjcGdkb0lCM0pQSWdxT2JJQWNQYXY4NHJQcG9SM2doOUM1anpqZzRkdHhtVHlYNVpDMURDVU9zZTAyVFNaUEJGTENfbExLNEN1bWdocnhOTXFfV21yVy1WYTBtMDVrZG81TmR4Zmw0cWU5NG1k?oc=5"
+        },
+        {
+          "name": "Qazinform",
+          "title": "Cold Moon: Biggest and final supermoon of 2026 lights up skies worldwide",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYVJQTXF4UW55N0lyRm1RcnZhLVpLeHp6V2FiMEZtS18xX3hlLXdUbFBUTEdZcWNaVVVZQk42R1pqbE55c1ViUW8xTy12SFNGcnViUWZrZi1INTQxVGNRQWNEdHRMR1h1eGYwM2FFOHl6MV9yTmppclQ5TDNpbGxsWE84Nm96ekg4LVdUNk5ySXlLc29mQzBwaDBTbTVzeUs5ZXNSQmpoVEvSAagBQVVfeXFMUHY3TF91dFZNdTN2TjAzNVdRdmwzbFQwVUlka0ppQUppNm1BT0thamJ6NDRhemQyR05COVRBU2Z2VmJBczlkRUE1bGIwVTVGalF0aEFzdnRIWHY3OGoxSjdKeEpSMWFUcHJzcFBwUzlQc1k0c1VhVWNpb0FQUXdEZklaVW1TQlp1c1lpTEw2ZkgwSERMZmoxd2RxWjBmT3dOZVA3N1htZnc2?oc=5"
+        }
+      ],
+      "wordCount": 528
+    },
+    "blindSpot": "While mainstream media framing focuses on visual optics and holiday folklore, perigee events highlight the mounting challenge of orbital space domain awareness. Increased celestial luminosity exposes the growing clutter of low-Earth orbit satellites, raising technical questions about optical tracking networks and ground-based astronomy."
+  },
+  {
     "slug": "high-cost-serbian-munitions-moscow-s-60oc",
     "path": "news/high-cost-serbian-munitions-moscow-s-60oc/",
     "title": "The high cost of Serbian munitions: Moscow’s shadow over the Baric blast",

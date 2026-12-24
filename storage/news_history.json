@@ -494,9 +494,37 @@
     "https://www.japantimes.co.jp/news/2026/12/24/world/society/trump-invade-cuba-military/",
     "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
     "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack",
-    "https://elpais.com/internacional/2026-12-24/explosion-en-la-fabrica-de-tnt-en-serbia-que-se-sabe-hasta-ahora.html"
+    "https://elpais.com/internacional/2026-12-24/explosion-en-la-fabrica-de-tnt-en-serbia-que-se-sabe-hasta-ahora.html",
+    "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "DECEMBER SUPERMOON REACHES CLOSEST EARTH APPROACH SINCE 2018",
+      "normalizedTokens": [
+        "december",
+        "supermoon",
+        "reaches",
+        "closest",
+        "earth",
+        "approach",
+        "since",
+        "2018"
+      ],
+      "date": "2026-12-24T12:24:13.209Z"
+    },
+    {
+      "title": "Final supermoon of 2026 lights up sky across Scotland",
+      "normalizedTokens": [
+        "final",
+        "supermoon",
+        "2026",
+        "lights",
+        "sky",
+        "across",
+        "scotland"
+      ],
+      "date": "2026-12-24T12:24:13.208Z"
+    },
     {
       "title": "PENTAGON MASKING AI PROGRESS BEHIND DIRECTIVES WITHOUT METRICS",
       "normalizedTokens": [
@@ -7381,38 +7409,6 @@
         "aged"
       ],
       "date": "2026-12-02T06:02:07.378Z"
-    },
-    {
-      "title": "CONGO LAUNCHES NEW EBOLA VACCINE TRIAL IN WAR-TORN ITURI PROVINCE",
-      "normalizedTokens": [
-        "congo",
-        "launches",
-        "ebola",
-        "vaccine",
-        "trial",
-        "war",
-        "torn",
-        "ituri",
-        "province"
-      ],
-      "date": "2026-12-02T05:18:02.311Z"
-    },
-    {
-      "title": "A new vaccine being tested in Congo aims to halt the spread of Ebola, which has killed more than 6,000 people",
-      "normalizedTokens": [
-        "vaccine",
-        "tested",
-        "congo",
-        "aims",
-        "halt",
-        "spread",
-        "ebola",
-        "which",
-        "killed",
-        "000",
-        "people"
-      ],
-      "date": "2026-12-02T05:18:02.309Z"
     }
   ]
 }
