@@ -487,9 +487,37 @@
     "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0JiMEpxbGVkRjRPbnAxUm5OYWJHWHB5VFcxQXFjSUpETEo2MTRiVEFBTm5Bd1ZpOHJlUGM3MDI3VlB5M1k1cGZfLWpwOUUxMmdCRExraDdJakZWUmlnZ2wza1JQTWFlLUlLZUFOX1l1MW02XzBmUy1jbEtWM1NpbF96c1R3Z05PSmxzM2FxNHFOQ2Q3VldvRndTZFJxQQ?oc=5",
     "https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria-arrive-in-nepal",
     "https://www.france24.com/es/video/20261223-zelenski-arremete-contra-rusia-por-ataques-contra-ucrania-horas-antes-de-la-tregua-navide%C3%B1a",
-    "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack"
   ],
   "processedSignatures": [
+    {
+      "title": "FIDELITY BREACH EXPOSES CUSTOMER DATA AS AI CYBERATTACKS SURGE",
+      "normalizedTokens": [
+        "fidelity",
+        "breach",
+        "exposes",
+        "customer",
+        "data",
+        "cyberattacks",
+        "surge"
+      ],
+      "date": "2026-12-24T01:01:49.474Z"
+    },
+    {
+      "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+      "normalizedTokens": [
+        "pension",
+        "provider",
+        "fidelity",
+        "customer",
+        "data",
+        "stolen",
+        "cyber",
+        "attack"
+      ],
+      "date": "2026-12-24T01:01:49.472Z"
+    },
     {
       "title": "UNITED STATES AND CHINA EXTEND TRADE TRUCE SIX MONTHS",
       "normalizedTokens": [
@@ -7388,34 +7416,6 @@
         "charts"
       ],
       "date": "2026-12-01T11:16:21.406Z"
-    },
-    {
-      "title": "FORMER NFL STAR HALOTI NGATA DIES AT AGE FORTY TWO",
-      "normalizedTokens": [
-        "former",
-        "nfl",
-        "star",
-        "haloti",
-        "ngata",
-        "dies",
-        "age",
-        "forty",
-        "two"
-      ],
-      "date": "2026-12-01T06:31:44.071Z"
-    },
-    {
-      "title": "Haloti Ngata, Super Bowl champion for the Ravens, dies at 42",
-      "normalizedTokens": [
-        "haloti",
-        "ngata",
-        "super",
-        "bowl",
-        "champion",
-        "ravens",
-        "dies"
-      ],
-      "date": "2026-12-01T06:31:44.069Z"
     }
   ]
 }

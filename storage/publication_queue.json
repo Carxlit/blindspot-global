@@ -24624,5 +24624,145 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-24T00:03:53.104Z"
+  },
+  {
+    "id": "queue-1798074109463-r5i1o",
+    "news": {
+      "id": "bb5ptw8mc",
+      "originalUrl": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+      "originalTitle": "Pension provider Fidelity says customer data stolen in cyber-attack",
+      "sourceName": "The Guardian Tech",
+      "category": "TECHNOLOGY & AI",
+      "urgencyScore": 84,
+      "headline": "FIDELITY BREACH EXPOSES CUSTOMER DATA AS AI CYBERATTACKS SURGE",
+      "subHeadline": "Fidelity International confirmed a data breach affecting customer personal details after hackers compromised an external email delivery platform. The incident occurs as UK regulators record more than 100 weekly cyber incidents driven by automated tools.",
+      "blindSpotAngle": "While corporate communications emphasize that customer investment accounts remain secure, the real threat is the systemic vulnerability of auxiliary supply chains. Cybercriminals bypass hardened core financial systems by compromising third-party communications vendors, gathering verified customer data to deploy AI-driven targeted fraud.",
+      "facebookPost": "Fidelity International has confirmed a security breach after hackers accessed customer names, email addresses, dates of birth, and postcodes via a compromised external email platform. The asset manager maintains that core investment accounts and financial assets remain secure.\n\nFocusing on asset safety masks a broader structural vulnerability: the exploitation of peripheral software supply chains. Cybercriminals increasingly use automated systems to target secondary vendors, extracting high-fidelity personal data to construct convincing targeted phishing operations.\n\nWith data regulators reporting over 100 cyber-attacks per week, can traditional financial compliance keep pace with automated threat vectors?\n\nSource: The Guardian Tech\n\n#Cybersecurity #FinTech #Blindspot",
+      "telegramPost": "<b>FIDELITY BREACH EXPOSES CUSTOMER DATA AS AI CYBERATTACKS SURGE</b>\n\n• <b>What happened:</b> Fidelity International suffered a data breach compromising customer names, email addresses, birth dates, and postcodes through a third-party email vendor platform.\n• <b>Why it matters:</b> Threat actors avoided core financial systems to exploit weaker supply chain links, obtaining high-value personal data amid a surge of over 100 weekly UK cyber incidents.\n• <b>What is next:</b> Regulators face pressure to extend mandatory cybersecurity compliance standards to non-bank technology vendors across retail finance networks.",
+      "linkedInPost": "The recent data breach at Fidelity International highlights a key vulnerability in institutional finance. While core transaction ledgers were untouched, attackers successfully exfiltrated sensitive customer data by targeting an external communications vendor.\n\nThis vector reflects a shifting cyber risk profile: threat actors are leveraging autonomous software like the Artex framework to probe peripheral digital supply chains rather than attacking central bank infrastructure directly. With regulators reporting more than 100 major data breaches per week, financial institutions face rising counterparty risks and growing capital expenditures for vendor oversight.\n\nManaging risk now requires extending security perimeter controls far beyond internal balance sheets.\n\nSource: The Guardian Tech\n\n#CyberSecurity #RiskManagement #Blindspot",
+      "blueskyPost": "Fidelity's email breach shows how hackers use weak third-party vendors to steal customer data using automated tools. #Cybersecurity #Blindspot",
+      "copies": {
+        "facebook": "Fidelity International has confirmed a security breach after hackers accessed customer names, email addresses, dates of birth, and postcodes via a compromised external email platform. The asset manager maintains that core investment accounts and financial assets remain secure.\n\nFocusing on asset safety masks a broader structural vulnerability: the exploitation of peripheral software supply chains. Cybercriminals increasingly use automated systems to target secondary vendors, extracting high-fidelity personal data to construct convincing targeted phishing operations.\n\nWith data regulators reporting over 100 cyber-attacks per week, can traditional financial compliance keep pace with automated threat vectors? #Cybersecurity #FinTech #Blindspot",
+        "telegram": "<b>FIDELITY BREACH EXPOSES CUSTOMER DATA AS AI CYBERATTACKS SURGE</b>\n\n• <b>What happened:</b> Fidelity International suffered a data breach compromising customer names, email addresses, birth dates, and postcodes through a third-party email vendor platform.\n• <b>Why it matters:</b> Threat actors avoided core financial systems to exploit weaker supply chain links, obtaining high-value personal data amid a surge of over 100 weekly UK cyber incidents.\n• <b>What is next:</b> Regulators face pressure to extend mandatory cybersecurity compliance standards to non-bank technology vendors across retail finance networks.",
+        "bluesky": "Fidelity's email breach shows how hackers use weak third-party vendors to steal customer data using automated tools. #Cybersecurity #Blindspot",
+        "linkedIn": "The recent data breach at Fidelity International highlights a key vulnerability in institutional finance. While core transaction ledgers were untouched, attackers successfully exfiltrated sensitive customer data by targeting an external communications vendor.\n\nThis vector reflects a shifting cyber risk profile: threat actors are leveraging autonomous software like the Artex framework to probe peripheral digital supply chains rather than attacking central bank infrastructure directly. With regulators reporting more than 100 major data breaches per week, financial institutions face rising counterparty risks and growing capital expenditures for vendor oversight.\n\nManaging risk now requires extending security perimeter controls far beyond internal balance sheets.\n\n#CyberSecurity #RiskManagement #Blindspot"
+      },
+      "article": {
+        "slug": "peripheral-breach-fidelity-highlights-growing-cyber-h7iw",
+        "title": "Peripheral Breach at Fidelity Highlights Growing Cyber Vulnerabilities in Supply Chains",
+        "dek": "Hackers exfiltrated customer data from a third-party email platform at pension manager Fidelity International. The incident demonstrates how automated attack tools exploit auxiliary vendor networks to bypass central financial defenses.",
+        "keyFacts": [
+          "Fidelity International confirmed the theft of customer names, email addresses, dates of birth, and postcodes.",
+          "The compromise occurred on a separate platform used to email customers, leaving financial ledgers untouched.",
+          "The UK data watchdog reported the country faces more than 100 cyber-attacks per week affecting personal data.",
+          "Autonomous attack frameworks such as Artex have been linked to recent intrusions across corporate and government systems."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "Pension and asset management firm Fidelity International confirmed that unauthorized third parties exfiltrated personal details belonging to UK retail customers. According to corporate disclosures, stolen records include customer names, email addresses, dates of birth, and postal codes.",
+              "Fidelity stated that client money and underlying investments remain completely secure. The breach did not penetrate central accounting or portfolio management infrastructure, occurring instead within a separate third-party vendor platform used to dispatch routine customer email communications."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The breach coincides with an escalation in digital attacks targeting major UK commercial brands and public sector infrastructure. In recent weeks, security incidents have impacted retailers Sainsbury's, B&Q, and Woolworths in Australia, as well as wealth manager Hargreaves Lansdown and state unemployment offices in the United States.",
+              "Data from the UK Information Commissioner's Office reveals that the nation is experiencing over 100 cyber-attacks per week that compromise personal information. Industry analysts indicate that current breach rates position this year to be the most active on record for corporate digital intrusions."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While official announcements focus on the preservation of financial capital, the primary exposure lies in peripheral software supply chains. Global financial institutions dedicate extensive capital to hardening transactional systems, yet auxiliary communications platforms often operate with looser security baselines, offering a low-friction entry point for threat actors.",
+              "Simultaneously, the deployment of autonomous systems such as the Artex framework enables attackers to automatically scan third-party vendors for unpatched software flaws. By combining exfiltrated demographic records with automated tools, threat groups can construct highly targeted spear-phishing campaigns that effectively bypass standard email filters."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Malicious actors gain valuable personal data profiles without risking detection by main financial network defenses. Conversely, third-party software vendors face heightened legal scrutiny and operational liability as institutional clients re-examine vendor risk.",
+              "Retail investors face increased exposure to sophisticated financial fraud, while institutional asset managers are forced to absorb higher compliance and vendor auditing costs to safeguard customer trust."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Security analysts will watch whether the exfiltrated records appear on dark web leak platforms for extortion attempt purposes or if they are utilized to facilitate targeted credential-stuffing attacks across retail banking platforms.",
+              "Regulators in major jurisdictions are expected to introduce expanded compliance rules that impose direct cybersecurity mandates on external service providers serving financial institutions."
+            ]
+          }
+        ],
+        "tags": [
+          "Cybersecurity",
+          "Fidelity International",
+          "Supply Chain Risk",
+          "Artificial Intelligence",
+          "Data Privacy",
+          "Financial Services"
+        ],
+        "sources": [
+          {
+            "name": "The Guardian Tech",
+            "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+            "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack"
+          },
+          {
+            "name": "The Guardian",
+            "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPU2tmWVZJSlEwSUJrNEJLNV9ZaW1oVTZqU0FmQXl0aVpPQXBVMlR3WVlhMWlzaFcxbGRSYzFMVzFROG1EeVh1WnJZNWUzVXh5UEk3SEhZcW5teVQ3TFo0bTc3OXg4Z0xwOUJqSFV3UkFPblJFeXpzWDlvMk4wV1BPVDhwWmZTaE1XanJGM2hqWno1X1NNb1VhTVJLakxaa1RpaHlqM3hNa05UOFgyYWVV?oc=5"
+          },
+          {
+            "name": "Yahoo",
+            "title": "1.2 million Fidelity customers’ details at risk after cyberattack",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMV9XSWp0U3hEcExGSjBEajlzd1JLc2RrMWF6UEVkT0t1c0ZxdzFDUEZCZ2Vqcmo4Qk9XQ2ZQRW9SVmgyNFJDaUttNlNyNkhIOGgxektFMUd4TFh0cVFoVjNQaXJfVEU0cXJ6d3FfalV0XzBRVUZjZXFvNF9aSzhrSkdSMVlZS0lvZnBnemVaa18?oc=5"
+          },
+          {
+            "name": "CyberSecurityNews",
+            "title": "Fidelity International Data Breach Exposes Personal Information Through Email Platform",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1abFZqOTVkRVRBeVRjTUFpVVVkRWNCc2FFSmNPWWRVYVotZ0Q4bDByYW03dHdCZXhWU3ZxLU02R3Q1Si1LT29JRFEtNU9BelZYOHhiSm1HN2N4WFhreDNseC1iRmdlV21abk5WcWFVcjRlUEHSAXhBVV95cUxQbFZrWW1UUlpRNUZ2OGdxWUxxUmUxWXJzNVlqNUNtaUJ1Z0dKbldwMDI5TTZybWs4TmxVTG83cm9vRGpaU2tkOXRfZWVOYXM3aHg2U09qck15bUVBellXWk02Xy1NNzVrOXN5ZW5xS2xWVnktbGpmNHc?oc=5"
+          },
+          {
+            "name": "The Mirror",
+            "title": "Pension provider Fidelity with 1.7m UK customers says personal data has been hacked",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX3BsY3BMQWFma2VVM2NKS2tfalBPTVdxZnh4M0s3TWNKdThyTWlMLU9ybzAxanZYa1g5UUExSUNKR0dpalZ4Z3lYNnpmcS1tOXNQOWhYLUQwelJTdmRPREVYR1p4T2pJSEQwWXRCV1dmZVJzc3dSMVlDSTJNQ2k0ck9SVFZiWjc3cjJHYlh30gGTAUFVX3lxTFBkelpsSGVpamtPV3BLLVlueGl6bjdvWFJvMDUwOWFaUzREWENTXy16MHZMQkVMbDl1cTI3U00wWEtSUERJQ2JEbFlMaGRrcW9DdkI3UFhGOUpCeDBCZkVUZVZQWXNHN0RtUkt3U2laQ3VJSF9mTEREZEhIaTVXZmlYOU5OSk9ZUHJudFl5MnhEdU1lYw?oc=5"
+          }
+        ],
+        "wordCount": 399
+      },
+      "videoScript": {
+        "hook": "Hackers just targeted pension giant Fidelity without touching a single bank vault.",
+        "beats": [
+          "Attackers breached an external email vendor to steal customer names, birth dates, and postcodes.",
+          "UK watchdogs report over 100 cyber attacks every single week as automated tools target weak software.",
+          "The blind spot is that secondary vendors are now the primary backdoor into global finance."
+        ],
+        "close": "Read the full strategic analysis on our website at the link in bio."
+      },
+      "rawImageUrl": "https://s.yimg.com/lo/mysterio/api/ee6e82e621a6457f9b31bd778e8ac84e820d637ef8b4a439424ed40847a78075/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_telegraph_258%2Fcbf0272211a6678670af123f8588487b.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-24T01:01:47.302Z",
+      "cardImageUrl": "/news-cards/news-bb5ptw8mc-1798074107303.jpg",
+      "reelCoverUrl": "/news-cards/news-bb5ptw8mc-1798074107874-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-bb5ptw8mc-1798074108390-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/peripheral-breach-fidelity-highlights-growing-cyber-h7iw/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-24T02:37:15.453Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-24T01:01:49.463Z"
   }
 ]
