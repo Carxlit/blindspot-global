@@ -1,5 +1,110 @@
 [
   {
+    "slug": "amsterdam-court-injunction-halts-meta-smart-mlos",
+    "path": "news/amsterdam-court-injunction-halts-meta-smart-mlos/",
+    "title": "Amsterdam Court Injunction Halts Meta Smart Glasses Sales Over AI Data Rules",
+    "headline": "DUTCH COURT BANS META SMART GLASSES OVER PRIVACY",
+    "dek": "An Amsterdam court has ordered an immediate sales ban on Meta smart glasses while prohibiting the company from using local video footage for AI training. The legal victory by consumer rights groups creates a major precedent threatening ambient spatial computing across the EU.",
+    "category": "GLOBAL ECONOMY",
+    "sourceName": "BBC Business",
+    "image": "img/amsterdam-court-injunction-halts-meta-smart-mlos.jpg",
+    "photo": "img/amsterdam-court-injunction-halts-meta-smart-mlos-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "mejmPyIhuiU",
+      "title": "Dutch Court Bans Meta Smart Glasses Sales Over Privacy Risks - DTH",
+      "channel": "Daily Tech News Show",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-24T23:04:18.492Z",
+    "article": {
+      "slug": "amsterdam-court-injunction-halts-meta-smart-mlos",
+      "title": "Amsterdam Court Injunction Halts Meta Smart Glasses Sales Over AI Data Rules",
+      "dek": "An Amsterdam court has ordered an immediate sales ban on Meta smart glasses while prohibiting the company from using local video footage for AI training. The legal victory by consumer rights groups creates a major precedent threatening ambient spatial computing across the EU.",
+      "keyFacts": [
+        "Amsterdam District Court ordered Meta to immediately cease sales of its smart glasses in the Netherlands.",
+        "Meta is legally prohibited from using video footage of people living in the Netherlands to train its AI models.",
+        "Non-compliance carries daily fines of €100,000 starting January 18, up to a maximum cap of €10 million.",
+        "The legal challenge was spearheaded by consumer association Consumentenbond alongside civil rights groups Offlimits and The Firewall.",
+        "Meta announced plans to appeal the interim court ruling, claiming its safeguards comply with GDPR."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to Reuters and the BBC, the Amsterdam District Court issued an interim ruling ordering Meta to immediately suspend sales of its AI-powered smart glasses in the Netherlands. The court determined that the tech firm had marketed the device without incorporating effective safeguards to protect bystander privacy.",
+            "The legal action was brought before the court by Dutch consumer rights organization Consumentenbond in coordination with digital rights groups Offlimits and The Firewall. Beyond halting retail sales, the judge prohibited Meta from utilizing video recorded from individuals residing in the Netherlands for artificial intelligence training purposes. Under the terms of the ruling, Meta faces penalties of €100,000 per day starting January 18 for non-compliance, up to a total limit of €10 million. The order does not outlaw the usage of smart glasses previously purchased by consumers."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Smart glasses equipped with embedded cameras and AI assistance have triggered escalating scrutiny from global regulators and privacy organizations. Meta asserted that its product incorporates privacy features superior to standard mobile phones and fully complies with the European Union's General Data Protection Regulation (GDPR). The company announced its intention to appeal the court decision, stating that the injunction was grounded in an inaccurate appraisal of its privacy safeguards.",
+            "Mirjam de Witte, spokeswoman for Consumentenbond, told Reuters that the ruling serves as a vital safeguard, asserting that camera-enabled eyewear poses a direct structural risk to public privacy. Meanwhile, hardware industry analysts noted that manufacturers have rushed to update visual indicators and physical privacy controls throughout 2026 to counter growing consumer hesitation."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While corporate PR departments frame the issue around bystander consent and notification lights, the core valuation of wearable AI relies on continuous visual data intake. The Amsterdam court’s decision targets the foundational engine of spatial computing: the unconsented acquisition of real-world environment footage used to train multi-modal generative models.",
+            "By explicitly banning Meta from digesting Dutch video streams into its AI training pipelines, the court has established a mechanism that decouples physical hardware sales from data harvesting. If consumer wearables cannot legally funnel real-time environmental data back to central model architectures within EU jurisdictions, the underlying monetization logic for spatial hardware evaporates."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "European digital rights organizations gain significant momentum, validating GDPR enforcement strategies against ambient data capture. Sovereign regulators win leverage by demonstrating that tech multinationals cannot bypass local privacy mandates simply by miniaturizing camera modules into everyday accessories.",
+            "Meta and prospective spatial hardware manufacturers bear immediate financial and structural losses. Beyond potential daily fines of €100,000, Meta faces market fragmentation, heightened compliance costs, and potential legal contagion across remaining EU member states."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Attention turns to Meta's formal appeal against the interim decision and whether courts will grant a stay of execution before the January 18 deadline when daily fines begin accruing up to €10 million.",
+            "Crucially, legal observers will monitor whether regulatory authorities in neighboring EU states replicate Consumentenbond's strategy to block ambient spatial data collection. If similar injunctions emerge under GDPR, hardware developers will be forced to either redesign AI data ingestion protocols or carve out stripped-down, geographically restricted product tiers for European markets."
+          ]
+        }
+      ],
+      "tags": [
+        "Meta",
+        "Netherlands",
+        "GDPR",
+        "Smart Glasses",
+        "Artificial Intelligence",
+        "Tech Regulation"
+      ],
+      "sources": [
+        {
+          "name": "BBC Business",
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XSEM3SklNTXR0YmJUS1E5ODExby1NRVBHc1ZVNEpTZ0hDejNKVEtER0xTVF9oQlk5dGFnTWgtdTV2dEQxTkp3Ry1zZU9NcXdNVWd4LVVPVVJORnM?oc=5"
+        },
+        {
+          "name": "Courthouse News",
+          "title": "Dutch court bans sales of Meta smart glasses",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVjdIc0EzVXN4ZGFBdG5wNXFYNWgxRTVic041eDl3LThzOXJKd012OENWVzZPZVp3VlpBb0lUYk0tQmtRSGpqZ0lTTUg3Tm9oRkEtejgwRWluS2ZwVFVMdGtRMTRza0s1LUh6ekh6aW1JN052VngzZU5tUFVVVW9NSw?oc=5"
+        },
+        {
+          "name": "AP News",
+          "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5"
+        }
+      ],
+      "wordCount": 553
+    },
+    "blindSpot": "Beyond immediate consumer privacy, the ruling targets Meta's underlying data pipeline by explicitly prohibiting the use of Dutch residents' video footage to train AI models. This creates a regulatory precedent within the EU that threatens the economic viability of ambient spatial computing and computer vision monetization across single-market jurisdictions."
+  },
+  {
     "slug": "december-supermoon-highlights-changing-dynamics-global-uz3e",
     "path": "news/december-supermoon-highlights-changing-dynamics-global-uz3e/",
     "title": "December Supermoon Highlights Changing Dynamics in Global Space Domain Observation",

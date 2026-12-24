@@ -1,9 +1,4 @@
 {
-  "4478b6e4016e1297:5lo8yv07k": {
-    "relevant": true,
-    "reason": "The image shows Jensen Huang, the CEO of Nvidia, whose company's chips are the central subject of the headline regarding acquisition by a military university.",
-    "at": "2026-11-11T21:32:58.544Z"
-  },
   "ad8be685a0e54b28:vizfwult7": {
     "relevant": true,
     "reason": "The image shows German military missile hardware and German personnel, directly relating to Germany's missile strategy and defense capabilities.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image clearly and playfully illustrates the concept of a supermoon appearing large and close to Earth by using forced perspective with a hand.",
     "at": "2026-12-24T12:24:09.368Z"
+  },
+  "8b0dec00780dfe73:1ahcw2n8u": {
+    "relevant": true,
+    "reason": "The image shows Meta smart glasses (Ray-Ban Meta), which are the central object of the news story about the Dutch sales ban.",
+    "at": "2026-12-24T23:04:16.127Z"
   }
 }

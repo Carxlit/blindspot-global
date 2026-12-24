@@ -495,9 +495,35 @@
     "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
     "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack",
     "https://elpais.com/internacional/2026-12-24/explosion-en-la-fabrica-de-tnt-en-serbia-que-se-sabe-hasta-ahora.html",
-    "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "DUTCH COURT BANS META SMART GLASSES OVER PRIVACY",
+      "normalizedTokens": [
+        "dutch",
+        "court",
+        "bans",
+        "meta",
+        "smart",
+        "glasses",
+        "privacy"
+      ],
+      "date": "2026-12-24T23:04:18.754Z"
+    },
+    {
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "normalizedTokens": [
+        "sale",
+        "meta",
+        "smart",
+        "glasses",
+        "banned",
+        "netherlands"
+      ],
+      "date": "2026-12-24T23:04:18.743Z"
+    },
     {
       "title": "DECEMBER SUPERMOON REACHES CLOSEST EARTH APPROACH SINCE 2018",
       "normalizedTokens": [
@@ -7382,33 +7408,6 @@
         "dies"
       ],
       "date": "2026-12-02T06:16:44.330Z"
-    },
-    {
-      "title": "WARREN BUFFETT PASSES AWAY AT NINETY-SIX YEARS OLD",
-      "normalizedTokens": [
-        "warren",
-        "buffett",
-        "passes",
-        "away",
-        "ninety",
-        "six",
-        "years",
-        "old"
-      ],
-      "date": "2026-12-02T06:02:07.379Z"
-    },
-    {
-      "title": "Warren Buffett, famed investor and philanthropist, dies aged 96",
-      "normalizedTokens": [
-        "warren",
-        "buffett",
-        "famed",
-        "investor",
-        "philanthropist",
-        "dies",
-        "aged"
-      ],
-      "date": "2026-12-02T06:02:07.378Z"
     }
   ]
 }
