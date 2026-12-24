@@ -1,14 +1,4 @@
 {
-  "000de8fc222cd5aa:29f2qlbl8": {
-    "relevant": false,
-    "reason": "The image shows Mohsen Rezaei casting a vote in an election, which does not visually represent military threats, strikes, or military bases.",
-    "at": "2026-11-11T19:24:54.550Z"
-  },
-  "23fe0229d59bd471:29f2qlbl8": {
-    "relevant": true,
-    "reason": "The image depicts Iranian security chief Mohsen Rezaei, who issued the threat against U.S. military bases mentioned in the story.",
-    "at": "2026-11-11T19:25:00.314Z"
-  },
   "27f5c0be914caaa7:309fd95j4": {
     "relevant": true,
     "reason": "The image clearly depicts an oil pump jack silhouetted against the OPEC logo, directly representing OPEC oil production.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "The image depicts a building in Kyiv damaged by a strike, matching the ICRC office incident.",
     "at": "2026-12-24T05:31:28.268Z"
+  },
+  "0f0753264fd3d2e6:a4jng4cfp": {
+    "relevant": false,
+    "reason": "The image depicts a man repairing a damaged roof, which does not illustrate a munitions explosion or intelligence operations.",
+    "at": "2026-12-24T07:20:49.204Z"
+  },
+  "cf2afee5420ad25a:a4jng4cfp": {
+    "relevant": true,
+    "reason": "The image depicts a damaged roof from a munitions explosion, illustrating the destruction mentioned in the headline and context.",
+    "at": "2026-12-24T07:20:55.750Z"
   }
 }
