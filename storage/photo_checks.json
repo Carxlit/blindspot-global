@@ -1,9 +1,4 @@
 {
-  "8da081597e1db1db:4ew50nm6i": {
-    "relevant": false,
-    "reason": "The photo shows Federal Reserve Chairman Jerome Powell, not US Treasury Secretary Scott Bessent.",
-    "at": "2026-11-11T18:20:23.525Z"
-  },
   "85985178a712fa19:4ew50nm6i": {
     "relevant": true,
     "reason": "The image clearly shows US Treasury Secretary Scott Bessent, the central figure of the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image depicts an older civilian training with a rifle alongside a military figure in Cuba, illustrating potential guerrilla resistance and militia involvement.",
     "at": "2026-12-24T05:01:52.341Z"
+  },
+  "b84d4e3f3259bfb6:939inbv69": {
+    "relevant": true,
+    "reason": "The image clearly shows a bus buried in mud and debris from an avalanche on a highway in Peru, directly illustrating the news story.",
+    "at": "2026-12-24T05:16:35.368Z"
   }
 }

@@ -491,9 +491,36 @@
     "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
     "https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/",
     "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-    "https://www.japantimes.co.jp/news/2026/12/24/world/society/trump-invade-cuba-military/"
+    "https://www.japantimes.co.jp/news/2026/12/24/world/society/trump-invade-cuba-military/",
+    "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru"
   ],
   "processedSignatures": [
+    {
+      "title": "EL NINO AVALANCHE KILLS DOZENS AND BURIES PERU HIGHWAYS",
+      "normalizedTokens": [
+        "nino",
+        "avalanche",
+        "kills",
+        "dozens",
+        "buries",
+        "peru",
+        "highways"
+      ],
+      "date": "2026-12-24T05:16:38.135Z"
+    },
+    {
+      "title": "Dozens killed by El Niño-fueled heavy rain in Peru",
+      "normalizedTokens": [
+        "dozens",
+        "killed",
+        "nino",
+        "fueled",
+        "heavy",
+        "rain",
+        "peru"
+      ],
+      "date": "2026-12-24T05:16:38.133Z"
+    },
     {
       "title": "CUBA MILITARY RESISTANCE LIKELY DESPITE SEVERE DECREASE",
       "normalizedTokens": [
@@ -7385,34 +7412,6 @@
         "investigation"
       ],
       "date": "2026-12-02T01:18:55.341Z"
-    },
-    {
-      "title": "GOOGLE SEPARATES SEARCH HISTORY FROM GENERATIVE AI MODEL TRAINING",
-      "normalizedTokens": [
-        "google",
-        "separates",
-        "search",
-        "history",
-        "generative",
-        "model",
-        "training"
-      ],
-      "date": "2026-12-02T00:14:14.315Z"
-    },
-    {
-      "title": "Google will allow you to opt out of AI training without losing your search history",
-      "normalizedTokens": [
-        "google",
-        "allow",
-        "you",
-        "opt",
-        "training",
-        "without",
-        "losing",
-        "search",
-        "history"
-      ],
-      "date": "2026-12-02T00:14:14.313Z"
     }
   ]
 }
