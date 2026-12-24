@@ -24624,5 +24624,150 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-23T23:04:35.082Z"
+  },
+  {
+    "id": "queue-1798070633104-7mfe6",
+    "news": {
+      "id": "spthwhb07",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "originalTitle": "US-China trade truce extended by six months, Bessent says",
+      "sourceName": "BBC Business",
+      "category": "GLOBAL ECONOMY",
+      "urgencyScore": 84,
+      "headline": "UNITED STATES AND CHINA EXTEND TRADE TRUCE SIX MONTHS",
+      "subHeadline": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer confirmed an agreement pushing the bilateral tariff freeze to July 10. The extension occurs while President Donald Trump evaluates bipartisan legislation tightening controls on advanced semiconductor exports.",
+      "blindSpotAngle": "Mainstream coverage frames the six-month extension as a diplomatic breakthrough aimed at protecting global growth. In reality, the temporary truce functions as a tactical delay, allowing Washington to insulate its domestic market and pass sweeping AI chip export restrictions while keeping Beijing from enacting immediate retaliatory tariffs on American goods.",
+      "facebookPost": "The United States and China have agreed to extend their trade truce by six months, maintaining the tariff reductions negotiated in South Korea through July 10. Treasury Secretary Scott Bessent framed the decision as a necessary step to prevent economic disruption while rebuilding domestic industrial capacity. On the surface, both capitals appear eager to signal stability to international markets.\n\nYet the timing reveals a deeper structural friction. Washington is currently weighing bipartisan legislation to drastically tighten export controls on advanced American AI semiconductors. By extending the economic freeze, the Trump administration creates a buffer zone: it stabilizes critical supply chains while simultaneously tightening the legal and technological bottleneck around Beijing's tech sector.\n\nIs this extended truce a genuine step toward trade normalization, or merely a strategic stall while Washington prepares its next technological offensive?\n\nSource: BBC Business\n\n#GlobalEconomy #TradeWar #Blindspot",
+      "telegramPost": "<b>UNITED STATES AND CHINA EXTEND TRADE TRUCE SIX MONTHS</b>\n\n• <b>What happened:</b> U.S. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced a six-month extension of the trade truce agreed in South Korea, pushing tariff freezes to July 10.\n• <b>Why it matters:</b> The economic pause gives Washington room to pursue bipartisan legislation restricting advanced AI chip exports to China without risking immediate retaliatory tariff spikes.\n• <b>What is next:</b> Beijing's reaction to proposed semiconductor export restrictions will determine whether the tariff truce holds until the new summer deadline.",
+      "linkedInPost": "The six-month extension of the U.S.-China trade truce until July 10 offers temporary market stability, but institutional investors should look past the headline optimism. \n\nWhile Treasury Secretary Scott Bessent highlights economic continuity following multiple meetings between President Donald Trump and Chinese leader Xi Jinping, the broader regulatory horizon points toward persistent supply chain realignment. The extension coincides with pending U.S. bipartisan legislation designed to restrict advanced semiconductor exports to Beijing.\n\nFor global supply chains, this truce is not a resolution but a risk-management delay. Washington is using this period to shield domestic industries while constructing permanent legislative barriers around high-end technology. Executives must prepare for heightened regulatory compliance demands and potential strategic countermeasures from Beijing later this year.\n\nSource: BBC Business\n\n#GlobalEconomy #Semiconductors #Blindspot",
+      "blueskyPost": "Washington extends the U.S.-China trade truce to July 10 while advancing bipartisan AI chip export restrictions. The pause protects supply chains while tech containment accelerates. #GlobalEconomy #Blindspot",
+      "copies": {
+        "facebook": "The United States and China have agreed to extend their trade truce by six months, maintaining the tariff reductions negotiated in South Korea through July 10. Treasury Secretary Scott Bessent framed the decision as a necessary step to prevent economic disruption while rebuilding domestic industrial capacity. On the surface, both capitals appear eager to signal stability to international markets.\n\nYet the timing reveals a deeper structural friction. Washington is currently weighing bipartisan legislation to drastically tighten export controls on advanced American AI semiconductors. By extending the economic freeze, the Trump administration creates a buffer zone: it stabilizes critical supply chains while simultaneously tightening the legal and technological bottleneck around Beijing's tech sector.\n\nIs this extended truce a genuine step toward trade normalization, or merely a strategic stall while Washington prepares its next technological offensive?\n\n#GlobalEconomy #TradeWar #Blindspot",
+        "telegram": "<b>UNITED STATES AND CHINA EXTEND TRADE TRUCE SIX MONTHS</b>\n\n• <b>What happened:</b> U.S. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced a six-month extension of the trade truce agreed in South Korea, pushing tariff freezes to July 10.\n• <b>Why it matters:</b> The economic pause gives Washington room to pursue bipartisan legislation restricting advanced AI chip exports to China without risking immediate retaliatory tariff spikes.\n• <b>What is next:</b> Beijing's reaction to proposed semiconductor export restrictions will determine whether the tariff truce holds until the new summer deadline.",
+        "bluesky": "Washington extends the U.S.-China trade truce to July 10 while advancing bipartisan AI chip export restrictions. The pause protects supply chains while tech containment accelerates. #GlobalEconomy #Blindspot",
+        "linkedIn": "The six-month extension of the U.S.-China trade truce until July 10 offers temporary market stability, but institutional investors should look past the headline optimism. \n\nWhile Treasury Secretary Scott Bessent highlights economic continuity following multiple meetings between President Donald Trump and Chinese leader Xi Jinping, the broader regulatory horizon points toward persistent supply chain realignment. The extension coincides with pending U.S. bipartisan legislation designed to restrict advanced semiconductor exports to Beijing.\n\nFor global supply chains, this truce is not a resolution but a risk-management delay. Washington is using this period to shield domestic industries while constructing permanent legislative barriers around high-end technology. Executives must prepare for heightened regulatory compliance demands and potential strategic countermeasures from Beijing later this year.\n\n#GlobalEconomy #Semiconductors #Blindspot"
+      },
+      "article": {
+        "slug": "washington-beijing-extend-trade-truce-semiconductor-unpe",
+        "title": "Washington and Beijing Extend Trade Truce as Semiconductor Battle Line Shifts",
+        "dek": "The six-month extension of the U.S.-China tariff pause provides temporary market relief. However, pending chip export controls signal that economic competition is merely shifting tactics.",
+        "keyFacts": [
+          "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced a six-month trade truce extension until July 10.",
+          "The underlying tariff reduction agreement was originally established in South Korea in October 2025.",
+          "President Donald Trump is considering bipartisan legislation to tighten restrictions on advanced American semiconductor exports to China.",
+          "Bessent cited four historic meetings between President Trump and Chinese leader Xi Jinping as the foundation for the accord."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "The United States and China have formally agreed to prolong their bilateral trade truce by six months, maintaining a freeze on escalating tariffs through at least July 10. According to a joint statement by U.S. Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer, the extension avoids unnecessary economic disruption while Washington intensifies efforts to restore critical domestic industries.",
+              "Bessent stated on social media that relations between Washington and Beijing have reached an unprecedented level of stability, citing four meetings between President Donald Trump and Chinese leader Xi Jinping. The agreement preserves the tariff rollbacks and export control concessions originally negotiated in South Korea in October 2025."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The trade truce extension occurs against a backdrop of complex economic negotiations and strategic decoupling. Prior to the October 2025 agreement in South Korea, high tariffs and reciprocal export restrictions had threatened global economic growth and strained international corporate planning.",
+              "While the current extension ensures short-term predictability for importers and manufacturers, it arrives precisely as U.S. lawmakers push for stricter controls on critical technologies. Beijing has already signaled sharp disapproval of pending U.S. legislative moves aimed at curbing its technological ascension."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "Mainstream economic coverage treats the truce extension as a bilateral desire to de-escalate trade hostility. However, the move serves a primary structural purpose for Washington: securing market calm while codifying aggressive technological containment.",
+              "President Trump is currently evaluating a sweeping bipartisan proposal designed to severely restrict American exports of advanced artificial intelligence semiconductors. By locking in a six-month tariff ceasefire, the White House limits Beijing's capacity to weaponize immediate agricultural or mineral tariffs in response to the upcoming chip legislation."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "In the short term, consumer goods manufacturers and international logistics providers gain operational visibility through mid-2026. U.S. policymakers also win time to advance domestic industrial policy and finalize semiconductor legislation without facing immediate commercial retaliation.",
+              "Conversely, Chinese technology firms face mounting isolation as U.S. capital and hardware restrictions solidify under the cover of diplomatic truce. American tech exporters may also face longer-term revenue losses if Beijing responds by developing alternative domestic supply chains."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Attention now turns to the White House's decision regarding the bipartisan AI semiconductor export bill. President Trump's approval of the bill will test Beijing's commitment to the truce.",
+              "Observers must monitor whether China maintains its diplomatic restraint or chooses to leverage critical raw material controls before the July 10 deadline arrives."
+            ]
+          }
+        ],
+        "tags": [
+          "Trade Policy",
+          "Semiconductors",
+          "US China Relations",
+          "Supply Chains",
+          "Global Trade"
+        ],
+        "sources": [
+          {
+            "name": "BBC Business",
+            "title": "US-China trade truce extended by six months, Bessent says",
+            "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "CNBC",
+            "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVpMSlk5ZkhaSUJUUHNTOUpHRkRwU0ZPV01hZkZiQnEtOUdwUEtRX09qWU1hQ0JJTXhTNDhpT0llQjg2WHQzR3RFTE1ZeHZvLXFVbDY5Nzlhckd5QlFSaE5tM2Vocy1QMnY2N2M2ZXBpdTZFVHNnd2J2WW9ESjBaUGEtNi1KUlF1WVlnUtIBkgFBVV95cUxQaHRPandkRTQyeGZGZ3lELXJuOC1YLTNuNkVMVnYxVWhWY1pTMF9JSmI4OVlHSnVPOURKQkplbDhfQmh3dFo5dnRTNGVFZWdxcUFWaHFmTWE5MTFzd25Vcld0SXBmMHRwbDZzQXRYc1g1dEp6bENaRWU1SlJ5RmJER1lpZkFpV2JDMVlVSmwyVWI2QQ?oc=5"
+          },
+          {
+            "name": "NBC News",
+            "title": "U.S. and China extend trade truce by 6 months in surprise announcement",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSUtla2x6OHlPcTdMVmVPU0c3RU9NcG5ud00tVFVIYVFLYU5CaWs4TDJtU2hIbWNnaWhGWDR3SXNMZmdyR1E1WlhwaURnd0ZKVEJVNHRMS2Fxc3pNT0tmOGZfbG9Ed0NSa0Vsc2huTDQ2bkgwbF9uQTJFUVhlZWJiUjQtTml6UHhORmU1dVFzeDdpTG0wa1F5OG9PeTdsanhpUEo5SndrczJFTXVmQXdF?oc=5"
+          },
+          {
+            "name": "Bloomberg.com",
+            "title": "US, China to Extend Trade Truce by Six Months, Bessent Says",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcV91OW9PLWMyN3NkRWtnR1k0eUpBN3h6YkV4U1B1MDdCMXBtNW0tczYtYTR5eVJUd0xKLUJlUWlZaDR1RENoZ2YtWDNuRTNQQkpaaGVCdHpVXzlhTjl5dmNlZXdYbzhweEIzVFpia0JmNl9DSlphMkVMNFBWb204MmViR3pMdkE0aWlwRTA4Q3lnTkd5TDRyV1dJaG9Pck1ld1lYQlA1clpoSDVv?oc=5"
+          },
+          {
+            "name": "CNN",
+            "title": "US and China extend trade truce by another six months",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3djY0bWJzZkNLN1o1M093TVY0WUtmdjN1SVllZjJhVnNseFh4S0ttYUVEQ29LemQwdUlvX2xEcHlRdjliTWVPZWRqTGNmTGNqZzNKMVZ0Sk9lYjFEWk1EWGpyYXQ3SmtxS0x5RVZXM1l6LThBc1E?oc=5"
+          }
+        ],
+        "wordCount": 418
+      },
+      "videoScript": {
+        "hook": "The United States and China just extended their trade truce by six months.",
+        "beats": [
+          "Treasury Secretary Scott Bessent confirmed the tariff freeze is extended by 6 months until July 10.",
+          "Official statements emphasize economic stability and ongoing high-level diplomatic talks between both nations.",
+          "What nobody is talking about is Washington using this pause to enact strict new AI chip export controls."
+        ],
+        "close": "Read our full analysis on the trade truce at the link in bio."
+      },
+      "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/d7ff/live/5f1364f0-ff27-11f1-90da-e3ecd3b19d81.jpg",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "Kuj7cUYWpMo",
+        "title": "Bessent and Greer announce six-month extension of U.S.-China trade truce",
+        "channel": "CNBC Television"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-24T00:03:50.788Z",
+      "cardImageUrl": "/news-cards/news-spthwhb07-1798070630789.jpg",
+      "reelCoverUrl": "/news-cards/news-spthwhb07-1798070631384-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-spthwhb07-1798070631899-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/washington-beijing-extend-trade-truce-semiconductor-unpe/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-24T01:46:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-24T00:03:53.104Z"
   }
 ]

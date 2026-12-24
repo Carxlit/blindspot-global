@@ -1,9 +1,4 @@
 {
-  "80934f587dbb73a9:885bqoycc": {
-    "relevant": false,
-    "reason": "The image shows the trading floor of the New York Stock Exchange (NYSE) rather than Nvidia or its CEO Jensen Huang.",
-    "at": "2026-11-11T12:19:58.581Z"
-  },
   "6c44ac767257b3bc:885bqoycc": {
     "relevant": true,
     "reason": "The image clearly shows NVIDIA CEO Jensen Huang, who is the central figure referenced in the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image depicts war damage in Ukraine, matching the report of Russian strikes on Kyiv and southern cities.",
     "at": "2026-12-23T23:04:31.257Z"
+  },
+  "f5a7d0726d08a89a:spthwhb07": {
+    "relevant": true,
+    "reason": "It shows Chinese President Xi Jinping and US President Donald Trump, representing the leadership of the two nations involved in the trade truce.",
+    "at": "2026-12-24T00:03:50.786Z"
   }
 }

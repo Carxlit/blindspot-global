@@ -486,9 +486,37 @@
     "https://www.theguardian.com/business/live/2026/dec/23/santa-rally-stock-markets-oil-price-trump-iran-latest-news-updates",
     "https://news.google.com/rss/articles/CBMingFBVV95cUxQQ0JiMEpxbGVkRjRPbnAxUm5OYWJHWHB5VFcxQXFjSUpETEo2MTRiVEFBTm5Bd1ZpOHJlUGM3MDI3VlB5M1k1cGZfLWpwOUUxMmdCRExraDdJakZWUmlnZ2wza1JQTWFlLUlLZUFOX1l1MW02XzBmUy1jbEtWM1NpbF96c1R3Z05PSmxzM2FxNHFOQ2Q3VldvRndTZFJxQQ?oc=5",
     "https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria-arrive-in-nepal",
-    "https://www.france24.com/es/video/20261223-zelenski-arremete-contra-rusia-por-ataques-contra-ucrania-horas-antes-de-la-tregua-navide%C3%B1a"
+    "https://www.france24.com/es/video/20261223-zelenski-arremete-contra-rusia-por-ataques-contra-ucrania-horas-antes-de-la-tregua-navide%C3%B1a",
+    "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "UNITED STATES AND CHINA EXTEND TRADE TRUCE SIX MONTHS",
+      "normalizedTokens": [
+        "united",
+        "states",
+        "china",
+        "extend",
+        "trade",
+        "truce",
+        "six",
+        "months"
+      ],
+      "date": "2026-12-24T00:03:53.128Z"
+    },
+    {
+      "title": "US-China trade truce extended by six months, Bessent says",
+      "normalizedTokens": [
+        "china",
+        "trade",
+        "truce",
+        "extended",
+        "six",
+        "months",
+        "bessent"
+      ],
+      "date": "2026-12-24T00:03:53.117Z"
+    },
     {
       "title": "RUSSIA STRIKES UKRAINE HOURS BEFORE CHRISTMAS CEASEFIRE",
       "normalizedTokens": [
@@ -7388,35 +7416,6 @@
         "dies"
       ],
       "date": "2026-12-01T06:31:44.069Z"
-    },
-    {
-      "title": "US STRIKE IN CARIBBEAN PUSHES CAMPAIGN DEATH TO 250",
-      "normalizedTokens": [
-        "strike",
-        "caribbean",
-        "pushes",
-        "campaign",
-        "death",
-        "250"
-      ],
-      "date": "2026-12-01T06:16:55.379Z"
-    },
-    {
-      "title": "Al menos seis supuestos \"narcoterroristas\" muertos en un nuevo bombardeo de EEUU contra una embarcación en el mar Caribe",
-      "normalizedTokens": [
-        "menos",
-        "seis",
-        "supuestos",
-        "narcoterroristas",
-        "muertos",
-        "nuevo",
-        "bombardeo",
-        "eeuu",
-        "embarcacion",
-        "mar",
-        "caribe"
-      ],
-      "date": "2026-12-01T06:16:55.377Z"
     }
   ]
 }
