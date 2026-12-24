@@ -1,154 +1,5 @@
 [
   {
-    "id": "queue-1796955057919-ktsim",
-    "news": {
-      "id": "xjlvctcwv",
-      "originalUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5",
-      "originalTitle": "Microsoft issues emergency fix for critical flaw under active attack",
-      "sourceName": "Reuters",
-      "category": "TECHNOLOGY & AI",
-      "urgencyScore": 85,
-      "headline": "MICROSOFT ISSUES EMERGENCY PATCH FOR CRITICAL ZERO DAY VULNERABILITY",
-      "subHeadline": "Microsoft has released an out-of-band security update addressing a critical vulnerability currently undergoing active exploitation across live enterprise environments.",
-      "blindSpotAngle": "While emergency security releases focus on immediate containment, active zero-day exploits typically indicate prior nation-state or sophisticated threat actor access long before public disclosure. The delay between target discovery and enterprise patch deployment leaves legacy networks systematically exposed.",
-      "facebookPost": "Microsoft has released an emergency out-of-band security patch to remediate a critical flaw undergoing active exploitation in the wild. Tech vendors routinely frame emergency updates as rapid responses, yet live attacks confirm adversaries were already exploiting the vulnerability prior to public disclosure.\n\nThe broader exposure lies in the deployment lag. While cloud environments update automatically, thousands of enterprise networks, government systems, and critical infrastructure operators face days or weeks of internal testing before applying fixes. This operational delay grants attackers a predictable window to maximize intrusion depth across targeted systems.\n\nWhich operational sectors remain most vulnerable when enterprise software providers are forced into reactive security patching?\n\nSource: Reuters\n\n#Cybersecurity #Technology #Blindspot",
-      "telegramPost": "<b>MICROSOFT ISSUES EMERGENCY PATCH FOR CRITICAL ZERO DAY VULNERABILITY</b>\n\n• <b>What happened:</b> Microsoft released an emergency security patch to fix a critical vulnerability currently under active exploitation in live enterprise systems.\n• <b>Why it matters:</b> Active exploitation before patch availability indicates threat actors held undisclosed access to software dependencies well before public disclosure.\n• <b>What is next:</b> Organizations face a high-risk window as adversaries race to exploit unpatched infrastructure before defensive updates are applied globally.",
-      "linkedInPost": "Microsoft's emergency release of a security patch for an actively exploited zero-day flaw highlights structural fragility across software dependency chains. When core enterprise platforms require immediate out-of-band remediation, organizational risk shifts from perimeter defense to operational deployment velocity.\n\nFor executive leadership, the primary concern is the window of exposure between vulnerability weaponization and systemic patching. Critical infrastructure operators and regulated sectors must balance rapid deployment against internal testing protocols during live cyber incidents.\n\nEnterprise risk management requires shifting focus from reactive perimeter controls to rapid patch orchestration and threat hunting capabilities.\n\nSource: Reuters\n\n#Cybersecurity #EnterpriseTech #Blindspot",
-      "blueskyPost": "Microsoft rushed an emergency patch for a critical flaw already under active attack. The real danger is the gap before enterprises apply it. #Technology #Blindspot",
-      "copies": {
-        "facebook": "Microsoft has released an emergency out-of-band security patch to remediate a critical flaw undergoing active exploitation in the wild. Tech vendors routinely frame emergency updates as rapid responses, yet live attacks confirm adversaries were already exploiting the vulnerability prior to public disclosure.\n\nThe broader exposure lies in the deployment lag. While cloud environments update automatically, thousands of enterprise networks, government systems, and critical infrastructure operators face days or weeks of internal testing before applying fixes. This operational delay grants attackers a predictable window to maximize intrusion depth across targeted systems.\n\nWhich operational sectors remain most vulnerable when enterprise software providers are forced into reactive security patching? #Cybersecurity #Technology #Blindspot",
-        "telegram": "<b>MICROSOFT ISSUES EMERGENCY PATCH FOR CRITICAL ZERO DAY VULNERABILITY</b>\n\n• <b>What happened:</b> Microsoft released an emergency security patch to fix a critical vulnerability currently under active exploitation in live enterprise systems.\n• <b>Why it matters:</b> Active exploitation before patch availability indicates threat actors held undisclosed access to software dependencies well before public disclosure.\n• <b>What is next:</b> Organizations face a high-risk window as adversaries race to exploit unpatched infrastructure before defensive updates are applied globally.",
-        "bluesky": "Microsoft rushed an emergency patch for a critical flaw already under active attack. The real danger is the gap before enterprises apply it. #Technology #Blindspot",
-        "linkedIn": "Microsoft's emergency release of a security patch for an actively exploited zero-day flaw highlights structural fragility across software dependency chains. When core enterprise platforms require immediate out-of-band remediation, organizational risk shifts from perimeter defense to operational deployment velocity.\n\nFor executive leadership, the primary concern is the window of exposure between vulnerability weaponization and systemic patching. Critical infrastructure operators and regulated sectors must balance rapid deployment against internal testing protocols during live cyber incidents.\n\nEnterprise risk management requires shifting focus from reactive perimeter controls to rapid patch orchestration and threat hunting capabilities. #Cybersecurity #EnterpriseTech #Blindspot"
-      },
-      "article": {
-        "slug": "microsoft-deploys-emergency-security-fix-contain-lplq",
-        "title": "Microsoft Deploys Emergency Security Fix to Contain Active Zero-Day Exploitation",
-        "dek": "Tech giant Microsoft has released an out-of-band security update to address a severe software vulnerability being actively targeted in live attacks. The emergency intervention underscores growing systemic risks across global enterprise software supply chains.",
-        "keyFacts": [
-          "Microsoft released an emergency out-of-band security fix for a critical vulnerability.",
-          "The flaw is undergoing active exploitation in live corporate and enterprise environments, according to Reuters.",
-          "Threat actors weaponized the security gap prior to public disclosure and patch release."
-        ],
-        "sections": [
-          {
-            "heading": "What Happened",
-            "paragraphs": [
-              "According to Reuters, Microsoft has issued an emergency security update to resolve a critical vulnerability that threat actors are actively exploiting in the wild. The software developer took the uncommon step of releasing an out-of-band patch outside its regular monthly update schedule.",
-              "Security operations teams were alerted to live attacks targeting the flaw across enterprise networks. Microsoft urged system administrators to apply the remediation immediately to prevent unauthorized administrative access and potential network compromise."
-            ]
-          },
-          {
-            "heading": "The Context",
-            "paragraphs": [
-              "Unscheduled security releases are reserved for critical flaws where active exploitation poses an immediate risk to enterprise integrity. Standard maintenance windows align with scheduled monthly updates, making unscheduled interventions a clear indicator of severity.",
-              "Software vulnerabilities exploited prior to vendor awareness represent high-value intelligence assets for criminal cartels and state-sponsored threat groups. The discovery of live targeting often follows prolonged periods of undetected reconnaissance across high-value targets."
-            ]
-          },
-          {
-            "heading": "The Blind Spot",
-            "paragraphs": [
-              "The strategic blind spot in emergency patch deployment lies in operational lag within institutional IT environments. While vendors issue updates rapidly, corporate and public sector networks must test patches against legacy software configurations, creating a window of exposure.",
-              "During this post-disclosure window, threat actors execute automated scans to identify unpatched systems globally. Public confirmation of a active vulnerability effectively provides a targeted roadmap for secondary threat actors to exploit organizations before defenses update."
-            ]
-          },
-          {
-            "heading": "Winners and Losers",
-            "paragraphs": [
-              "Sophisticated cyber actors benefit from the operational delay that hinders corporate patching, using public disclosures to scan and compromise secondary targets. Specialized managed security service providers also experience demand spikes as firms seek immediate threat hunting support.",
-              "Conversely, enterprise IT operators and critical infrastructure managers bear the operational burden, facing elevated breach risks and immediate resource strain while rushing emergency updates into production systems."
-            ]
-          },
-          {
-            "heading": "What to Watch",
-            "paragraphs": [
-              "Security researchers will track whether adversary groups reverse-engineer the emergency fix to create broader exploit payloads targeting unpatched servers.",
-              "Government cybersecurity agencies are expected to issue mandatory directives requiring public sector infrastructure to implement the update within shortened compliance windows to limit exposure."
-            ]
-          }
-        ],
-        "tags": [
-          "Cybersecurity",
-          "Microsoft",
-          "Software Vulnerability",
-          "Zero-Day",
-          "Technology Policy"
-        ],
-        "sources": [
-          {
-            "name": "Reuters",
-            "title": "Microsoft issues emergency fix for critical flaw under active attack",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQTk5b2dVSXV3T0loa0xlSkdIQm44T2UwMXppQXVWVGFjdXhLaktUVHd2ekp6S0xvWkZKYmlEaXRmQ1pXbHFFT0J2UXJxMDhGMF8wQklWeC1JcFlLTUpFbktzbnFNLU5oUnQ5czh4Sm1wWDBHYVdSZm1zQ204aVVKSU10YVlKVnppQS1uenc1cEZUcE45MlBobUpsTUlYWVZTaXcyUVljY19vVFlqWnc?oc=5"
-          }
-        ],
-        "wordCount": 355
-      },
-      "videoScript": {
-        "hook": "Microsoft just issued an emergency fix for a flaw already under attack.",
-        "beats": [
-          "Threat actors were actively exploiting the vulnerability before Microsoft released a patch.",
-          "The main danger is the operational delay as companies test updates before installation.",
-          "Adversaries now race to compromise unpatched enterprise systems during this exposure window."
-        ],
-        "close": "Read our complete geopolitical and security analysis at the link in bio."
-      },
-      "rawImageUrl": "https://www.wattlecorp.com/wp-content/uploads/2025/07/Microsoft-SharePoint-vulnerability.jpg",
-      "sourceVideo": {
-        "provider": "youtube",
-        "id": "xFARHkLlA3E",
-        "title": "CRITICAL Microsoft Exchange Zero-Day! How to Mitigate CVE-2026-145693 Now",
-        "channel": "Cybergon Cybersecurity "
-      },
-      "status": "published",
-      "createdAt": "2026-12-11T02:10:55.327Z",
-      "cardImageUrl": "/news-cards/news-xjlvctcwv-1796955055328.jpg",
-      "reelCoverUrl": "/news-cards/news-xjlvctcwv-1796955055952-cover.jpg",
-      "instagramCardUrl": "/news-cards/news-xjlvctcwv-1796955056544-ig.jpg",
-      "articleUrl": "https://blindspotglobal.pages.dev/news/microsoft-deploys-emergency-security-fix-contain-lplq/",
-      "publishedAt": "2026-12-11T11:04:23.263Z"
-    },
-    "channels": {
-      "facebook": true,
-      "telegram": false,
-      "bluesky": false,
-      "linkedIn": false,
-      "instagram": true,
-      "facebookReel": true,
-      "mastodon": false,
-      "threads": false,
-      "youtube": true
-    },
-    "scheduledFor": "2026-12-11T11:04:00.000Z",
-    "status": "published",
-    "attempts": 1,
-    "maxAttempts": 3,
-    "createdAt": "2026-12-11T02:10:57.919Z",
-    "lastAttemptAt": "2026-12-11T11:04:15.265Z",
-    "results": {
-      "facebook": {
-        "success": true,
-        "postId": "122119833555539825",
-        "simulated": false
-      },
-      "instagram": {
-        "success": false,
-        "skipped": true,
-        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
-      },
-      "facebookReel": {
-        "success": false,
-        "skipped": true,
-        "error": "Noticia sin video libre: solo post con imagen"
-      },
-      "youtube": {
-        "success": false,
-        "skipped": true,
-        "error": "YouTube: tope diario de 3 Shorts alcanzado"
-      }
-    },
-    "publishedAt": "2026-12-11T11:04:23.263Z"
-  },
-  {
     "id": "queue-1796959199093-y0g0g",
     "news": {
       "id": "6quw7gfyc",
@@ -23922,12 +23773,13 @@
         ],
         "close": "Read our full analysis on military AI oversight at the link in bio."
       },
-      "status": "pending",
+      "status": "published",
       "createdAt": "2026-12-24T02:17:45.914Z",
       "cardImageUrl": "/news-cards/news-l6javbadg-1798078665915.jpg",
       "reelCoverUrl": "/news-cards/news-l6javbadg-1798078666542-cover.jpg",
       "instagramCardUrl": "/news-cards/news-l6javbadg-1798078667096-ig.jpg",
-      "articleUrl": "https://blindspotglobal.pages.dev/news/behind-pentagon-ai-mandates-directives-surge-qzot/"
+      "articleUrl": "https://blindspotglobal.pages.dev/news/behind-pentagon-ai-mandates-directives-surge-qzot/",
+      "publishedAt": "2026-12-24T11:07:26.665Z"
     },
     "channels": {
       "facebook": true,
@@ -23941,10 +23793,34 @@
       "youtube": true
     },
     "scheduledFor": "2026-12-24T11:07:00.000Z",
-    "status": "queued",
-    "attempts": 0,
+    "status": "published",
+    "attempts": 1,
     "maxAttempts": 3,
-    "createdAt": "2026-12-24T02:17:47.906Z"
+    "createdAt": "2026-12-24T02:17:47.906Z",
+    "lastAttemptAt": "2026-12-24T11:07:15.282Z",
+    "results": {
+      "facebook": {
+        "success": true,
+        "postId": "122125811475539825",
+        "simulated": false
+      },
+      "instagram": {
+        "success": false,
+        "skipped": true,
+        "error": "Estrategia IG: fuera de la franja 18:00–21:00 (Bogotá); el Reel se reprograma a la franja"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: solo post con imagen"
+      },
+      "youtube": {
+        "success": false,
+        "skipped": true,
+        "error": "YouTube: tope diario de 3 Shorts alcanzado"
+      }
+    },
+    "publishedAt": "2026-12-24T11:07:26.665Z"
   },
   {
     "id": "queue-1798082937190-6cluf",
@@ -24750,5 +24626,124 @@
       }
     },
     "publishedAt": "2026-12-24T07:24:22.522Z"
+  },
+  {
+    "id": "queue-1798110446609-fvy3a",
+    "news": {
+      "id": "l6javbadg",
+      "originalUrl": "https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/",
+      "originalTitle": "The Pentagon has dozens of new projects on its docket. Tracking their progress has often been impossible.",
+      "sourceName": "Defense One",
+      "category": "SECURITY & DEFENSE",
+      "urgencyScore": 82,
+      "headline": "PENTAGON MASKING AI PROGRESS BEHIND DIRECTIVES WITHOUT METRICS",
+      "subHeadline": "Defense Secretary Pete Hegseth launched dozens of high-profile military directives without public progress reports or implementation metrics. Pentagon officials subsequently refused to answer formal inquiries regarding the status of core programs.",
+      "blindSpotAngle": "Public attention remains captured by high-visibility announcements and rebranded entities like the Super Intelligence Office. The core institutional failure is the systematic omission of mandatory progress reporting across recruitment, AI workforce integration, and structural reorganization, replacing verifiable readiness with unmonitored administrative directives.",
+      "facebookPost": "Defense Secretary Pete Hegseth entered office promising to streamline defense acquisitions and achieve artificial intelligence dominance. The Department of Defense quickly cited millions of prompts processed by its internal platforms. However, behind the public announcements lies an escalating accounting vacuum across key defense projects. <br><br>According to government audits and internal tracking, critical initiatives—from AI workforce allocation to task force reporting—have repeatedly missed deadlines without releasing public findings. Officials recently declined to answer 11 direct questions regarding stalled reviews. Meanwhile, bureaucratic expansion continues with proposed additions like an Autonomous Warfare Command, contradicting promises of consolidation. <br><br>Can a military apparatus effectively modernize when executive directives replace verifiable metrics and public accountability?\n\nSource: Defense One\n\n📖 Full analysis & sources in the first comment 👇\n\n#DefensePolicy #PentagonOversight #Blindspot",
+      "telegramPost": "<b>PENTAGON MASKING AI PROGRESS BEHIND DIRECTIVES WITHOUT METRICS</b> • <b>What happened:</b> Defense Secretary Pete Hegseth launched dozens of reform directives, but the Pentagon has withheld mandatory implementation plans and declined to answer 11 formal status inquiries. • <b>Why it matters:</b> Optics and rebranded offices, such as the Super Intelligence Office, obscure fundamental gaps identified by the GAO in AI workforce integration and institutional governance. • <b>What is next:</b> Congressional oversight committees face mounting pressure to condition future defense appropriations on audited operational metrics rather than unmonitored administrative memos.",
+      "linkedInPost": "Institutional governance within the U.S. Department of Defense is undergoing a structural shift toward executive directives that lack published execution frameworks. While the Pentagon publicly emphasizes military AI adoption, critical implementation milestones—including strategic workforce planning highlighted by the Government Accountability Office—remain unfulfilled. <br><br>For defense contractors, technology integrators, and foreign policy analysts, this management style introduces operational friction. The creation of new bodies such as the Autonomous Warfare Command expands administrative architecture while core reviews on recruitment and structural alignment remain undisclosed. Modernization without transparent benchmarks complicates capital allocation and long-term risk assessment.\n\nSource: Defense One\n\nFull analysis: https://blindspotglobal.pages.dev/news/behind-pentagon-ai-mandates-directives-surge-qzot/\n\n#DefenseStrategy #Pentagon #Blindspot",
+      "blueskyPost": "The Pentagon touted 2 million GenAI.mil users, but missed mandatory reports on AI workforce strategy and reform deadlines across dozens of projects. Optics are replacing audited readiness. #Blindspot #Defense",
+      "copies": {
+        "facebook": "Defense Secretary Pete Hegseth entered office promising to streamline defense acquisitions and achieve artificial intelligence dominance. The Department of Defense quickly cited millions of prompts processed by its internal platforms. However, behind the public announcements lies an escalating accounting vacuum across key defense projects. <br><br>According to government audits and internal tracking, critical initiatives—from AI workforce allocation to task force reporting—have repeatedly missed deadlines without releasing public findings. Officials recently declined to answer 11 direct questions regarding stalled reviews. Meanwhile, bureaucratic expansion continues with proposed additions like an Autonomous Warfare Command, contradicting promises of consolidation. <br><br>Can a military apparatus effectively modernize when executive directives replace verifiable metrics and public accountability? #DefensePolicy #PentagonOversight #Blindspot",
+        "telegram": "<b>PENTAGON MASKING AI PROGRESS BEHIND DIRECTIVES WITHOUT METRICS</b> • <b>What happened:</b> Defense Secretary Pete Hegseth launched dozens of reform directives, but the Pentagon has withheld mandatory implementation plans and declined to answer 11 formal status inquiries. • <b>Why it matters:</b> Optics and rebranded offices, such as the Super Intelligence Office, obscure fundamental gaps identified by the GAO in AI workforce integration and institutional governance. • <b>What is next:</b> Congressional oversight committees face mounting pressure to condition future defense appropriations on audited operational metrics rather than unmonitored administrative memos.",
+        "bluesky": "The Pentagon touted 2 million GenAI.mil users, but missed mandatory reports on AI workforce strategy and reform deadlines across dozens of projects. Optics are replacing audited readiness. #Blindspot #Defense",
+        "linkedIn": "Institutional governance within the U.S. Department of Defense is undergoing a structural shift toward executive directives that lack published execution frameworks. While the Pentagon publicly emphasizes military AI adoption, critical implementation milestones—including strategic workforce planning highlighted by the Government Accountability Office—remain unfulfilled. <br><br>For defense contractors, technology integrators, and foreign policy analysts, this management style introduces operational friction. The creation of new bodies such as the Autonomous Warfare Command expands administrative architecture while core reviews on recruitment and structural alignment remain undisclosed. Modernization without transparent benchmarks complicates capital allocation and long-term risk assessment. #DefenseStrategy #Pentagon #Blindspot"
+      },
+      "article": {
+        "slug": "behind-pentagon-ai-mandates-directives-surge-qzot",
+        "title": "Behind the Pentagon AI Mandates: Directives Surge as Public Metrics Disappear",
+        "dek": "Defense Secretary Pete Hegseth pledged sweeping military modernization and absolute transparency. Instead, major directives have dissolved into unreleased reports and unmonitored administrative portals.",
+        "keyFacts": [
+          "Pentagon spokespeople declined to answer 11 specific questions regarding the status of major reform initiatives.",
+          "The Government Accountability Office reported in October that the Department of Defense failed to define responsibilities for AI collaboration or address workforce needs.",
+          "The rebranded Super Intelligence Office cited nearly 2 million users on GenAI.mil but provided no data on time saved or operational utility.",
+          "Mandatory progress reports for the Military Recruitment Task Force and Equal Opportunity office reviews were never made public."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "Nearly a year after Defense Secretary Pete Hegseth released a six-page strategy aiming to establish military artificial intelligence dominance by 2026, the Department of Defense has produced few verifiable indicators of progress. The document urged the elimination of bureaucratic barriers but omitted implementation schedules, milestone definitions, or performance metrics.",
+              "While the department's newly rebranded Super Intelligence Office—formerly the Chief Digital and Artificial Intelligence Office—publicly highlighted nearly 2 million users on its GenAI.mil platform, official channels remained silent regarding actual time saved, error reduction, or combat effectiveness. Furthermore, Pentagon representatives declined to answer 11 direct questions from Defense One concerning the execution status of multiple key directives."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "Upon assuming office, Hegseth committed to overhauling the defense establishment by streamlining procurement, curbing waste, and instilling an updated operational ethos. These goals were pursued through dozens of administrative memos targeting subjects ranging from AI adoption to military grooming standards.",
+              "However, several high-profile initiatives have quietly lapsed into opacity. A review of Equal Opportunity offices ordered in April 2025 with a mandatory 45-day deadline yielded no public findings. Similarly, a Military Recruitment Task Force created in June 2025 with strict 30-, 60-, and 90-day reporting obligations failed to release its conclusions. The Project Patriot Pipeline, announced in June as a centralized workforce framework, currently exists primarily as an online landing page linking to external sites."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "The core discrepancy in current defense management lies in the substitution of public relations milestones for systemic reform. High-visibility branding exercises give the appearance of rapid technological modernization, yet foundational management requirements are systematically overlooked.",
+              "In October, the Government Accountability Office reported that the Department of Defense had failed to define essential responsibilities for AI collaboration or resolve critical workforce deficits. Rather than consolidating administrative oversight, plans for new entities like the Autonomous Warfare Command threaten to expand the bureaucratic footprint, increasing institutional complexity without proving operational returns."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "The primary beneficiary of this management approach is the defense executive leadership, which retains tight narrative control by issuing ambitious policy memos without facing public audit benchmarks or enforcement timelines.",
+              "Conversely, defense oversight mechanisms, independent journalists, and military personnel suffer. The ejection of the independent press corps from internal Pentagon spaces, combined with unanswered media requests, deprives lawmakers and taxpayers of the metrics needed to assess whether billions in defense investments translate into genuine combat readiness."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Attention now shifts to Capitol Hill, where defense oversight committees must decide whether to condition upcoming budget authorizations on verified implementation audits. Observers will also track whether the proposed Autonomous Warfare Command proceeds without formal integration into the broader Unified Command Plan."
+            ]
+          }
+        ],
+        "tags": [
+          "Defense Department",
+          "Pete Hegseth",
+          "Artificial Intelligence",
+          "Pentagon Oversight",
+          "GAO",
+          "Military Reform"
+        ],
+        "sources": [
+          {
+            "name": "Defense One",
+            "title": "The Pentagon has dozens of new projects on its docket. Tracking their progress has often been impossible.",
+            "url": "https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/"
+          }
+        ],
+        "wordCount": 450
+      },
+      "videoScript": {
+        "hook": "The Pentagon claims its new AI platform has 2 million users.",
+        "beats": [
+          "Defense Secretary Pete Hegseth launched dozens of sweeping initiatives targeting military dominance by 2026.",
+          "However officials ignored 11 inquiries regarding missing progress reports and basic workforce plans.",
+          "Here is the catch: flashy office rebrandings are replacing hard audit metrics across defense management."
+        ],
+        "close": "Read our full analysis on military AI oversight at the link in bio."
+      },
+      "status": "pending",
+      "createdAt": "2026-12-24T02:17:45.914Z",
+      "cardImageUrl": "/news-cards/news-l6javbadg-1798078665915.jpg",
+      "reelCoverUrl": "/news-cards/news-l6javbadg-1798078666542-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-l6javbadg-1798078667096-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/behind-pentagon-ai-mandates-directives-surge-qzot/"
+    },
+    "channels": {
+      "facebook": false,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": false,
+      "mastodon": false,
+      "threads": false,
+      "youtube": false
+    },
+    "scheduledFor": "2026-12-24T23:00:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-24T11:07:26.609Z",
+    "igDeferred": true
   }
 ]

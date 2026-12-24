@@ -498,6 +498,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "PENTAGON MASKING AI PROGRESS BEHIND DIRECTIVES WITHOUT METRICS",
+      "normalizedTokens": [
+        "pentagon",
+        "masking",
+        "progress",
+        "behind",
+        "directives",
+        "without",
+        "metrics"
+      ],
+      "date": "2026-12-24T11:07:26.632Z"
+    },
+    {
+      "title": "The Pentagon has dozens of new projects on its docket. Tracking their progress has often been impossible.",
+      "normalizedTokens": [
+        "pentagon",
+        "dozens",
+        "projects",
+        "docket",
+        "tracking",
+        "progress",
+        "often",
+        "impossible"
+      ],
+      "date": "2026-12-24T11:07:26.630Z"
+    },
+    {
       "title": "RUSSIAN INTELLIGENCE LINKED TO DEADLY SERBIAN MUNITIONS EXPLOSION",
       "normalizedTokens": [
         "russian",
@@ -7386,37 +7413,6 @@
         "people"
       ],
       "date": "2026-12-02T05:18:02.309Z"
-    },
-    {
-      "title": "RISING YIELDS AND CRUDE PRICES MASK REIGNITED STAGFLATION RISKS",
-      "normalizedTokens": [
-        "rising",
-        "yields",
-        "crude",
-        "prices",
-        "mask",
-        "reignited",
-        "stagflation",
-        "risks"
-      ],
-      "date": "2026-12-02T03:07:40.491Z"
-    },
-    {
-      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-      "normalizedTokens": [
-        "treasury",
-        "yields",
-        "oil",
-        "prices",
-        "surging",
-        "time",
-        "actually",
-        "signal",
-        "good",
-        "news",
-        "economy"
-      ],
-      "date": "2026-12-02T03:07:40.479Z"
     }
   ]
 }
