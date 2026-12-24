@@ -488,9 +488,37 @@
     "https://www.euronews.com/2026/12/23/bodies-of-four-un-peacekeepers-killed-by-israeli-artillery-in-syria-arrive-in-nepal",
     "https://www.france24.com/es/video/20261223-zelenski-arremete-contra-rusia-por-ataques-contra-ucrania-horas-antes-de-la-tregua-navide%C3%B1a",
     "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-    "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack"
+    "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
+    "https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/"
   ],
   "processedSignatures": [
+    {
+      "title": "PENTAGON MASKING AI PROGRESS BEHIND DIRECTIVES WITHOUT METRICS",
+      "normalizedTokens": [
+        "pentagon",
+        "masking",
+        "progress",
+        "behind",
+        "directives",
+        "without",
+        "metrics"
+      ],
+      "date": "2026-12-24T02:17:47.922Z"
+    },
+    {
+      "title": "The Pentagon has dozens of new projects on its docket. Tracking their progress has often been impossible.",
+      "normalizedTokens": [
+        "pentagon",
+        "dozens",
+        "projects",
+        "docket",
+        "tracking",
+        "progress",
+        "often",
+        "impossible"
+      ],
+      "date": "2026-12-24T02:17:47.920Z"
+    },
     {
       "title": "FIDELITY BREACH EXPOSES CUSTOMER DATA AS AI CYBERATTACKS SURGE",
       "normalizedTokens": [
@@ -7388,34 +7416,6 @@
         "congress"
       ],
       "date": "2026-12-01T12:21:26.416Z"
-    },
-    {
-      "title": "NVIDIA AI DOMINANCE HITS TURBULENCE AMID GOVERNANCE AND GEOPOLITICAL SHOCKS",
-      "normalizedTokens": [
-        "nvidia",
-        "dominance",
-        "hits",
-        "turbulence",
-        "governance",
-        "geopolitical",
-        "shocks"
-      ],
-      "date": "2026-12-01T11:16:21.408Z"
-    },
-    {
-      "title": "How gaming chip maker Nvidia became an AI giant worth trillions – in charts",
-      "normalizedTokens": [
-        "gaming",
-        "chip",
-        "maker",
-        "nvidia",
-        "became",
-        "giant",
-        "worth",
-        "trillions",
-        "charts"
-      ],
-      "date": "2026-12-01T11:16:21.406Z"
     }
   ]
 }
