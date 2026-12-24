@@ -490,9 +490,37 @@
     "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
     "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
     "https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/",
-    "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+    "https://www.japantimes.co.jp/news/2026/12/24/world/society/trump-invade-cuba-military/"
   ],
   "processedSignatures": [
+    {
+      "title": "CUBA MILITARY RESISTANCE LIKELY DESPITE SEVERE DECREASE",
+      "normalizedTokens": [
+        "cuba",
+        "military",
+        "resistance",
+        "likely",
+        "despite",
+        "severe",
+        "decrease"
+      ],
+      "date": "2026-12-24T05:01:56.556Z"
+    },
+    {
+      "title": "Cuba’s limited military still likely to resist in the event of a U.S. invasion",
+      "normalizedTokens": [
+        "cuba",
+        "limited",
+        "military",
+        "still",
+        "likely",
+        "resist",
+        "event",
+        "invasion"
+      ],
+      "date": "2026-12-24T05:01:56.553Z"
+    },
     {
       "title": "WINTER STORM CRIPPLES US INFRASTRUCTURE ON PEAK TRAVEL DAY",
       "normalizedTokens": [
@@ -7385,37 +7413,6 @@
         "history"
       ],
       "date": "2026-12-02T00:14:14.313Z"
-    },
-    {
-      "title": "NVIDIA CEO DENIES SHARING SECRETS WITH SUSPECTED CHINESE SPY",
-      "normalizedTokens": [
-        "nvidia",
-        "ceo",
-        "denies",
-        "sharing",
-        "secrets",
-        "suspected",
-        "chinese",
-        "spy"
-      ],
-      "date": "2026-12-01T23:05:14.437Z"
-    },
-    {
-      "title": "Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense",
-      "normalizedTokens": [
-        "nvidia",
-        "huang",
-        "denies",
-        "sharing",
-        "secrets",
-        "suspected",
-        "china",
-        "spy",
-        "trump",
-        "comes",
-        "defense"
-      ],
-      "date": "2026-12-01T23:05:14.434Z"
     }
   ]
 }

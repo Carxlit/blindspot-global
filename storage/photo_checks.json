@@ -1,9 +1,4 @@
 {
-  "934cc2a2a8c1b786:n20co1cfa": {
-    "relevant": true,
-    "reason": "The image shows delegates standing at a podium in front of a backdrop reading Abu Dhabi Peace Talks, directly representing the headline's subject.",
-    "at": "2026-11-11T17:17:04.570Z"
-  },
   "8da081597e1db1db:4ew50nm6i": {
     "relevant": false,
     "reason": "The photo shows Federal Reserve Chairman Jerome Powell, not US Treasury Secretary Scott Bessent.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image visually captures people struggling through severe blizzard conditions, directly illustrating the winter storm impacting travel.",
     "at": "2026-12-24T03:28:52.425Z"
+  },
+  "2cd55008bfbaedbc:6wv78ktej": {
+    "relevant": true,
+    "reason": "The image depicts an older civilian training with a rifle alongside a military figure in Cuba, illustrating potential guerrilla resistance and militia involvement.",
+    "at": "2026-12-24T05:01:52.341Z"
   }
 }
