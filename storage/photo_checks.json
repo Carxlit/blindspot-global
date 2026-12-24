@@ -1,9 +1,4 @@
 {
-  "e680bf3cd600132a:n20co1cfa": {
-    "relevant": false,
-    "reason": "The image shows Jared Kushner, an American businessman and political figure, speaking at a podium, not Russian or Ukrainian negotiators.",
-    "at": "2026-11-11T17:16:45.972Z"
-  },
   "934cc2a2a8c1b786:n20co1cfa": {
     "relevant": true,
     "reason": "The image shows delegates standing at a podium in front of a backdrop reading Abu Dhabi Peace Talks, directly representing the headline's subject.",
@@ -2498,5 +2493,10 @@
     "relevant": false,
     "reason": "The image appears to be an AI-generated or conceptual illustration featuring an Anthropic dashboard, a legal-looking injunction, and the Pentagon in the background, rather than an",
     "at": "2026-12-24T02:17:44.460Z"
+  },
+  "5fcf5180fc7d9f49:1apu2vgz3": {
+    "relevant": true,
+    "reason": "The image visually captures people struggling through severe blizzard conditions, directly illustrating the winter storm impacting travel.",
+    "at": "2026-12-24T03:28:52.425Z"
   }
 }

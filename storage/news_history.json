@@ -489,9 +489,37 @@
     "https://www.france24.com/es/video/20261223-zelenski-arremete-contra-rusia-por-ataques-contra-ucrania-horas-antes-de-la-tregua-navide%C3%B1a",
     "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
     "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack",
-    "https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/"
+    "https://www.defenseone.com/policy/2026/12/pentagon-has-dozens-new-projects-its-docket-tracking-their-progress-has-often-been-impossible/417970/",
+    "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "WINTER STORM CRIPPLES US INFRASTRUCTURE ON PEAK TRAVEL DAY",
+      "normalizedTokens": [
+        "winter",
+        "storm",
+        "cripples",
+        "infrastructure",
+        "peak",
+        "travel",
+        "day"
+      ],
+      "date": "2026-12-24T03:28:57.203Z"
+    },
+    {
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "normalizedTokens": [
+        "severe",
+        "weather",
+        "sweeps",
+        "across",
+        "busiest",
+        "travel",
+        "day",
+        "christmas"
+      ],
+      "date": "2026-12-24T03:28:57.201Z"
+    },
     {
       "title": "PENTAGON MASKING AI PROGRESS BEHIND DIRECTIVES WITHOUT METRICS",
       "normalizedTokens": [
@@ -7388,34 +7416,6 @@
         "defense"
       ],
       "date": "2026-12-01T23:05:14.434Z"
-    },
-    {
-      "title": "NVIDIA CEO FACES CONGRESS OVER ALLEGED CHINESE CHIP LEAKS",
-      "normalizedTokens": [
-        "nvidia",
-        "ceo",
-        "faces",
-        "congress",
-        "alleged",
-        "chinese",
-        "chip",
-        "leaks"
-      ],
-      "date": "2026-12-01T12:21:26.418Z"
-    },
-    {
-      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-      "normalizedTokens": [
-        "three",
-        "questions",
-        "facing",
-        "nvidia",
-        "jensen",
-        "huang",
-        "appears",
-        "congress"
-      ],
-      "date": "2026-12-01T12:21:26.416Z"
     }
   ]
 }
