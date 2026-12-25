@@ -498,9 +498,38 @@
     "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
     "https://www.clarin.com/mundo/estudio-estimo-estremecedor-numero-muertos-dejo-doble-terremoto-junio-venezuela_0_UBeZuE8kMU.html",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5"
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "CATACLYSMIC FLOODS KILL 115 IN KINSHASA URBAN CRISIS",
+      "normalizedTokens": [
+        "cataclysmic",
+        "floods",
+        "kill",
+        "115",
+        "kinshasa",
+        "urban",
+        "crisis"
+      ],
+      "date": "2026-12-25T02:02:28.507Z"
+    },
+    {
+      "title": "At least 115 people killed in Congo during days of flooding in the capital Kinshasa",
+      "normalizedTokens": [
+        "least",
+        "115",
+        "people",
+        "killed",
+        "congo",
+        "days",
+        "flooding",
+        "capital",
+        "kinshasa"
+      ],
+      "date": "2026-12-25T02:02:28.497Z"
+    },
     {
       "title": "TRUMP TO SIGN SWEEPING BILL RESTRICTING CHINA AI CHIPS",
       "normalizedTokens": [
@@ -7392,29 +7421,6 @@
         "economy"
       ],
       "date": "2026-12-02T12:24:26.373Z"
-    },
-    {
-      "title": "AUTOMOTIVE CYBERSECURITY WEAKNESSES THREATEN VEHICLE CONTROL INFRASTRUCTURE",
-      "normalizedTokens": [
-        "automotive",
-        "cybersecurity",
-        "weaknesses",
-        "threaten",
-        "vehicle",
-        "control",
-        "infrastructure"
-      ],
-      "date": "2026-12-02T11:11:25.251Z"
-    },
-    {
-      "title": "Could hackers take control of your car?",
-      "normalizedTokens": [
-        "hackers",
-        "take",
-        "control",
-        "car"
-      ],
-      "date": "2026-12-02T11:11:25.249Z"
     }
   ]
 }

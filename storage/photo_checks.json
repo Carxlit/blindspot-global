@@ -1,9 +1,4 @@
 {
-  "28b38a6b899f25cf:w9dbt8oq7": {
-    "relevant": true,
-    "reason": "The image depicts a Russian soldier in a war zone, directly connecting to the context of the war casualties and military toll discussed in the story.",
-    "at": "2026-11-12T05:01:23.663Z"
-  },
   "7926a0d92afcd52d:o4fhls9ab": {
     "relevant": true,
     "reason": "The image shows civil defense workers inspecting the heavily damaged interior of a building, matching the reported airstrike on the Nasser Hospital surgical and intensive care unit",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows Donald Trump and Xi Jinping together, directly illustrating US-China relations and policy tensions mentioned in the headline about AI chips.",
     "at": "2026-12-25T01:00:48.854Z"
+  },
+  "464ba31504d96a10:e8xopestm": {
+    "relevant": true,
+    "reason": "The image clearly depicts the catastrophic flood damage, mudslides, and destroyed residential structures in an urban setting consistent with the Kinshasa floods.",
+    "at": "2026-12-25T02:02:25.449Z"
   }
 }
