@@ -500,9 +500,39 @@
     "https://www.clarin.com/mundo/estudio-estimo-estremecedor-numero-muertos-dejo-doble-terremoto-junio-venezuela_0_UBeZuE8kMU.html",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
-    "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+    "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZG5BcHdzekFhTzJGbmQ1WVVOb2lGdzlabUZwUTI4R0hSQjJlM2NOdmVtd2psVk1JbjdQZEdZU01MR1JqUDV4NWN0c2NZWFd6MDQxS2JfODBJTGN0bVhKTjR4VkplZWlnblVPZVFwRDd4dE1nOGNleTd1SzJDMnF3MVBaVGtKd2w4M3Fnaw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "NORTH CAROLINA OFFICER SHOOTING LEAVES SUSPECT DEAD ON HOLIDAY",
+      "normalizedTokens": [
+        "north",
+        "carolina",
+        "officer",
+        "shooting",
+        "leaves",
+        "suspect",
+        "dead",
+        "holiday"
+      ],
+      "date": "2026-12-25T06:16:53.828Z"
+    },
+    {
+      "title": "Suspect found dead after police sergeant shot at a home in North Carolina",
+      "normalizedTokens": [
+        "suspect",
+        "found",
+        "dead",
+        "police",
+        "sergeant",
+        "shot",
+        "home",
+        "north",
+        "carolina"
+      ],
+      "date": "2026-12-25T06:16:53.822Z"
+    },
     {
       "title": "MICROSOFT ADVISES WORKAROUNDS FOR UNPATCHED WINDOWS SMB FLAW",
       "normalizedTokens": [
@@ -7388,35 +7418,6 @@
         "gaza"
       ],
       "date": "2026-12-03T00:10:01.332Z"
-    },
-    {
-      "title": "SECOND EPSTEIN TRANSPARENCY BILL HEADS TO TRUMP AFTER SENATE VOTE",
-      "normalizedTokens": [
-        "second",
-        "epstein",
-        "transparency",
-        "bill",
-        "heads",
-        "trump",
-        "senate",
-        "vote"
-      ],
-      "date": "2026-12-02T23:04:10.541Z"
-    },
-    {
-      "title": "Second Epstein transparency bill heads to Trump after a unanimous Senate vote",
-      "normalizedTokens": [
-        "second",
-        "epstein",
-        "transparency",
-        "bill",
-        "heads",
-        "trump",
-        "unanimous",
-        "senate",
-        "vote"
-      ],
-      "date": "2026-12-02T23:04:10.538Z"
     }
   ]
 }
