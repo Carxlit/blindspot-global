@@ -501,9 +501,37 @@
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
     "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZG5BcHdzekFhTzJGbmQ1WVVOb2lGdzlabUZwUTI4R0hSQjJlM2NOdmVtd2psVk1JbjdQZEdZU01MR1JqUDV4NWN0c2NZWFd6MDQxS2JfODBJTGN0bVhKTjR4VkplZWlnblVPZVFwRDd4dE1nOGNleTd1SzJDMnF3MVBaVGtKd2w4M3Fnaw?oc=5"
+    "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZG5BcHdzekFhTzJGbmQ1WVVOb2lGdzlabUZwUTI4R0hSQjJlM2NOdmVtd2psVk1JbjdQZEdZU01MR1JqUDV4NWN0c2NZWFd6MDQxS2JfODBJTGN0bVhKTjR4VkplZWlnblVPZVFwRDd4dE1nOGNleTd1SzJDMnF3MVBaVGtKd2w4M3Fnaw?oc=5",
+    "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "UPDATE: PERU LANDSLIDE DEATH TOLL REACHES 64 AMID EL NINO",
+      "normalizedTokens": [
+        "update",
+        "peru",
+        "landslide",
+        "death",
+        "toll",
+        "reaches",
+        "nino"
+      ],
+      "date": "2026-12-25T07:31:56.301Z"
+    },
+    {
+      "title": "Peru landslide death toll climbs to 64 as rescue operations continue",
+      "normalizedTokens": [
+        "peru",
+        "landslide",
+        "death",
+        "toll",
+        "climbs",
+        "rescue",
+        "operations",
+        "continue"
+      ],
+      "date": "2026-12-25T07:31:56.299Z"
+    },
     {
       "title": "NORTH CAROLINA OFFICER SHOOTING LEAVES SUSPECT DEAD ON HOLIDAY",
       "normalizedTokens": [
@@ -7390,34 +7418,6 @@
         "storm"
       ],
       "date": "2026-12-03T01:13:34.318Z"
-    },
-    {
-      "title": "HEAVY RAIN FLOODS GAZA TENTS AND WAR BATTTERED HOSPITALS",
-      "normalizedTokens": [
-        "heavy",
-        "rain",
-        "floods",
-        "gaza",
-        "tents",
-        "war",
-        "batttered",
-        "hospitals"
-      ],
-      "date": "2026-12-03T00:10:01.334Z"
-    },
-    {
-      "title": "Heavy rain floods tents, hospitals in war-battered Gaza",
-      "normalizedTokens": [
-        "heavy",
-        "rain",
-        "floods",
-        "tents",
-        "hospitals",
-        "war",
-        "battered",
-        "gaza"
-      ],
-      "date": "2026-12-03T00:10:01.332Z"
     }
   ]
 }

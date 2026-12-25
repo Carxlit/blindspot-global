@@ -1,9 +1,4 @@
 {
-  "99f5e8302a07e9cc:uxfjtoooq": {
-    "relevant": true,
-    "reason": "The image features France 24 correspondent Jorge Hurtado reporting from Mexico City on the news regarding Nadia Beller receiving asylum.",
-    "at": "2026-11-12T05:46:34.083Z"
-  },
   "4da3a70e394e51b5:kehrciwhm": {
     "relevant": true,
     "reason": "The image depicts a grizzly bear in its natural habitat, directly representing the main subject of the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows police vehicles, an ambulance, and police tape, which visually represents an active law enforcement and emergency response scene related to the reported officer-inv",
     "at": "2026-12-25T06:16:50.030Z"
+  },
+  "03d98cfcb1487e6e:szjtygelu": {
+    "relevant": true,
+    "reason": "The image clearly shows a bus trapped in a massive landslide, directly illustrating the Peru landslide news story.",
+    "at": "2026-12-25T07:31:52.115Z"
   }
 }
