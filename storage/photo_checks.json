@@ -1,9 +1,4 @@
 {
-  "ad8be685a0e54b28:vizfwult7": {
-    "relevant": true,
-    "reason": "The image shows German military missile hardware and German personnel, directly relating to Germany's missile strategy and defense capabilities.",
-    "at": "2026-11-11T22:38:13.910Z"
-  },
   "4ad5d1d99f3b86b2:zbdmlv50s": {
     "relevant": true,
     "reason": "The image shows Scott Colom, the subject of the headline who won the Mississippi Senate seat.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows Meta smart glasses (Ray-Ban Meta), which are the central object of the news story about the Dutch sales ban.",
     "at": "2026-12-24T23:04:16.127Z"
+  },
+  "806aa434c2081bee:64momwwcq": {
+    "relevant": true,
+    "reason": "The image shows widespread structural destruction and rubble in a coastal urban area in Venezuela, fittingly illustrating the devastating impact and heavy casualties of a major ear",
+    "at": "2026-12-25T00:02:24.349Z"
   }
 }

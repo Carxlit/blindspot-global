@@ -24608,5 +24608,124 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-24T23:04:18.728Z"
+  },
+  {
+    "id": "queue-1798156948664-yepsk",
+    "news": {
+      "id": "64momwwcq",
+      "originalUrl": "https://www.clarin.com/mundo/estudio-estimo-estremecedor-numero-muertos-dejo-doble-terremoto-junio-venezuela_0_UBeZuE8kMU.html",
+      "originalTitle": "Un estudio estimó el estremecedor número de muertos que dejó el doble terremoto de junio en Venezuela",
+      "sourceName": "Clarín",
+      "category": "POWER & SOCIETY",
+      "urgencyScore": 85,
+      "headline": "STUDY ESTIMATES VENEZUELA EARTHQUAKE DEATH TOLL FAR EXCEEDS OFFICIAL DATA",
+      "subHeadline": "An independent analysis calculates 34,800 fatalities following the June double earthquake, contrasting sharply with the government's count.",
+      "blindSpotAngle": "The vast discrepancy between independent modeling and official figures highlights the systemic collapse of institutional transparency and data verification in crisis zones. Beyond the immediate tragedy, the information vacuum prevents accurate resource allocation and conceals underlying structural failures in urban infrastructure.",
+      "facebookPost": "An independent study published by the Venezuelan consultancy Anova estimates that 34,800 people died in the double earthquake of June 24, a figure five times higher than the 6,509 deaths reported by the interim government led by Delcy Rodríguez.\n\nWhile official reports omitted missing persons and relied on limited municipal tallies, the independent assessment used 5,000 statistical simulations, satellite imagery, and field studies of over 1,000 collapsed buildings in La Guaira and northern Venezuela. This massive divergence exposes the profound institutional opacidad surrounding disaster management and public data.\n\nHow can international relief efforts operate effectively when baseline mortality figures diverge by tens of thousands of lives?\n\nSource: Clarín\n\n#PowerAndSociety #Venezuela #Blindspot",
+      "telegramPost": "<b>VENEZUELA EARTHQUAKE TOLL DISCREPANCY</b>\n\n• <b>What happened:</b> A study by consultancy Anova estimated 34,800 deaths from the June 24 double earthquake in northern Venezuela, compared to the government's official figure of 6,509.\n• <b>Why it matters:</b> The massive gap exposes deep state opacity, as official tallies failed to account for missing persons and relied on incomplete local data.\n• <b>What is next:</b> International organizations and academic models will increasingly bypass official state figures to assess crisis zones and coordinate humanitarian interventions.",
+      "linkedInPost": "Discrepancies between state reporting and independent crisis modeling reveal significant institutional vulnerabilities in high-risk zones. Recent analysis of the June 24 double earthquake in northern Venezuela highlights a stark divergence: while the interim government reported 6,509 deaths, an independent study by Anova utilizing 5,000 probabilistic simulations and field data estimates 34,800 fatalities.\n\nFor institutional stakeholders, insurers, and risk analysts, operating in environments characterized by extreme data opacities requires deploying independent verification frameworks rather than relying on municipal or state baselines.\n\nSource: Clarín\n\n#PowerAndSociety #CrisisManagement #Blindspot",
+      "blueskyPost": "An independent study estimates 34,800 deaths from Venezuela's June double earthquake, five times the official government toll of 6,509. Institutional opacity continues to obscure crisis data. #PowerAndSociety #Blindspot",
+      "copies": {
+        "facebook": "An independent study published by the Venezuelan consultancy Anova estimates that 34,800 people died in the double earthquake of June 24, a figure five times higher than the 6,509 deaths reported by the interim government led by Delcy Rodríguez.\n\nWhile official reports omitted missing persons and relied on limited municipal tallies, the independent assessment used 5,000 statistical simulations, satellite imagery, and field studies of over 1,000 collapsed buildings in La Guaira and northern Venezuela. This massive divergence exposes the profound institutional opacidad surrounding disaster management and public data.\n\nHow can international relief efforts operate effectively when baseline mortality figures diverge by tens of thousands of lives?\n\n#PowerAndSociety #Venezuela #Blindspot",
+        "telegram": "<b>VENEZUELA EARTHQUAKE TOLL DISCREPANCY</b>\n\n• <b>What happened:</b> A study by consultancy Anova estimated 34,800 deaths from the June 24 double earthquake in northern Venezuela, compared to the government's official figure of 6,509.\n• <b>Why it matters:</b> The massive gap exposes deep state opacity, as official tallies failed to account for missing persons and relied on incomplete local data.\n• <b>What is next:</b> International organizations and academic models will increasingly bypass official state figures to assess crisis zones and coordinate humanitarian interventions.",
+        "bluesky": "An independent study estimates 34,800 deaths from Venezuela's June double earthquake, five times the official government toll of 6,509. Institutional opacity continues to obscure crisis data. #PowerAndSociety #Blindspot",
+        "linkedIn": "Discrepancies between state reporting and independent crisis modeling reveal significant institutional vulnerabilities in high-risk zones. Recent analysis of the June 24 double earthquake in northern Venezuela highlights a stark divergence: while the interim government reported 6,509 deaths, an independent study by Anova utilizing 5,000 probabilistic simulations and field data estimates 34,800 fatalities.\n\nFor institutional stakeholders, insurers, and risk analysts, operating in environments characterized by extreme data opacities requires deploying independent verification frameworks rather than relying on municipal or state baselines.\n\n#PowerAndSociety #CrisisManagement #Blindspot"
+      },
+      "article": {
+        "slug": "independent-study-estimates-massive-death-toll-o6w0",
+        "title": "Independent study estimates massive death toll in Venezuela earthquake as official figures face scrutiny",
+        "dek": "An independent analysis calculates nearly 35,000 fatalities from the June double earthquake, starkly contradicting official government figures.",
+        "keyFacts": [
+          "34,800 estimated deaths according to the Anova consultancy study",
+          "6,509 deaths reported in the final official balance by the interim government of Delcy Rodríguez",
+          "Two consecutive earthquakes of magnitude 7,2 and 7,5 struck northern Venezuela on June 24",
+          "At least 1,000 affected buildings were studied in the field to feed the probabilistic model"
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "A study published by the Venezuelan consultancy Anova estimates that 34,800 people died during the double earthquake on June 24, a figure roughly five times higher than the latest report issued by the government. Two consecutive earthquakes measuring magnitudes 7,2 and 7,5 struck northern Venezuela on that day, heavily impacting La Guaira, a coastal city neighboring Caracas where numerous structures collapsed within seconds, according to reports by Clarín.",
+              "The interim government of Delcy Rodríguez released its final balance on August 24, placing the official death toll at 6,509. Official reports did not include a comprehensive count of missing persons, though supplementary municipal estimations could have brought official figures closer to 10,000 dead."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The immediate aftermath of the disaster saw widespread infrastructural devastation, particularly in La Guaira, where high-density buildings failed under the seismic shock. Thousands of residents perished beneath rubble during the initial tremors.",
+              "In the months following the catastrophe, persistent information gaps created significant variance in casualty assessments. International bodies, academic institutions, and state agencies produced widely divergent estimates due to limited access and a lack of unified reporting mechanisms."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "According to Blindspot's analysis, the profound divergence between official metrics and independent modeling reflects a structural failure of transparency that extends well beyond natural disasters. When state institutions restrict access and fail to account for missing populations, crisis governance effectively breaks down.",
+              "The reliance on probabilistic simulations by private entities highlights how civil society and independent researchers must step in to reconstruct basic public facts, substituting for non-functional state information architecture."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Independent researchers and consultancies gain methodological authority by deploying advanced analytical frameworks, such as Anova's 5,000 simulation runs and satellite footprint analysis of urban populations.",
+              "Conversely, the government's credibility regarding crisis management suffers further damage, while local populations bear the long-term cost of uncounted victims and delayed reconstruction planning."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Observers will monitor whether international agencies adjust their humanitarian aid distribution and rebuilding frameworks to account for independent mortality estimates rather than official tallies.",
+              "Future municipal assessments and academic audits will likely test the durability of official figures as more satellite and field data emerges from affected areas."
+            ]
+          }
+        ],
+        "tags": [
+          "Venezuela",
+          "Earthquake",
+          "Data Transparency",
+          "Crisis Management",
+          "Power"
+        ],
+        "sources": [
+          {
+            "name": "Clarín",
+            "title": "Independent study estimates massive death toll in Venezuela earthquake as official figures face scrutiny",
+            "url": "https://www.clarin.com/mundo/estudio-estimo-estremecedor-numero-muertos-dejo-doble-terremoto-junio-venezuela_0_UBeZuE8kMU.html"
+          }
+        ],
+        "wordCount": 366
+      },
+      "videoScript": {
+        "hook": "An independent study reveals 34,800 people died in Venezuela's June earthquake.",
+        "beats": [
+          "That figure is five times higher than the official government report of 6,509 deaths.",
+          "Researchers ran 5,000 simulations and surveyed over 1,000 collapsed buildings in La Guaira.",
+          "The massive gap exposes a systemic information vacuum in state crisis management."
+        ],
+        "close": "Read the full analysis at the link in our bio."
+      },
+      "rawImageUrl": "https://www.clarin.com/img/2026/10/01/7PT7kjCiM_1200x630__1.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-25T00:02:25.852Z",
+      "cardImageUrl": "/news-cards/news-64momwwcq-1798156945852.jpg",
+      "reelCoverUrl": "/news-cards/news-64momwwcq-1798156946698-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-64momwwcq-1798156947386-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/independent-study-estimates-massive-death-toll-o6w0/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-25T01:59:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-25T00:02:28.664Z"
   }
 ]

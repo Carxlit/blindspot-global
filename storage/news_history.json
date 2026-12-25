@@ -496,9 +496,42 @@
     "https://www.euronews.com/video/2026/12/23/ukraine-firefighters-battle-blaze-at-icrc-offices-in-kyiv-after-russian-attack",
     "https://elpais.com/internacional/2026-12-24/explosion-en-la-fabrica-de-tnt-en-serbia-que-se-sabe-hasta-ahora.html",
     "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "https://www.clarin.com/mundo/estudio-estimo-estremecedor-numero-muertos-dejo-doble-terremoto-junio-venezuela_0_UBeZuE8kMU.html"
   ],
   "processedSignatures": [
+    {
+      "title": "STUDY ESTIMATES VENEZUELA EARTHQUAKE DEATH TOLL FAR EXCEEDS OFFICIAL DATA",
+      "normalizedTokens": [
+        "study",
+        "estimates",
+        "venezuela",
+        "earthquake",
+        "death",
+        "toll",
+        "far",
+        "exceeds",
+        "official",
+        "data"
+      ],
+      "date": "2026-12-25T00:02:28.678Z"
+    },
+    {
+      "title": "Un estudio estimó el estremecedor número de muertos que dejó el doble terremoto de junio en Venezuela",
+      "normalizedTokens": [
+        "estudio",
+        "estimo",
+        "estremecedor",
+        "numero",
+        "muertos",
+        "dejo",
+        "doble",
+        "terremoto",
+        "junio",
+        "venezuela"
+      ],
+      "date": "2026-12-25T00:02:28.676Z"
+    },
     {
       "title": "DUTCH COURT BANS META SMART GLASSES OVER PRIVACY",
       "normalizedTokens": [
@@ -7380,34 +7413,6 @@
         "nigeria"
       ],
       "date": "2026-12-02T06:32:05.349Z"
-    },
-    {
-      "title": "UPDATE: WARREN BUFFETT DIES AT AGE NINETY SIX",
-      "normalizedTokens": [
-        "update",
-        "warren",
-        "buffett",
-        "dies",
-        "age",
-        "ninety",
-        "six"
-      ],
-      "date": "2026-12-02T06:16:44.332Z"
-    },
-    {
-      "title": "Warren Buffett, legendary investor and former Berkshire Hathaway CEO, dies at 96",
-      "normalizedTokens": [
-        "warren",
-        "buffett",
-        "legendary",
-        "investor",
-        "former",
-        "berkshire",
-        "hathaway",
-        "ceo",
-        "dies"
-      ],
-      "date": "2026-12-02T06:16:44.330Z"
     }
   ]
 }
