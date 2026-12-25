@@ -1,9 +1,4 @@
 {
-  "69dceb29300986b3:m0zdi8gqa": {
-    "relevant": true,
-    "reason": "The image depicts the resort building that was expropriated and is the central subject of the court ruling.",
-    "at": "2026-11-12T11:21:18.228Z"
-  },
   "3ba8ed5c4389a872:30ft744m6": {
     "relevant": true,
     "reason": "The image shows Nvidia CEO Jensen Huang, who is the central figure named in the context regarding reports of his potential ouster.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows bereaved women mourning amidst unremoved rubble, directly illustrating the aftermath of the earthquake and the failure of state infrastructure mentioned in the head",
     "at": "2026-12-25T09:17:02.555Z"
+  },
+  "80a6703db056c1fa:r2nmi8l99": {
+    "relevant": true,
+    "reason": "The image shows soldiers carrying a coffin draped in an Israeli flag, which appropriately illustrates a news story about a fallen Israeli soldier.",
+    "at": "2026-12-25T11:23:35.657Z"
   }
 }

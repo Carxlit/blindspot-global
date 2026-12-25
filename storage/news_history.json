@@ -503,9 +503,39 @@
     "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZG5BcHdzekFhTzJGbmQ1WVVOb2lGdzlabUZwUTI4R0hSQjJlM2NOdmVtd2psVk1JbjdQZEdZU01MR1JqUDV4NWN0c2NZWFd6MDQxS2JfODBJTGN0bVhKTjR4VkplZWlnblVPZVFwRDd4dE1nOGNleTd1SzJDMnF3MVBaVGtKd2w4M3Fnaw?oc=5",
     "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
-    "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ"
+    "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
+    "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "ISRAEL ARMY PROBE CONFIRMS AIRSTRIKE KILLED CAPTIVE SOLDIER",
+      "normalizedTokens": [
+        "israel",
+        "army",
+        "probe",
+        "confirms",
+        "airstrike",
+        "killed",
+        "captive",
+        "soldier"
+      ],
+      "date": "2026-12-25T11:23:40.320Z"
+    },
+    {
+      "title": "Israel finds its military most likely killed captive soldier in Gaza",
+      "normalizedTokens": [
+        "israel",
+        "finds",
+        "military",
+        "most",
+        "likely",
+        "killed",
+        "captive",
+        "soldier",
+        "gaza"
+      ],
+      "date": "2026-12-25T11:23:40.318Z"
+    },
     {
       "title": "CATACLYSMIC FLOODS KILL 115 IN KINSHASA URBAN CRISIS",
       "normalizedTokens": [
@@ -7399,33 +7429,6 @@
         "say"
       ],
       "date": "2026-12-03T05:01:50.071Z"
-    },
-    {
-      "title": "RUBIO WARNS UKRAINE WAR RISKS WIDER GEOPOLITICAL SPILLOVER",
-      "normalizedTokens": [
-        "rubio",
-        "warns",
-        "ukraine",
-        "war",
-        "risks",
-        "wider",
-        "geopolitical",
-        "spillover"
-      ],
-      "date": "2026-12-03T03:05:52.107Z"
-    },
-    {
-      "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
-      "normalizedTokens": [
-        "rubio",
-        "warns",
-        "ukraine",
-        "war",
-        "spread",
-        "nato",
-        "drawn"
-      ],
-      "date": "2026-12-03T03:05:52.105Z"
     }
   ]
 }
