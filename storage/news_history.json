@@ -508,6 +508,32 @@
   ],
   "processedSignatures": [
     {
+      "title": "MICROSOFT ADVISES WORKAROUNDS FOR UNPATCHED WINDOWS SMB FLAW",
+      "normalizedTokens": [
+        "microsoft",
+        "advises",
+        "workarounds",
+        "unpatched",
+        "windows",
+        "smb",
+        "flaw"
+      ],
+      "date": "2026-12-25T12:13:28.497Z"
+    },
+    {
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "normalizedTokens": [
+        "microsoft",
+        "shares",
+        "mitigations",
+        "unpatched",
+        "windows",
+        "smb",
+        "flaw"
+      ],
+      "date": "2026-12-25T12:13:28.494Z"
+    },
+    {
       "title": "ISRAEL ARMY PROBE CONFIRMS AIRSTRIKE KILLED CAPTIVE SOLDIER",
       "normalizedTokens": [
         "israel",
@@ -7400,35 +7426,6 @@
         "region"
       ],
       "date": "2026-12-03T06:17:23.238Z"
-    },
-    {
-      "title": "GERMAN EMBASSY DAMAGED AS RUSSIAN STRIKES KILL 25",
-      "normalizedTokens": [
-        "german",
-        "embassy",
-        "damaged",
-        "russian",
-        "strikes",
-        "kill"
-      ],
-      "date": "2026-12-03T05:01:50.073Z"
-    },
-    {
-      "title": "German embassy in Kyiv damaged as 25 killed in Russian attacks across Ukraine, officials say",
-      "normalizedTokens": [
-        "german",
-        "embassy",
-        "kyiv",
-        "damaged",
-        "killed",
-        "russian",
-        "attacks",
-        "across",
-        "ukraine",
-        "officials",
-        "say"
-      ],
-      "date": "2026-12-03T05:01:50.071Z"
     }
   ]
 }
