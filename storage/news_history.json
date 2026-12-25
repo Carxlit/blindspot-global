@@ -502,9 +502,40 @@
     "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
     "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZG5BcHdzekFhTzJGbmQ1WVVOb2lGdzlabUZwUTI4R0hSQjJlM2NOdmVtd2psVk1JbjdQZEdZU01MR1JqUDV4NWN0c2NZWFd6MDQxS2JfODBJTGN0bVhKTjR4VkplZWlnblVPZVFwRDd4dE1nOGNleTd1SzJDMnF3MVBaVGtKd2w4M3Fnaw?oc=5",
-    "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
+    "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ"
   ],
   "processedSignatures": [
+    {
+      "title": "VENEZUELAN EARTHQUAKE MEMORIAL HIGHLIGHTS DEEPENING STATE INFRASTRUCTURE FAILURE",
+      "normalizedTokens": [
+        "venezuelan",
+        "earthquake",
+        "memorial",
+        "highlights",
+        "deepening",
+        "state",
+        "infrastructure",
+        "failure"
+      ],
+      "date": "2026-12-25T09:17:05.333Z"
+    },
+    {
+      "title": "Candles and white balloons among the rubble: Venezuelans mourn earthquake victims at Christmas",
+      "normalizedTokens": [
+        "candles",
+        "white",
+        "balloons",
+        "among",
+        "rubble",
+        "venezuelans",
+        "mourn",
+        "earthquake",
+        "victims",
+        "christmas"
+      ],
+      "date": "2026-12-25T09:17:05.332Z"
+    },
     {
       "title": "UPDATE: PERU LANDSLIDE DEATH TOLL REACHES 64 AMID EL NINO",
       "normalizedTokens": [
@@ -7394,30 +7425,6 @@
         "side"
       ],
       "date": "2026-12-03T02:02:40.352Z"
-    },
-    {
-      "title": "AI-GENERATED FLOOD VIDEOS EXPOSE VULNERABILITY IN CRISIS REPORTING",
-      "normalizedTokens": [
-        "generated",
-        "flood",
-        "videos",
-        "expose",
-        "vulnerability",
-        "crisis",
-        "reporting"
-      ],
-      "date": "2026-12-03T01:13:34.319Z"
-    },
-    {
-      "title": "What video is real and what's fake from California storm?",
-      "normalizedTokens": [
-        "video",
-        "real",
-        "fake",
-        "california",
-        "storm"
-      ],
-      "date": "2026-12-03T01:13:34.318Z"
     }
   ]
 }

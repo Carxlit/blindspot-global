@@ -1,5 +1,92 @@
 [
   {
+    "slug": "six-months-after-devastating-earthquakes-venezuela-fvao",
+    "path": "news/six-months-after-devastating-earthquakes-venezuela-fvao/",
+    "title": "Six Months After Devastating Earthquakes Venezuela Stalled Recovery Leaves Rubble and Grief",
+    "headline": "VENEZUELAN EARTHQUAKE MEMORIAL HIGHLIGHTS DEEPENING STATE INFRASTRUCTURE FAILURE",
+    "dek": "Families in Caraballeda gathered among collapsed buildings on Christmas Eve to mourn victims of the June 24 earthquakes. Six months after official records confirmed over 6,500 dead, state-led reconstruction remains critically unfinished.",
+    "category": "GEOPOLITICS",
+    "sourceName": "Euronews",
+    "image": "img/six-months-after-devastating-earthquakes-venezuela-fvao.jpg",
+    "photo": "img/six-months-after-devastating-earthquakes-venezuela-fvao-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "ro1dlAvCVhQ",
+      "title": "Candles and white balloons among the rubble: Venezuelans mourn earthquake victims at Christmas",
+      "channel": "No Comment TV"
+    },
+    "publishedAt": "2026-12-25T09:17:05.120Z",
+    "article": {
+      "slug": "six-months-after-devastating-earthquakes-venezuela-fvao",
+      "title": "Six Months After Devastating Earthquakes Venezuela Stalled Recovery Leaves Rubble and Grief",
+      "dek": "Families in Caraballeda gathered among collapsed buildings on Christmas Eve to mourn victims of the June 24 earthquakes. Six months after official records confirmed over 6,500 dead, state-led reconstruction remains critically unfinished.",
+      "keyFacts": [
+        "Twin earthquakes struck Venezuela's Caribbean coast on June 24, 2026.",
+        "Venezuelan authorities recorded at least 6,500 fatalities resulting from the quakes.",
+        "Relatives gathered in Caraballeda on December 24, 2026, to hold memorials among collapsed buildings.",
+        "Survivors including Kharosky Díaz and Laurimar Mejía reported returning monthly to honor deceased family members."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "On Thursday, December 24, 2026, residents of Caraballeda, Venezuela, assembled amid the ruins of collapsed residential structures to commemorate relatives killed in two major earthquakes six months prior. Relatives placed candles, family photographs, and white balloons on the exact locations where their homes previously stood.",
+            "According to Venezuelan authorities, the disaster struck the nation's Caribbean coast on June 24, 2026, resulting in at least 6,500 confirmed deaths. Personal accounts gathered by Euronews detail how families, including survivor Laurimar Mejía, return to the disaster sites on the 24th of each month to maintain makeshift memorials."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The June 24 quakes caused catastrophic structural destruction across Venezuela's northern coastal region, hitting towns like Caraballeda exceptionally hard. Heavy engineering equipment and municipal disaster relief services initially deployed during the immediate aftermath failed to sustain long-term clearance operations.",
+            "Over the subsequent six months, public attention waned internationally, leaving local communities to cope with severe housing shortages, unsafe physical environments, and unmanaged grief during major national holidays."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Standard coverage of the Christmas Eve vigil focuses primarily on the tragic human emotional element. However, the blind spot of this crisis lies in the prolonged state inaction that has left heavy concrete debris untouched in densely populated coastal areas six months after the initial impact.",
+            "The failure to execute basic site clearance and civil infrastructure restoration signals deep structural deficits within Venezuela's emergency response management, revealing how administrative centralism prioritizes political messaging over functional regional remediation."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The immediate victims remain the local residents of the affected coastal belt, who suffer persistent physical hazards, unresolved psychological trauma, and economic displacement without formal state compensation.",
+            "State apparatuses temporarily minimize capital expenditure by defaulting on long-term reconstruction promises, though at the expense of eroding civil trust and compounding long-term municipal vulnerability."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Analysts should monitor whether civil frustration over stalled rebuilding translates into localized civic unrest or formal demands for independent humanitarian intervention. Furthermore, the capacity of regional authorities to secure infrastructure financing prior to subsequent weather seasons will determine whether coastal stability can be restored."
+          ]
+        }
+      ],
+      "tags": [
+        "Venezuela",
+        "Earthquakes",
+        "Caraballeda",
+        "Disaster Relief",
+        "Infrastructure",
+        "Geopolitics"
+      ],
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Candles and white balloons among the rubble: Venezuelans mourn earthquake victims at Christmas",
+          "url": "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ"
+        },
+        {
+          "name": "Euronews.com",
+          "title": "Video. Candles and white balloons among the rubble: Venezuelans mourn earthquake victims at Christmas",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc1ROTDBjeDVaaTZJaGl6UTFSTzhxT0RGM2xOSXIyaUMwZkxlRHhsMFIxdk9OUHFQdjVJVkxNN3I0UWJaN002UFA5cFNtZm5jY2tpdWNOcUxBOWMwblRETkoweGpaY2FkYjB4aW9kaFp5SjNxXzFKdTJGaThnMkpZNWQxWjZkMWd6Qy1JLTY0WEhHaVBxVUllUl83TUF1c2pIVXMwNmVEOTVNTklhNFIyaTdLTG1udkpyeTdUNGFhR2RmbGE0am5nOHNybTg?oc=5"
+        }
+      ],
+      "wordCount": 366
+    },
+    "blindSpot": "Public grief in Caraballeda underscores the broader failure of state reconstruction apparatuses, where systemic infrastructure vulnerabilities and chronic resource diversion leave disaster sites uncleared half a year later. While official narratives focus on public sympathy, the persistent rubble reflects structural governance paralysis and neglected coastal civil defense."
+  },
+  {
     "slug": "peru-landslide-death-toll-climbs-64-nl4u",
     "path": "news/peru-landslide-death-toll-climbs-64-nl4u/",
     "title": "Peru landslide death toll climbs to 64 as infrastructure vulnerabilities paralyze Andean trade",

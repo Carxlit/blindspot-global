@@ -1,9 +1,4 @@
 {
-  "4da3a70e394e51b5:kehrciwhm": {
-    "relevant": true,
-    "reason": "The image depicts a grizzly bear in its natural habitat, directly representing the main subject of the headline.",
-    "at": "2026-11-12T11:01:58.946Z"
-  },
   "69dceb29300986b3:m0zdi8gqa": {
     "relevant": true,
     "reason": "The image depicts the resort building that was expropriated and is the central subject of the court ruling.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image clearly shows a bus trapped in a massive landslide, directly illustrating the Peru landslide news story.",
     "at": "2026-12-25T07:31:52.115Z"
+  },
+  "7f21419161a5ff55:wiwp8zwvn": {
+    "relevant": true,
+    "reason": "The image shows bereaved women mourning amidst unremoved rubble, directly illustrating the aftermath of the earthquake and the failure of state infrastructure mentioned in the head",
+    "at": "2026-12-25T09:17:02.555Z"
   }
 }
