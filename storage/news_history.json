@@ -504,9 +504,40 @@
     "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZG5BcHdzekFhTzJGbmQ1WVVOb2lGdzlabUZwUTI4R0hSQjJlM2NOdmVtd2psVk1JbjdQZEdZU01MR1JqUDV4NWN0c2NZWFd6MDQxS2JfODBJTGN0bVhKTjR4VkplZWlnblVPZVFwRDd4dE1nOGNleTd1SzJDMnF3MVBaVGtKd2w4M3Fnaw?oc=5",
     "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
     "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
-    "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWmhrRXZrRk91d0lldDVHRU5iZDJ0VEhUdHQ3QVdrMy1HOXBSTm5oUmZQd1RIUG44SVJ6VWsxTUNvZHBFTHU1MWlwdUJyYUlKYlJpYVg3a21VWElpTnZ0X3pub1RtbHBoOVdyc0l2b1dwZy1BYkIxVEt4M2h0a2NrSE1kcjlySWRHT2tsRzJsa1FFNDYxblZvUmQ4a2RIMnBpNEtDOGpHdGRvZw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "JAPAN APPROVES RECORD $82.8 BILLION DEFENSE BUDGET FOR FISCAL 2027",
+      "normalizedTokens": [
+        "japan",
+        "approves",
+        "record",
+        "billion",
+        "defense",
+        "budget",
+        "fiscal",
+        "2027"
+      ],
+      "date": "2026-12-25T23:05:16.023Z"
+    },
+    {
+      "title": "Japan approves a record $82.8 billion defense budget, ramping up drones and stealth strike",
+      "normalizedTokens": [
+        "japan",
+        "approves",
+        "record",
+        "billion",
+        "defense",
+        "budget",
+        "ramping",
+        "drones",
+        "stealth",
+        "strike"
+      ],
+      "date": "2026-12-25T23:05:16.021Z"
+    },
     {
       "title": "MICROSOFT ADVISES WORKAROUNDS FOR UNPATCHED WINDOWS SMB FLAW",
       "normalizedTokens": [
@@ -7394,38 +7425,6 @@
         "dallas"
       ],
       "date": "2026-12-03T06:47:25.881Z"
-    },
-    {
-      "title": "NEPAL DECLARES THOUSANDS DEAD AFTER HIMALAYAN FLASH FLOOD",
-      "normalizedTokens": [
-        "nepal",
-        "declares",
-        "thousands",
-        "dead",
-        "himalayan",
-        "flash",
-        "flood"
-      ],
-      "date": "2026-12-03T06:17:23.240Z"
-    },
-    {
-      "title": "Nepal declares 3,915 people dead more than three months after a flash flood devastated its Himalayan border region",
-      "normalizedTokens": [
-        "nepal",
-        "declares",
-        "915",
-        "people",
-        "dead",
-        "three",
-        "months",
-        "flash",
-        "flood",
-        "devastated",
-        "himalayan",
-        "border",
-        "region"
-      ],
-      "date": "2026-12-03T06:17:23.238Z"
     }
   ]
 }

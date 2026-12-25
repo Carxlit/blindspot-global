@@ -1,9 +1,4 @@
 {
-  "3ba8ed5c4389a872:30ft744m6": {
-    "relevant": true,
-    "reason": "The image shows Nvidia CEO Jensen Huang, who is the central figure named in the context regarding reports of his potential ouster.",
-    "at": "2026-11-12T11:31:59.700Z"
-  },
   "966e89f9861f5321:n1uv9pbmt": {
     "relevant": true,
     "reason": "The image clearly depicts Jensen Huang, the central subject of the news story, speaking with a microphone in a formal setting.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows soldiers carrying a coffin draped in an Israeli flag, which appropriately illustrates a news story about a fallen Israeli soldier.",
     "at": "2026-12-25T11:23:35.657Z"
+  },
+  "5bb89863097420c8:xgx8k2ib8": {
+    "relevant": true,
+    "reason": "The image depicts a Japanese military submarine, which directly illustrates Japan's defense budget and naval capabilities referenced in the headline.",
+    "at": "2026-12-25T23:05:12.470Z"
   }
 }
