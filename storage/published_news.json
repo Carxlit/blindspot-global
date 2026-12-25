@@ -1,5 +1,135 @@
 [
   {
+    "id": "1ahcw2n8u",
+    "originalUrl": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "originalTitle": "Sale of Meta smart glasses banned in Netherlands",
+    "sourceName": "BBC Business",
+    "category": "GLOBAL ECONOMY",
+    "urgencyScore": 82,
+    "headline": "DUTCH COURT BANS META SMART GLASSES OVER PRIVACY",
+    "subHeadline": "An Amsterdam court ordered Meta to halt sales of its AI smart glasses immediately over privacy violations and unauthorized data collection. Non-compliance carries daily fines of €100,000 up to a total cap of €10m starting January 18.",
+    "blindSpotAngle": "Beyond immediate consumer privacy, the ruling targets Meta's underlying data pipeline by explicitly prohibiting the use of Dutch residents' video footage to train AI models. This creates a regulatory precedent within the EU that threatens the economic viability of ambient spatial computing and computer vision monetization across single-market jurisdictions.",
+    "facebookPost": "The Amsterdam District Court has ordered Meta to halt sales of its AI smart glasses in the Netherlands, ruling that the tech giant failed to implement sufficient safeguards to protect third-party privacy. The case, brought by consumer association Consumentenbond alongside rights groups Offlimits and The Firewall, also explicitly bans Meta from using footage recorded in the country to train its AI models. Meta faces daily non-compliance fines of €100,000 starting January 18, up to a maximum cap of €10 million.\n\nWhile Meta insists its built-in safeguards exceed those of smartphones and comply with GDPR regulations, the ruling exposes the deeper fracture surrounding spatial computing. The issue extends beyond whether a small LED light alerts passersby; it centers on tech monopolies utilizing unconsented public visual data to train proprietary artificial intelligence models without remuneration or consumer choice.\n\nWill court bans force hardware makers to scrap ambient camera tech, or will EU regulators simply push hardware launches outside Europe?\n\nSource: BBC Business\n\n#GlobalEconomy #BigTech #Blindspot",
+    "telegramPost": "<b>DUTCH COURT BANS META SMART GLASSES OVER PRIVACY</b>\n\n• <b>What happened:</b> The Amsterdam District Court ordered Meta to immediately halt sales of its smart glasses in the Netherlands and banned the use of Dutch residents' video footage for AI training. Meta faces daily fines of €100,000 up to €10m starting January 18 for non-compliance.\n• <b>Why it matters:</b> The legal challenge brought by Consumentenbond, Offlimits, and The Firewall sets a severe regulatory precedent against ambient data collection, threatening Meta's foundational pipeline of using public visual data for training hardware AI models.\n• <b>What is next:</b> Meta is appealing the interim ruling, but the prohibition on spatial data harvesting could spark identical injunctions across other EU member states under GDPR framework enforcement.",
+    "linkedInPost": "The Amsterdam District Court’s decision to ban the sale of Meta smart glasses in the Netherlands represents a significant legal fracture for spatial hardware commercialization. Beyond stopping direct retail sales, the court prohibited Meta from using video captured from Dutch residents to train its generative AI models.\n\nThis decision, spurred by consumer advocacy group Consumentenbond and civil rights organizations, introduces sharp regulatory friction for consumer tech conglomerates relying on ambient data collection. Meta faces potential non-compliance fines of €100,000 per day starting January 18, capped at €10 million, while it appeals the interim injunction.\n\nFor institutional investors and tech hardware supply chains, the precedent threatens the economic foundation of wearable AI devices across the European Single Market. If ambient visual recording violates fundamental GDPR rights by default, hardware monetization models based on spatial intelligence gather vast sovereign regulatory risks.\n\nSource: BBC Business\n\n#GlobalEconomy #TechRegulation #Blindspot",
+    "blueskyPost": "Dutch court halts Meta smart glasses sales and bans using recorded locals for AI training. Daily fines up to €10m start Jan 18. Ambient AI hardware hits a legal brick wall in the EU. #GlobalEconomy #Blindspot",
+    "copies": {
+      "facebook": "The Amsterdam District Court has ordered Meta to halt sales of its AI smart glasses in the Netherlands, ruling that the tech giant failed to implement sufficient safeguards to protect third-party privacy. The case, brought by consumer association Consumentenbond alongside rights groups Offlimits and The Firewall, also explicitly bans Meta from using footage recorded in the country to train its AI models. Meta faces daily non-compliance fines of €100,000 starting January 18, up to a maximum cap of €10 million.\n\nWhile Meta insists its built-in safeguards exceed those of smartphones and comply with GDPR regulations, the ruling exposes the deeper fracture surrounding spatial computing. The issue extends beyond whether a small LED light alerts passersby; it centers on tech monopolies utilizing unconsented public visual data to train proprietary artificial intelligence models without remuneration or consumer choice.\n\nWill court bans force hardware makers to scrap ambient camera tech, or will EU regulators simply push hardware launches outside Europe?\n\n#GlobalEconomy #BigTech #Blindspot",
+      "telegram": "<b>DUTCH COURT BANS META SMART GLASSES OVER PRIVACY</b>\n\n• <b>What happened:</b> The Amsterdam District Court ordered Meta to immediately halt sales of its smart glasses in the Netherlands and banned the use of Dutch residents' video footage for AI training. Meta faces daily fines of €100,000 up to €10m starting January 18 for non-compliance.\n• <b>Why it matters:</b> The legal challenge brought by Consumentenbond, Offlimits, and The Firewall sets a severe regulatory precedent against ambient data collection, threatening Meta's foundational pipeline of using public visual data for training hardware AI models.\n• <b>What is next:</b> Meta is appealing the interim ruling, but the prohibition on spatial data harvesting could spark identical injunctions across other EU member states under GDPR framework enforcement.",
+      "bluesky": "Dutch court halts Meta smart glasses sales and bans using recorded locals for AI training. Daily fines up to €10m start Jan 18. Ambient AI hardware hits a legal brick wall in the EU. #GlobalEconomy #Blindspot",
+      "linkedIn": "The Amsterdam District Court’s decision to ban the sale of Meta smart glasses in the Netherlands represents a significant legal fracture for spatial hardware commercialization. Beyond stopping direct retail sales, the court prohibited Meta from using video captured from Dutch residents to train its generative AI models.\n\nThis decision, spurred by consumer advocacy group Consumentenbond and civil rights organizations, introduces sharp regulatory friction for consumer tech conglomerates relying on ambient data collection. Meta faces potential non-compliance fines of €100,000 per day starting January 18, capped at €10 million, while it appeals the interim injunction.\n\nFor institutional investors and tech hardware supply chains, the precedent threatens the economic foundation of wearable AI devices across the European Single Market. If ambient visual recording violates fundamental GDPR rights by default, hardware monetization models based on spatial intelligence gather vast sovereign regulatory risks.\n\n#GlobalEconomy #TechRegulation #Blindspot"
+    },
+    "article": {
+      "slug": "amsterdam-court-injunction-halts-meta-smart-mlos",
+      "title": "Amsterdam Court Injunction Halts Meta Smart Glasses Sales Over AI Data Rules",
+      "dek": "An Amsterdam court has ordered an immediate sales ban on Meta smart glasses while prohibiting the company from using local video footage for AI training. The legal victory by consumer rights groups creates a major precedent threatening ambient spatial computing across the EU.",
+      "keyFacts": [
+        "Amsterdam District Court ordered Meta to immediately cease sales of its smart glasses in the Netherlands.",
+        "Meta is legally prohibited from using video footage of people living in the Netherlands to train its AI models.",
+        "Non-compliance carries daily fines of €100,000 starting January 18, up to a maximum cap of €10 million.",
+        "The legal challenge was spearheaded by consumer association Consumentenbond alongside civil rights groups Offlimits and The Firewall.",
+        "Meta announced plans to appeal the interim court ruling, claiming its safeguards comply with GDPR."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to Reuters and the BBC, the Amsterdam District Court issued an interim ruling ordering Meta to immediately suspend sales of its AI-powered smart glasses in the Netherlands. The court determined that the tech firm had marketed the device without incorporating effective safeguards to protect bystander privacy.",
+            "The legal action was brought before the court by Dutch consumer rights organization Consumentenbond in coordination with digital rights groups Offlimits and The Firewall. Beyond halting retail sales, the judge prohibited Meta from utilizing video recorded from individuals residing in the Netherlands for artificial intelligence training purposes. Under the terms of the ruling, Meta faces penalties of €100,000 per day starting January 18 for non-compliance, up to a total limit of €10 million. The order does not outlaw the usage of smart glasses previously purchased by consumers."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Smart glasses equipped with embedded cameras and AI assistance have triggered escalating scrutiny from global regulators and privacy organizations. Meta asserted that its product incorporates privacy features superior to standard mobile phones and fully complies with the European Union's General Data Protection Regulation (GDPR). The company announced its intention to appeal the court decision, stating that the injunction was grounded in an inaccurate appraisal of its privacy safeguards.",
+            "Mirjam de Witte, spokeswoman for Consumentenbond, told Reuters that the ruling serves as a vital safeguard, asserting that camera-enabled eyewear poses a direct structural risk to public privacy. Meanwhile, hardware industry analysts noted that manufacturers have rushed to update visual indicators and physical privacy controls throughout 2026 to counter growing consumer hesitation."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While corporate PR departments frame the issue around bystander consent and notification lights, the core valuation of wearable AI relies on continuous visual data intake. The Amsterdam court’s decision targets the foundational engine of spatial computing: the unconsented acquisition of real-world environment footage used to train multi-modal generative models.",
+            "By explicitly banning Meta from digesting Dutch video streams into its AI training pipelines, the court has established a mechanism that decouples physical hardware sales from data harvesting. If consumer wearables cannot legally funnel real-time environmental data back to central model architectures within EU jurisdictions, the underlying monetization logic for spatial hardware evaporates."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "European digital rights organizations gain significant momentum, validating GDPR enforcement strategies against ambient data capture. Sovereign regulators win leverage by demonstrating that tech multinationals cannot bypass local privacy mandates simply by miniaturizing camera modules into everyday accessories.",
+            "Meta and prospective spatial hardware manufacturers bear immediate financial and structural losses. Beyond potential daily fines of €100,000, Meta faces market fragmentation, heightened compliance costs, and potential legal contagion across remaining EU member states."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Attention turns to Meta's formal appeal against the interim decision and whether courts will grant a stay of execution before the January 18 deadline when daily fines begin accruing up to €10 million.",
+            "Crucially, legal observers will monitor whether regulatory authorities in neighboring EU states replicate Consumentenbond's strategy to block ambient spatial data collection. If similar injunctions emerge under GDPR, hardware developers will be forced to either redesign AI data ingestion protocols or carve out stripped-down, geographically restricted product tiers for European markets."
+          ]
+        }
+      ],
+      "tags": [
+        "Meta",
+        "Netherlands",
+        "GDPR",
+        "Smart Glasses",
+        "Artificial Intelligence",
+        "Tech Regulation"
+      ],
+      "sources": [
+        {
+          "name": "BBC Business",
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XSEM3SklNTXR0YmJUS1E5ODExby1NRVBHc1ZVNEpTZ0hDejNKVEtER0xTVF9oQlk5dGFnTWgtdTV2dEQxTkp3Ry1zZU9NcXdNVWd4LVVPVVJORnM?oc=5"
+        },
+        {
+          "name": "Courthouse News",
+          "title": "Dutch court bans sales of Meta smart glasses",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVjdIc0EzVXN4ZGFBdG5wNXFYNWgxRTVic041eDl3LThzOXJKd012OENWVzZPZVp3VlpBb0lUYk0tQmtRSGpqZ0lTTUg3Tm9oRkEtejgwRWluS2ZwVFVMdGtRMTRza0s1LUh6ekh6aW1JN052VngzZU5tUFVVVW9NSw?oc=5"
+        },
+        {
+          "name": "AP News",
+          "title": "Dutch court bans sales of Meta glasses in the Netherlands over privacy concerns",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV001eHRSQkxHeVVfMWZpTXRVZGdybnRWS01MeXdSYzJhWTdrLW9qOFZ5YjVURUFsVU9jYzkxR0NETUxndTFONjdzRGJmTFdQQjEtNXEyelNrMU5kbDFEQ3dERWFzMndNQldJYnQ3OXpUMDFXMW9OSFFQS19pRkFFazZqSFBWV3RENnlxeWRXZGQ2UQ?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONW16SWxmQ1JLRTJDUE9uOXZnc2xUODVJd0hWS2hUSFBEVXZxYVY2cnE2LVFTRFBPQ0FSSkZPWFFIRk5faFpjdGFzaE9jSEN5dE40Z2FPSW43STQzZk9rY2s0eGtvUm1oYjZ4dXRrVXVDbzVtWi0xUVRsT0lmNlFwM1ZHYnp2WFlLYmZpTmN2VmFrNzFISHE4YUdDcDhwUFdlRUlubw?oc=5"
+        }
+      ],
+      "wordCount": 553
+    },
+    "videoScript": {
+      "hook": "Can a European court destroy Big Tech's spatial computing hardware plans?",
+      "beats": [
+        "An Amsterdam court banned Meta smart glasses sales with daily fines of €100,000 for non-compliance.",
+        "The ruling also explicitly prohibited Meta from using recorded local videos to train its AI.",
+        "Here is the catch: without unconsented public visual data, the financial math for ambient AI hardware fails."
+      ],
+      "close": "Read the full macro-strategic breakdown at the link in our bio."
+    },
+    "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7a21/live/09aacc20-ff9e-11f1-857b-116d6e26972c.jpg",
+    "sourceVideo": {
+      "provider": "youtube",
+      "id": "mejmPyIhuiU",
+      "title": "Dutch Court Bans Meta Smart Glasses Sales Over Privacy Risks - DTH",
+      "channel": "Daily Tech News Show",
+      "license": "cc-by"
+    },
+    "status": "published",
+    "createdAt": "2026-12-24T23:04:16.129Z",
+    "cardImageUrl": "/news-cards/news-1ahcw2n8u-1798153456129.jpg",
+    "reelCoverUrl": "/news-cards/news-1ahcw2n8u-1798153456761-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-1ahcw2n8u-1798153457351-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/amsterdam-court-injunction-halts-meta-smart-mlos/",
+    "publishedAt": "2026-12-25T00:58:23.918Z"
+  },
+  {
     "id": "dd2e32m9y",
     "originalUrl": "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
     "originalTitle": "Final supermoon of 2026 lights up sky across Scotland",
@@ -24340,126 +24470,5 @@
     "instagramCardUrl": "/news-cards/news-3u3zn63tw-1796267150797-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/rubio-warns-war-spreading-nato-divisions-x4ad/",
     "publishedAt": "2026-12-03T12:18:23.239Z"
-  },
-  {
-    "id": "lqq8wq2rs",
-    "originalUrl": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois",
-    "originalTitle": "In Supreme Court gun case arguments, no slam dunk for either side",
-    "sourceName": "NPR News",
-    "category": "POWER & SOCIETY",
-    "urgencyScore": 88,
-    "headline": "SUPREME COURT DIVIDED OVER AR-15 BANS IN LANDMARK CASE",
-    "subHeadline": "The Supreme Court heard arguments on state bans targeting semi-automatic rifles like the AR-15, with conservative and liberal justices questioning both legislative authority and historical weapon definitions.",
-    "blindSpotAngle": "While public debate focuses on constitutional rights versus public safety, the deeper structural issue is how the court's reliance on historical weapon comparisons completely strips state legislatures of regulatory adaptability in the face of modern kinetic lethality.",
-    "facebookPost": "The conservative Supreme Court majority appeared inclined to strike down state bans on semi-automatic rifles like the AR-15 during oral arguments involving laws in Illinois and Connecticut. Yet, sharp questioning from Chief Justice John Roberts and Justice Amy Coney Barrett revealed deep internal divisions over how much deference is truly owed to state legislatures responding to mass shootings.\n\nWhile gun advocates argue that millions of these firearms in common use protect them under the Second Amendment, the underlying blind spot is that anchoring constitutional law strictly to ownership volume permanently leaves state lawmakers with zero legislative tools to address technological advancements in weapon lethality.\n\nHow can federal courts balance individual ownership volume against a state's fundamental obligation to regulate public safety in modern mass casualty events?\n\nSource: NPR News\n\n#PowerAndSociety #SecondAmendment #Blindspot",
-    "telegramPost": "<b>SUPREME COURT DIVIDED OVER AR-15 BANS IN LANDMARK CASE</b>\n\n• <b>What happened:</b> The Supreme Court weighed state bans on semi-automatic rifles like the AR-15 from Illinois and Connecticut, with justices expressing varied stances on common use and legislative deference.\n• <b>Why it matters:</b> A ruling against the states would strip local legislatures of any constitutional options to restrict high-lethality firearms, fundamentally reshaping domestic security enforcement.\n• <b>What is next:</b> A final decision from the court that will establish whether historical weapon comparisons override modern empirical evidence of mass casualty lethality.",
-    "linkedInPost": "The ongoing Supreme Court litigation regarding state bans on semi-automatic rifles carries profound implications for state legislative sovereignty and public safety risk management. As justices grapple with the constitutional definition of common use, the outcome will directly establish regulatory boundaries for domestic security and institutional control across local jurisdictions. Assessing second-order legal risks is essential as capital and populations navigate divergent state-level regulatory environments.\n\nSource: NPR News\n\n#PowerAndSociety #SupremeCourt #Blindspot",
-    "blueskyPost": "The Supreme Court is divided on AR-15 bans, but the real blind spot is how strict 'common use' tests strip state legislatures of any legal option to adapt to modern weapon lethality. #PowerAndSociety #Blindspot",
-    "copies": {
-      "facebook": "The conservative Supreme Court majority appeared inclined to strike down state bans on semi-automatic rifles like the AR-15 during oral arguments involving laws in Illinois and Connecticut. Yet, sharp questioning from Chief Justice John Roberts and Justice Amy Coney Barrett revealed deep internal divisions over how much deference is truly owed to state legislatures responding to mass shootings.\n\nWhile gun advocates argue that millions of these firearms in common use protect them under the Second Amendment, the underlying blind spot is that anchoring constitutional law strictly to ownership volume permanently leaves state lawmakers with zero legislative tools to address technological advancements in weapon lethality.\n\nHow can federal courts balance individual ownership volume against a state's fundamental obligation to regulate public safety in modern mass casualty events?\n\n#PowerAndSociety #SecondAmendment #Blindspot",
-      "telegram": "<b>SUPREME COURT DIVIDED OVER AR-15 BANS IN LANDMARK CASE</b>\n\n• <b>What happened:</b> The Supreme Court weighed state bans on semi-automatic rifles like the AR-15 from Illinois and Connecticut, with justices expressing varied stances on common use and legislative deference.\n• <b>Why it matters:</b> A ruling against the states would strip local legislatures of any constitutional options to restrict high-lethality firearms, fundamentally reshaping domestic security enforcement.\n• <b>What is next:</b> A final decision from the court that will establish whether historical weapon comparisons override modern empirical evidence of mass casualty lethality.",
-      "bluesky": "The Supreme Court is divided on AR-15 bans, but the real blind spot is how strict 'common use' tests strip state legislatures of any legal option to adapt to modern weapon lethality. #PowerAndSociety #Blindspot",
-      "linkedIn": "The ongoing Supreme Court litigation regarding state bans on semi-automatic rifles carries profound implications for state legislative sovereignty and public safety risk management. As justices grapple with the constitutional definition of common use, the outcome will directly establish regulatory boundaries for domestic security and institutional control across local jurisdictions. Assessing second-order legal risks is essential as capital and populations navigate divergent state-level regulatory environments. #PowerAndSociety #SupremeCourt #Blindspot"
-    },
-    "article": {
-      "slug": "supreme-court-grapples-constitutional-limits-semi-automatic-atbl",
-      "title": "Supreme Court grapples with constitutional limits on semi-automatic rifle bans",
-      "dek": "The Supreme Court weighed whether state-level bans on AR-15-style rifles violate the Second Amendment, exposing deep judicial skepticism over legislative authority.",
-      "keyFacts": [
-        "The laws under review were enacted in parts of Illinois and the state of Connecticut.",
-        "Connecticut's legislation followed a 2012 school shooting where 20 children and six school staff members were killed.",
-        "Lawyer Peter Patterson argued that millions of AR-15s in common use protect them under the Second Amendment.",
-        "The Trump administration's solicitor general, D. John Sauer, joined gun advocates in attacking the AR-15 bans."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "The conservative Supreme Court majority on Wednesday appeared inclined to bar state and local governments from enforcing bans on semi-automatic weapons such as the AR-15, according to reports from NPR News. However, the oral arguments proved to be far from a definitive victory for either side.",
-            "At the center of the litigation are restrictive statutes passed in parts of Illinois and the state of Connecticut. Connecticut's legislative action followed the 2012 Sandy Hook Elementary School shooting, where 20 children and six school staff members were killed with an AR-15-style rifle."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "Lawyer Peter Patterson, representing gun advocates, argued before the justices that state bans on semi-automatic firearms violate the Constitution. Patterson anchored his case on the assertion that millions of these weapons are in common use today, granting them protection under the Second Amendment's right to bear arms.",
-            "Conversely, liberal justices challenged this absolute framework. Justice Elena Kagan pressed Patterson on whether empirical evidence regarding the specific ways AR-15s are used and the frequency of casualties matters at all if a firearm is widely owned. Patterson maintained that states cannot act if the American people continue to own the weapons in large numbers. Justice Sonia Sotomayor countered that the vast majority of Americans do not own firearms, questioning the premise that a broad public choice has been made."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "While public commentary fixates on the ideological split between conservative and liberal jurists, mainstream coverage largely misses the structural trap facing state legislatures. Even within the conservative bloc, skepticism emerged regarding the rigidity of the common use doctrine.",
-            "Chief Justice John Roberts noted that the common use standard does not seem to make logical sense in every application, while Justice Amy Coney Barrett repeatedly questioned what degree of deference is owed to local lawmakers. Barrett observed that absolute adherence to the gun advocates' logic leaves state legislatures without viable options to respond to mass casualty events, effectively institutionalizing a regulatory vacuum."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "Gun rights advocates and the Trump administration's solicitor general, D. John Sauer, stand to gain significant leverage if the court issues a broad ruling invalidating state-level restrictions. Such a decision would permanently cement federal judicial supremacy over local safety regulations.",
-            "Conversely, state governments and gun control proponents bear the immediate cost, losing the legislative discretion to tailor public safety measures to technological evolutions in firearm lethality."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "Observers must monitor how the court reconciles historical comparisons with modern lethality. Justice Neil Gorsuch noted the historical parallel of rifles being unusually lethal compared to muskets, highlighting the difficulty courts face when applying historical baselines to modern weaponry.",
-            "The eventual ruling will establish the definitive boundary between federal constitutional interpretation and state-level police powers for decades."
-          ]
-        }
-      ],
-      "tags": [
-        "SupremeCourt",
-        "SecondAmendment",
-        "GunControl",
-        "ConstitutionalLaw",
-        "PublicSafety"
-      ],
-      "sources": [
-        {
-          "name": "NPR News",
-          "title": "In Supreme Court gun case arguments, no slam dunk for either side",
-          "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
-        },
-        {
-          "name": "NPR",
-          "title": "In Supreme Court gun case arguments, no slam dunk for either side",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS2FIN194Nm1HVGhqR3d0elM0UUZLenJoOWFVY3RPM3V2WVo1Nk1fTlFRanZCRWJJZi1iTWxKVjc3Y0FFalNmU3h1SWVDME9CTnVuZS1rS251SkdBSkVpRVdjUUNLa3VDd1NsT0pWdmRWMzlXVU5LTE9wQ1hVeUlmU2RpUXJvMzBzSUtZelJvR2c5QXg5NGlSRg?oc=5"
-        },
-        {
-          "name": "SCOTUSblog",
-          "title": "Supreme Court appears divided over whether bans on AR-15-style semiautomatic rifles violate the Second Amendment",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWWtFTjYzQWh3VWNjV0c4WFBaQk5WM3JRYWxhbXV6eGlqNGk3aUd0LUxOYnBfY3ZnWF9zVFdyTGl6emNlcFdsOURsaFNMTnFyUENsUk1CNndRZWExX2lrTXhBYjdWeFkteGdXYm5KZTRfQmMtR2RtZFZqQ3Vpb1pZaTZMRG9FU3hFMHhVUG5Ldloxei1YLTFSU01OREtFdUU0LUdwZUdVZFlEUHREdHhlUUtsd0tuenU0ZUM4Ukk4cXN5bEoxRzh5WWJBOU8?oc=5"
-        },
-        {
-          "name": "PBS",
-          "title": "What justices signaled as Supreme Court hears case on AR-15 bans",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRzlVcnp6cENGMTlVRDRnemFDNGNRS0xLdWl1YVJqbDdIS20yUUdETHJXbkdQY25ubVh5VVlidVo1WjJtZ3BmbW5zNW9MLVc3UTZpNENjcEJZc3RCbjFUc3MtU0V1Ni1uREhKaWNnTThaNDR5cHNWaWJ4WFpsUmU5OVN1bGVPdjFCSlhZVUNQOVMzQUF1d21XV2Fhc3kwUkE?oc=5"
-        },
-        {
-          "name": "The Trace",
-          "title": "Supreme Court Grapples With Whether Assault Weapons Are Dangerous Enough to Ban",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdGVGblBYUkJYWlRMVDFIWVZwUnMtMFpVV2NmT0NiNFhpQjlZZzV1MUpQaExUVFg3Zi03NWRwamtqMW5vQzJISmFiYmNaby1KakRxUU13Q0JTT3Eydm9IWXNOU0xENV92Sk5EYi1FMVpLVVg3YTY4TEQzMXVkZmZRODd4Yw?oc=5"
-        }
-      ],
-      "wordCount": 462
-    },
-    "videoScript": {
-      "hook": "Are state legislatures powerless to ban AR-15s under the Constitution?",
-      "beats": [
-        "The Supreme Court heard arguments on state bans targeting semi-automatic rifles like the AR-15 in Illinois and Connecticut.",
-        "Gun advocates argue that because millions of these rifles are in common use, they are protected by the Second Amendment.",
-        "The blind spot is that this rigid standard leaves state lawmakers with zero legal options to address modern weapon lethality."
-      ],
-      "close": "Read the full analysis at the link in our bio."
-    },
-    "rawImageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/1024x576+0+54/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F1b%2Fe5%2Fcf3be0074c05bf701349a5347fb0%2Fgettyimages-2307913460.jpg",
-    "status": "published",
-    "createdAt": "2026-12-03T02:02:38.175Z",
-    "cardImageUrl": "/news-cards/news-lqq8wq2rs-1796263358176.jpg",
-    "reelCoverUrl": "/news-cards/news-lqq8wq2rs-1796263358757-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-lqq8wq2rs-1796263359268-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/supreme-court-grapples-constitutional-limits-semi-automatic-atbl/",
-    "publishedAt": "2026-12-03T11:04:33.626Z"
   }
 ]
