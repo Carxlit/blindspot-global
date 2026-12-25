@@ -24581,5 +24581,143 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-25T00:02:28.664Z"
+  },
+  {
+    "id": "queue-1798160452854-v15wr",
+    "news": {
+      "id": "hdf5qwa8z",
+      "originalUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
+      "originalTitle": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "sourceName": "Reuters",
+      "category": "TECHNOLOGY & AI",
+      "urgencyScore": 88,
+      "headline": "TRUMP TO SIGN SWEEPING BILL RESTRICTING CHINA AI CHIPS",
+      "subHeadline": "The incoming legislation curtails advanced US computing chip exports to Beijing, despite presidential warnings of an impending trade war and downward market pressure.",
+      "blindSpotAngle": "While mainstream coverage focuses on the diplomatic fallout and trade war rhetoric, the deeper dynamic involves corporate supply chain decoupling and the long-term acceleration of China's domestic semiconductor autonomy. Restricting market access forces Beijing to double down on indigenous alternatives, potentially eroding US technological leverage over time.",
+      "facebookPost": "President Donald Trump has confirmed he will sign sweeping export control legislation restricting China's access to advanced US computing chips, even after acknowledging the move could spark a trade war and depress stock prices.\n\nWhile the official debate centers on national security versus market stability, the structural blind spot is how this forced decoupling will act as an incubator for China's indigenous semiconductor industry, eventually eroding US manufacturing leverage.\n\nHow sustainable is technological containment when the targeted nation is compelled to engineer permanent alternatives?\n\nSource: Reuters\n\n#Technology #SupplyChain #Blindspot",
+      "telegramPost": "<b>TRUMP TO SIGN SWEEPING BILL RESTRICTING CHINA AI CHIPS</b>\n\n• <b>What happened:</b> President Trump announced he will sign legislation restricting China's access to advanced US computing chips, despite private and public reservations regarding market fallout.\n• <b>Why it matters:</b> The policy trades near-term equity stability and trade truce extensions for aggressive technological containment, risking a broader economic retaliation from Beijing.\n• <b>What is next:</b> Markets brace for retaliatory measures from Beijing while domestic semiconductor firms navigate tighter export enforcement.",
+      "linkedInPost": "The upcoming signing of export controls restricting advanced AI chip shipments to China marks a critical juncture for global technology supply chains and macroeconomic stability. While the immediate focus remains on trade war risks and equity volatility, executive leadership must evaluate the second-order effects: accelerated indigenization of semiconductor manufacturing inside China and the permanent fracturing of cross-border R&D ecosystems. Regulatory alignment with national security objectives is increasingly overriding market rationality.\n\nSource: Reuters\n\n#Technology #GlobalEconomy #Blindspot",
+      "blueskyPost": "Trump is signing a bill to restrict China's AI chip access despite trade war warnings. The blind spot: forced decoupling acts as the ultimate subsidy for China's domestic tech independence. #Blindspot #Technology",
+      "copies": {
+        "facebook": "President Donald Trump has confirmed he will sign sweeping export control legislation restricting China's access to advanced US computing chips, even after acknowledging the move could spark a trade war and depress stock prices.\n\nWhile the official debate centers on national security versus market stability, the structural blind spot is how this forced decoupling will act as an incubator for China's indigenous semiconductor industry, eventually eroding US manufacturing leverage.\n\nHow sustainable is technological containment when the targeted nation is compelled to engineer permanent alternatives? #Technology #SupplyChain #Blindspot",
+        "telegram": "<b>TRUMP TO SIGN SWEEPING BILL RESTRICTING CHINA AI CHIPS</b>\n\n• <b>What happened:</b> President Trump announced he will sign legislation restricting China's access to advanced US computing chips, despite private and public reservations regarding market fallout.\n• <b>Why it matters:</b> The policy trades near-term equity stability and trade truce extensions for aggressive technological containment, risking a broader economic retaliation from Beijing.\n• <b>What is next:</b> Markets brace for retaliatory measures from Beijing while domestic semiconductor firms navigate tighter export enforcement.",
+        "bluesky": "Trump is signing a bill to restrict China's AI chip access despite trade war warnings. The blind spot: forced decoupling acts as the ultimate subsidy for China's domestic tech independence. #Blindspot #Technology",
+        "linkedIn": "The upcoming signing of export controls restricting advanced AI chip shipments to China marks a critical juncture for global technology supply chains and macroeconomic stability. While the immediate focus remains on trade war risks and equity volatility, executive leadership must evaluate the second-order effects: accelerated indigenization of semiconductor manufacturing inside China and the permanent fracturing of cross-border R&D ecosystems. Regulatory alignment with national security objectives is increasingly overriding market rationality. #Technology #GlobalEconomy #Blindspot"
+      },
+      "article": {
+        "slug": "trump-sign-sweeping-chip-export-restrictions-03ls",
+        "title": "Trump to sign sweeping chip export restrictions despite trade war warnings",
+        "dek": "President Trump has confirmed he will sign a bill curbing China's access to advanced US computing chips despite acknowledging risks of a trade war and lower stock prices. The move highlights the friction between short-term market stability and long-term technological containment.",
+        "keyFacts": [
+          "President Trump announced he will sign a bill curbing China's access to advanced US computing chips.",
+          "The decision follows the announcement of an extension of the trade truce with China.",
+          "Reports indicate the administration expects the policy to potentially cause a trade war and drive stock prices down."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "President Donald Trump has stated that he will sign sweeping legislation designed to restrict China's access to advanced United States computing chips. According to reports from Reuters, NBC News, and the Wall Street Journal, the confirmation comes alongside an extension of the broader trade truce with Beijing.",
+              "The legislative push targets the foundational hardware powering modern artificial intelligence and high-performance computing, aiming to cement American dominance in next-generation technology infrastructure."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The decision arrives amid internal administration divisions and external warnings from financial markets. As noted by the Wall Street Journal, the legislation is widely anticipated to trigger retaliatory trade actions from Beijing and create downward pressure on global stock prices.",
+              "Despite these acknowledged economic headwinds and initial reservations from the executive branch, the political momentum behind technological containment has overridden corporate concerns over market disruption."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "Mainstream reporting frames the standoff primarily through the lens of stock market volatility and standard trade negotiations. However, the critical blind spot lies in the long-term efficacy of export controls as a containment tool.",
+              "By legally barring Chinese firms from sourcing advanced US silicon, Washington inadvertently provides the strongest possible structural incentive for Beijing to achieve complete technological autarky. Rather than permanently hobbling Chinese artificial intelligence, these measures act as a forced catalyst for domestic semiconductor substitution and supply chain resilience."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "In the short term, domestic defense hawks and national security agencies secure a decisive victory in locking down critical supply chains. Conversely, multinational tech firms and investors heavily exposed to Chinese markets bear the immediate cost of regulatory friction and potential retaliatory tariffs.",
+              "Over the long horizon, specialized domestic equipment manufacturers may find their revenue streams constrained if foreign buyers permanently pivot to alternative non-US suppliers."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "The immediate trajectory depends on the exact enforcement mechanisms embedded within the signed legislation and Beijing's precise retaliatory response.",
+              "Observers should monitor capital expenditure shifts within Chinese state-backed technology initiatives and track whether allied nations in Europe and Asia adopt harmonized export restrictions or attempt to arbitrage the regulatory gap."
+            ]
+          }
+        ],
+        "tags": [
+          "Technology",
+          "Semiconductors",
+          "Geopolitics",
+          "Trade",
+          "Blindspot"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5"
+          },
+          {
+            "name": "NBC News",
+            "title": "Trump will sign sweeping export controls bill despite reservations",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5"
+          },
+          {
+            "name": "PBS",
+            "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd01TUkMyRHAxMHF3V1dQM1lUMU9fX2RkVHNiM3FiOXpfYUszQXNHajhJdUtFSnVRdUllZzA2aU15YVVXaVExbDlnTHRxNm8xeUlBNlpWTXIzb3FFQjdzUkVNb3hENU5lekZkYVRYaVRnTV8wUUNCNXBCWXF5SnJaek1scVZFaF9KV3k2R2NxZWR5VW4wU2YyWk1LVnpJV0tYRXJwWjJaZ0hCblhlMmNYRzR2TWZiUXFCR1RVeVpTMTZ3a1dGNmNaMg?oc=5"
+          },
+          {
+            "name": "WSJ",
+            "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5"
+          },
+          {
+            "name": "Breaking News, Latest News and Videos",
+            "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips - ABC News",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVHdfRWcxcVRjRE1RMFpqOVkxV0pXc0hJTF9VRnpabDFmUjUtS0Q0bDVlVk5aYzNxcUhxSjVjekEwS0tQUndSNTI0X21hMXNKZmx0MHFBOUNrRmdxZDJDMENOR0Z5ZGFKcGlqNnlqc3l5VHlEanNQdnU0d2dNWXBXdmEwVXJMVk1HejQySzNYM3hjN1dVU0lZT2gxNkhVb05pOHfSAacBQVVfeXFMT0IyTUZQbzZjSWRwT196UGJqZHlHSmRDbWxuRkdwYUJ3RV9lU3c2MVk4UUdiWTdxZEZPNkdVX0RpTXBPTlcxdzZNbnVnUmpBQ013MnlhVktMWHoxYjNVZkxtNzNwZEZQcDViSi1wYU5RYTFQNTc0YjdsY3ZpT0Uxb01FUGxkakI4U3QwOFhGQmlJaUlUSTU2V1U2X0NPQnJWZHVlamJMc2M?oc=5"
+          }
+        ],
+        "wordCount": 373
+      },
+      "videoScript": {
+        "hook": "Trump is signing a bill to restrict China's access to advanced AI chips.",
+        "beats": [
+          "The administration acknowledges this move will likely cause a trade war and drive stock prices down.",
+          "Mainstream coverage focuses entirely on the immediate financial market fallout and diplomatic tensions.",
+          "What nobody is talking about is how this forced decoupling accelerates China's push for domestic tech independence."
+        ],
+        "close": "Read the full analysis at the link in bio."
+      },
+      "rawImageUrl": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/rockcms/2026-12/261215-xi-trump-mb-1121-657d3d.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-25T01:00:50.526Z",
+      "cardImageUrl": "/news-cards/news-hdf5qwa8z-1798160450527.jpg",
+      "reelCoverUrl": "/news-cards/news-hdf5qwa8z-1798160451167-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-hdf5qwa8z-1798160451719-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/trump-sign-sweeping-chip-export-restrictions-03ls/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-25T02:56:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-25T01:00:52.854Z"
   }
 ]

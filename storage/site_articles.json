@@ -1,5 +1,100 @@
 [
   {
+    "slug": "trump-sign-sweeping-chip-export-restrictions-03ls",
+    "path": "news/trump-sign-sweeping-chip-export-restrictions-03ls/",
+    "title": "Trump to sign sweeping chip export restrictions despite trade war warnings",
+    "headline": "TRUMP TO SIGN SWEEPING BILL RESTRICTING CHINA AI CHIPS",
+    "dek": "President Trump has confirmed he will sign a bill curbing China's access to advanced US computing chips despite acknowledging risks of a trade war and lower stock prices. The move highlights the friction between short-term market stability and long-term technological containment.",
+    "category": "TECHNOLOGY & AI",
+    "sourceName": "Reuters",
+    "image": "img/trump-sign-sweeping-chip-export-restrictions-03ls.jpg",
+    "photo": "img/trump-sign-sweeping-chip-export-restrictions-03ls-foto.jpg",
+    "publishedAt": "2026-12-25T01:00:52.717Z",
+    "article": {
+      "slug": "trump-sign-sweeping-chip-export-restrictions-03ls",
+      "title": "Trump to sign sweeping chip export restrictions despite trade war warnings",
+      "dek": "President Trump has confirmed he will sign a bill curbing China's access to advanced US computing chips despite acknowledging risks of a trade war and lower stock prices. The move highlights the friction between short-term market stability and long-term technological containment.",
+      "keyFacts": [
+        "President Trump announced he will sign a bill curbing China's access to advanced US computing chips.",
+        "The decision follows the announcement of an extension of the trade truce with China.",
+        "Reports indicate the administration expects the policy to potentially cause a trade war and drive stock prices down."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "President Donald Trump has stated that he will sign sweeping legislation designed to restrict China's access to advanced United States computing chips. According to reports from Reuters, NBC News, and the Wall Street Journal, the confirmation comes alongside an extension of the broader trade truce with Beijing.",
+            "The legislative push targets the foundational hardware powering modern artificial intelligence and high-performance computing, aiming to cement American dominance in next-generation technology infrastructure."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The decision arrives amid internal administration divisions and external warnings from financial markets. As noted by the Wall Street Journal, the legislation is widely anticipated to trigger retaliatory trade actions from Beijing and create downward pressure on global stock prices.",
+            "Despite these acknowledged economic headwinds and initial reservations from the executive branch, the political momentum behind technological containment has overridden corporate concerns over market disruption."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Mainstream reporting frames the standoff primarily through the lens of stock market volatility and standard trade negotiations. However, the critical blind spot lies in the long-term efficacy of export controls as a containment tool.",
+            "By legally barring Chinese firms from sourcing advanced US silicon, Washington inadvertently provides the strongest possible structural incentive for Beijing to achieve complete technological autarky. Rather than permanently hobbling Chinese artificial intelligence, these measures act as a forced catalyst for domestic semiconductor substitution and supply chain resilience."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "In the short term, domestic defense hawks and national security agencies secure a decisive victory in locking down critical supply chains. Conversely, multinational tech firms and investors heavily exposed to Chinese markets bear the immediate cost of regulatory friction and potential retaliatory tariffs.",
+            "Over the long horizon, specialized domestic equipment manufacturers may find their revenue streams constrained if foreign buyers permanently pivot to alternative non-US suppliers."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "The immediate trajectory depends on the exact enforcement mechanisms embedded within the signed legislation and Beijing's precise retaliatory response.",
+            "Observers should monitor capital expenditure shifts within Chinese state-backed technology initiatives and track whether allied nations in Europe and Asia adopt harmonized export restrictions or attempt to arbitrage the regulatory gap."
+          ]
+        }
+      ],
+      "tags": [
+        "Technology",
+        "Semiconductors",
+        "Geopolitics",
+        "Trade",
+        "Blindspot"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Trump will sign sweeping export controls bill despite reservations",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWVNvNXVaRWdEbF9tTmh1b1lCZm9GbC0zMklnbkR4eUZhcEpwa0JMckItSE9SQ19YSUxFRTBEVlFSZjlUWU4wRFl6YXV0M0ZiVG1qOFNrTUFEQVFSQWczRVpid2x5Yi1QSnRfamNiSEQ2NEM3M25RUlpCRFlGM1NWVXZ4NFFHZU9IaS1LeFlBVm9jMVFsQkJYVXBDOTY?oc=5"
+        },
+        {
+          "name": "PBS",
+          "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd01TUkMyRHAxMHF3V1dQM1lUMU9fX2RkVHNiM3FiOXpfYUszQXNHajhJdUtFSnVRdUllZzA2aU15YVVXaVExbDlnTHRxNm8xeUlBNlpWTXIzb3FFQjdzUkVNb3hENU5lekZkYVRYaVRnTV8wUUNCNXBCWXF5SnJaek1scVZFaF9KV3k2R2NxZWR5VW4wU2YyWk1LVnpJV0tYRXJwWjJaZ0hCblhlMmNYRzR2TWZiUXFCR1RVeVpTMTZ3a1dGNmNaMg?oc=5"
+        },
+        {
+          "name": "WSJ",
+          "title": "Exclusive | Trump Says Bill Restricting Chip Exports to China Will Likely Cause Trade War, Drive Stock Prices Down",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUVhGQ0trY05yMXh0d3lLUUJZSGZIa25HWlloUXBQWlNBZmJIcWh2WFBMZlFwZzV2cjlpTzhaMEVFRndFdkxFTEZDSFZJbk9Zekg2SEIyR3NuVktOVnBrWVFSZzB3bVBYaW9Wa3ZfbnQxZ21qZHN0WXVUOFltNDlGdDVHVURoQzhfTlZlaDVjY0ZmM1pBak5vSDBMMldUSnZ3Qk9weU9mM3ZWVjNxV3c?oc=5"
+        },
+        {
+          "name": "Breaking News, Latest News and Videos",
+          "title": "Trump says he will sign a bill curbing China's access to advanced US computing chips - ABC News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVHdfRWcxcVRjRE1RMFpqOVkxV0pXc0hJTF9VRnpabDFmUjUtS0Q0bDVlVk5aYzNxcUhxSjVjekEwS0tQUndSNTI0X21hMXNKZmx0MHFBOUNrRmdxZDJDMENOR0Z5ZGFKcGlqNnlqc3l5VHlEanNQdnU0d2dNWXBXdmEwVXJMVk1HejQySzNYM3hjN1dVU0lZT2gxNkhVb05pOHfSAacBQVVfeXFMT0IyTUZQbzZjSWRwT196UGJqZHlHSmRDbWxuRkdwYUJ3RV9lU3c2MVk4UUdiWTdxZEZPNkdVX0RpTXBPTlcxdzZNbnVnUmpBQ013MnlhVktMWHoxYjNVZkxtNzNwZEZQcDViSi1wYU5RYTFQNTc0YjdsY3ZpT0Uxb01FUGxkakI4U3QwOFhGQmlJaUlUSTU2V1U2X0NPQnJWZHVlamJMc2M?oc=5"
+        }
+      ],
+      "wordCount": 373
+    },
+    "blindSpot": "While mainstream coverage focuses on the diplomatic fallout and trade war rhetoric, the deeper dynamic involves corporate supply chain decoupling and the long-term acceleration of China's domestic semiconductor autonomy. Restricting market access forces Beijing to double down on indigenous alternatives, potentially eroding US technological leverage over time."
+  },
+  {
     "slug": "independent-study-estimates-massive-death-toll-o6w0",
     "path": "news/independent-study-estimates-massive-death-toll-o6w0/",
     "title": "Independent study estimates massive death toll in Venezuela earthquake as official figures face scrutiny",

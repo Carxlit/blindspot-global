@@ -497,9 +497,39 @@
     "https://elpais.com/internacional/2026-12-24/explosion-en-la-fabrica-de-tnt-en-serbia-que-se-sabe-hasta-ahora.html",
     "https://www.bbc.co.uk/news/articles/c3zxxrypp5j7o?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-    "https://www.clarin.com/mundo/estudio-estimo-estremecedor-numero-muertos-dejo-doble-terremoto-junio-venezuela_0_UBeZuE8kMU.html"
+    "https://www.clarin.com/mundo/estudio-estimo-estremecedor-numero-muertos-dejo-doble-terremoto-junio-venezuela_0_UBeZuE8kMU.html",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "TRUMP TO SIGN SWEEPING BILL RESTRICTING CHINA AI CHIPS",
+      "normalizedTokens": [
+        "trump",
+        "sign",
+        "sweeping",
+        "bill",
+        "restricting",
+        "china",
+        "chips"
+      ],
+      "date": "2026-12-25T01:00:52.868Z"
+    },
+    {
+      "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+      "normalizedTokens": [
+        "trump",
+        "sign",
+        "bill",
+        "restricting",
+        "china",
+        "access",
+        "chips",
+        "beijing",
+        "threatens",
+        "retaliation"
+      ],
+      "date": "2026-12-25T01:00:52.867Z"
+    },
     {
       "title": "STUDY ESTIMATES VENEZUELA EARTHQUAKE DEATH TOLL FAR EXCEEDS OFFICIAL DATA",
       "normalizedTokens": [
@@ -7385,34 +7415,6 @@
         "car"
       ],
       "date": "2026-12-02T11:11:25.249Z"
-    },
-    {
-      "title": "ARMED GANGS KILL MORE THAN FIFTY IN CENTRAL NIGERIA",
-      "normalizedTokens": [
-        "armed",
-        "gangs",
-        "kill",
-        "fifty",
-        "central",
-        "nigeria"
-      ],
-      "date": "2026-12-02T06:32:05.351Z"
-    },
-    {
-      "title": "Más de 50 muertos dejan brutales ataques de bandas armadas en aldeas de la zona centro de Nigeria",
-      "normalizedTokens": [
-        "muertos",
-        "dejan",
-        "brutales",
-        "ataques",
-        "bandas",
-        "armadas",
-        "aldeas",
-        "zona",
-        "centro",
-        "nigeria"
-      ],
-      "date": "2026-12-02T06:32:05.349Z"
     }
   ]
 }
