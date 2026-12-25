@@ -499,9 +499,36 @@
     "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
     "https://www.clarin.com/mundo/estudio-estimo-estremecedor-numero-muertos-dejo-doble-terremoto-junio-venezuela_0_UBeZuE8kMU.html",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5"
+    "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdC1OZUVfUks3c29DMUkyR2MzNnItazJzbHA1cVg1VUdTUXBpRU9MSWUteDRDa3dJQjdkYmJKdFVPS3lITzRVN3FDZFY4T0NzNjFHREhSRXlOWWczcE1Eb2VIS0lwVjdmSUg5ZEtDeFl4NE5JTnhyTWpYdFpYeERLSUtaTngxZVZwVUtj?oc=5",
+    "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
   ],
   "processedSignatures": [
+    {
+      "title": "MICROSOFT ADVISES WORKAROUNDS FOR UNPATCHED WINDOWS SMB FLAW",
+      "normalizedTokens": [
+        "microsoft",
+        "advises",
+        "workarounds",
+        "unpatched",
+        "windows",
+        "smb",
+        "flaw"
+      ],
+      "date": "2026-12-25T02:58:03.516Z"
+    },
+    {
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "normalizedTokens": [
+        "microsoft",
+        "shares",
+        "mitigations",
+        "unpatched",
+        "windows",
+        "smb",
+        "flaw"
+      ],
+      "date": "2026-12-25T02:58:03.513Z"
+    },
     {
       "title": "CATACLYSMIC FLOODS KILL 115 IN KINSHASA URBAN CRISIS",
       "normalizedTokens": [
@@ -7390,37 +7417,6 @@
         "vote"
       ],
       "date": "2026-12-02T23:04:10.538Z"
-    },
-    {
-      "title": "RISING YIELDS AND CRUDE PRICES MASK REIGNITED STAGFLATION RISKS",
-      "normalizedTokens": [
-        "rising",
-        "yields",
-        "crude",
-        "prices",
-        "mask",
-        "reignited",
-        "stagflation",
-        "risks"
-      ],
-      "date": "2026-12-02T12:24:26.375Z"
-    },
-    {
-      "title": "Treasury yields and oil prices are surging: Why this time it could actually signal good news for the economy",
-      "normalizedTokens": [
-        "treasury",
-        "yields",
-        "oil",
-        "prices",
-        "surging",
-        "time",
-        "actually",
-        "signal",
-        "good",
-        "news",
-        "economy"
-      ],
-      "date": "2026-12-02T12:24:26.373Z"
     }
   ]
 }

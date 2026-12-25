@@ -1,9 +1,4 @@
 {
-  "7926a0d92afcd52d:o4fhls9ab": {
-    "relevant": true,
-    "reason": "The image shows civil defense workers inspecting the heavily damaged interior of a building, matching the reported airstrike on the Nasser Hospital surgical and intensive care unit",
-    "at": "2026-11-12T05:16:08.269Z"
-  },
   "ba8148f74644f52c:1qxqpimtm": {
     "relevant": true,
     "reason": "The image shows UN peacekeepers and a vehicle clearly marked UNMISS (UN Mission in South Sudan), directly representing the UN peacekeeping presence in South Sudan referenced in the",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image clearly depicts the catastrophic flood damage, mudslides, and destroyed residential structures in an urban setting consistent with the Kinshasa floods.",
     "at": "2026-12-25T02:02:25.449Z"
+  },
+  "2fc59b2d81cbc5d4:53n7ipptk": {
+    "relevant": true,
+    "reason": "The image displays a grid of squares that visually mimics the iconic Microsoft Windows logo, fitting the story about a Windows SMB flaw.",
+    "at": "2026-12-25T02:58:00.846Z"
   }
 }

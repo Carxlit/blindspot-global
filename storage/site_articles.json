@@ -1,5 +1,107 @@
 [
   {
+    "slug": "microsoft-shares-mitigations-unpatched-windows-smb-n28z",
+    "path": "news/microsoft-shares-mitigations-unpatched-windows-smb-n28z/",
+    "title": "Microsoft shares mitigations for unpatched Windows SMB protocol flaw",
+    "headline": "MICROSOFT ADVISES WORKAROUNDS FOR UNPATCHED WINDOWS SMB FLAW",
+    "dek": "Microsoft has warned users of an unpatched vulnerability in the Windows SMB protocol that allows unauthenticated file manipulation. Temporary workarounds force IT administrators to choose between operational instability and security exposure.",
+    "category": "SECURITY & DEFENSE",
+    "sourceName": "BleepingComputer",
+    "image": "img/microsoft-shares-mitigations-unpatched-windows-smb-n28z.jpg",
+    "photo": "img/microsoft-shares-mitigations-unpatched-windows-smb-n28z-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "CtWytVYEUbE",
+      "title": "Windows 11 File Sharing Has No Patch for This Bug. Linux Fixed It 2 Weeks Ago",
+      "channel": "Mr and Mrs Linux",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-25T02:58:03.312Z",
+    "article": {
+      "slug": "microsoft-shares-mitigations-unpatched-windows-smb-n28z",
+      "title": "Microsoft shares mitigations for unpatched Windows SMB protocol flaw",
+      "dek": "Microsoft has warned users of an unpatched vulnerability in the Windows SMB protocol that allows unauthenticated file manipulation. Temporary workarounds force IT administrators to choose between operational instability and security exposure.",
+      "keyFacts": [
+        "Tracked as CVE-2026-126983, the vulnerability affects the SMB 3.1.1 protocol.",
+        "The flaw stems from a nonce-reuse weakness in sessions negotiating the AES-GMAC signing algorithm.",
+        "The Samba security team reported the flaw to Microsoft and released Linux patches in early December.",
+        "Forcing fallback to AES-CMAC signing triggers a 0x27 Blue Screen crash on Windows RDMA systems."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to BleepingComputer, Microsoft has warned customers regarding an unpatched flaw in the Server Message Block network file-sharing protocol. The vulnerability allows attackers to read, modify, or delete shared files without requiring valid credentials.",
+            "Tracked under CVE-2026-126983, the high-severity vulnerability affects SMB 3.1.1 implementations. It arises from a nonce-reuse weakness that unauthenticated threat actors can exploit to forge valid SMB signatures during high-complexity man-in-the-middle attacks."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Microsoft explained that an attacker capable of intercepting a victim's SMB traffic on a session negotiating the AES-GMAC signing algorithm can forge validly signed requests and responses. Systems that do not negotiate AES-GMAC signing remain unexposed.",
+            "The Samba security team originally reported the flaw, noting that the protocol specification in [MS-SMB2] contains the session bind nonce-reuse problem, meaning other implementations like Windows are similarly affected. Samba released versions 4.25.3, 4.24.10, and 4.23.14 for Linux systems in early December."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While public attention centers on applying Microsoft's advisory notices, the deeper structural issue lies in the protocol specification itself. Multi-vendor implementations share underlying architectural debt that cannot be easily patched without breaking backward compatibility or system stability.",
+            "Microsoft is currently developing updates for client versions including Windows 23H2 or later, alongside Windows Server 2022 and Windows Server 2025. Until those patches arrive, administrators face an unfavorable matrix of temporary workarounds."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Enterprise IT departments bear the immediate operational cost, forced to weigh security mitigations against functional degradation. Requiring strict SMB encryption locks out legacy clients lacking SMB 3.0+, while forcing a fallback to AES-CMAC signing triggers a 0x27 Blue Screen crash on Windows Remote Direct Memory Access systems.",
+            "In the absence of clean mitigations, Microsoft recommends restricting TCP port 445 traffic strictly to trusted network segments, shifting the burden entirely to perimeter defense and network segmentation."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Observers should monitor the release timeline of Microsoft's upcoming security updates for Windows client and server platforms. Any subsequent bypasses or stability failures in the official patches will test the resilience of enterprise network perimeters."
+          ]
+        }
+      ],
+      "tags": [
+        "Cybersecurity",
+        "Microsoft",
+        "Windows",
+        "NetworkSecurity",
+        "Vulnerability"
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+          "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+        },
+        {
+          "name": "BetaNews",
+          "title": "Microsoft offers up mitigations for unpatched Windows SMB flaw",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzTUZmczFQMGlQbWQ0WmVPa0t5aFBuWk92SUJFZENDeTd1VTRqYlcxUVAyT2hwdTc2YXNGRzU1dDhOWlEwdWlPVjRFa0szYURqTHhFR1AtT0VLajhVdmdEd2lJSzF5NVNhbWRlaEVyakgtb2lXUmpn?oc=5"
+        },
+        {
+          "name": "MLQ.ai",
+          "title": "Microsoft issues workarounds for unpatched Windows SMB flaw CVE-2026-126983",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOY01pYnZjOWpTRnNoM0lCc2R2M3RkMnNONUoyT3g5ODNGQm1lMEl2WWRCcEVIM29VOGI2Sl9JVG9seDFaQnpsQ2tkUnlKTlFfMThncVNPWk8tandLV1RaRWZKU1Nza0hQVUV4UXJONzRMc3ZYTE1wRlBZT3VEM0hmSmpWZFNoODdCZ1RQaVNWd0hLNW9ZWFFORjgtM0I?oc=5"
+        },
+        {
+          "name": "Meteora Web",
+          "title": "CVE-2026-126983 SMB Flaw Unpatched. How to Protect Yourself",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2dxWE1RZmU5RS1iQ2JUZVBub19sVkdQY19FSUZudnQ2dk56WExmNlpOMUVxX0t1dnVNNlFtLWh1b2c3aC1GQlVsQmtFanpvM2RnV3BWWnltMTA1clBWMGJVeXRpR3hBSWhRV3RjZlJaZ1lKbWtjWE1WWFRiOW5YS2NxUnNwQm9zZHhuYXZzUTFLZ2FCWkxjQQ?oc=5"
+        },
+        {
+          "name": "cwibc.co.id",
+          "title": "Microsoft Details Mitigations for Unpatched Windows SMB Flaw",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00ekhtbzZVdk16VlpwWkcwZlhsU25JWlRFbktVWGdoUmtrTHlFb3JLbGU3U0pqdjBMSzg1R1kwWlJDeEFEYU5rUy1YaWpHLUxpM0JMZjFmUHdUZ3p4LUpyeGJHcHJfdzc5QTZOcENB?oc=5"
+        }
+      ],
+      "wordCount": 354
+    },
+    "blindSpot": "The focus remains heavily on administrative workarounds, yet the root cause exposes structural risks in cryptographic protocol specifications like [MS-SMB2] that affect multiple operating systems. Mitigation choices force administrators into a difficult trade-off between performance, legacy compatibility, and the risk of system crashes like the 0x27 Blue Screen on RDMA configurations."
+  },
+  {
     "slug": "unchecked-urban-sprawl-municipal-failure-drive-zihb",
     "path": "news/unchecked-urban-sprawl-municipal-failure-drive-zihb/",
     "title": "Unchecked urban sprawl and municipal failure drive the deadly Kinshasa floods",
