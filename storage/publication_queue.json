@@ -1,176 +1,5 @@
 [
   {
-    "id": "queue-1797119706117-aewg6",
-    "news": {
-      "id": "y3gmjwgf1",
-      "originalUrl": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-      "originalTitle": "Why the SpaceX-Tesla merger fell apart",
-      "sourceName": "The Verge",
-      "category": "TECHNOLOGY & AI",
-      "urgencyScore": 88,
-      "headline": "WHY THE SPACEX TESLA MERGER COLLAPSED UNDER EXPENSIVE AI AMBITIONS",
-      "subHeadline": "Elon Musk called off the proposed merger between SpaceX and Tesla as the automotive core struggles and financial pressures mount. Meanwhile, Tesla stock dropped 23% this year.",
-      "blindSpotAngle": "While headlines focus on the surface-level valuation gaps between the two companies, the true driver of the collapsed deal is an existential scramble to fund proprietary AI hardware and humanoid robotics. Tesla is effectively cannibalizing its legacy car business to subsidize high-risk bets while SpaceX unlocks $102 billion independently.",
-      "facebookPost": "Elon Musk has officially called off the proposed merger between SpaceX and Tesla just as markets anticipated an announcement. While the official narrative centers on valuation hurdles and the numbers not adding up, the deeper reality is far more severe: Tesla's core automotive business is struggling to fund an increasingly expensive AI gamble.\n\nBeneath the surface, Tesla is effectively eating itself from the inside out to finance robotaxis and Optimus robots. Meanwhile, SpaceX has unlocked $102 billion independently, leaving Tesla to face intense margin pressure in China and a 23% stock drop this year without an aerospace safety net.\n\nHow long can a publicly traded automaker sustain hyper-aggressive AI capital expenditures when its foundational cash cow begins to falter?\n\nSource: The Verge\n\n#TechnologyAI #SpaceX #Blindspot",
-      "telegramPost": "<b>WHY THE SPACEX TESLA MERGER COLLAPSED UNDER EXPENSIVE AI AMBITIONS</b>\n\n• <b>What happened:</b> Elon Musk abruptly called off the proposed merger between SpaceX and Tesla, keeping the two corporate entities separate after extensive deal talks.\n• <b>Why it matters:</b> Tesla is struggling to fund its massive AI ambitions while its core automotive business stalls, whereas SpaceX recently unlocked $102 billion independently.\n• <b>What is next:</b> Tesla faces intense market scrutiny and mounting pressure in China as its stock trades down 23% following the failed consolidation.",
-      "linkedInPost": "The abrupt cancellation of the SpaceX-Tesla merger exposes a critical inflection point for capital allocation in high-growth technology sectors. With Tesla stock down 23% this year and legacy automotive cash flows under strain, the company is attempting to self-fund an expensive pivot toward robotaxis and humanoid robotics.\n\nFor institutional investors and supply chain strategists, the divergence between SpaceX's $102 billion valuation unlock and Tesla's mounting market pressures in China highlights the risks of subsidizing speculative AI infrastructure through a faltering core business. Corporate governance and capital discipline will face severe tests as autonomy timelines stretch.\n\nSource: The Verge\n\n#TechnologyAI #GlobalEconomy #Blindspot",
-      "blueskyPost": "Tesla's stock is down 23% after its merger with SpaceX collapsed. While markets debate the numbers, Tesla is cannibalizing its core car business to fund high-risk AI bets as SpaceX unlocks $102B. #Blindspot #TechnologyAI",
-      "copies": {
-        "facebook": "Elon Musk has officially called off the proposed merger between SpaceX and Tesla just as markets anticipated an announcement. While the official narrative centers on valuation hurdles and the numbers not adding up, the deeper reality is far more severe: Tesla's core automotive business is struggling to fund an increasingly expensive AI gamble.\n\nBeneath the surface, Tesla is effectively eating itself from the inside out to finance robotaxis and Optimus robots. Meanwhile, SpaceX has unlocked $102 billion independently, leaving Tesla to face intense margin pressure in China and a 23% stock drop this year without an aerospace safety net.\n\nHow long can a publicly traded automaker sustain hyper-aggressive AI capital expenditures when its foundational cash cow begins to falter? #TechnologyAI #SpaceX #Blindspot",
-        "telegram": "<b>WHY THE SPACEX TESLA MERGER COLLAPSED UNDER EXPENSIVE AI AMBITIONS</b>\n\n• <b>What happened:</b> Elon Musk abruptly called off the proposed merger between SpaceX and Tesla, keeping the two corporate entities separate after extensive deal talks.\n• <b>Why it matters:</b> Tesla is struggling to fund its massive AI ambitions while its core automotive business stalls, whereas SpaceX recently unlocked $102 billion independently.\n• <b>What is next:</b> Tesla faces intense market scrutiny and mounting pressure in China as its stock trades down 23% following the failed consolidation.",
-        "bluesky": "Tesla's stock is down 23% after its merger with SpaceX collapsed. While markets debate the numbers, Tesla is cannibalizing its core car business to fund high-risk AI bets as SpaceX unlocks $102B. #Blindspot #TechnologyAI",
-        "linkedIn": "The abrupt cancellation of the SpaceX-Tesla merger exposes a critical inflection point for capital allocation in high-growth technology sectors. With Tesla stock down 23% this year and legacy automotive cash flows under strain, the company is attempting to self-fund an expensive pivot toward robotaxis and humanoid robotics.\n\nFor institutional investors and supply chain strategists, the divergence between SpaceX's $102 billion valuation unlock and Tesla's mounting market pressures in China highlights the risks of subsidizing speculative AI infrastructure through a faltering core business. Corporate governance and capital discipline will face severe tests as autonomy timelines stretch.\n\n#TechnologyAI #GlobalEconomy #Blindspot"
-      },
-      "article": {
-        "slug": "why-aborted-spacex-tesla-merger-reveals-expensive-borq",
-        "title": "Why the aborted SpaceX-Tesla merger reveals an expensive AI trap",
-        "dek": "The sudden collapse of the SpaceX-Tesla merger exposes deep financial strains as Elon Musk attempts to fund high-risk AI bets from a stalling car business. While SpaceX unlocks massive capital, Tesla faces plunging stock value and severe headwinds.",
-        "keyFacts": [
-          "Elon Musk called off the proposed merger between SpaceX and Tesla.",
-          "Tesla stock is down 23% this year following the failed merger.",
-          "SpaceX unlocked $102 billion independently.",
-          "Wells Fargo analyst Ken Gawrelski characterized Tesla's robotaxi and humanoid robot bets as massive call options."
-        ],
-        "sections": [
-          {
-            "heading": "What Happened",
-            "paragraphs": [
-              "The proposed corporate marriage between SpaceX and Tesla has been abruptly called off, ending weeks of market speculation just as observers anticipated a formal announcement. According to reporting from The Verge and corroborating financial coverage, the deal unraveled primarily over the numbers and valuation mechanics.",
-              "Rather than consolidating forces, Elon Musk opted to keep the private aerospace juggernaut separate from the publicly traded electric vehicle manufacturer. The decision leaves Tesla to navigate its strategic crossroads entirely on its own balance sheet."
-            ]
-          },
-          {
-            "heading": "The Context",
-            "paragraphs": [
-              "The automotive business that historically served as the financial engine for Musk's broader ambitions is currently struggling. Tesla faces mounting competitive pressure in key markets like China, squeezing the operating margins that once funded adventurous technological leaps.",
-              "Concurrently, Wells Fargo analyst Ken Gawrelski has described Tesla's heavy financial commitments toward robotaxis and humanoid robots as massive call options. These capital-intensive bets require continuous liquidity at a time when traditional vehicle sales face severe headwinds, pushing Tesla stock down 23% this year."
-            ]
-          },
-          {
-            "heading": "The Blind Spot",
-            "paragraphs": [
-              "Mainstream financial commentary has largely framed the halted merger as a straightforward disagreement over corporate valuations. However, the deeper subtext involves an existential resource drain inside Tesla.",
-              "The company is effectively eating itself from the inside out to build robotaxis and Optimus robots. By keeping SpaceX separate—an entity that recently unlocked $102 billion—Musk has walled off his most lucrative and secure asset from bearing the financial weight of Tesla's increasingly expensive AI gamble."
-            ]
-          },
-          {
-            "heading": "Winners and Losers",
-            "paragraphs": [
-              "SpaceX emerges as the clear beneficiary of the split, preserving its pristine capital structure and untethered from the margin pressures facing the automotive sector. Meanwhile, SpaceX's independent $102 billion valuation unlock underscores its robust standing in private markets.",
-              "On the losing side, retail and institutional shareholders of Tesla absorb the full brunt of the company's high-stakes pivot. Deprived of a merger rescue, Tesla must single-handedly fund speculative artificial intelligence infrastructure while defending its core market share against aggressive international rivals."
-            ]
-          },
-          {
-            "heading": "What to Watch",
-            "paragraphs": [
-              "Market analysts will closely monitor Tesla's upcoming quarterly delivery figures and capital expenditure disclosures to gauge how long the legacy car business can sustain its autonomous ambitions. Any further deterioration in Chinese market share will accelerate liquidity strains.",
-              "Additionally, observation must turn toward the execution timeline of the robotaxi rollout and Optimus development. If these high-risk call options fail to yield commercial revenue quickly, the financial gap left by the unfulfilled SpaceX merger will become impossible to mask."
-            ]
-          }
-        ],
-        "tags": [
-          "Tesla",
-          "SpaceX",
-          "Artificial Intelligence",
-          "Robotaxi",
-          "Electric Vehicles"
-        ],
-        "sources": [
-          {
-            "name": "The Verge",
-            "title": "Why the SpaceX-Tesla merger fell apart",
-            "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart"
-          },
-          {
-            "name": "EVWORLD.COM",
-            "title": "EVWORLD.COM",
-            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1kNmJETFVGenZNXzJ1UFN0dkZnMWFia0VQOVRfOUdXbFNZOXBHSzFUekJZei1NM3p1dHpSQ25Yck9BRWpRUWJjeVI5elZYWGgwNnBzaTZTdw?oc=5"
-          },
-          {
-            "name": "24/7 Wall St.",
-            "title": "'Massive Call Options,' Says Wells Fargo's Ken Gawrelski of Tesla's Robotaxi and Humanoid Robot Bets. Tesla Stock Is Down 23% This Year After the SpaceX Merger Fell Apart",
-            "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPdGs4b2tUXzVmb0FXaFNrN19UM0xNSk53ZE83TFRLQTVfQmRXUDlnVllYVUNYcDB2NmFrdWVqZy00Y1lBb3pkLVJHLWxBai03d2x6TzliUFFDSlZocEI3TG9fOTBrem50dzlaM1V1dnRtMUgtTXJ4VVZ2VXFJTDNmRzFZal9TTXdOZXNqRWtSUXpHaEtja09rY2FuZGdoZ0drX04xMmFkYVRsTjAtVFFwVmVya01WbUhuNlozQU9BUXFXUWp5dWppM1NrdXNGMFo4RnctcHpaRnNmM0l6VmdOQjFYWGhYcnBFVjVfME1QbW9Lb2h2Tk14bXlmOXBYdVhtTFBiRDVKVExyOE14dVY2ZTQzS1JRRGotUXNQM0hDYUV1QzJBaXBrTjNUUHVGWUNj?oc=5"
-          },
-          {
-            "name": "Yahoo Finance",
-            "title": "Musk Calls Off SpaceX-Tesla Merger and SpaceX Unlocks $102B While Tesla Faces China Pressure",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSDhJM0xDTWZ4Vkl5S09sdkhEUlZfWFNNSkZTdHpvZ3F4MTlMOEV3dXZBS0lGb0ZPZWZZbXdjYUxFT1otWUlxMndmb3VuT0hoMFdMZ2hZZnNrREh6ODdGSlBlUVhlZ3YtVkJOVXQ4aEN0aWZjdlZmekVHQVpIN0l4WnJ5dEdPSnpZLWswZGVnemxZMkNYdlRV?oc=5"
-          },
-          {
-            "name": "TradingView",
-            "title": "Tesla SpaceX Merger Called Off: What Happened and What's Next",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc083bm0zQS0xMDFVN1liZkZHdi1OS250WGRydm1VQXhqbFNYLVB2Y1k5MUQ1aF9WenBldVRQb1duajg5aERnTThQVV94S3Q1bXNsbjZIZ2J6cmREVkdLS19nNU9ZMi1WUnczZnMyalROSGxtejNuN29wNzlVb2dHblpWQ3RLa1NMN25FckkyOWR2OXJhbWJyUFVXUzdNcW9VN18ybURpeEVWX05EWk5nTUVhLTdUXzRaaEdFX1g5dnBjVUhp?oc=5"
-          }
-        ],
-        "wordCount": 431
-      },
-      "videoScript": {
-        "hook": "Why did Elon Musk suddenly cancel the massive SpaceX and Tesla merger?",
-        "beats": [
-          "Wall Street analysts note that Tesla stock is down 23% this year following the failed deal.",
-          "While SpaceX successfully unlocked $102 billion independently, Tesla is struggling to fund its expensive AI gamble.",
-          "The car business is effectively eating itself from the inside out to build robotaxis and humanoid robots."
-        ],
-        "close": "Read the full investigative analysis at the link in our bio."
-      },
-      "rawImageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268913_Tesla_Reporter_Sean_OKane_CVirginia.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-      "sourceVideo": {
-        "provider": "youtube",
-        "id": "JObBXeoHiIE",
-        "title": "[스피어 주가전망] 테슬라 10% 급락에도 빨간 봉! 스페이스X 합병 무산, 지금 사야 하나 팔아야 하나 #스피어 #스피어주가전망",
-        "channel": "LGBTQ Plus",
-        "license": "cc-by"
-      },
-      "status": "published",
-      "createdAt": "2026-12-12T23:55:03.772Z",
-      "cardImageUrl": "/news-cards/news-y3gmjwgf1-1797119703772.jpg",
-      "reelCoverUrl": "/news-cards/news-y3gmjwgf1-1797119704360-cover.jpg",
-      "instagramCardUrl": "/news-cards/news-y3gmjwgf1-1797119704901-ig.jpg",
-      "articleUrl": "https://blindspotglobal.pages.dev/news/why-aborted-spacex-tesla-merger-reveals-expensive-borq/",
-      "publishedAt": "2026-12-13T01:58:25.802Z"
-    },
-    "channels": {
-      "facebook": true,
-      "telegram": false,
-      "bluesky": false,
-      "linkedIn": false,
-      "instagram": true,
-      "facebookReel": true,
-      "mastodon": false,
-      "threads": false,
-      "youtube": true
-    },
-    "scheduledFor": "2026-12-13T01:58:00.000Z",
-    "status": "published",
-    "attempts": 1,
-    "maxAttempts": 3,
-    "createdAt": "2026-12-12T23:55:06.117Z",
-    "lastAttemptAt": "2026-12-13T01:58:15.329Z",
-    "results": {
-      "facebook": {
-        "success": true,
-        "postId": "122120414799539825",
-        "simulated": false
-      },
-      "instagram": {
-        "success": false,
-        "skipped": true,
-        "error": "Estrategia IG: límite diario de 5 Reels alcanzado"
-      },
-      "facebookReel": {
-        "success": false,
-        "skipped": true,
-        "error": "Reel no generado: no se pudo descargar el video libre: from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
-      },
-      "youtube": {
-        "success": false,
-        "skipped": true,
-        "error": "YouTube: tope diario de 3 Shorts alcanzado"
-      }
-    },
-    "publishedAt": "2026-12-13T01:58:25.802Z"
-  },
-  {
     "id": "queue-1797123735996-neane",
     "news": {
       "id": "22564b1nw",
@@ -24866,12 +24695,13 @@
         "title": "Meghalaya Mine Blast: At Least 8 Dead, Several Feared Trapped In Illegal Rat-Hole Mine; Search On",
         "channel": "DNAIndiaNews"
       },
-      "status": "pending",
+      "status": "published",
       "createdAt": "2026-12-26T06:02:50.730Z",
       "cardImageUrl": "/news-cards/news-efvdxp0zl-1798264970730.jpg",
       "reelCoverUrl": "/news-cards/news-efvdxp0zl-1798264973623-cover.jpg",
       "instagramCardUrl": "/news-cards/news-efvdxp0zl-1798264974173-ig.jpg",
-      "articleUrl": "https://blindspotglobal.pages.dev/news/fatal-blast-meghalaya-coal-mine-highlights-41cn/"
+      "articleUrl": "https://blindspotglobal.pages.dev/news/fatal-blast-meghalaya-coal-mine-highlights-41cn/",
+      "publishedAt": "2026-12-26T06:07:13.968Z"
     },
     "channels": {
       "facebook": true,
@@ -24885,10 +24715,33 @@
       "youtube": true
     },
     "scheduledFor": "2026-12-26T06:02:55.207Z",
-    "status": "queued",
-    "attempts": 0,
+    "status": "published",
+    "attempts": 1,
     "maxAttempts": 3,
     "createdAt": "2026-12-26T06:02:55.207Z",
-    "isBreaking": true
+    "isBreaking": true,
+    "lastAttemptAt": "2026-12-26T06:04:00.734Z",
+    "results": {
+      "facebook": {
+        "success": true,
+        "postId": "122126208783539825",
+        "simulated": false
+      },
+      "instagram": {
+        "success": true,
+        "mediaId": "18139415950843305",
+        "permalink": "https://www.instagram.com/reel/DhZqx5FBkt9/"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Noticia sin video libre: solo post con imagen"
+      },
+      "youtube": {
+        "success": true,
+        "url": "https://youtube.com/shorts/Owc_oW8Q8bE"
+      }
+    },
+    "publishedAt": "2026-12-26T06:07:13.968Z"
   }
 ]
