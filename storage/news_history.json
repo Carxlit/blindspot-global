@@ -518,6 +518,29 @@
   ],
   "processedSignatures": [
     {
+      "title": "THE DANGEROUS MYTHOLOGY OF THE UNTOUCHABLE TECH FOUNDER",
+      "normalizedTokens": [
+        "dangerous",
+        "mythology",
+        "untouchable",
+        "tech",
+        "founder"
+      ],
+      "date": "2026-12-26T12:14:22.958Z"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "normalizedTokens": [
+        "jensen",
+        "huang",
+        "dark",
+        "side",
+        "founder",
+        "myth"
+      ],
+      "date": "2026-12-26T12:14:22.955Z"
+    },
+    {
       "title": "UPDATE: RUSSIA TARGETS KYIV ENERGY INFRASTRUCTURE AFTER CEASEFIRE EXPIRES",
       "normalizedTokens": [
         "update",
@@ -7392,33 +7415,6 @@
         "kitakyushu"
       ],
       "date": "2026-12-04T05:32:10.962Z"
-    },
-    {
-      "title": "DOORDASH REVEALS AI-POWERED ATTACK EXPOSED USER CONTACT DATA",
-      "normalizedTokens": [
-        "doordash",
-        "reveals",
-        "powered",
-        "attack",
-        "exposed",
-        "user",
-        "contact",
-        "data"
-      ],
-      "date": "2026-12-04T05:17:15.707Z"
-    },
-    {
-      "title": "DoorDash says AI-powered attack exposed user contact information",
-      "normalizedTokens": [
-        "doordash",
-        "powered",
-        "attack",
-        "exposed",
-        "user",
-        "contact",
-        "information"
-      ],
-      "date": "2026-12-04T05:17:15.705Z"
     }
   ]
 }
