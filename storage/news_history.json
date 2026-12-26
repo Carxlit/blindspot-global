@@ -508,9 +508,33 @@
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWmhrRXZrRk91d0lldDVHRU5iZDJ0VEhUdHQ3QVdrMy1HOXBSTm5oUmZQd1RIUG44SVJ6VWsxTUNvZHBFTHU1MWlwdUJyYUlKYlJpYVg3a21VWElpTnZ0X3pub1RtbHBoOVdyc0l2b1dwZy1BYkIxVEt4M2h0a2NrSE1kcjlySWRHT2tsRzJsa1FFNDYxblZvUmQ4a2RIMnBpNEtDOGpHdGRvZw?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
     "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
-    "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
+    "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
   ],
   "processedSignatures": [
+    {
+      "title": "THE DANGEROUS MYTHOLOGY OF THE UNTOUCHABLE TECH FOUNDER",
+      "normalizedTokens": [
+        "dangerous",
+        "mythology",
+        "untouchable",
+        "tech",
+        "founder"
+      ],
+      "date": "2026-12-26T03:27:05.317Z"
+    },
+    {
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "normalizedTokens": [
+        "jensen",
+        "huang",
+        "dark",
+        "side",
+        "founder",
+        "myth"
+      ],
+      "date": "2026-12-26T03:27:05.315Z"
+    },
     {
       "title": "AUSTRALIA MANAGES MASS RED CRAB MIGRATION ON CHRISTMAS ISLAND",
       "normalizedTokens": [
@@ -7396,33 +7420,6 @@
         "warnings"
       ],
       "date": "2026-12-03T23:04:55.496Z"
-    },
-    {
-      "title": "RUBIO WARNS UKRAINE WAR RISKS WIDER GEOPOLITICAL SPILLOVER",
-      "normalizedTokens": [
-        "rubio",
-        "warns",
-        "ukraine",
-        "war",
-        "risks",
-        "wider",
-        "geopolitical",
-        "spillover"
-      ],
-      "date": "2026-12-03T12:18:23.196Z"
-    },
-    {
-      "title": "As Rubio warns Ukraine war could spread, how could NATO be drawn in?",
-      "normalizedTokens": [
-        "rubio",
-        "warns",
-        "ukraine",
-        "war",
-        "spread",
-        "nato",
-        "drawn"
-      ],
-      "date": "2026-12-03T12:18:23.193Z"
     }
   ]
 }

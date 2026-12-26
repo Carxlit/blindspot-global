@@ -24582,5 +24582,149 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-26T02:18:09.425Z"
+  },
+  {
+    "id": "queue-1798255625307-pcfar",
+    "news": {
+      "id": "ozro1ke81",
+      "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "originalTitle": "Jensen Huang and the dark side of the founder myth",
+      "sourceName": "The Verge",
+      "category": "TECHNOLOGY & AI",
+      "urgencyScore": 88,
+      "headline": "THE DANGEROUS MYTHOLOGY OF THE UNTOUCHABLE TECH FOUNDER",
+      "subHeadline": "Jensen Huang's return to Nvidia highlights how Silicon Valley shields corporate leaders from accountability, prioritizing mythmaking over governance.",
+      "blindSpotAngle": "While mainstream coverage focuses on personality politics and executive drama, it ignores how the cult of the founder serves as a structural shield for deep supply chain vulnerabilities and geopolitical exposure, including illicit chip smuggling corridors.",
+      "facebookPost": "The return of Jensen Huang to Nvidia has been celebrated across Silicon Valley as a triumphant homecoming, reinforced by an establishment that treats tech founders as infallible deities. But behind the hero worship and congressional hearings lies a darker institutional reality where personal conduct and corporate governance are routinely subordinated to mythmaking.\n\nWhile media analysts debate Huang's public image, they systematically overlook the dangerous structural precedents set when rules do not apply to the top of the organizational chart. The cult of the founder actively discourages professional management and blinds boards to second-order risks in global supply chains.\n\nHow long can institutional investors afford to maintain the illusion that technical genius absolves a company from basic accountability?\n\nSource: The Verge\n\n#Blindspot #Technology #CorporateGovernance",
+      "telegramPost": "<b>THE DANGEROUS MYTHOLOGY OF THE UNTOUCHABLE TECH FOUNDER</b>\n\n• <b>What happened:</b> Jensen Huang returned to lead Nvidia following a resignation prompted by public disclosures of workplace affairs, backed by an elite coalition of Silicon Valley founders.\n• <b>Why it matters:</b> The episode exposes the industry's deep-seated founder mythos, which systematically exempts high-profile executives from standard corporate governance and accountability.\n• <b>What is next:</b> Markets will continue to reward the cult of personality, increasing vulnerability to institutional blind spots and regulatory crackdowns.",
+      "linkedInPost": "The corporate governance implications of Jensen Huang's return to Nvidia extend far beyond executive suites. Silicon Valley's enduring fixation on the infallible founder model creates severe blind spots in risk management, compliance, and institutional stability. When personal conduct is excused in the name of innovation, boards effectively surrender professional oversight to charismatic personalities. Investors must weigh whether the cult of the founder outweighs long-term operational resilience and regulatory compliance.\n\nSource: The Verge\n\n#Blindspot #TechnologyAndAI #CorporateGovernance",
+      "blueskyPost": "Silicon Valley's founder mythos protects tech elites from accountability, ignoring deeper governance risks and supply chain vulnerabilities. #Blindspot #Technology",
+      "copies": {
+        "facebook": "The return of Jensen Huang to Nvidia has been celebrated across Silicon Valley as a triumphant homecoming, reinforced by an establishment that treats tech founders as infallible deities. But behind the hero worship and congressional hearings lies a darker institutional reality where personal conduct and corporate governance are routinely subordinated to mythmaking.\n\nWhile media analysts debate Huang's public image, they systematically overlook the dangerous structural precedents set when rules do not apply to the top of the organizational chart. The cult of the founder actively discourages professional management and blinds boards to second-order risks in global supply chains.\n\nHow long can institutional investors afford to maintain the illusion that technical genius absolves a company from basic accountability? #Blindspot #Technology #CorporateGovernance",
+        "telegram": "<b>THE DANGEROUS MYTHOLOGY OF THE UNTOUCHABLE TECH FOUNDER</b>\n\n• <b>What happened:</b> Jensen Huang returned to lead Nvidia following a resignation prompted by public disclosures of workplace affairs, backed by an elite coalition of Silicon Valley founders.\n• <b>Why it matters:</b> The episode exposes the industry's deep-seated founder mythos, which systematically exempts high-profile executives from standard corporate governance and accountability.\n• <b>What is next:</b> Markets will continue to reward the cult of personality, increasing vulnerability to institutional blind spots and regulatory crackdowns.",
+        "bluesky": "Silicon Valley's founder mythos protects tech elites from accountability, ignoring deeper governance risks and supply chain vulnerabilities. #Blindspot #Technology",
+        "linkedIn": "The corporate governance implications of Jensen Huang's return to Nvidia extend far beyond executive suites. Silicon Valley's enduring fixation on the infallible founder model creates severe blind spots in risk management, compliance, and institutional stability. When personal conduct is excused in the name of innovation, boards effectively surrender professional oversight to charismatic personalities. Investors must weigh whether the cult of the founder outweighs long-term operational resilience and regulatory compliance. #Blindspot #TechnologyAndAI #CorporateGovernance"
+      },
+      "article": {
+        "slug": "dark-side-founder-myth-jensen-huang-7g4g",
+        "title": "The dark side of the founder myth and Jensen Huang's return to Nvidia",
+        "dek": "Jensen Huang's reinstatement as Nvidia CEO reveals how Silicon Valley's founder worship routinely supersedes basic corporate governance and institutional accountability. The uncritical elevation of tech leaders masks deeper operational and geopolitical vulnerabilities.",
+        "keyFacts": [
+          "Nvidia was founded in 1993 by Jensen Huang, Chris Malachowsky, and Curtis Priem.",
+          "Silicon Valley figures including Elon Musk, Tim Sweeney, and Travis Kalanick agitated on Huang's behalf following his resignation.",
+          "Venture capital firm Andreessen Horowitz popularized 'founder-friendly' terms in 2009 to protect entrepreneurs from being replaced by professional managers."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "According to reports from The Verge, Jensen Huang returned to lead Nvidia following a brief resignation sparked by public scrutiny over workplace affairs involving a subordinate and an individual with ties to the Chinese intelligence community. Despite the gravity of these disclosures and subsequent congressional testimony, Huang received a hero's welcome from employees upon resuming his role.",
+              "High-profile Silicon Valley figures, including SpaceX CEO Elon Musk, Epic Games CEO Tim Sweeney, and former Uber CEO Travis Kalanick, actively lobbied on Huang's behalf. Rather than facing permanent ouster like counterparts at companies such as Nestlé or Accenture, Huang was swiftly reinstated."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The unconditional rehabilitation of tech founders is rooted in Silicon Valley's foundational mythology. Founded in 1993 alongside microchip designers Chris Malachowsky and Curtis Priem, Nvidia has seen Huang acquire mascot status as the sole embodiment of the firm's success.",
+              "This culture lionizes the obsessive genius working in humble conditions—the canonical garage, translated in Huang's case to a Denny's restaurant. This narrative conveniently obscures the heavy reliance of early American innovation on public policy and the military-industrial complex, a structural reality rarely acknowledged by tech elites."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "Mainstream analysis frames these events as a personal drama about executive redemption and charismatic leadership. However, the blind spot lies in how the cult of the founder functions as an intentional mechanism of venture capital control.",
+              "Beginning in 2009, firms like Andreessen Horowitz capitalized on entrepreneurial resentment toward traditional managers by marketing 'founder-friendly' governance structures. This ensured that founders would retain perpetual control, preventing professional executives from imposing standard corporate compliance, risk management, or ethical safeguards."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Venture capitalists and tech billionaires emerge as the primary beneficiaries of this framework, as absolute founder control protects early investment theses and inflates valuations through personality-driven hype.",
+              "Conversely, institutional investors, minority shareholders, and public markets bear the systemic risk. When governance is subordinated to mythology, boards fail to catch secondary vulnerabilities—ranging from internal misconduct to complex geopolitical exposure involving chip smuggling corridors."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Observers should monitor how institutional shareholders react to upcoming earnings reports and whether regulatory bodies begin scrutinizing the opaque governance structures propped up by Silicon Valley's venture capital apparatus.",
+              "As geopolitical tensions surrounding semiconductor supply chains escalate, the cost of maintaining untouchable corporate figureheads will likely manifest in sharper regulatory penalties and unforeseen operational shocks."
+            ]
+          }
+        ],
+        "tags": [
+          "Technology",
+          "Artificial Intelligence",
+          "Corporate Governance",
+          "Silicon Valley",
+          "Nvidia"
+        ],
+        "sources": [
+          {
+            "name": "The Verge",
+            "title": "Jensen Huang and the dark side of the founder myth",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+          },
+          {
+            "name": "The Globe and Mail",
+            "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
+            "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNa3RqN0tkSjhPS0xPZ2R2Zno5UE54SWlvdWZsVTl5ZElSSWJfa0xtREUzMno4OW9SLUdheUY4dUpBX0lPT1JPa3RZcVhPZWRobnd5ZUNzRlBSbFk2UHp5cW5wdDYtVnU5RExPNzUxckw2MU5BR2VjYTNwamlEYnJuNWh3UU1pRnZ3dFhzd3l0dWFBV1ZjT052dHZQOGMxN0FLd09Ga3RoYWRpZ0ExMmw1Vy1sNWZTdW8xUERoUlBvUlNwTUhBUjVCcDNRWjU4Sng1N1pjbFZlbndDNzhnc21WMENaQjBvMmk2RUZPZkFqZmZwOGlNU2V4ZFZ0a0w4NGNWV1lsYzI5VFFlREh1MFNF?oc=5"
+          },
+          {
+            "name": "The New York Times",
+            "title": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
+            "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZk1fZXVzanMyQnI0aVVrMEIzTUwtVmE1VWpYVzVXdjBSQzFMd1NRQ0pRb0wyRUJaMlRlV3hneS14d0NEOUIwQTRvV3ZsamJBSTBSY0g1Tl96R0txZWJ0UHQ1akxUU0NIUlc3X1FrYmxTNjcxZzd4RlRkSkN2VmVwTGlfZ2g5cElfbTAw?oc=5"
+          },
+          {
+            "name": "Vietnam.vn",
+            "title": "Elon Musk and Jensen Huang: Behind their special relationship",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU0xSVk85dzlCMjJxZWh4QlRtVUxLWVc5bnpaakxUWnFOd0o1OFV2Y2FReVdySVhxd3N5d3hoZUQxWWNlbU11WGF3SC1PemhVdmRtalFrekRZbGhCVU9YV19GTm9KQURnOUlCZm5GNU1XMV9lZFZHdXJpVEV4LUx4clpPM0N1Q3Qy?oc=5"
+          },
+          {
+            "name": "The Dark Side Of The Boom",
+            "title": "TS Lombard’s Dario Perkins Presents the 2027 Outlook That Wall Street Forgot to Publish",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONno2aVZxcTJ4MlpySm5nRlotMktmU1RMSEVqc0o2TWtMaDhDay0xeE9QWm1JdG11RjNIWkhqOGlQX3NjLTJ5ZGRVdVdUclFkNDdSVVQ5cXQ3NXo3R2tqME54Y1ZMYURRVDVTa0FHOVFzVXBvQ0Qya2xWdXlVMENSM2NwWVI?oc=5"
+          }
+        ],
+        "wordCount": 410
+      },
+      "videoScript": {
+        "hook": "Why do tech elites rush to defend untouchable founders?",
+        "beats": [
+          "Jensen Huang returned to lead Nvidia after resigning over workplace conduct disclosures.",
+          "Silicon Valley luminaries aggressively lobbied to reinstate him, proving founder rules do not apply.",
+          "This mythmaking hides severe corporate governance risks and deep supply chain vulnerabilities."
+        ],
+        "close": "Read the full analysis at the link in bio."
+      },
+      "rawImageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "-koAvkoxHLc",
+        "title": "Jensen Huang and the dark side of the founder myth | AI News Daily",
+        "channel": "Everything For AI"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-26T03:27:02.799Z",
+      "cardImageUrl": "/news-cards/news-ozro1ke81-1798255622799.jpg",
+      "reelCoverUrl": "/news-cards/news-ozro1ke81-1798255623438-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-ozro1ke81-1798255624057-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/dark-side-founder-myth-jensen-huang-7g4g/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-26T12:14:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-26T03:27:05.307Z"
   }
 ]

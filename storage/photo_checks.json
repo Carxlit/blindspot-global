@@ -1,9 +1,4 @@
 {
-  "3be47a8e5c1cd351:vicxepyvn": {
-    "relevant": true,
-    "reason": "The image depicts rescue crews and equipment operating at the site of a building collapse, directly illustrating the news story.",
-    "at": "2026-11-12T14:32:05.585Z"
-  },
   "7263c429767d4e5a:frbwkmao1": {
     "relevant": true,
     "reason": "The image depicts Jensen Huang, the central figure mentioned in the headline regarding his resignation from Nvidia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows a woman surrounded by numerous red crabs during the migration on Christmas Island, directly illustrating the news story.",
     "at": "2026-12-26T02:18:05.820Z"
+  },
+  "2d2842f9f93c4fdf:ozro1ke81": {
+    "relevant": true,
+    "reason": "The image features a stylized portrait of Jensen Huang, the central subject of the article discussing Nvidia's leadership and accountability.",
+    "at": "2026-12-26T03:27:02.798Z"
   }
 }
