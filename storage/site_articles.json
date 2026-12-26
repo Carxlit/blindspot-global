@@ -1,5 +1,100 @@
 [
   {
+    "slug": "british-housing-market-splits-high-mortgage-ahn7",
+    "path": "news/british-housing-market-splits-high-mortgage-ahn7/",
+    "title": "British Housing Market Splits as High Mortgage Rates Drag Down Southern Capital",
+    "headline": "UK PROPERTY MARKET SPLITS AS HIGH INTEREST RATES PINCH SOUTH",
+    "dek": "Elevated central bank rates and energy-driven inflation have fractured the UK property sector. While northern regions display resilience, London faces a silent liquidity crash.",
+    "category": "GLOBAL ECONOMY",
+    "sourceName": "The Guardian Business",
+    "image": "img/british-housing-market-splits-high-mortgage-ahn7.jpg",
+    "photo": "img/british-housing-market-splits-high-mortgage-ahn7-foto.jpg",
+    "publishedAt": "2026-12-26T01:20:43.588Z",
+    "article": {
+      "slug": "british-housing-market-splits-high-mortgage-ahn7",
+      "title": "British Housing Market Splits as High Mortgage Rates Drag Down Southern Capital",
+      "dek": "Elevated central bank rates and energy-driven inflation have fractured the UK property sector. While northern regions display resilience, London faces a silent liquidity crash.",
+      "keyFacts": [
+        "The Bank of England raised its base interest rate to 4% in November 2026.",
+        "Average two- and five-year fixed mortgage rates increased from 4.9% in January to nearly 6%.",
+        "Monthly UK mortgage approvals have remained below 60,000 continuously since May 2026."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "The British housing market entered the final quarter of 2026 under growing financial strain, establishing a pattern expected to extend well into 2027. What began as a buoyant start to the year eroded rapidly as macro-level inflationary pressures mounted.",
+            "According to figures from the Bank of England, the base interest rate was increased to 4% in November 2026. The move reflected central bank efforts to contain secondary inflation triggered by war in Iran. In response, retail lenders pushed average two- and five-year fixed mortgage rates from 4.9% in January to nearly 6%, severely constraining buyer purchasing power. Consequently, monthly mortgage approvals dropped below 60,000 in May and have failed to recover since."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The UK property sector has historically reacted uniformly to central bank tightening, but current economic conditions have fractured market behavior along regional lines.",
+            "High average asset valuations in London and southern England require substantial leverage. As borrowing costs escalated throughout 2026, prospective buyers in the South reached rigid affordability limits. Conversely, markets in northern England and Scotland operate on significantly lower entry points, allowing buyer volume and price expansion to persist despite restrictive central bank policy."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Mainstream economic coverage has focused primarily on top-line national price indices, which depict moderate stability. However, this average obscures a quiet liquidity crash taking place in high-value postcodes.",
+            "The true vulnerability lies in transaction velocity rather than immediate nominal price reductions. In London and the Home Counties, sellers are refusing to take forced discounts, resulting in trade volume paralysis. Institutional capital and private equity are quietly withdrawing from southern residential developments, choosing instead to target regional hubs in the North where rental yields remain insulated from severe debt pressure."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Northern property owners and regional institutional investors are benefiting from capital relocation, enjoying sustained demand and superior yield profiles.",
+            "The principal costs are borne by southern homeowners and recent buyers locked into high-ratio mortgage debt. As low-rate fixed mortgages expire, these households face steep monthly payment escalations without corresponding capital gains, effectively freezing mobility across the southern housing market."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Financial markets expect additional monetary tightening from the Bank of England in early 2027 if geopolitical tension in the Middle East continues to pressure energy supplies.",
+            "Key indicators will include whether monthly mortgage approvals remain suppressed below the 60,000 mark and whether forced selling begins to translate London's quiet transaction slowdown into sharp nominal price drops."
+          ]
+        }
+      ],
+      "tags": [
+        "UK Economy",
+        "Housing Market",
+        "Bank of England",
+        "Interest Rates",
+        "Inflation"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian Business",
+          "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+          "url": "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Why the UK property market’s ‘tale of two halves’ is expected to continue in 2027",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOXzYtelJCMHZvZW5PRXRUcDNvdHg2STU1LWVkVVlwN0RMT3djQi1VNjhfY3MyOEYyQTdGS2pwZHc4MENlb0pib2t2bHVKN2VtT3dCdVp5UENMQlZ4UjRxajl3UXZ5VS1JTy1ReDBPRXRxLUI5cjRvZkswWllOOHh4WkNUTzhBbjRqczBTNnhvS1dYaU5ENkRjQjVEdVlFX3ZadXBMTjY4QXpab2VMLUk4RzNaanN6ekltYll5eFB5TnNsYXM?oc=5"
+        },
+        {
+          "name": "AspenTimes.com",
+          "title": "Kroll: Aspen real estate’s year of 2 halves and what it means for 2027",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMlpNUGtyMGQybThtcWZYbVZGTGRmVDBLQVdVQ3RNVms5M2xyS1NaclVSUDkzZVFuakJqMmkwckJwZjU4UnZMMTROZWplV2lZRHRjSGZvNFlGUUJsdjBaR3VYUk4tTWpqRVptTGdWaFRTRklDTWJyUU9PdG5GMnlRQ0ZuYnVQVTdrQmF2bVdWejlydmhBM1VxQkgyZHA2NHczM240?oc=5"
+        },
+        {
+          "name": "HousingWire",
+          "title": "5 lessons from 2026 that will change how you look at housing data",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU2xUVUotOEpqTWdwNDlGTnJUSHNmQVl4bkxqMTN0YnBKTk9ZVXNiRVZ0VmVNODA5QXJNdmVFNEdPS3JiNk5pcV9FM2RWMllaY0JuZ01selJlZXYyRTZPQTN1bW0ybnRGazlhUngybTZEWWNBdzZJVXFvQnB3M01Cag?oc=5"
+        },
+        {
+          "name": "Realtor.com",
+          "title": "Mortgage Rates Climb on Christmas Eve as Markets Brace for More Fed Hikes",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYzRuY2VYcE5WQTJFX2hmZ09kZmpaR0JhdllSRXZ0N0xaUHlCSTVLSTJ4VjBHZkJxSEZaOFpiWEFaQU81SXJKUGZROENCYkRHX1cxRWFuVWcxQ29UVjJGd2JVVlVaUVN6aG93NjVRUjFMSkdLY2hQTjk2X1ppQlVfN041ZVQ?oc=5"
+        }
+      ],
+      "wordCount": 416
+    },
+    "blindSpot": "National real estate averages mask a structural repricing of debt across southern England. Prolonged high borrowing costs are causing a quiet liquidity freeze in London, forcing capital out of highly leveraged southern postcodes and into northern regional assets with lower entry valuations."
+  },
+  {
     "slug": "japan-approves-record-82-8-billion-unu8",
     "path": "news/japan-approves-record-82-8-billion-unu8/",
     "title": "Japan Approves Record $82.8 Billion Defense Spending Ramping Up Stealth Strike",
