@@ -512,9 +512,37 @@
     "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
     "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
     "https://www.france24.com/es/am%C3%A9rica-latina/20261226-per%C3%BA-letal-alud-deja-ya-m%C3%A1s-de-70-muertos-otros-derrumbes-mantienen-varados-a-cientos-de-personas",
-    "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf"
+    "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
+    "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece"
   ],
   "processedSignatures": [
+    {
+      "title": "NIGERIAN CHARITY STAMPEDE EXPOSES DEEPENING ECONOMIC CRISIS",
+      "normalizedTokens": [
+        "nigerian",
+        "charity",
+        "stampede",
+        "exposes",
+        "deepening",
+        "economic",
+        "crisis"
+      ],
+      "date": "2026-12-26T06:16:37.191Z"
+    },
+    {
+      "title": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+      "normalizedTokens": [
+        "stampede",
+        "christmas",
+        "charity",
+        "event",
+        "nigeria",
+        "leaves",
+        "least",
+        "dead"
+      ],
+      "date": "2026-12-26T06:16:37.189Z"
+    },
     {
       "title": "ILLEGAL MEGHALAYA COAL BLAST EXPOSES INDIA REGULATORY FAILURE",
       "normalizedTokens": [
@@ -7393,34 +7421,6 @@
         "delayed"
       ],
       "date": "2026-12-04T03:34:28.830Z"
-    },
-    {
-      "title": "SYRIAN NAVY CHIEF KILLED IN SAUDI ARABIA BASE ATTACK",
-      "normalizedTokens": [
-        "syrian",
-        "navy",
-        "chief",
-        "killed",
-        "saudi",
-        "arabia",
-        "base",
-        "attack"
-      ],
-      "date": "2026-12-04T02:28:45.025Z"
-    },
-    {
-      "title": "Syrian navy chief and military officers killed in Saudi Arabia",
-      "normalizedTokens": [
-        "syrian",
-        "navy",
-        "chief",
-        "military",
-        "officers",
-        "killed",
-        "saudi",
-        "arabia"
-      ],
-      "date": "2026-12-04T02:28:45.024Z"
     }
   ]
 }
