@@ -1,9 +1,4 @@
 {
-  "097d63e9c4422fd0:hrcwh6yl5": {
-    "relevant": true,
-    "reason": "The image features Donald Trump and JD Vance, the central figures mentioned in the news story regarding domestic policy and administration directives.",
-    "at": "2026-11-12T16:59:20.144Z"
-  },
   "0e33f8c1d02c2baa:8t35c7fvj": {
     "relevant": true,
     "reason": "The image shows the New York Stock Exchange floor, which directly illustrates market movements, share recovery, and capitalization discussions related to a major stock like Nvidia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows a cemetery filled with debris, mud, and flood damage, directly illustrating the aftermath of the severe floods and landslides mentioned in the headline.",
     "at": "2026-12-26T05:17:54.160Z"
+  },
+  "0ae1c63933c97af6:8dybogugl": {
+    "relevant": true,
+    "reason": "The image shows widespread flooding and landscape disruption near residential areas in Peru, consistent with the reported landslides and infrastructural damage.",
+    "at": "2026-12-26T05:35:40.918Z"
   }
 }

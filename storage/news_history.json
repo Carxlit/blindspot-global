@@ -510,9 +510,39 @@
     "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
     "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
     "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-    "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+    "https://www.france24.com/es/am%C3%A9rica-latina/20261226-per%C3%BA-letal-alud-deja-ya-m%C3%A1s-de-70-muertos-otros-derrumbes-mantienen-varados-a-cientos-de-personas"
   ],
   "processedSignatures": [
+    {
+      "title": "PERU MUDLSIDES KILL 73 EXPOSING SEVERE INFRASTRUCTURAL PARALYSIS",
+      "normalizedTokens": [
+        "peru",
+        "mudlsides",
+        "kill",
+        "exposing",
+        "severe",
+        "infrastructural",
+        "paralysis"
+      ],
+      "date": "2026-12-26T05:35:45.144Z"
+    },
+    {
+      "title": "Perú: letal alud deja ya más de 70 muertos, otros derrumbes mantienen varados a cientos de personas",
+      "normalizedTokens": [
+        "peru",
+        "letal",
+        "alud",
+        "deja",
+        "muertos",
+        "derrumbes",
+        "mantienen",
+        "varados",
+        "cientos",
+        "personas"
+      ],
+      "date": "2026-12-26T05:35:45.142Z"
+    },
     {
       "title": "UPDATE: SEVENTEEN DIE IN ECUADOR AS EL NINO FLOODS STRAIN STATE CAPACITY",
       "normalizedTokens": [
@@ -7396,33 +7426,6 @@
         "shows"
       ],
       "date": "2026-12-04T01:14:57.207Z"
-    },
-    {
-      "title": "NVIDIA CHIP DIVERSION EXPOSES CAPITOL HILL SECURITY BLIND SPOT",
-      "normalizedTokens": [
-        "nvidia",
-        "chip",
-        "diversion",
-        "exposes",
-        "capitol",
-        "hill",
-        "security",
-        "blind",
-        "spot"
-      ],
-      "date": "2026-12-04T00:17:13.258Z"
-    },
-    {
-      "title": "The biggest revelations of Jensen Huang's week in Washington",
-      "normalizedTokens": [
-        "biggest",
-        "revelations",
-        "jensen",
-        "huang",
-        "week",
-        "washington"
-      ],
-      "date": "2026-12-04T00:17:13.256Z"
     }
   ]
 }
