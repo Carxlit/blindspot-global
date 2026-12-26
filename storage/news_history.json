@@ -505,9 +505,36 @@
     "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss",
     "https://www.euronews.com/video/2026/12/25/candles-and-white-balloons-among-the-rubble-venezuelans-mourn-earthquake-victims-at-christ",
     "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
-    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWmhrRXZrRk91d0lldDVHRU5iZDJ0VEhUdHQ3QVdrMy1HOXBSTm5oUmZQd1RIUG44SVJ6VWsxTUNvZHBFTHU1MWlwdUJyYUlKYlJpYVg3a21VWElpTnZ0X3pub1RtbHBoOVdyc0l2b1dwZy1BYkIxVEt4M2h0a2NrSE1kcjlySWRHT2tsRzJsa1FFNDYxblZvUmQ4a2RIMnBpNEtDOGpHdGRvZw?oc=5"
+    "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWmhrRXZrRk91d0lldDVHRU5iZDJ0VEhUdHQ3QVdrMy1HOXBSTm5oUmZQd1RIUG44SVJ6VWsxTUNvZHBFTHU1MWlwdUJyYUlKYlJpYVg3a21VWElpTnZ0X3pub1RtbHBoOVdyc0l2b1dwZy1BYkIxVEt4M2h0a2NrSE1kcjlySWRHT2tsRzJsa1FFNDYxblZvUmQ4a2RIMnBpNEtDOGpHdGRvZw?oc=5",
+    "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "KING CHARLES WARNS AI MUST NOT ECLIPSE HUMANITY",
+      "normalizedTokens": [
+        "king",
+        "charles",
+        "warns",
+        "must",
+        "eclipse",
+        "humanity"
+      ],
+      "date": "2026-12-26T00:16:31.941Z"
+    },
+    {
+      "title": "King Charles warns AI must not eclipse humanity in Christmas message",
+      "normalizedTokens": [
+        "king",
+        "charles",
+        "warns",
+        "must",
+        "eclipse",
+        "humanity",
+        "christmas",
+        "message"
+      ],
+      "date": "2026-12-26T00:16:31.939Z"
+    },
     {
       "title": "JAPAN APPROVES RECORD $82.8 BILLION DEFENSE BUDGET FOR FISCAL 2027",
       "normalizedTokens": [
@@ -7395,36 +7422,6 @@
         "kiev"
       ],
       "date": "2026-12-03T08:46:46.726Z"
-    },
-    {
-      "title": "SMALL PLANE CRASH IGNITES RESIDENTIAL FIRE NEAR DALLAS",
-      "normalizedTokens": [
-        "small",
-        "plane",
-        "crash",
-        "ignites",
-        "residential",
-        "fire",
-        "near",
-        "dallas"
-      ],
-      "date": "2026-12-03T06:47:25.883Z"
-    },
-    {
-      "title": "Small plane crashes into home and bursts into flames in small town southeast of Dallas",
-      "normalizedTokens": [
-        "small",
-        "plane",
-        "crashes",
-        "home",
-        "bursts",
-        "flames",
-        "small",
-        "town",
-        "southeast",
-        "dallas"
-      ],
-      "date": "2026-12-03T06:47:25.881Z"
     }
   ]
 }

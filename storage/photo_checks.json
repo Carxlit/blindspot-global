@@ -1,9 +1,4 @@
 {
-  "966e89f9861f5321:n1uv9pbmt": {
-    "relevant": true,
-    "reason": "The image clearly depicts Jensen Huang, the central subject of the news story, speaking with a microphone in a formal setting.",
-    "at": "2026-11-12T12:31:41.200Z"
-  },
   "c922b108bf2378c0:4r9thdzdj": {
     "relevant": false,
     "reason": "The image shows U.S. political figures rather than a direct visual representation of a regional war between Washington and Tehran.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image depicts a Japanese military submarine, which directly illustrates Japan's defense budget and naval capabilities referenced in the headline.",
     "at": "2026-12-25T23:05:12.470Z"
+  },
+  "083e456619381e84:amhf7g4f8": {
+    "relevant": true,
+    "reason": "The image shows King Charles III, who is the subject of the news story regarding his Christmas message.",
+    "at": "2026-12-26T00:16:28.630Z"
   }
 }
