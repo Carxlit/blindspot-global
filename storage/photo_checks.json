@@ -1,9 +1,4 @@
 {
-  "bd86ac82025b98c8:ienl9ocbn": {
-    "relevant": true,
-    "reason": "The image shows damage inside Nasser Hospital alongside an interview with a surgeon from the hospital, directly illustrating the strike.",
-    "at": "2026-11-12T20:43:01.690Z"
-  },
   "02a9b10d5885a174:m112xx8s7": {
     "relevant": true,
     "reason": "The image shows the key individuals mentioned in the context summary (CEO Jensen Huang, CFO Colette Kress, and an associated party or former executive).",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image depicts a crowded gathering and security personnel in Nigeria, matching the context of a tragic charity stampede during an economic crisis.",
     "at": "2026-12-26T06:16:34.048Z"
+  },
+  "680734a38c0482eb:nnbz30vsa": {
+    "relevant": true,
+    "reason": "The image shows the aftermath of a nighttime strike with a crater and damaged apartment building in Kyiv.",
+    "at": "2026-12-26T11:18:49.181Z"
   }
 }

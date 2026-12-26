@@ -513,9 +513,41 @@
     "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
     "https://www.france24.com/es/am%C3%A9rica-latina/20261226-per%C3%BA-letal-alud-deja-ya-m%C3%A1s-de-70-muertos-otros-derrumbes-mantienen-varados-a-cientos-de-personas",
     "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
-    "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece"
+    "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYS1HZDFMR3dnM3NYMU91bFBJWkR4V014U2cya1JKb0hXdFdRTzlLZ00tcjFuUDZaTnAzMzJmYWoyOGJnRHFSeW9VV1p2WWNPSFA1Y0wtSXRHQ1BjWWZSNjByMjhxSEtmWFlURXlWeVA0WENkX1czMTRKLW05YjVZZ04xUzk1TC02Y3NKRDVwRU0zTzYteDdTZlFXUEliV2hUamNUdU9YOFNrV01zNnc?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "UPDATE: RUSSIA TARGETS KYIV ENERGY INFRASTRUCTURE AFTER CEASEFIRE EXPIRES",
+      "normalizedTokens": [
+        "update",
+        "russia",
+        "targets",
+        "kyiv",
+        "energy",
+        "infrastructure",
+        "ceasefire",
+        "expires"
+      ],
+      "date": "2026-12-26T11:18:52.841Z"
+    },
+    {
+      "title": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
+      "normalizedTokens": [
+        "killed",
+        "injured",
+        "kyiv",
+        "russia",
+        "attacks",
+        "energy",
+        "infrastructure",
+        "shortly",
+        "christmas",
+        "ceasefire",
+        "ends"
+      ],
+      "date": "2026-12-26T11:18:52.837Z"
+    },
     {
       "title": "NIGERIAN CHARITY STAMPEDE EXPOSES DEEPENING ECONOMIC CRISIS",
       "normalizedTokens": [
@@ -7387,40 +7419,6 @@
         "information"
       ],
       "date": "2026-12-04T05:17:15.705Z"
-    },
-    {
-      "title": "DELTA AIR LINES SUFFERS REPEATED TECHNOLOGY OUTAGES AMID INFRASTRUCTURE STRAIN",
-      "normalizedTokens": [
-        "delta",
-        "air",
-        "lines",
-        "suffers",
-        "repeated",
-        "technology",
-        "outages",
-        "infrastructure",
-        "strain"
-      ],
-      "date": "2026-12-04T03:34:28.833Z"
-    },
-    {
-      "title": "Delta Air Lines hit by second technology outage in two weeks as early morning flights delayed",
-      "normalizedTokens": [
-        "delta",
-        "air",
-        "lines",
-        "hit",
-        "second",
-        "technology",
-        "outage",
-        "two",
-        "weeks",
-        "early",
-        "morning",
-        "flights",
-        "delayed"
-      ],
-      "date": "2026-12-04T03:34:28.830Z"
     }
   ]
 }
