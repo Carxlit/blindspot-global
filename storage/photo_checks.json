@@ -1,9 +1,4 @@
 {
-  "0e33f8c1d02c2baa:8t35c7fvj": {
-    "relevant": true,
-    "reason": "The image shows the New York Stock Exchange floor, which directly illustrates market movements, share recovery, and capitalization discussions related to a major stock like Nvidia.",
-    "at": "2026-11-12T18:12:53.851Z"
-  },
   "91be9a085b929a85:qoev9qdh2": {
     "relevant": true,
     "reason": "The image depicts the actual damaged car from the car bombing in Russia described in the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows widespread flooding and landscape disruption near residential areas in Peru, consistent with the reported landslides and infrastructural damage.",
     "at": "2026-12-26T05:35:40.918Z"
+  },
+  "384b74880867324a:efvdxp0zl": {
+    "relevant": true,
+    "reason": "The image depicts workers in safety gear operating near a coal extraction site, directly illustrating the hazardous conditions and rescue or inspection efforts related to the illeg",
+    "at": "2026-12-26T06:02:50.728Z"
   }
 }

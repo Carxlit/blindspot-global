@@ -511,9 +511,38 @@
     "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
     "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
     "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
-    "https://www.france24.com/es/am%C3%A9rica-latina/20261226-per%C3%BA-letal-alud-deja-ya-m%C3%A1s-de-70-muertos-otros-derrumbes-mantienen-varados-a-cientos-de-personas"
+    "https://www.france24.com/es/am%C3%A9rica-latina/20261226-per%C3%BA-letal-alud-deja-ya-m%C3%A1s-de-70-muertos-otros-derrumbes-mantienen-varados-a-cientos-de-personas",
+    "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "ILLEGAL MEGHALAYA COAL BLAST EXPOSES INDIA REGULATORY FAILURE",
+      "normalizedTokens": [
+        "illegal",
+        "meghalaya",
+        "coal",
+        "blast",
+        "exposes",
+        "india",
+        "regulatory",
+        "failure"
+      ],
+      "date": "2026-12-26T06:02:55.219Z"
+    },
+    {
+      "title": "India News: 8 killed in explosion at illegal Meghalaya coal mine",
+      "normalizedTokens": [
+        "india",
+        "news",
+        "killed",
+        "explosion",
+        "illegal",
+        "meghalaya",
+        "coal",
+        "mine"
+      ],
+      "date": "2026-12-26T06:02:55.217Z"
+    },
     {
       "title": "PERU MUDLSIDES KILL 73 EXPOSING SEVERE INFRASTRUCTURAL PARALYSIS",
       "normalizedTokens": [
@@ -7392,40 +7421,6 @@
         "arabia"
       ],
       "date": "2026-12-04T02:28:45.024Z"
-    },
-    {
-      "title": "POLISH DEFENCE CHIEF WARNS NATO LACKS AIR DEFENCE",
-      "normalizedTokens": [
-        "polish",
-        "defence",
-        "chief",
-        "warns",
-        "nato",
-        "lacks",
-        "air",
-        "defence"
-      ],
-      "date": "2026-12-04T01:14:57.211Z"
-    },
-    {
-      "title": "EXCLUSIVE: Polish defence chief warns NATO lacks air defence to handle Russian threats, letter shows",
-      "normalizedTokens": [
-        "exclusive",
-        "polish",
-        "defence",
-        "chief",
-        "warns",
-        "nato",
-        "lacks",
-        "air",
-        "defence",
-        "handle",
-        "russian",
-        "threats",
-        "letter",
-        "shows"
-      ],
-      "date": "2026-12-04T01:14:57.207Z"
     }
   ]
 }
