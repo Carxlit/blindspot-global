@@ -507,9 +507,38 @@
     "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss",
     "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWmhrRXZrRk91d0lldDVHRU5iZDJ0VEhUdHQ3QVdrMy1HOXBSTm5oUmZQd1RIUG44SVJ6VWsxTUNvZHBFTHU1MWlwdUJyYUlKYlJpYVg3a21VWElpTnZ0X3pub1RtbHBoOVdyc0l2b1dwZy1BYkIxVEt4M2h0a2NrSE1kcjlySWRHT2tsRzJsa1FFNDYxblZvUmQ4a2RIMnBpNEtDOGpHdGRvZw?oc=5",
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
-    "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027"
+    "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
+    "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "AUSTRALIA MANAGES MASS RED CRAB MIGRATION ON CHRISTMAS ISLAND",
+      "normalizedTokens": [
+        "australia",
+        "manages",
+        "mass",
+        "red",
+        "crab",
+        "migration",
+        "christmas",
+        "island"
+      ],
+      "date": "2026-12-26T02:18:09.439Z"
+    },
+    {
+      "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+      "normalizedTokens": [
+        "spending",
+        "christmas",
+        "day",
+        "christmas",
+        "island",
+        "100",
+        "million",
+        "crabs"
+      ],
+      "date": "2026-12-26T02:18:09.436Z"
+    },
     {
       "title": "UK PROPERTY MARKET SPLITS AS HIGH INTEREST RATES PINCH SOUTH",
       "normalizedTokens": [
@@ -7394,33 +7423,6 @@
         "drawn"
       ],
       "date": "2026-12-03T12:18:23.193Z"
-    },
-    {
-      "title": "SUPREME COURT DIVIDED OVER AR-15 BANS IN LANDMARK CASE",
-      "normalizedTokens": [
-        "supreme",
-        "court",
-        "divided",
-        "bans",
-        "landmark",
-        "case"
-      ],
-      "date": "2026-12-03T11:04:33.579Z"
-    },
-    {
-      "title": "In Supreme Court gun case arguments, no slam dunk for either side",
-      "normalizedTokens": [
-        "supreme",
-        "court",
-        "gun",
-        "case",
-        "arguments",
-        "slam",
-        "dunk",
-        "either",
-        "side"
-      ],
-      "date": "2026-12-03T11:04:33.576Z"
     }
   ]
 }

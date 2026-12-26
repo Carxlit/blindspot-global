@@ -1,5 +1,97 @@
 [
   {
+    "slug": "mass-red-crab-migration-christmas-island-nhe6",
+    "path": "news/mass-red-crab-migration-christmas-island-nhe6/",
+    "title": "Mass Red Crab Migration on Christmas Island Highlights Remote Environmental Governance",
+    "headline": "AUSTRALIA MANAGES MASS RED CRAB MIGRATION ON CHRISTMAS ISLAND",
+    "dek": "An estimated 100 million red crabs are migrating across Christmas Island to spawn along the coast. Behind the biological spectacle lies a complex infrastructure effort to safeguard endemic biodiversity on an isolated Australian outpost.",
+    "category": "POWER & SOCIETY",
+    "sourceName": "BBC Science",
+    "image": "img/mass-red-crab-migration-christmas-island-nhe6.jpg",
+    "photo": "img/mass-red-crab-migration-christmas-island-nhe6-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "9NO2HiovIrI",
+      "title": "Christmas Island Red Crab: The Mass Migration Timed to the Moon",
+      "channel": "WildSketch"
+    },
+    "publishedAt": "2026-12-26T02:18:09.263Z",
+    "article": {
+      "slug": "mass-red-crab-migration-christmas-island-nhe6",
+      "title": "Mass Red Crab Migration on Christmas Island Highlights Remote Environmental Governance",
+      "dek": "An estimated 100 million red crabs are migrating across Christmas Island to spawn along the coast. Behind the biological spectacle lies a complex infrastructure effort to safeguard endemic biodiversity on an isolated Australian outpost.",
+      "keyFacts": [
+        "Up to 100 million red crabs participate in the annual migration across Christmas Island, according to BBC Science.",
+        "The migration coincides with the rainy season, forcing local authorities to implement road closures and construct dedicated animal crossings.",
+        "Around Prague corroborated reports of the mass movement, noting its impact on local island transport.",
+        "Christmas Island is an external Australian territory located in the Indian Ocean, where ecological management is handled by federal park authorities."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "An estimated 100 million red crabs have begun their annual movement across Christmas Island, traveling from forest habitats to the shoreline to spawn. According to BBC Science and corroborating reports from Around Prague, the event temporarily alters daily life across the remote island territory.",
+            "To prevent high mortality rates among the migrating population, local authorities have deployed specialized civil infrastructure. Measures include temporary road blockades, physical fencing, and elevated crab bridges designed to guide the crustaceans safely over major traffic arteries."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The red crab migration is the primary ecological driver of Christmas Island's forest ecosystem. By consuming leaf litter and turning over soil, the crabs maintain forest health and structure, making their survival critical to the island's broader environment.",
+            "Over recent decades, human activity and introduced invasive species, particularly yellow crazy ants, have threatened the red crab population. In response, Australian environmental agencies have established rigorous monitoring programs and biosecurity controls to stabilize the population."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While international media coverage frequently presents the migration as a picturesque holiday anomaly, the underlying operational reality involves continuous federal administrative presence. Managing wildlife corridors on Christmas Island is intrinsically linked to Australia's broader governance of its Indian Ocean outposts.",
+            "Maintaining functional civil infrastructure alongside delicate ecological systems serves as a practical demonstration of administrative control over remote sovereign territories, where environmental stewardship reinforces territorial legitimacy."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The island's native ecosystem benefits directly from structured conservation efforts, which help sustain the 100 million red crabs vital to soil turnover and plant dynamics.",
+            "Conversely, local transport and logistical operations face temporary restrictions, requiring residents and authorities to adapt daily schedules to accommodate the island-wide closures."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Conservation personnel will track the timing of the spawning phase and monitor larval return rates along the coast to gauge population trends.",
+            "Observers will also watch how federal environmental allocations support long-term biosecurity projects designed to neutralize invasive threats in Australia's external island territories."
+          ]
+        }
+      ],
+      "tags": [
+        "Christmas Island",
+        "Environmental Policy",
+        "Australia",
+        "Biodiversity",
+        "Territorial Governance"
+      ],
+      "sources": [
+        {
+          "name": "BBC Science",
+          "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+          "url": "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "BBC",
+          "title": "I'm spending Christmas Day on Christmas Island with 100 million crabs",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yRjRXTjA1Zl81V3dvVnl1QUVheTBCZFdPVXlFVTZLcWt6MFBqV2pmUlJmX09WeXgwQ0VST0hFVlQtMksyRUkyU2xndEFsbDA3SFJKLUhhS3RuSnc?oc=5"
+        },
+        {
+          "name": "Around Prague",
+          "title": "Christmas Day Among Up to 100 Million Red Crabs on a Remote Island",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNkxPSUMxOHlxR05GazVkT0JrZENhVWJrS3h4WGZUdi02bUw4NFFYRHFUUXJTM09DeVk3SFR3cnZBOXRiM21mY2kyY0luNzlCTk9hcWRFZWl2VWdMbXBmUmljTjVybmlQMUtpYUJhX0FGRXJfa3oyRFB2ZndKdFJXRDRVNHZtOGZyelpzcmNMRjFHa0Q0WHJ5SGxNV192cGFpcnJnXzgwS3JwQQ?oc=5"
+        }
+      ],
+      "wordCount": 346
+    },
+    "blindSpot": "Beyond the viral wildlife spectacle lies a sophisticated administrative and environmental management apparatus designed to protect endemic species on a strategic sovereign outpost. Australia's commitment to maintaining ecological balance on Christmas Island serves as a soft-power benchmark for remote island governance and biosecurity enforcement in the Indian Ocean."
+  },
+  {
     "slug": "british-housing-market-splits-high-mortgage-ahn7",
     "path": "news/british-housing-market-splits-high-mortgage-ahn7/",
     "title": "British Housing Market Splits as High Mortgage Rates Drag Down Southern Capital",
