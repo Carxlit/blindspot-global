@@ -518,6 +518,37 @@
   ],
   "processedSignatures": [
     {
+      "title": "UPDATE: RUSSIA TARGETS KYIV ENERGY INFRASTRUCTURE AFTER CEASEFIRE EXPIRES",
+      "normalizedTokens": [
+        "update",
+        "russia",
+        "targets",
+        "kyiv",
+        "energy",
+        "infrastructure",
+        "ceasefire",
+        "expires"
+      ],
+      "date": "2026-12-26T13:06:38.835Z"
+    },
+    {
+      "title": "1 killed, 13 injured in Kyiv after Russia attacks energy infrastructure shortly after Christmas ceasefire ends",
+      "normalizedTokens": [
+        "killed",
+        "injured",
+        "kyiv",
+        "russia",
+        "attacks",
+        "energy",
+        "infrastructure",
+        "shortly",
+        "christmas",
+        "ceasefire",
+        "ends"
+      ],
+      "date": "2026-12-26T13:06:38.833Z"
+    },
+    {
       "title": "THE DANGEROUS MYTHOLOGY OF THE UNTOUCHABLE TECH FOUNDER",
       "normalizedTokens": [
         "dangerous",
@@ -7389,32 +7420,6 @@
         "unrest"
       ],
       "date": "2026-12-04T08:17:59.092Z"
-    },
-    {
-      "title": "PROSECUTORS SEEK DEATH PENALTY IN KITAKYUSHU ARSON TRIAL",
-      "normalizedTokens": [
-        "prosecutors",
-        "seek",
-        "death",
-        "penalty",
-        "kitakyushu",
-        "arson",
-        "trial"
-      ],
-      "date": "2026-12-04T05:32:10.965Z"
-    },
-    {
-      "title": "Death penalty sought over deadly arson attack in Kitakyushu",
-      "normalizedTokens": [
-        "death",
-        "penalty",
-        "sought",
-        "deadly",
-        "arson",
-        "attack",
-        "kitakyushu"
-      ],
-      "date": "2026-12-04T05:32:10.962Z"
     }
   ]
 }
