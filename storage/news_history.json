@@ -509,9 +509,37 @@
     "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
     "https://www.theguardian.com/business/2026/dec/25/why-uk-property-market-north-south-fluctuations-expected-to-continue-in-2027",
     "https://www.bbc.co.uk/news/videos/cmrlln9283p4o?at_medium=RSS&at_campaign=rss",
-    "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+    "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+    "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "UPDATE: SEVENTEEN DIE IN ECUADOR AS EL NINO FLOODS STRAIN STATE CAPACITY",
+      "normalizedTokens": [
+        "update",
+        "seventeen",
+        "die",
+        "ecuador",
+        "nino",
+        "floods",
+        "strain",
+        "state",
+        "capacity"
+      ],
+      "date": "2026-12-26T05:17:58.835Z"
+    },
+    {
+      "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
+      "normalizedTokens": [
+        "dead",
+        "ecuador",
+        "nino",
+        "linked",
+        "floods",
+        "landslides"
+      ],
+      "date": "2026-12-26T05:17:58.833Z"
+    },
     {
       "title": "THE DANGEROUS MYTHOLOGY OF THE UNTOUCHABLE TECH FOUNDER",
       "normalizedTokens": [
@@ -7395,31 +7423,6 @@
         "washington"
       ],
       "date": "2026-12-04T00:17:13.256Z"
-    },
-    {
-      "title": "NSA AND BIG TECH WARN AI ACCELERATES ENCRYPTION THREAT",
-      "normalizedTokens": [
-        "nsa",
-        "big",
-        "tech",
-        "warn",
-        "accelerates",
-        "encryption",
-        "threat"
-      ],
-      "date": "2026-12-03T23:04:55.499Z"
-    },
-    {
-      "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
-      "normalizedTokens": [
-        "understand",
-        "nsa",
-        "big",
-        "tech",
-        "encryption",
-        "warnings"
-      ],
-      "date": "2026-12-03T23:04:55.496Z"
     }
   ]
 }

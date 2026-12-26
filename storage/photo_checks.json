@@ -1,9 +1,4 @@
 {
-  "7263c429767d4e5a:frbwkmao1": {
-    "relevant": true,
-    "reason": "The image depicts Jensen Huang, the central figure mentioned in the headline regarding his resignation from Nvidia.",
-    "at": "2026-11-12T15:38:11.038Z"
-  },
   "097d63e9c4422fd0:hrcwh6yl5": {
     "relevant": true,
     "reason": "The image features Donald Trump and JD Vance, the central figures mentioned in the news story regarding domestic policy and administration directives.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image features a stylized portrait of Jensen Huang, the central subject of the article discussing Nvidia's leadership and accountability.",
     "at": "2026-12-26T03:27:02.798Z"
+  },
+  "ec7e00c77c49d972:bzi9jk5mr": {
+    "relevant": true,
+    "reason": "The image shows a cemetery filled with debris, mud, and flood damage, directly illustrating the aftermath of the severe floods and landslides mentioned in the headline.",
+    "at": "2026-12-26T05:17:54.160Z"
   }
 }
