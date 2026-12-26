@@ -1,9 +1,4 @@
 {
-  "02a9b10d5885a174:m112xx8s7": {
-    "relevant": true,
-    "reason": "The image shows the key individuals mentioned in the context summary (CEO Jensen Huang, CFO Colette Kress, and an associated party or former executive).",
-    "at": "2026-11-12T21:44:41.948Z"
-  },
   "093075cbe2ed3578:r8b8yers8": {
     "relevant": true,
     "reason": "The image shows Washington Metropolitan Police officers at the scene of an incident, directly illustrating the law enforcement response related to the shooting news story.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows the aftermath of a nighttime strike with a crater and damaged apartment building in Kyiv.",
     "at": "2026-12-26T11:18:49.181Z"
+  },
+  "cda0b8f6b7520d94:ou04jbkme": {
+    "relevant": true,
+    "reason": "The image depicts security personnel and a health worker wearing personal protective equipment near a fenced area, visually representing the context of an Ebola outbreak and public",
+    "at": "2026-12-26T23:04:24.981Z"
   }
 }

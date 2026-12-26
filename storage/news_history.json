@@ -514,9 +514,36 @@
     "https://www.france24.com/es/am%C3%A9rica-latina/20261226-per%C3%BA-letal-alud-deja-ya-m%C3%A1s-de-70-muertos-otros-derrumbes-mantienen-varados-a-cientos-de-personas",
     "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
     "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYS1HZDFMR3dnM3NYMU91bFBJWkR4V014U2cya1JKb0hXdFdRTzlLZ00tcjFuUDZaTnAzMzJmYWoyOGJnRHFSeW9VV1p2WWNPSFA1Y0wtSXRHQ1BjWWZSNjByMjhxSEtmWFlURXlWeVA0WENkX1czMTRKLW05YjVZZ04xUzk1TC02Y3NKRDVwRU0zTzYteDdTZlFXUEliV2hUamNUdU9YOFNrV01zNnc?oc=5"
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYS1HZDFMR3dnM3NYMU91bFBJWkR4V014U2cya1JKb0hXdFdRTzlLZ00tcjFuUDZaTnAzMzJmYWoyOGJnRHFSeW9VV1p2WWNPSFA1Y0wtSXRHQ1BjWWZSNjByMjhxSEtmWFlURXlWeVA0WENkX1czMTRKLW05YjVZZ04xUzk1TC02Y3NKRDVwRU0zTzYteDdTZlFXUEliV2hUamNUdU9YOFNrV01zNnc?oc=5",
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "CONGO SAYS EBOLA OUTBREAK DEATH TOLL TOPS 7,000",
+      "normalizedTokens": [
+        "congo",
+        "ebola",
+        "outbreak",
+        "death",
+        "toll",
+        "tops",
+        "000"
+      ],
+      "date": "2026-12-26T23:04:28.305Z"
+    },
+    {
+      "title": "Congo says Ebola outbreak death toll tops 7,000",
+      "normalizedTokens": [
+        "congo",
+        "ebola",
+        "outbreak",
+        "death",
+        "toll",
+        "tops",
+        "000"
+      ],
+      "date": "2026-12-26T23:04:28.303Z"
+    },
     {
       "title": "UPDATE: RUSSIA TARGETS KYIV ENERGY INFRASTRUCTURE AFTER CEASEFIRE EXPIRES",
       "normalizedTokens": [
@@ -7391,35 +7418,6 @@
         "venue"
       ],
       "date": "2026-12-04T08:47:03.788Z"
-    },
-    {
-      "title": "INDONESIAN FORCES DEPLOY AFTER PAPUA UNREST LEAVES SIXTY-TWO DEAD",
-      "normalizedTokens": [
-        "indonesian",
-        "forces",
-        "deploy",
-        "papua",
-        "unrest",
-        "leaves",
-        "sixty",
-        "two",
-        "dead"
-      ],
-      "date": "2026-12-04T08:17:59.093Z"
-    },
-    {
-      "title": "Indonesian police report at least 62 people killed in Papua unrest",
-      "normalizedTokens": [
-        "indonesian",
-        "police",
-        "report",
-        "least",
-        "people",
-        "killed",
-        "papua",
-        "unrest"
-      ],
-      "date": "2026-12-04T08:17:59.092Z"
     }
   ]
 }
