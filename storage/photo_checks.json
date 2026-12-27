@@ -1,9 +1,4 @@
 {
-  "5c1e72c3ff19066d:em02brsdq": {
-    "relevant": false,
-    "reason": "The image is a personal portrait in front of a landscape lake, which does not visually represent the general news topic of community mourning or isolated tragedies.",
-    "at": "2026-11-13T05:16:25.382Z"
-  },
   "55b0bb9ed0eacf58:em02brsdq": {
     "relevant": false,
     "reason": "The image shows a protest sign with a specific name, which does not represent the broader context of isolated fatal accidents mentioned in the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows the headquarters of Nexi, the company central to the data breach news story.",
     "at": "2026-12-27T00:00:23.926Z"
+  },
+  "63bf09f1033890b1:70wlkyd4c": {
+    "relevant": true,
+    "reason": "The image shows Alexander Stubb, the President of Finland, addressing the press, which directly represents Finnish leadership responding to the security incident mentioned in the h",
+    "at": "2026-12-27T01:04:04.817Z"
   }
 }
