@@ -1,5 +1,127 @@
 [
   {
+    "id": "gvk0wz3yf",
+    "originalUrl": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+    "originalTitle": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+    "sourceName": "CNBC World",
+    "category": "GLOBAL ECONOMY",
+    "urgencyScore": 84,
+    "headline": "SWISS BANK SEES CENTRAL BANK CYBERATTACK IN 2027",
+    "subHeadline": "Syz Group's annual shock list outlines potential market disruptions, including an AI-driven payment system paralysis and UBS relocating its headquarters to Miami.",
+    "blindSpotAngle": "While mainstream coverage focuses on the novelty of the scenarios, the underlying subtext is the alarming fragility of centralized financial architecture against asymmetric code. When financial institutions outsource core infrastructure to a handful of software vendors, a single systemic breach ceases to be a technical glitch and becomes an existential liquidity crisis.",
+    "facebookPost": "Swiss private bank Syz Group has published its annual rundown of market shocks for 2027, featuring scenarios that range from an artificial intelligence-enabled cyberattack taking a major central bank offline to UBS relocating its headquarters to Miami.\n\nWhile the list is framed as a thought experiment on tail risks, it exposes a deeper vulnerability within global finance: the dangerous over-reliance on concentrated software providers and brittle payment networks that could be paralyzed for an entire business day.\n\nHow resilient are sovereign financial systems when a single algorithmic exploit can force emergency central bank liquidity injections?\n\nSource: CNBC World\n\n#GlobalEconomy #FinancialSecurity #Blindspot",
+    "telegramPost": "<b>SWISS BANK SEES CENTRAL BANK CYBERATTACK IN 2027</b>\n\n• <b>What happened:</b> Syz Group released its 2027 market shock scenarios, highlighting a medium-probability AI cyberattack that could take a major central bank's payments system offline for a full business day.\n• <b>Why it matters:</b> The scenarios expose the severe structural vulnerability of global financial infrastructure and the concentration risk tied to a handful of software vendors.\n• <b>What is next:</b> The Swiss lower house will debate sweeping new capital rules for UBS in March, influencing whether the banking giant considers relocating its base to the United States.",
+    "linkedInPost": "Syz Group's latest exploratory scenario analysis for 2027 highlights systemic vulnerabilities that corporate risk managers and institutional investors ignore at their peril. Beyond provocative headlines about UBS potentially relocating to Miami or stablecoin de-pegging, the core risk centers on operational resilience. An AI-enabled cyberattack halting a central bank payment system for a single business day demonstrates how deeply software dependency dictates macroeconomic stability. Capital allocators must re-evaluate counterparty risk and technological vendor concentration as regulatory pressures mount across Europe.\n\nSource: CNBC World\n\n#GlobalEconomy #RiskManagement #Blindspot",
+    "blueskyPost": "Syz Group's 2027 shock list warns of an AI cyberattack halting a central bank's payments for a full day, exposing deep software vulnerabilities in global finance. #Blindspot #GlobalEconomy",
+    "copies": {
+      "facebook": "Swiss private bank Syz Group has published its annual rundown of market shocks for 2027, featuring scenarios that range from an artificial intelligence-enabled cyberattack taking a major central bank offline to UBS relocating its headquarters to Miami.\n\nWhile the list is framed as a thought experiment on tail risks, it exposes a deeper vulnerability within global finance: the dangerous over-reliance on concentrated software providers and brittle payment networks that could be paralyzed for an entire business day.\n\nHow resilient are sovereign financial systems when a single algorithmic exploit can force emergency central bank liquidity injections? #GlobalEconomy #FinancialSecurity #Blindspot",
+      "telegram": "<b>SWISS BANK SEES CENTRAL BANK CYBERATTACK IN 2027</b>\n\n• <b>What happened:</b> Syz Group released its 2027 market shock scenarios, highlighting a medium-probability AI cyberattack that could take a major central bank's payments system offline for a full business day.\n• <b>Why it matters:</b> The scenarios expose the severe structural vulnerability of global financial infrastructure and the concentration risk tied to a handful of software vendors.\n• <b>What is next:</b> The Swiss lower house will debate sweeping new capital rules for UBS in March, influencing whether the banking giant considers relocating its base to the United States.",
+      "bluesky": "Syz Group's 2027 shock list warns of an AI cyberattack halting a central bank's payments for a full day, exposing deep software vulnerabilities in global finance. #Blindspot #GlobalEconomy",
+      "linkedIn": "Syz Group's latest exploratory scenario analysis for 2027 highlights systemic vulnerabilities that corporate risk managers and institutional investors ignore at their peril. Beyond provocative headlines about UBS potentially relocating to Miami or stablecoin de-pegging, the core risk centers on operational resilience. An AI-enabled cyberattack halting a central bank payment system for a single business day demonstrates how deeply software dependency dictates macroeconomic stability. Capital allocators must re-evaluate counterparty risk and technological vendor concentration as regulatory pressures mount across Europe. #GlobalEconomy #RiskManagement #Blindspot"
+    },
+    "article": {
+      "slug": "beyond-headlines-what-syz-group-s-4s7m",
+      "title": "Beyond the headlines: what Syz Group's 2027 market shocks reveal about financial fragility",
+      "dek": "Swiss private bank Syz Group has outlined ten potential market disruptions for 2027, highlighting deep vulnerabilities in global payment systems and regulatory pressures. Beneath the provocative scenarios lies a sobering reality regarding technological concentration and institutional flight.",
+      "keyFacts": [
+        "Syz Group's annual list includes a medium-probability scenario where an AI cyberattack takes a major central bank's payments system offline for a full business day.",
+        "The Swiss lower house is set to debate sweeping new capital rules for UBS foreign subsidiaries in March.",
+        "Charles-Henry Monchau serves as the chief investment officer at Syz Group.",
+        "Alternative scenarios outlined by the bank include a stablecoin de-pegging event and mass-market oral GLP-1 weight-loss drugs disrupting traditional food companies."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Swiss private bank Syz Group published its annual rundown of potential surprise scenarios designed to shake financial markets in the coming year. According to CNBC World, the lender's list ranges from realistic structural shifts to highly unconventional market disruptions.",
+            "Topping the list with a medium probability is an artificial intelligence-enabled cyberattack capable of taking a major central bank's payments system offline for a full business day. Such an event would force the affected institution to immediately inject emergency liquidity into the broader financial system."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "According to statements from Charles-Henry Monchau, chief investment officer at Syz Group, financial regulators grew increasingly vocal throughout 2026 regarding the cybersecurity threats posed by artificial intelligence. The 2027 scenarios suggest those theoretical warnings could materialize into operational reality.",
+            "Additional scenarios in the bank's note include a cyberattack targeting Tether's minting and redemption systems, which could trigger a loss of the stablecoin's dollar peg and force widespread sales of U.S. Treasury bills. Furthermore, as Switzerland prepares to push through stringent new capital rules for UBS foreign subsidiaries—with the Swiss lower house scheduled to debate the proposals in March—Monchau suggested the banking giant could potentially shift its headquarters to Miami, Florida."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While mainstream financial commentary treats these projections as eccentric thought experiments or tongue-in-cheek forecasts, the underlying analytical takeaway concerns systemic architecture. The global financial system's operational integrity relies heavily on a remarkably narrow group of software providers and proprietary infrastructure.",
+            "When a central bank can be blinded for twenty-four hours by synthetic code, the traditional calculus of monetary stability collapses. The vulnerability is no longer merely cyclical debt or sovereign default, but the sheer brittleness of digitized value transfer."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Should consumer trends shift as projected, traditional food and beverage conglomerates face severe defensive losses as mass-market oral GLP-1 weight-loss drugs alter consumption habits, prompting potential corporate breakups. Conversely, pharmaceuticals, fresh food, protein providers, and fitness sectors emerge as structural beneficiaries.",
+            "In macroeconomic terms, Syz Group also envisions India becoming the world's best-performing major stock market, supported by declining oil prices and improving monetary conditions, while U.S. inflation drops sharply to spark a renewed Treasury rally."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Observers should closely monitor the parliamentary debates in Switzerland regarding capital requirements for major banking subsidiaries, as well as regulatory moves concerning stablecoin reserves. These legislative battlegrounds will dictate whether institutional migration accelerates toward jurisdictions like the United States.",
+            "Additionally, enterprise-grade cybersecurity spending among central monetary authorities will serve as a definitive indicator of whether institutional defense is catching up to asymmetric technological threats."
+          ]
+        }
+      ],
+      "tags": [
+        "Global Economy",
+        "Cybersecurity",
+        "Banking",
+        "Central Banks",
+        "Financial Markets"
+      ],
+      "sources": [
+        {
+          "name": "CNBC World",
+          "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+          "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+        },
+        {
+          "name": "CNBC",
+          "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5RY2Z1QkZDeDAwQkFDTWlZUlpXQTJXSzBwMnFzRTQ3LVpDUGZHZVJzdmMtMWpYMmZJaU5FTEFqcTBSOGZWOVBsaG8xYjd1VVR3RjNYNXRMRGpJZTBGTk95Mk0zdVlYVWNTbHA1VWlOZXFjTDJlLU5r0gF8QVVfeXFMT3lNYXJOdmNzd0VpT0t0SnBCN3dhZWJKbjdBNl90dldHblpfTURWajB5dVBkYnZHb29OSHpYNDNwTTdoSUY2Q2w1RUZQakgzOElRUHZhczlSOUFDWmxmeW5IUFBkamY0QWdybHJUZ0daUHQyaHJJcDA1TE1iMw?oc=5"
+        },
+        {
+          "name": "Briefs Finance",
+          "title": "Syz Group Warns AI Attack Could Halt Major Central Bank Payments One Day",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOb2RlRjZOd29iNkVnMlJ6X2R0UmpRTWhMOGFHVmdmYWdGR2lGazZWTzFzVldFT3VoTVR1dnZ6QjhuU2pDMHlvVFlaTkVNeVBDSk1VSmdTZENYLVAyR3FoTDVtaDBJWTRKN0xKZlJhQTFTSGVnS1FtNHhSbEk1U3g1UncxZWdCMWdGSzRaVlBzQjdkZw?oc=5"
+        },
+        {
+          "name": "NewsBytes",
+          "title": "This Swiss private bank has some wild predictions for 2027",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZjBLQUx1SnM5cU53MGdBdlY5blY5OGNWcHZqVVcta2laTWZfNnR4eVppZWdHeXhhYWtfWm9ZUFFfYy1TWXYzRk5IYjRibl9fODZsa0JaYVM0RXJhbGc0S0k4eFNFcnE3QVduemlVVGRlLVF3WXJWeEZReWRpMnJqejE2dWlxQm5tQ1lCcklEU2JvMmVi?oc=5"
+        }
+      ],
+      "wordCount": 450
+    },
+    "videoScript": {
+      "hook": "Could an artificial intelligence cyberattack take a central bank offline for an entire day?",
+      "beats": [
+        "Swiss private bank Syz Group published ten potential market shock scenarios for 2027.",
+        "The list highlights a medium-probability cyberattack forcing central banks to inject emergency liquidity into the system.",
+        "The real blind spot is the extreme vulnerability of our financial infrastructure to a handful of software providers."
+      ],
+      "close": "Read the full analysis at the link in our bio."
+    },
+    "rawImageUrl": "https://image.cnbcfm.com/api/v1/image/103548605-_sites-default-files-images-103548605-GettyImages-536181731-3.jpg?v=1532564139&w=1920&h=1080",
+    "sourceVideo": {
+      "provider": "youtube",
+      "id": "QVFa51rUbeE",
+      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "channel": "News Finance"
+    },
+    "status": "published",
+    "createdAt": "2026-12-27T03:02:00.165Z",
+    "cardImageUrl": "/news-cards/news-gvk0wz3yf-1798340520165.jpg",
+    "reelCoverUrl": "/news-cards/news-gvk0wz3yf-1798340520830-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-gvk0wz3yf-1798340521567-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/beyond-headlines-what-syz-group-s-4s7m/",
+    "publishedAt": "2026-12-27T11:04:22.475Z"
+  },
+  {
     "id": "q0k5dpnay",
     "originalUrl": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
     "originalTitle": "El ejército israelí asegura haber matado al jefe militar de Hezbolá en un bombardeo aéreo cerca de Beirut",
@@ -24314,131 +24436,5 @@
     "instagramCardUrl": "/news-cards/news-mklj9fszr-1796522186774-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/trump-names-un-ambassador-mike-waltz-wwss/",
     "publishedAt": "2026-12-06T11:10:27.453Z"
-  },
-  {
-    "id": "59msmauzs",
-    "originalUrl": "https://www.dw.com/es/más-de-600-000-militares-rusos-han-muerto-en-ucrania/a-80151013?maca=spa-rss-sp-all-1122-rdf",
-    "originalTitle": "Más de 600.000 militares rusos han muerto en Ucrania",
-    "sourceName": "DW Español",
-    "category": "GEOPOLITICS",
-    "urgencyScore": 92,
-    "headline": "UK INTELLIGENCE ESTIMATES RUSSIAN CASUALTIES EXCEED 600,000 DEAD",
-    "subHeadline": "MI6 Director Blaise Metreweli announced at the Doha Forum that total Russian casualties have reached 1.6 million, while territorial gains in 2026 remained minimal.",
-    "blindSpotAngle": "While mainstream headlines focus purely on the staggering casualty numbers, the second-order economic collapse and the aggressive recruitment of foreign mercenaries from Africa, Asia, and Latin America reveal a desperate structural shift in how Moscow sustains its domestic front.",
-    "facebookPost": "British foreign intelligence chief Blaise Metreweli revealed at the Doha Forum that Russian military deaths in Ukraine have surpassed 600,000, with total casualties hitting 1.6 million since the invasion began nearly five years ago.\n\nYet the structural blind spot lies further down the balance sheet: despite suffering roughly 50,000 monthly casualties and aggressively absorbing foreign recruits through coercion, Russian forces managed to secure a mere 0.3 percent of Ukrainian territory throughout 2026 while facing severe domestic fuel shortages and a rapidly depleting sovereign wealth fund.\n\nHow long can an economy sustain a high-attrition war of choice when monthly losses outpace territorial gains?\n\nSource: DW Español\n\n#Geopolitics #RussiaUkraine #Blindspot",
-    "telegramPost": "<b>UK INTELLIGENCE ESTIMATES RUSSIAN CASUALTIES EXCEED 600,000 DEAD</b>\n\n• <b>What happened:</b> MI6 Director Blaise Metreweli stated at the Doha Forum that over 600,000 Russian soldiers have died in Ukraine, with total casualties reaching 1.6 million.\n• <b>Why it matters:</b> Russia's attrition strategy yields diminishing returns, capturing just over 0.3 percent of Ukrainian territory in 2026 while domestic fuel shortages and budget deficits mount.\n• <b>What is next:</b> Moscow will likely lean harder into coercive foreign recruitment across Africa, Asia, and Latin America to offset severe troop depletion.",
-    "linkedInPost": "Intelligence disclosures at the Doha Forum highlight the accelerating economic and human cost of Russia's prolonged campaign in Ukraine. With MI6 estimating 600,000 deaths and 1.6 million total casualties, the structural integrity of Russia's domestic economy is under severe strain. Budget deficits are widening, sovereign reserves are depleting, and regional fuel shortages indicate secondary shocks throughout domestic supply chains. State survival is increasingly decoupled from macroeconomic rationality.\n\nSource: DW Español\n\n#Geopolitics #GlobalEconomy #Blindspot",
-    "blueskyPost": "MI6 reports 600k Russian deaths and 1.6m total casualties in Ukraine, yet Moscow captured just 0.3% of territory in 2026 while burning through its sovereign fund. #Blindspot #Geopolitics",
-    "copies": {
-      "facebook": "British foreign intelligence chief Blaise Metreweli revealed at the Doha Forum that Russian military deaths in Ukraine have surpassed 600,000, with total casualties hitting 1.6 million since the invasion began nearly five years ago.\n\nYet the structural blind spot lies further down the balance sheet: despite suffering roughly 50,000 monthly casualties and aggressively absorbing foreign recruits through coercion, Russian forces managed to secure a mere 0.3 percent of Ukrainian territory throughout 2026 while facing severe domestic fuel shortages and a rapidly depleting sovereign wealth fund.\n\nHow long can an economy sustain a high-attrition war of choice when monthly losses outpace territorial gains? #Geopolitics #RussiaUkraine #Blindspot",
-      "telegram": "<b>UK INTELLIGENCE ESTIMATES RUSSIAN CASUALTIES EXCEED 600,000 DEAD</b>\n\n• <b>What happened:</b> MI6 Director Blaise Metreweli stated at the Doha Forum that over 600,000 Russian soldiers have died in Ukraine, with total casualties reaching 1.6 million.\n• <b>Why it matters:</b> Russia's attrition strategy yields diminishing returns, capturing just over 0.3 percent of Ukrainian territory in 2026 while domestic fuel shortages and budget deficits mount.\n• <b>What is next:</b> Moscow will likely lean harder into coercive foreign recruitment across Africa, Asia, and Latin America to offset severe troop depletion.",
-      "bluesky": "MI6 reports 600k Russian deaths and 1.6m total casualties in Ukraine, yet Moscow captured just 0.3% of territory in 2026 while burning through its sovereign fund. #Blindspot #Geopolitics",
-      "linkedIn": "Intelligence disclosures at the Doha Forum highlight the accelerating economic and human cost of Russia's prolonged campaign in Ukraine. With MI6 estimating 600,000 deaths and 1.6 million total casualties, the structural integrity of Russia's domestic economy is under severe strain. Budget deficits are widening, sovereign reserves are depleting, and regional fuel shortages indicate secondary shocks throughout domestic supply chains. State survival is increasingly decoupled from macroeconomic rationality. #Geopolitics #GlobalEconomy #Blindspot"
-    },
-    "article": {
-      "slug": "uk-intelligence-reveals-catastrophic-russian-casualty-vp20",
-      "title": "UK intelligence reveals catastrophic Russian casualty figures amid 2026 territorial stagnation",
-      "dek": "British intelligence estimates Russian deaths in Ukraine have crossed 600,000, exposing a severe economic and military attrition trap. Behind the raw casualty figures lies a deeper institutional reliance on coerced foreign fighters and a deteriorating domestic economy.",
-      "keyFacts": [
-        "More than 600,000 Russian military personnel have died in Ukraine since the invasion began nearly five years ago.",
-        "Total Russian casualties, including dead and wounded, have reached 1.6 million according to MI6.",
-        "Russian forces suffer approximately 50,000 monthly casualties, drawing on recruits from Africa, Asia, and Latin America.",
-        "Russia managed to occupy just over 0.3 percent of Ukrainian territory throughout 2026."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "Speaking at the Doha Forum in Qatar, the director of Britain's foreign intelligence service MI6, Blaise Metreweli, delivered a stark assessment of the war in Ukraine. According to official intelligence figures released on Saturday, Russian military fatalities have surpassed 600,000 since the launch of the full-scale invasion nearly five years ago.",
-            "Metreweli noted that cumulative casualties—encompassing both dead and wounded—have climbed to 1.6 million troops. The rate of attrition remains exceptionally high, with Russian forces absorbing roughly 50,000 casualties every month. To maintain this tempo, Moscow has increasingly relied on combatants recruited through coercion across various developing nations."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "The public disclosure by the head of MI6 provides rare quantitative insight into the sheer scale of human loss sustained by the Russian military apparatus. Despite pouring massive amounts of personnel into the theater of operations, territorial gains have ground to an effective standstill.",
-            "UK intelligence estimates that Russian forces succeeded in occupying a mere 0.3 percent of Ukrainian territory during 2026. In several months throughout the year, the rate of retreat or lost ground actually exceeded the territory captured, highlighting the profound limits of Moscow's offensive capabilities."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "While public commentary naturally fixates on the grim human toll at the front lines, mainstream analyses frequently overlook the secondary economic and structural implosion occurring within Russia proper. The war is no longer merely a military campaign; it has become an autophagic process consuming the state's financial architecture.",
-            "Metreweli emphasized that Russia is actively destroying its own economy to sustain the war effort. The downstream effects are multiplying rapidly, manifesting as widespread fuel shortages in domestic regions, an expanding budget deficit, and the steady depletion of the nation's sovereign wealth reserves."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "On the macroeconomic scoreboard, the protracted war of attrition imposes asymmetric costs on the Russian state, severely degrading its long-term geopolitical clout and fiscal resilience.",
-            "Conversely, Ukraine successfully forces an unsustainable trade-off where Moscow exhausts its demographic and financial capital for fractional territorial gains, though at an immense humanitarian cost to its own defenders and infrastructure."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "Observers should monitor the accelerating recruitment pipelines in Africa, Asia, and Latin America to gauge how desperate Moscow is becoming for replacement manpower. Additionally, domestic indicators such as fuel availability and the speed at which sovereign reserves diminish will serve as key metrics for the sustainability of the Russian war machine."
-          ]
-        }
-      ],
-      "tags": [
-        "Geopolitics",
-        "Russia",
-        "Ukraine",
-        "Intelligence",
-        "Economy"
-      ],
-      "sources": [
-        {
-          "name": "DW Español",
-          "title": "UK intelligence reveals catastrophic Russian casualty figures amid 2026 territorial stagnation",
-          "url": "https://www.dw.com/es/más-de-600-000-militares-rusos-han-muerto-en-ucrania/a-80151013?maca=spa-rss-sp-all-1122-rdf"
-        },
-        {
-          "name": "DW.com",
-          "title": "UK intelligence reveals catastrophic Russian casualty figures amid 2026 territorial stagnation (DW.com)",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWm1PODhKM3I4OWxEdHZFRmNSNzBMblNyMXB2c0hOWUs1Vlg0a2JrZWtISEtCMXB0Ynd1YjUxWnVxcHhSRG5JQnVRWEVHZVpXanZad3FtNEVJMktJMU45NTg3WVh1U3JSR2ZGOG1MdlVwcFltajBiVWRYbG1rZXNSNzJ2djU3ZkZ1VGNGODFETldTcUnSAZMBQVVfeXFMTVhHUmJKUHl1WXM5VldGODd0SVJlRjdhM3piZnJCWjZ0d0dRZkxrc1ZxVjRBTUNUdzRnVXJHVHVheW8xRDFfeXphLWVDZVRIOEhIRWEwQm92d3BMT2Q4a05iMXBwVHhHWnBqT3NFRUw4eFFTRkRsN2xid2s4WTQ0V2lPTUhLN21NMmJOZGstdkkwYTdF?oc=5"
-        },
-        {
-          "name": "Chicago Tribune",
-          "title": "UK intelligence reveals catastrophic Russian casualty figures amid 2026 territorial stagnation (Chicago Tribune)",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbWszd09yQ0stbENOSDhpdlFIOXc2NjgtNU5ab0xFZGh0Tm52SF9PYk5zWm53VHhiajU4UGRLcFlYci1fLTlLTURNZ28ySGJIRTVwc2dobDFuVk9xNnVZVERVUVd6NElxTGFEbmYxUVVYYnpCckdRRlY5ZERiT1pfckp4QTI3NS1oakI2Q0xmTmJVN2lpVFoxTEtRYU5SY2VubmlGMTFsUk9iZXl3TU50dmU1Y1BZYWt6Y0NKY1phS1FBSE1OaDh4cGtPRU1wbVhJYWdv?oc=5"
-        },
-        {
-          "name": "Yahoo",
-          "title": "UK intelligence reveals catastrophic Russian casualty figures amid 2026 territorial stagnation (Yahoo)",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUHdSRUItdl82X01uZVBabENQN0c3Z0ZPRU5MTFhZSXVsN0h6djNqTVBGUW8xQzVCNDczMmZfN0VzbTlidkQ1ekJnODhuNWY4Ny1rTUtIeEthMDFKM0hTUE12d3dicU9aTFcyQm1XU01obVRLYklHLWxQMUpuT1VpZmQ2RQ?oc=5"
-        },
-        {
-          "name": "Univision",
-          "title": "UK intelligence reveals catastrophic Russian casualty figures amid 2026 territorial stagnation (Univision)",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSkZoQnVYbnVfNEJlbjJ0WHRVSExoaGV2bDVSMTNxZEhZN1NRbHFjY3dIRmRpU0poVlFJeDBfeEY3c2VyT1FmSFFTQWdReS1UclM1NlBSWklGSmdmbm1mYWxqR3lET3A4NkhfX3dvdGM0aWdNZnJOT2hpS3NmWVVHS3NPY05mUEhSd0R4STVxejI2a05uVld6U3UtN3IzeTdFZzdFT3huaTdpYW92QkhmMllUcUVqZHhSVUxWUnk4N3FlZjBlRC1YOWNjWDRHY0lGUDdCU3ZR?oc=5"
-        }
-      ],
-      "wordCount": 421
-    },
-    "videoScript": {
-      "hook": "British intelligence just revealed over 600,000 Russian soldiers have died in Ukraine.",
-      "beats": [
-        "Total Russian casualties have reached 1.6 million since the invasion began.",
-        "Moscow managed to occupy just over 0.3% of Ukrainian territory during 2026.",
-        "The real story is how domestic fuel shortages and shrinking reserves are destroying Russia's economy from within."
-      ],
-      "close": "Read the full analysis at the link in our bio."
-    },
-    "rawImageUrl": "https://static.dw.com/image/78541692_6.jpg",
-    "sourceVideo": {
-      "provider": "youtube",
-      "id": "s4OnxJgL100",
-      "title": "Más de 600.000 militares rusos han muerto en Ucrania #rusia #ucrania #Shorts",
-      "channel": "NotiBot Esp"
-    },
-    "status": "published",
-    "createdAt": "2026-12-06T05:46:56.812Z",
-    "cardImageUrl": "/news-cards/news-59msmauzs-1796536016812.jpg",
-    "reelCoverUrl": "/news-cards/news-59msmauzs-1796536021936-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-59msmauzs-1796536025640-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/uk-intelligence-reveals-catastrophic-russian-casualty-vp20/",
-    "publishedAt": "2026-12-06T05:50:48.706Z"
   }
 ]

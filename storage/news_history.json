@@ -527,6 +527,35 @@
   ],
   "processedSignatures": [
     {
+      "title": "SWISS BANK SEES CENTRAL BANK CYBERATTACK IN 2027",
+      "normalizedTokens": [
+        "swiss",
+        "bank",
+        "sees",
+        "central",
+        "bank",
+        "cyberattack",
+        "2027"
+      ],
+      "date": "2026-12-27T11:04:22.436Z"
+    },
+    {
+      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "normalizedTokens": [
+        "attack",
+        "central",
+        "bank",
+        "ubs",
+        "miami",
+        "one",
+        "bank",
+        "wild",
+        "predictions",
+        "2027"
+      ],
+      "date": "2026-12-27T11:04:22.434Z"
+    },
+    {
       "title": "ISRAEL TARGETS HEZBOLLAH MILITARY CHIEF NEAR BEIRUT",
       "normalizedTokens": [
         "israel",
@@ -7390,32 +7419,6 @@
         "china"
       ],
       "date": "2026-12-05T05:46:46.100Z"
-    },
-    {
-      "title": "FRANCE HONORS VICTIMS OF RACIST ATTACK IN TRAPPES",
-      "normalizedTokens": [
-        "france",
-        "honors",
-        "victims",
-        "racist",
-        "attack",
-        "trappes"
-      ],
-      "date": "2026-12-05T05:01:34.384Z"
-    },
-    {
-      "title": "Francia rinde homenaje a las víctimas del atentado racista del 23 de octubre en Trappes",
-      "normalizedTokens": [
-        "francia",
-        "rinde",
-        "homenaje",
-        "victimas",
-        "atentado",
-        "racista",
-        "octubre",
-        "trappes"
-      ],
-      "date": "2026-12-05T05:01:34.381Z"
     }
   ]
 }
