@@ -1,9 +1,4 @@
 {
-  "55b0bb9ed0eacf58:em02brsdq": {
-    "relevant": false,
-    "reason": "The image shows a protest sign with a specific name, which does not represent the broader context of isolated fatal accidents mentioned in the headline.",
-    "at": "2026-11-13T05:16:31.309Z"
-  },
   "e0f3af56c7a4be2e:em02brsdq": {
     "relevant": true,
     "reason": "The image of a memorial statue and a framed portrait illustrates a story about community mourning and remembering individuals lost in tragedies.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows Alexander Stubb, the President of Finland, addressing the press, which directly represents Finnish leadership responding to the security incident mentioned in the h",
     "at": "2026-12-27T01:04:04.817Z"
+  },
+  "d457b68997f7c115:uuzyrtz7e": {
+    "relevant": true,
+    "reason": "The image depicts a South Korean submarine at a shipyard, which directly visually illustrates South Korea's submarine program.",
+    "at": "2026-12-27T02:10:12.604Z"
   }
 }
