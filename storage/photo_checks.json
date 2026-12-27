@@ -1,9 +1,4 @@
 {
-  "b4adc91f66df7f4f:s9bqwccdz": {
-    "relevant": true,
-    "reason": "The image prominently features the Microsoft logo on a corporate building, directly representing the company central to the headline.",
-    "at": "2026-11-13T13:21:36.735Z"
-  },
   "bb85bbe3ad62e3a8:fjwjs7kkg": {
     "relevant": true,
     "reason": "The image features NVIDIA CEO Jensen Huang, who is the central subject of the headline and scandal mentioned in the context.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The conceptual illustration visually represents desktop manufacturing by showing robotic fabrication arms extending directly from a domestic home.",
     "at": "2026-12-27T11:08:38.066Z"
+  },
+  "cadda37f868b4744:42miz8rho": {
+    "relevant": true,
+    "reason": "The image shows a street in Tehran with a prominent anti-US mural (Down with the U.S.A.), representing the Iranian regime's context and stance regarding relations with the United S",
+    "at": "2026-12-27T23:04:56.191Z"
   }
 }

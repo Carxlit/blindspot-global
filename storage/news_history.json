@@ -524,9 +524,36 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1FBU01MMTRvOGJ4aFRJOEZlMUE1RHVDNzF3X0NqLTlMM2dzcXFKVG8wdEZLbGFVdGRJOHJMVHFvS0dEX3RZYUZ1NUR6LWVhQXFZb3JRMGdXbHppNTljUTZYRHMyXzBHZ09qVUpHLWt6UnN6YmQ2SlJRR2VNT29sYkhjZVJTd0ZzVzIxaHlGV21SSzRTaFRLUDlWZG9IanB3ZlN5eU1qSHM?oc=5",
     "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
-    "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/"
+    "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "UNITED STATES DEMANDS DIRECT TALKS WITH IRANIAN REGIME",
+      "normalizedTokens": [
+        "united",
+        "states",
+        "demands",
+        "direct",
+        "talks",
+        "iranian",
+        "regime"
+      ],
+      "date": "2026-12-27T23:05:00.382Z"
+    },
+    {
+      "title": "US asked Iran for direct talks, says senior Iranian official",
+      "normalizedTokens": [
+        "asked",
+        "iran",
+        "direct",
+        "talks",
+        "senior",
+        "iranian",
+        "official"
+      ],
+      "date": "2026-12-27T23:05:00.379Z"
+    },
     {
       "title": "AI AGENTS AND CONSUMER FABRICATION UNLOCK DISTRIBUTED DESKTOP MANUFACTURING",
       "normalizedTokens": [
@@ -7389,34 +7416,6 @@
         "pakistan"
       ],
       "date": "2026-12-05T06:31:44.818Z"
-    },
-    {
-      "title": "RUSSIAN BALLISTIC STRIKES ON KYIV TEST AIR DEFENSES",
-      "normalizedTokens": [
-        "russian",
-        "ballistic",
-        "strikes",
-        "kyiv",
-        "test",
-        "air",
-        "defenses"
-      ],
-      "date": "2026-12-05T06:16:47.298Z"
-    },
-    {
-      "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
-      "normalizedTokens": [
-        "two",
-        "people",
-        "killed",
-        "least",
-        "wounded",
-        "russian",
-        "missile",
-        "attack",
-        "kyiv"
-      ],
-      "date": "2026-12-05T06:16:47.296Z"
     }
   ]
 }
