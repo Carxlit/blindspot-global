@@ -1,9 +1,4 @@
 {
-  "bb85bbe3ad62e3a8:fjwjs7kkg": {
-    "relevant": true,
-    "reason": "The image features NVIDIA CEO Jensen Huang, who is the central subject of the headline and scandal mentioned in the context.",
-    "at": "2026-11-13T14:19:34.677Z"
-  },
   "7c9f11a49afcd408:k1rw68pw4": {
     "relevant": false,
     "reason": "The image shows a public commercial street and a large advertising screen in Beijing (The Place), rather than military drills in the Pacific targeting Taiwan.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows a street in Tehran with a prominent anti-US mural (Down with the U.S.A.), representing the Iranian regime's context and stance regarding relations with the United S",
     "at": "2026-12-27T23:04:56.191Z"
+  },
+  "d18006d3e9e5ebb5:9ho2c1e12": {
+    "relevant": true,
+    "reason": "The image combines factory sketches, industrial materials (copper sheets and circuit boards), and a growth chart, which visually captures the theme of China's industrial profit gro",
+    "at": "2026-12-27T23:56:34.759Z"
   }
 }

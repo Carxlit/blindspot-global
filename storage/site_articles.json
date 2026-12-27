@@ -1,5 +1,100 @@
 [
   {
+    "slug": "china-industrial-profit-growth-slumps-4-4p7g",
+    "path": "news/china-industrial-profit-growth-slumps-4-4p7g/",
+    "title": "China Industrial Profit Growth Slumps to 4.9 Percent as Weak Demand Persists",
+    "headline": "CHINA INDUSTRIAL PROFIT GROWTH SLOWS TO 4.9 PERCENT",
+    "dek": "Factory profit growth decelerated sharply in November despite gains in electronics. Underlying overcapacity and weak domestic demand continue to squeeze margins across China's manufacturing sector.",
+    "category": "GLOBAL ECONOMY",
+    "sourceName": "Reuters",
+    "image": "img/china-industrial-profit-growth-slumps-4-4p7g.jpg",
+    "photo": "img/china-industrial-profit-growth-slumps-4-4p7g-foto.jpg",
+    "publishedAt": "2026-12-27T23:56:38.872Z",
+    "article": {
+      "slug": "china-industrial-profit-growth-slumps-4-4p7g",
+      "title": "China Industrial Profit Growth Slumps to 4.9 Percent as Weak Demand Persists",
+      "dek": "Factory profit growth decelerated sharply in November despite gains in electronics. Underlying overcapacity and weak domestic demand continue to squeeze margins across China's manufacturing sector.",
+      "keyFacts": [
+        "China's industrial profit growth slowed to 4.9% year-on-year in November, down from 20.1% in October.",
+        "November's growth rate marks a three-month low for industrial earnings in China.",
+        "Electronics and high-tech sectors provided minor support, but failed to offset broad weakness across industrial categories."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to reporting from Reuters and the Wall Street Journal, growth in China’s industrial profits experienced a sharp deceleration in November, falling to 4.9% year-on-year. This represents a significant contraction from the 20.1% growth rate recorded in October, marking a three-month low for the nation's industrial sector.",
+            "Data corroborated by financial outlets indicates that while electronics manufacturing maintained modest momentum, broader industrial earnings were squeezed by persistent deflationary pressures and soft demand from domestic consumers."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The November slowdown highlights the ongoing structural headwinds confronting the Chinese economy. Beijing has rolled out targeted monetary easing and credit support in recent months, yet factory margins remain constrained by weak consumer sentiment and a prolonged property market correction.",
+            "While physical output numbers have shown relative resilience in volume terms, factory-gate prices have struggled to recover. This structural gap between volume production and revenue realization continues to diminish profitability across major industrial categories."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Mainstream coverage focuses primarily on headline profit deceleration, but the critical underlying issue is the severe margin compression driven by systemic overcapacity. To meet local state-mandated production targets despite stagnant home demand, domestic industrial enterprises are aggressively cutting factory-gate prices.",
+            "This structural reliance on volume over profitability forces Chinese producers to push discounted goods into overseas markets. Rather than reflecting a temporary cyclical dip, the profit slowdown is the direct result of a policy structure that prioritizes factory floor capacity over household purchasing power."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "State-backed high-tech manufacturers and specialized electronics producers remain relative winners, benefiting from targeted government subsidies and sustained export orders. Conversely, traditional heavy industry, chemical processors, and private mid-tier manufacturers face declining operating margins and severe debt-servicing strains.",
+            "Globally, international competitors face heightened price pressure from low-cost Chinese exports, while Western trade regulators face growing domestic political calls to implement punitive tariffs against discounted Chinese industrial products."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Key indicators in the coming quarter will include whether Beijing shifts its policy mix from supply-side industrial support toward direct consumer stimulus. Observers must also track factory-gate price indices to determine if deflationary dynamics are stabilizing or deepening.",
+            "Additionally, incoming trade policy responses from Europe and the United States will indicate how rapidly geopolitical friction escalates as Chinese overcapacity spills into international market channels."
+          ]
+        }
+      ],
+      "tags": [
+        "China",
+        "Global Economy",
+        "Manufacturing",
+        "Trade Policy",
+        "Deflation"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5"
+        },
+        {
+          "name": "WSJ",
+          "title": "China Industrial Profit Growth Slows in November",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDBGeE1BYjJpYTNvVDJINldiWHZhbndjWUZtd0xEc0VGc1BsMXRhaXh2a0liMjkzdlFrQmpxX1VDdlpha3JvbzJpamxrMjlnNUVkbEZrOUcwNTFGSk9laENGTkNIVUZJQi1ibThIX2VKX0dJZUtyeE0yeFppYXZTbnh2cmtiSnQ0MGdVeTRVMA?oc=5"
+        },
+        {
+          "name": "Mugglehead Investment Magazine",
+          "title": "China's industrial profit growth slows to 4.9% in November from 20.1% in October",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRzRSZWpIeE5XYk9YOV84cGVLd3NsTldobm9iS3VNYjdvdV9xbWxLLVNSd2hEMkxxREhaNHZ0Q0ZUcEtnQUtKOU9lWndMeWVUWGVqY2VXTmMzNVJjQVNhb2xTcF9lSzc0d1NyMDFZX0NuVFhKTlZJaENEQVZ2eHpIdVk3a3pkRVl2?oc=5"
+        },
+        {
+          "name": "Magzter",
+          "title": "China’s industrial profit growth slows to 3-month low in Nov. | Business World Philippines - newspaper",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZmdNbTNsRm51ZUE2VUpwbEN0U2tfQzNjcXVOTkt6ZjBJTWEyelVyMnlBazhrRGVlNHplZGs3Y2RWeGtGNEpTS3llaGpGNjV4cXkwdTZEckRaUmZZOTNvQk1vU2xaaU9jeTRBYkM3aURiSzVZaThmbVV5MVZ6TjAtSWNaQU1LU08zZFAwRm9KZEdnRXRpekg0YXQzMEluc0EwZkgzTnRvMWRqdjJkZjY3U2lZQVcxdkIwVUxDVkluSDlwWnhHSnc?oc=5"
+        },
+        {
+          "name": "Finimize",
+          "title": "China's Industrial Profit Growth Slows Despite Electronics Gains",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa2RFeHRzMnYxeFctQ0ZGbThSbjgxRWo4ZHo4bFRZYWY5TTVRbERnd01HTzFYclVJVzFfYTZvQjhtVnpiVjhYekNYQm1xbGx3bmdfZFI0LU0tNDFOSHhzYmpkT1FVVHhfVjZJUDNvdUVPcjR6SFR6V3FMaDJ6SVRYSWNmZEdVeFVuYjVVdzJ2bFd0dzVIVVZn?oc=5"
+        }
+      ],
+      "wordCount": 388
+    },
+    "blindSpot": "While official commentary emphasizes resilient high-tech manufacturing and electronics, the dramatic deceleration exposes deep-seated consumption inertia and persistent margin compression across heavy industry. Factory floor survival currently relies on aggressive price discounting and volume-driven output, creating severe operational strains that supply-side monetary support cannot solve."
+  },
+  {
     "slug": "united-states-demands-direct-negotiation-track-ycgq",
     "path": "news/united-states-demands-direct-negotiation-track-ycgq/",
     "title": "United States demands direct negotiation track with Iran, bypassing regional intermediaries",

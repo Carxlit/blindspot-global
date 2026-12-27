@@ -525,9 +525,39 @@
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1FBU01MMTRvOGJ4aFRJOEZlMUE1RHVDNzF3X0NqLTlMM2dzcXFKVG8wdEZLbGFVdGRJOHJMVHFvS0dEX3RZYUZ1NUR6LWVhQXFZb3JRMGdXbHppNTljUTZYRHMyXzBHZ09qVUpHLWt6UnN6YmQ2SlJRR2VNT29sYkhjZVJTd0ZzVzIxaHlGV21SSzRTaFRLUDlWZG9IanB3ZlN5eU1qSHM?oc=5",
     "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
     "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5"
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "CHINA INDUSTRIAL PROFIT GROWTH SLOWS TO 4.9 PERCENT",
+      "normalizedTokens": [
+        "china",
+        "industrial",
+        "profit",
+        "growth",
+        "slows",
+        "percent"
+      ],
+      "date": "2026-12-27T23:56:39.106Z"
+    },
+    {
+      "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
+      "normalizedTokens": [
+        "china",
+        "industrial",
+        "profit",
+        "growth",
+        "slows",
+        "month",
+        "low",
+        "november",
+        "demand",
+        "stays",
+        "weak"
+      ],
+      "date": "2026-12-27T23:56:39.102Z"
+    },
     {
       "title": "UNITED STATES DEMANDS DIRECT TALKS WITH IRANIAN REGIME",
       "normalizedTokens": [
@@ -7387,35 +7417,6 @@
         "decision"
       ],
       "date": "2026-12-05T11:00:24.553Z"
-    },
-    {
-      "title": "HOSTAGE CRISIS THREATENS PAKISTANI MINING AMBITIONS",
-      "normalizedTokens": [
-        "hostage",
-        "crisis",
-        "threatens",
-        "pakistani",
-        "mining",
-        "ambitions"
-      ],
-      "date": "2026-12-05T06:31:44.820Z"
-    },
-    {
-      "title": "At least 30 hostages taken at Canadian-run Reko Diq copper-gold mine in Pakistan",
-      "normalizedTokens": [
-        "least",
-        "hostages",
-        "taken",
-        "canadian",
-        "run",
-        "reko",
-        "diq",
-        "copper",
-        "gold",
-        "mine",
-        "pakistan"
-      ],
-      "date": "2026-12-05T06:31:44.818Z"
     }
   ]
 }
