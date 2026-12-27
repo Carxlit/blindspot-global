@@ -523,9 +523,33 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbk85cjNxczZfbklRbk1SRVVCZkMzUEQtaFkxc1hiZFFxcjBzMTFfWnVDMkFuRmRidzB5YmsxOFR5aDJUVlFXRnZoa3FwU2RXNlI0NFE5clpmYlp3NjViRW1uendtTWlJa0ROUEpwNlRWa1BnbzlaalJRZ3EtWWUzRVFaRnVYYkFqdUJwWG1JSHlCcElGbEpSYzA0Y2JTQlRu?oc=5",
     "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1FBU01MMTRvOGJ4aFRJOEZlMUE1RHVDNzF3X0NqLTlMM2dzcXFKVG8wdEZLbGFVdGRJOHJMVHFvS0dEX3RZYUZ1NUR6LWVhQXFZb3JRMGdXbHppNTljUTZYRHMyXzBHZ09qVUpHLWt6UnN6YmQ2SlJRR2VNT29sYkhjZVJTd0ZzVzIxaHlGV21SSzRTaFRLUDlWZG9IanB3ZlN5eU1qSHM?oc=5",
-    "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html"
+    "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
+    "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/"
   ],
   "processedSignatures": [
+    {
+      "title": "AI AGENTS AND CONSUMER FABRICATION UNLOCK DISTRIBUTED DESKTOP MANUFACTURING",
+      "normalizedTokens": [
+        "agents",
+        "consumer",
+        "fabrication",
+        "unlock",
+        "distributed",
+        "desktop",
+        "manufacturing"
+      ],
+      "date": "2026-12-27T11:08:44.281Z"
+    },
+    {
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "normalizedTokens": [
+        "vibe",
+        "printing",
+        "future",
+        "manufacturing"
+      ],
+      "date": "2026-12-27T11:08:44.279Z"
+    },
     {
       "title": "SWISS BANK SEES CENTRAL BANK CYBERATTACK IN 2027",
       "normalizedTokens": [
@@ -7393,32 +7417,6 @@
         "kyiv"
       ],
       "date": "2026-12-05T06:16:47.296Z"
-    },
-    {
-      "title": "HIGHWAY TUNNEL FIRE KILLS TWENTY-SIX IN EASTERN CHINA",
-      "normalizedTokens": [
-        "highway",
-        "tunnel",
-        "fire",
-        "kills",
-        "twenty",
-        "six",
-        "eastern",
-        "china"
-      ],
-      "date": "2026-12-05T05:46:46.103Z"
-    },
-    {
-      "title": "Incendio en un túnel vial causa 26 muertos en el este de China",
-      "normalizedTokens": [
-        "incendio",
-        "tunel",
-        "vial",
-        "causa",
-        "muertos",
-        "china"
-      ],
-      "date": "2026-12-05T05:46:46.100Z"
     }
   ]
 }
