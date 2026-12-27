@@ -515,9 +515,38 @@
     "https://www.dw.com/en/india-news-8-killed-in-explosion-at-illegal-meghalaya-coal-mine/live-80296675?maca=en-rss-en-all-1573-rdf",
     "https://www.thehindu.com/news/international/stampede-at-christmas-charity-event-in-nigeria/article71858325.ece",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYS1HZDFMR3dnM3NYMU91bFBJWkR4V014U2cya1JKb0hXdFdRTzlLZ00tcjFuUDZaTnAzMzJmYWoyOGJnRHFSeW9VV1p2WWNPSFA1Y0wtSXRHQ1BjWWZSNjByMjhxSEtmWFlURXlWeVA0WENkX1czMTRKLW05YjVZZ04xUzk1TC02Y3NKRDVwRU0zTzYteDdTZlFXUEliV2hUamNUdU9YOFNrV01zNnc?oc=5",
-    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5"
+    "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
+    "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXI4TzgycDdSQnppVFkzYmpBaTlfSnB1a1d2cGF4WnZZa0xFVWtWRzlsT1JJUlV4bEg3Y0puTHF3Vk9BSTVjUmp5R2x6SDJfbnZxcHI1bTJnQlZTRFRHQjczUElzd2lBTkJvUVByVmI5UlRjMjVmbURxV2VoSWNCWVpaWDV6cXBnWXJQUGhfcS1URmVHT0w2amtpcWNSNG1pUkE2SFRvZ3R2QzJOQl82TnBzSUkyVzRlVTdqeGlDQmN2dw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "ITALIAN PAYMENT GIANT NEXI CONFIRMS DATA BREACH",
+      "normalizedTokens": [
+        "italian",
+        "payment",
+        "giant",
+        "nexi",
+        "confirms",
+        "data",
+        "breach"
+      ],
+      "date": "2026-12-27T00:00:27.641Z"
+    },
+    {
+      "title": "Italy's Nexi says card data relating to 42,000 transactions affected in hack",
+      "normalizedTokens": [
+        "italy",
+        "nexi",
+        "card",
+        "data",
+        "relating",
+        "000",
+        "transactions",
+        "affected",
+        "hack"
+      ],
+      "date": "2026-12-27T00:00:27.639Z"
+    },
     {
       "title": "CONGO SAYS EBOLA OUTBREAK DEATH TOLL TOPS 7,000",
       "normalizedTokens": [
@@ -7390,34 +7419,6 @@
         "arabia"
       ],
       "date": "2026-12-04T11:20:24.532Z"
-    },
-    {
-      "title": "RUSSIAN DRONE ATTACK ON KYIV OPERA TARGETS UKRAINIAN CULTURAL IDENTITY",
-      "normalizedTokens": [
-        "russian",
-        "drone",
-        "attack",
-        "kyiv",
-        "opera",
-        "targets",
-        "ukrainian",
-        "cultural",
-        "identity"
-      ],
-      "date": "2026-12-04T08:47:03.790Z"
-    },
-    {
-      "title": "Ukrainian ballerina vows to dance on after Russian attack on venue",
-      "normalizedTokens": [
-        "ukrainian",
-        "ballerina",
-        "vows",
-        "dance",
-        "russian",
-        "attack",
-        "venue"
-      ],
-      "date": "2026-12-04T08:47:03.788Z"
     }
   ]
 }
