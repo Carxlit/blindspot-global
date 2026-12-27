@@ -1,9 +1,4 @@
 {
-  "74266f8d5c68cd74:0f4colxwy": {
-    "relevant": true,
-    "reason": "The image shows a Microsoft storefront and people outside, directly connecting to a global Microsoft infrastructure story.",
-    "at": "2026-11-13T11:23:57.078Z"
-  },
   "27f0683f0e9a6baf:zk78q7jog": {
     "relevant": true,
     "reason": "The image shows a missile launch, which is directly relevant to the headline claiming a military strike.",
@@ -2498,5 +2493,10 @@
     "relevant": false,
     "reason": "The image depicts a different news story about the assassination of a Hamas official named Shakeeb Owewi, not a strike in Syria.",
     "at": "2026-12-27T05:17:13.835Z"
+  },
+  "0c83e618c04f0680:mu0tlg8zs": {
+    "relevant": true,
+    "reason": "The image shows the exterior of the actual retirement home in Brazil where the Christmas Day fire occurred, making it a relevant and accurate depiction of the location mentioned in",
+    "at": "2026-12-27T05:31:54.208Z"
   }
 }

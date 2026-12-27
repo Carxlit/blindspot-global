@@ -521,9 +521,38 @@
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHp0ektwNUlOOVVLSlNXYkd0NEVSR1E2VkRNMURHdEwwX0prNnFHbGxGWlh3Zk9IVXlQRU9wUGdJUzkzVEpnVndHQXRadkFHWHRDZlNuRnk5Z0pOR2k1S2d3Qzg3bHJtM3NOWDZsMnlPRE1pQjlydlhZUTlzTTNEZjAtQXFFdTFEbGk0bDNHQ1p6Qk82OE9ZZDdkSS1hY1pudUZ0REdFZGhmOXVaeENKaWZpaENaNjFBenlQVVFQVjl4Qm8?oc=5",
     "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbk85cjNxczZfbklRbk1SRVVCZkMzUEQtaFkxc1hiZFFxcjBzMTFfWnVDMkFuRmRidzB5YmsxOFR5aDJUVlFXRnZoa3FwU2RXNlI0NFE5clpmYlp3NjViRW1uendtTWlJa0ROUEpwNlRWa1BnbzlaalJRZ3EtWWUzRVFaRnVYYkFqdUJwWG1JSHlCcElGbEpSYzA0Y2JTQlRu?oc=5",
-    "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
+    "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1FBU01MMTRvOGJ4aFRJOEZlMUE1RHVDNzF3X0NqLTlMM2dzcXFKVG8wdEZLbGFVdGRJOHJMVHFvS0dEX3RZYUZ1NUR6LWVhQXFZb3JRMGdXbHppNTljUTZYRHMyXzBHZ09qVUpHLWt6UnN6YmQ2SlJRR2VNT29sYkhjZVJTd0ZzVzIxaHlGV21SSzRTaFRLUDlWZG9IanB3ZlN5eU1qSHM?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "CHRISTMAS DAY FIRE IN BRAZILIAN RETIREMENT HOME KILLS FOURTEEN",
+      "normalizedTokens": [
+        "christmas",
+        "day",
+        "fire",
+        "brazilian",
+        "retirement",
+        "home",
+        "kills",
+        "fourteen"
+      ],
+      "date": "2026-12-27T05:31:56.067Z"
+    },
+    {
+      "title": "Fire in a Brazilian retirement home kills 14 people, officials say",
+      "normalizedTokens": [
+        "fire",
+        "brazilian",
+        "retirement",
+        "home",
+        "kills",
+        "people",
+        "officials",
+        "say"
+      ],
+      "date": "2026-12-27T05:31:56.064Z"
+    },
     {
       "title": "ISRAEL RELEASES FOOTAGE OF DEADLY STRIKE IN SYRIA",
       "normalizedTokens": [
@@ -7384,35 +7413,6 @@
         "homicide"
       ],
       "date": "2026-12-05T03:03:37.449Z"
-    },
-    {
-      "title": "US ECONOMY UNEXPECTEDLY LOSES 6,000 JOBS AHEAD OF FED DECISION",
-      "normalizedTokens": [
-        "economy",
-        "unexpectedly",
-        "loses",
-        "000",
-        "jobs",
-        "ahead",
-        "fed",
-        "decision"
-      ],
-      "date": "2026-12-05T02:07:29.440Z"
-    },
-    {
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "normalizedTokens": [
-        "surprise",
-        "000",
-        "fall",
-        "jobs",
-        "november",
-        "ahead",
-        "fed",
-        "rate",
-        "decision"
-      ],
-      "date": "2026-12-05T02:07:29.438Z"
     }
   ]
 }
