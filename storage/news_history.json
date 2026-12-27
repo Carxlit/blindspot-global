@@ -522,9 +522,41 @@
     "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbk85cjNxczZfbklRbk1SRVVCZkMzUEQtaFkxc1hiZFFxcjBzMTFfWnVDMkFuRmRidzB5YmsxOFR5aDJUVlFXRnZoa3FwU2RXNlI0NFE5clpmYlp3NjViRW1uendtTWlJa0ROUEpwNlRWa1BnbzlaalJRZ3EtWWUzRVFaRnVYYkFqdUJwWG1JSHlCcElGbEpSYzA0Y2JTQlRu?oc=5",
     "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
-    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1FBU01MMTRvOGJ4aFRJOEZlMUE1RHVDNzF3X0NqLTlMM2dzcXFKVG8wdEZLbGFVdGRJOHJMVHFvS0dEX3RZYUZ1NUR6LWVhQXFZb3JRMGdXbHppNTljUTZYRHMyXzBHZ09qVUpHLWt6UnN6YmQ2SlJRR2VNT29sYkhjZVJTd0ZzVzIxaHlGV21SSzRTaFRLUDlWZG9IanB3ZlN5eU1qSHM?oc=5"
+    "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT1FBU01MMTRvOGJ4aFRJOEZlMUE1RHVDNzF3X0NqLTlMM2dzcXFKVG8wdEZLbGFVdGRJOHJMVHFvS0dEX3RZYUZ1NUR6LWVhQXFZb3JRMGdXbHppNTljUTZYRHMyXzBHZ09qVUpHLWt6UnN6YmQ2SlJRR2VNT29sYkhjZVJTd0ZzVzIxaHlGV21SSzRTaFRLUDlWZG9IanB3ZlN5eU1qSHM?oc=5",
+    "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html"
   ],
   "processedSignatures": [
+    {
+      "title": "ISRAEL TARGETS HEZBOLLAH MILITARY CHIEF NEAR BEIRUT",
+      "normalizedTokens": [
+        "israel",
+        "targets",
+        "hezbollah",
+        "military",
+        "chief",
+        "near",
+        "beirut"
+      ],
+      "date": "2026-12-27T06:02:57.354Z"
+    },
+    {
+      "title": "El ejército israelí asegura haber matado al jefe militar de Hezbolá en un bombardeo aéreo cerca de Beirut",
+      "normalizedTokens": [
+        "ejercito",
+        "israeli",
+        "asegura",
+        "haber",
+        "matado",
+        "jefe",
+        "militar",
+        "hezbola",
+        "bombardeo",
+        "aereo",
+        "cerca",
+        "beirut"
+      ],
+      "date": "2026-12-27T06:02:57.352Z"
+    },
     {
       "title": "CHRISTMAS DAY FIRE IN BRAZILIAN RETIREMENT HOME KILLS FOURTEEN",
       "normalizedTokens": [
@@ -7384,35 +7416,6 @@
         "trappes"
       ],
       "date": "2026-12-05T05:01:34.381Z"
-    },
-    {
-      "title": "INDIANA MAN PLEADS GUILTY IN DEATH OF HOUSE CLEANER",
-      "normalizedTokens": [
-        "indiana",
-        "man",
-        "pleads",
-        "guilty",
-        "death",
-        "house",
-        "cleaner"
-      ],
-      "date": "2026-12-05T03:03:37.454Z"
-    },
-    {
-      "title": "Indiana man accused of killing house cleaner pleads guilty to reckless homicide",
-      "normalizedTokens": [
-        "indiana",
-        "man",
-        "accused",
-        "killing",
-        "house",
-        "cleaner",
-        "pleads",
-        "guilty",
-        "reckless",
-        "homicide"
-      ],
-      "date": "2026-12-05T03:03:37.449Z"
     }
   ]
 }

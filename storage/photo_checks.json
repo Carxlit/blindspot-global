@@ -1,9 +1,4 @@
 {
-  "27f0683f0e9a6baf:zk78q7jog": {
-    "relevant": true,
-    "reason": "The image shows a missile launch, which is directly relevant to the headline claiming a military strike.",
-    "at": "2026-11-13T11:32:14.198Z"
-  },
   "3a6c2feeeaa5b124:jy1oe0be5": {
     "relevant": true,
     "reason": "The image shows technicians handling an HVAC/heat pump unit, directly representing the HVAC equipment and installation central to the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows the exterior of the actual retirement home in Brazil where the Christmas Day fire occurred, making it a relevant and accurate depiction of the location mentioned in",
     "at": "2026-12-27T05:31:54.208Z"
+  },
+  "fff392612ec0242f:q0k5dpnay": {
+    "relevant": true,
+    "reason": "The image shows rescue workers inspecting a heavily damaged building following an Israeli airstrike near Beirut, directly illustrating the aftermath of the military target mentione",
+    "at": "2026-12-27T06:02:52.947Z"
   }
 }
