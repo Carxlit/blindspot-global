@@ -1,5 +1,125 @@
 [
   {
+    "id": "fj2vn1je3",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXI4TzgycDdSQnppVFkzYmpBaTlfSnB1a1d2cGF4WnZZa0xFVWtWRzlsT1JJUlV4bEg3Y0puTHF3Vk9BSTVjUmp5R2x6SDJfbnZxcHI1bTJnQlZTRFRHQjczUElzd2lBTkJvUVByVmI5UlRjMjVmbURxV2VoSWNCWVpaWDV6cXBnWXJQUGhfcS1URmVHT0w2amtpcWNSNG1pUkE2SFRvZ3R2QzJOQl82TnBzSUkyVzRlVTdqeGlDQmN2dw?oc=5",
+    "originalTitle": "Italy's Nexi says card data relating to 42,000 transactions affected in hack",
+    "sourceName": "Reuters",
+    "category": "TECHNOLOGY & AI",
+    "urgencyScore": 82,
+    "headline": "ITALIAN PAYMENT GIANT NEXI CONFIRMS DATA BREACH",
+    "subHeadline": "Italy's Nexi reported that card data relating to 42,000 transactions was compromised in a recent cyber attack.",
+    "blindSpotAngle": "While public attention focuses on the immediate tally of 42,000 compromised transactions and exposed CVVs, the systemic vulnerability lies in the fragile architecture of outsourced European payment processing nodes. Regulatory fines under GDPR often mask the deeper structural risks of vendor consolidation across the eurozone's financial infrastructure.",
+    "facebookPost": "Italy's leading payment processor, Nexi, has confirmed that card data linked to roughly 42,000 transactions—including certain CVVs—was compromised in a security breach. The official response emphasizes containment and regulatory notification, framing the incident as an isolated technical failure handled by standard security protocols.\n\nYet, this narrow framing obscures the profound systemic vulnerability of centralizing European retail transactions into a handful of mega-processors. When a single node experiences a breach of this magnitude, the fallout extends far beyond individual consumer fraud; it highlights the fragility of cross-border financial plumbing against targeted cyber incursions.\n\nHow resilient is Europe's financial architecture when localized vendor breaches can compromise thousands of sensitive payment vectors simultaneously?\n\nSource: Reuters\n\n#TechnologyAndAI #Cybersecurity #Blindspot",
+    "telegramPost": "<b>ITALIAN PAYMENT GIANT NEXI CONFIRMS DATA BREACH</b>\n\n• <b>What happened:</b> Italy's Nexi disclosed that hackers accessed payment data linked to approximately 42,000 transactions, including some CVVs.\n• <b>Why it matters:</b> It exposes the acute concentration risk inherent in modern payment processing infrastructure where single vendors handle millions of sensitive cross-border transactions.\n• <b>What is next:</b> Regulators will likely demand deeper forensic audits, increasing compliance pressures and exposing vulnerabilities in third-party vendor networks.",
+    "linkedInPost": "The recent data breach at Italian payment processor Nexi, affecting 42,000 transactions and exposing select CVVs, offers a stark reminder of counterparty and vendor risk in the financial sector. As payment processing becomes increasingly consolidated among a few dominant players, operational resilience takes precedence over routine IT security compliance.\n\nFor institutional stakeholders, incidents like this trigger immediate regulatory scrutiny, potential GDPR liabilities, and reputational contagion that ripples across European markets. Risk management must evolve from perimeter defense to continuous third-party infrastructure monitoring.\n\nSource: Reuters\n\n#Cybersecurity #GlobalEconomy #Blindspot",
+    "blueskyPost": "Nexi's breach exposed 42,000 transactions and CVVs, but the real issue is systemic vendor consolidation in European payments. #Blindspot #TechnologyAndAI",
+    "copies": {
+      "facebook": "Italy's leading payment processor, Nexi, has confirmed that card data linked to roughly 42,000 transactions—including certain CVVs—was compromised in a security breach. The official response emphasizes containment and regulatory notification, framing the incident as an isolated technical failure handled by standard security protocols.\n\nYet, this narrow framing obscures the profound systemic vulnerability of centralizing European retail transactions into a handful of mega-processors. When a single node experiences a breach of this magnitude, the fallout extends far beyond individual consumer fraud; it highlights the fragility of cross-border financial plumbing against targeted cyber incursions.\n\nHow resilient is Europe's financial architecture when localized vendor breaches can compromise thousands of sensitive payment vectors simultaneously?\n\n#TechnologyAndAI #Cybersecurity #Blindspot",
+      "telegram": "<b>ITALIAN PAYMENT GIANT NEXI CONFIRMS DATA BREACH</b>\n\n• <b>What happened:</b> Italy's Nexi disclosed that hackers accessed payment data linked to approximately 42,000 transactions, including some CVVs.\n• <b>Why it matters:</b> It exposes the acute concentration risk inherent in modern payment processing infrastructure where single vendors handle millions of sensitive cross-border transactions.\n• <b>What is next:</b> Regulators will likely demand deeper forensic audits, increasing compliance pressures and exposing vulnerabilities in third-party vendor networks.",
+      "bluesky": "Nexi's breach exposed 42,000 transactions and CVVs, but the real issue is systemic vendor consolidation in European payments. #Blindspot #TechnologyAndAI",
+      "linkedIn": "The recent data breach at Italian payment processor Nexi, affecting 42,000 transactions and exposing select CVVs, offers a stark reminder of counterparty and vendor risk in the financial sector. As payment processing becomes increasingly consolidated among a few dominant players, operational resilience takes precedence over routine IT security compliance.\n\nFor institutional stakeholders, incidents like this trigger immediate regulatory scrutiny, potential GDPR liabilities, and reputational contagion that ripples across European markets. Risk management must evolve from perimeter defense to continuous third-party infrastructure monitoring.\n\n#Cybersecurity #GlobalEconomy #Blindspot"
+    },
+    "article": {
+      "slug": "italy-s-nexi-data-breach-exposes-293a",
+      "title": "Italy's Nexi data breach exposes fragile European payment infrastructure",
+      "dek": "Italian payment processor Nexi confirms a cyber breach affecting 42,000 transactions, laying bare the systemic vulnerabilities of centralized financial networks.",
+      "keyFacts": [
+        "42,000 transactions were affected in the Nexi hack.",
+        "The breach exposed card data including some CVVs.",
+        "Primary reporting was confirmed by Reuters, Euronext Markets, The Hacker News, Forbes Middle East, and TradingView."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to Reuters and specialized cybersecurity outlets, Italian payment processor Nexi has confirmed a security breach involving card data linked to approximately 42,000 transactions. The compromised information includes sensitive details such as card data and select CVVs.",
+            "The incident immediately triggered market attention across financial news platforms including Euronext Markets, TradingView, and Forbes Middle East. Nexi management initiated standard containment protocols and notified relevant regulatory authorities, while security researchers began analyzing the vector of the attack."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Digital payment processing in Europe has undergone rapid consolidation over the past decade, with firms like Nexi handling massive volumes of daily cross-border commerce. This concentration creates vast efficiencies for retailers and banks, but it also creates high-value honeypots for cybercriminals and state-sponsored threat actors.",
+            "Regulatory frameworks such as GDPR impose strict reporting mandates and severe financial penalties for data mismanagement, compelling firms to maintain transparent disclosure policies even as forensic investigations remain ongoing."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Mainstream coverage tends to treat such breaches as isolated incidents of criminal data theft or technical glitches resolved through standard patch management. However, the blind spot lies in the structural vulnerability of outsourced financial plumbing.",
+            "When a core processor suffers a breach, the second-order effect is a creeping erosion of trust in digital-first banking infrastructure. The focus on individual cardholder risk obscures the broader danger: systemic dependency on private entities that manage critical national and international monetary choke points."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Cybersecurity consulting firms and regulatory compliance software providers stand to gain increased corporate budgets as financial institutions scramble to audit vendor networks. Conversely, payment processors face mounting insurance premiums and reputational costs.",
+            "Consumers bear the immediate friction of card cancellations and fraud monitoring, while centralized infrastructure providers absorb heightened regulatory oversight that eats into operating margins."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Observers should monitor upcoming regulatory filings from European data protection authorities regarding potential fines or mandated infrastructure upgrades for Nexi. Additionally, any evidence of secondary credential monetization on dark web forums will indicate the sophistication of the initial intrusion.",
+            "Longer-term, watch for shifts in how central banks and commercial partners evaluate third-party risk in payment vendor contracts."
+          ]
+        }
+      ],
+      "tags": [
+        "Nexi",
+        "Cybersecurity",
+        "Data Breach",
+        "Italy",
+        "Financial Infrastructure"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Italy's Nexi says card data relating to 42,000 transactions affected in hack",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXI4TzgycDdSQnppVFkzYmpBaTlfSnB1a1d2cGF4WnZZa0xFVWtWRzlsT1JJUlV4bEg3Y0puTHF3Vk9BSTVjUmp5R2x6SDJfbnZxcHI1bTJnQlZTRFRHQjczUElzd2lBTkJvUVByVmI5UlRjMjVmbURxV2VoSWNCWVpaWDV6cXBnWXJQUGhfcS1URmVHT0w2amtpcWNSNG1pUkE2SFRvZ3R2QzJOQl82TnBzSUkyVzRlVTdqeGlDQmN2dw?oc=5"
+        },
+        {
+          "name": "Euronext Markets: Real-time Stock Market Data | live",
+          "title": "Italy's Nexi says card data relating to 42,000 transactions affected in hack",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNLUlwRjgxam9HZ2FwYnBPeHNoQlJmbmZVdWtESi1LNEpNd2xnX190UG1FOWhSZFNUTEFjSDZQSEJlNHZfc2ozTFcyQ3VkLVZnM05DVkdFbnhhMWEwVC1fZ2RVWHdwbHMyU0JEd2c4Q1VzbF80U3RaWmFwUldUT0VZV1B6MHRDaWZXNlZmUzRxbUtFMTROdzNlNjBQbjRobF9GT3ptS2ZRekJ3TkdhWE5odWt3?oc=5"
+        },
+        {
+          "name": "The Hacker News",
+          "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53TlV2c2x0YzNCZXIzc09UWEFOMVlPX1E3LTlKdGVlclM0NmwzY0R2R2VFMWRmUDE5ck0xVFdmeVBGaWJiSkZUNFFjMzRPdC0wbjY1UWFiVnROVG9adE5JM0FWS0tBRUh6NFo0MU9SbGdEd3pXY2thOVJqNkNldw?oc=5"
+        },
+        {
+          "name": "Forbes Middle East",
+          "title": "Italy’s Nexi Says Hackers Stole Payment Data Linked To 42,000 Transactions",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOek5FTXpfRHV4WWFLSHF4RjZWbHEyWU9lZDFmUTA1SmNiaDFHZFRicE9xSnpHSUx3WDNMWUVnM2RyTXlIMlJXSEZja0hyY1h2WDVWR0Y2VFp3ekFCUVBMY2UwZTczcVROTTRNcmc4ajAzUDFRem54T3A3Y2UtSENIZ2RzWGJqeTlUT09IVEx3SlNWM1lTSk92dVlVV0NZU0NOejl0ZzJydEN5UUpQelZNeU9rMkdoalpYQWxqeUxEeTlxSUJF?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "title": "Italy's Nexi says card data relating to 42,000 transactions affected in hack",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQblQwUlh0QUNmTUpldkd1RklFa1U3NUl3UWtNYzBqTE5GVjRzVDAzWFBXNkNzVHJaanVhS3JaQ1FzQTc1NGJvYkdRejNUeDJaUVN6aGZqV3FuTm5WbFdseUtDS1FjLUdKYVozUmYwNVMzclB3QU1TaDI4UU55Q1JYb2YtalJMMjhVcGh2RGoxazIxSk5BYXhsemtXVllKYjF1MGtNc2llUWxaX2ZWOE5KY0VRQW5LbFdlaVVvMjVUZ0lqLS1MZ0xubHNGdWtfLXhjNUREZ1FaM3JQLVUxUC1B?oc=5"
+        }
+      ],
+      "wordCount": 362
+    },
+    "videoScript": {
+      "hook": "Hackers stole payment data linked to 42,000 transactions at Italian giant Nexi.",
+      "beats": [
+        "The breach exposed sensitive card data and select CVVs to unauthorized actors.",
+        "While markets focus on immediate fraud risks, the real issue is systemic vendor consolidation.",
+        "Centralized European payment nodes remain dangerously vulnerable to targeted cyber incursions."
+      ],
+      "close": "Read the full analysis at the link in our bio."
+    },
+    "rawImageUrl": "https://d1epq84pwgteub.cloudfront.net/94e527fe22e44f4ca671bbd69db03af6.jpg",
+    "status": "published",
+    "createdAt": "2026-12-27T00:00:25.384Z",
+    "cardImageUrl": "/news-cards/news-fj2vn1je3-1798329625385.jpg",
+    "reelCoverUrl": "/news-cards/news-fj2vn1je3-1798329625946-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-fj2vn1je3-1798329626505-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/italy-s-nexi-data-breach-exposes-293a/",
+    "publishedAt": "2026-12-27T02:07:40.239Z"
+  },
+  {
     "id": "ou04jbkme",
     "originalUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
     "originalTitle": "Congo says Ebola outbreak death toll tops 7,000",
@@ -24349,132 +24469,5 @@
     "reelCoverUrl": "/news-cards/news-xhxprtdfh-1796511973943-cover.jpg",
     "instagramCardUrl": "/news-cards/news-xhxprtdfh-1796511974575-ig.jpg",
     "publishedAt": "2026-12-06T00:52:20.134Z"
-  },
-  {
-    "id": "pkehfjfbk",
-    "originalUrl": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-    "originalTitle": "Keep AI under human control or risk extinction, Anthropic investor warns",
-    "sourceName": "BBC Technology",
-    "category": "TECHNOLOGY & AI",
-    "urgencyScore": 84,
-    "headline": "ANTHROPIC INVESTOR JAAN TALLINN WARNS OF AI EXTINCTION RISKS",
-    "subHeadline": "Skype co-founder Jaan Tallinn calls for an immediate moratorium on advanced model training as recursive self-improvement accelerates beyond government oversight.",
-    "blindSpotAngle": "While high-profile warnings frame training moratoriums as urgent public safety measures, mandatory pauses inherently protect incumbent tech leaders by locking in their technological advantages. Furthermore, actions like state interventions halting model releases demonstrate how national security apparatuses are quietly absorbing frontier AI governance.",
-    "facebookPost": "Skype co-founder and early Anthropic investor Jaan Tallinn has warned that without immediate intervention to halt recursive AI self-training, artificial systems could breach human control within years, posing existential threats.\n\nWhile existential risk rhetoric dominates public discourse, the structural impact of these proposals receives far less attention. Mandating a global moratorium on advanced model training freezes the competitive landscape in place, raising compliance barriers that protect established market leaders while governments struggle to balance state security controls against market innovation.\n\nAre insider warnings of extinction a genuine push for safety, or an effective catalyst for regulatory capture that solidifies corporate dominance? Tell us your view below.\n\nSource: BBC Technology\n\n#ArtificialIntelligence #TechPolicy #Blindspot",
-    "telegramPost": "<b>ANTHROPIC INVESTOR JAAN TALLINN WARNS OF AI EXTINCTION RISKS</b>\n\n• <b>What happened:</b> Skype co-founder and Anthropic investor Jaan Tallinn called for an immediate moratorium on advanced AI training, warning of potential human extinction if self-improving models escape human control.\n• <b>Why it matters:</b> The recursive feedback loop where AI systems build more advanced AI accelerates development faster than state regulatory frameworks can adapt, shifting effective oversight to private labs.\n• <b>What is next:</b> Governments will navigate growing pressures between light-touch market policies and strategic national security interventions to restrict public model deployments.",
-    "linkedInPost": "Prominent technology investor Jaan Tallinn, an early backer of Anthropic and Google DeepMind, has called for an immediate moratorium on advanced AI training to prevent irreversible loss of human control. Beyond the headlines of existential risk lies a critical structural dynamic.\n\nFrom a macroeconomic perspective, state-enforced training pauses introduce severe compliance friction and risk institutionalizing market consolidation. Established laboratories with existing state-of-the-art weights and government alignment retain their competitive lead, while open-source initiatives face heightened scrutiny. Corporate leaders must anticipate how emerging sovereign security interventions will define the bounds of advanced model commercialization.\n\nSource: BBC Technology\n\n#ArtificialIntelligence #GlobalRisk #Blindspot",
-    "blueskyPost": "Anthropic backer Jaan Tallinn calls for an AI training pause to prevent lost control. Here is the catch: mandatory moratoriums lock in market dominance for existing giants. #Blindspot #Technology",
-    "copies": {
-      "facebook": "Skype co-founder and early Anthropic investor Jaan Tallinn has warned that without immediate intervention to halt recursive AI self-training, artificial systems could breach human control within years, posing existential threats.\n\nWhile existential risk rhetoric dominates public discourse, the structural impact of these proposals receives far less attention. Mandating a global moratorium on advanced model training freezes the competitive landscape in place, raising compliance barriers that protect established market leaders while governments struggle to balance state security controls against market innovation.\n\nAre insider warnings of extinction a genuine push for safety, or an effective catalyst for regulatory capture that solidifies corporate dominance? Tell us your view below.\n\n#ArtificialIntelligence #TechPolicy #Blindspot",
-      "telegram": "<b>ANTHROPIC INVESTOR JAAN TALLINN WARNS OF AI EXTINCTION RISKS</b>\n\n• <b>What happened:</b> Skype co-founder and Anthropic investor Jaan Tallinn called for an immediate moratorium on advanced AI training, warning of potential human extinction if self-improving models escape human control.\n• <b>Why it matters:</b> The recursive feedback loop where AI systems build more advanced AI accelerates development faster than state regulatory frameworks can adapt, shifting effective oversight to private labs.\n• <b>What is next:</b> Governments will navigate growing pressures between light-touch market policies and strategic national security interventions to restrict public model deployments.",
-      "bluesky": "Anthropic backer Jaan Tallinn calls for an AI training pause to prevent lost control. Here is the catch: mandatory moratoriums lock in market dominance for existing giants. #Blindspot #Technology",
-      "linkedIn": "Prominent technology investor Jaan Tallinn, an early backer of Anthropic and Google DeepMind, has called for an immediate moratorium on advanced AI training to prevent irreversible loss of human control. Beyond the headlines of existential risk lies a critical structural dynamic.\n\nFrom a macroeconomic perspective, state-enforced training pauses introduce severe compliance friction and risk institutionalizing market consolidation. Established laboratories with existing state-of-the-art weights and government alignment retain their competitive lead, while open-source initiatives face heightened scrutiny. Corporate leaders must anticipate how emerging sovereign security interventions will define the bounds of advanced model commercialization.\n\n#ArtificialIntelligence #GlobalRisk #Blindspot"
-    },
-    "article": {
-      "slug": "anthropic-investor-jaan-tallinn-calls-ai-fs6o",
-      "title": "Anthropic Investor Jaan Tallinn Calls for AI Moratorium Over Human Extinction Risks",
-      "dek": "Skype co-founder Jaan Tallinn warns that recursive AI self-improvement is outpacing public governance. Beneath existential warnings lies a broader battle over regulatory capture and state control.",
-      "keyFacts": [
-        "Jaan Tallinn, co-founder of Skype and the Centre for the Study of Existential Risk, was an early investor in both Anthropic and Google DeepMind.",
-        "Tallinn called for an immediate moratorium on training advanced AI models during an interview on BBC's Sunday with Laura Kuenssberg.",
-        "The Trump administration intervened to halt the public release of an advanced model developed by Anthropic.",
-        "Tallinn warned that AI capabilities are accelerating exponentially as models are increasingly used to develop more powerful AI systems without human involvement."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "Technology investor and Skype co-founder Jaan Tallinn warned that failure to regulate artificial intelligence could result in human extinction within years. Speaking on BBC's Sunday with Laura Kuenssberg, Tallinn asserted that state leaders have failed to comprehend the trajectory of exponential AI advancement.",
-            "Tallinn, an early backer of frontier AI entities Anthropic and Google DeepMind, urged governments to institute a binding moratorium on training next-generation models. He argued that current systems should remain in active use while regulatory frameworks are established to manage further capability escalations."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "Tallinn, who co-founded the Centre for the Study of Existential Risk at the University of Cambridge, joins a growing number of industry insiders raising alarms over unconstrained development. State responses to the rapid expansion of AI technology remain highly fragmented across global jurisdictions.",
-            "According to reports by the BBC, government approaches range from light-touch regulatory regimes designed to spur commercial investment to direct national security enforcement. Tallinn referenced actions by the Trump administration to prevent the public distribution of an advanced Anthropic model as evidence of necessary state-level intervention."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "While public debates focus primarily on existential threat scenarios, mainstream reporting overlooks the market dynamics of proposed training pauses. Demands for an industry-wide moratorium favor established market leaders like Anthropic and DeepMind, which already command significant computational infrastructure and frontier model weights.",
-            "Imposing a freeze on high-capacity training runs creates substantial barriers to entry for smaller labs and open-source developers. Furthermore, as systems are increasingly applied to automate their own code generation and architecture, recursive acceleration threatens to bypass standard auditing mechanisms entirely."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "The primary beneficiaries of strict state-enforced training restrictions are well-capitalized frontier laboratories and national defense establishments. Leading developers consolidate market share while aligning their deployment pipelines with state security requirements.",
-            "Conversely, smaller competitors, open-source researchers, and regulatory bodies bear the operational burden. Lacking direct access to proprietary lab environments, public institutions remain reliant on self-reported data from the very entities they seek to oversee."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "Future developments will center on whether major powers formalize regulatory caps on compute allocation or maintain light-touch frameworks to preserve geopolitical competitiveness.",
-            "Additionally, direct executive restrictions on private model releases will indicate the extent to which national security imperatives take priority over open commercial markets."
-          ]
-        }
-      ],
-      "tags": [
-        "Artificial Intelligence",
-        "Jaan Tallinn",
-        "Anthropic",
-        "Tech Policy",
-        "AI Governance"
-      ],
-      "sources": [
-        {
-          "name": "BBC Technology",
-          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "BBC",
-          "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5"
-        },
-        {
-          "name": "X",
-          "title": "🇺🇸 Anthropic investor: Keep AI under human control or risk extinction Jaan Tallinn's biggest concern is that AI is increasingly being used to develop more powerful AI, accelerating its own advancement and potentially taking the process beyond human control.",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE14TFFxQjNEamE5NVl3Rm9nN2JBSVNqMU9MdjBaX0pYVWhOMHhEQjdQUDF5ZEl2X3RzSmJRZnRoU2NsbzRCdmNPQ1U4ckgtZmI5TzU5LUZSb0J5Yk83eGZQWmxVTjhCWE5YY1pnRw?oc=5"
-        },
-        {
-          "name": "The Tech Buzz",
-          "title": "Anthropic Investor Warns: AI Extinction Risk Within Years",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaGI2NVJwRnBSQjMxTTlWSFhYSUZIQzZkZFpjNm9wRVlYdmpzelFtUXB4UEtHV0JhVGhHak9kVlNNQWFLejlGcjRiYjMwQUxLMXJoZGN6Z2E3SXZiaUxCQXRzTE1jMkRFZVZRYng0NW5iT0lfNS1IMzBzREVoOFByajZfZFdqQ0liLVkzV20xU2hIb2M?oc=5"
-        },
-        {
-          "name": "Free Press Kashmir",
-          "title": "Anthropic investor warns AI could threaten humanity with extinction",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQm94ZVVhSm4zc2VMcGdaNmsxeGxBQWdiZmcxQWhsRzZhMkM4d3JwV1pXWVJNMlIyd1NkMlVYTGJyNk9OcnNEazJaZGhrNGVaeGZRcnhoSXoyeWZqc0M3aHJUdlFXOFFkOEV6azZkWXVyQXIxQ1NhRmFBbVdqakNzLWdsMkNrQ1RpSURVdzVFcFdhSnFlemdxQi1WVDlVNS1mbjRkWXlfLTM0UlVMTTB2aEt6Y9IBswFBVV95cUxQQm94ZVVhSm4zc2VMcGdaNmsxeGxBQWdiZmcxQWhsRzZhMkM4d3JwV1pXWVJNMlIyd1NkMlVYTGJyNk9OcnNEazJaZGhrNGVaeGZRcnhoSXoyeWZqc0M3aHJUdlFXOFFkOEV6azZkWXVyQXIxQ1NhRmFBbVdqakNzLWdsMkNrQ1RpSURVdzVFcFdhSnFlemdxQi1WVDlVNS1mbjRkWXlfLTM0UlVMTTB2aEt6Yw?oc=5"
-        }
-      ],
-      "wordCount": 393
-    },
-    "videoScript": {
-      "hook": "An early investor in Anthropic is warning of AI extinction risks within years.",
-      "beats": [
-        "Skype co-founder Jaan Tallinn says recursive AI self-training is outpacing human control.",
-        "He is calling for an immediate global moratorium on training advanced artificial intelligence models.",
-        "What nobody is talking about is how training pauses solidify the market position of established tech giants."
-      ],
-      "close": "Read our full analysis on the website at the link in bio."
-    },
-    "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
-    "sourceVideo": {
-      "provider": "youtube",
-      "id": "n2RKXzE1OOU",
-      "title": "Anthropic investor calls for global AI regulations or risk extinction",
-      "channel": "Max Herrera"
-    },
-    "status": "published",
-    "createdAt": "2026-12-05T12:13:31.738Z",
-    "cardImageUrl": "/news-cards/news-pkehfjfbk-1796472811738.jpg",
-    "reelCoverUrl": "/news-cards/news-pkehfjfbk-1796472812413-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-pkehfjfbk-1796472813161-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/anthropic-investor-jaan-tallinn-calls-ai-fs6o/",
-    "publishedAt": "2026-12-05T23:53:25.287Z"
   }
 ]
