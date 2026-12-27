@@ -1,9 +1,4 @@
 {
-  "e0f3af56c7a4be2e:em02brsdq": {
-    "relevant": true,
-    "reason": "The image of a memorial statue and a framed portrait illustrates a story about community mourning and remembering individuals lost in tragedies.",
-    "at": "2026-11-13T05:16:40.337Z"
-  },
   "332fe87f4c2b25d7:sqjmqxtp2": {
     "relevant": true,
     "reason": "The image clearly shows Greta Thunberg appearing at a climate summit, accompanied by security personnel, which directly illustrates her presence and public reappearance at the COP",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image depicts a South Korean submarine at a shipyard, which directly visually illustrates South Korea's submarine program.",
     "at": "2026-12-27T02:10:12.604Z"
+  },
+  "8ebe5ed0228ce075:gvk0wz3yf": {
+    "relevant": true,
+    "reason": "The image shows Miami, which is directly mentioned in the context summary regarding UBS relocating its headquarters there.",
+    "at": "2026-12-27T03:02:00.163Z"
   }
 }

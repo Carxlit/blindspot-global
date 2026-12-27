@@ -518,9 +518,39 @@
     "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVjRUVm82a3ZSbFotTDBFRl96REpHeER2TmNRaFBtc2I3dndjSnM1RldQYzE4QWNNSzBRcmdwemkzYjRYVUV4b2dSS0xQSnJ3RC1SMDFFLVVGaUJuTkc1UnQyeXYxY1RrUjVlNXNYZERfYTdCYUFaQ3hmNEhyeEt6dWJEeVNfMk1BRERwU3QtYzBHQTk3a1l0V0FjUGE3U0tsUy1IMWd6NVVWNFR1d0tKR0QxUFBGa3FPMF9MUmNCbmJ0ajBuZ3dFQVNadw?oc=5",
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXI4TzgycDdSQnppVFkzYmpBaTlfSnB1a1d2cGF4WnZZa0xFVWtWRzlsT1JJUlV4bEg3Y0puTHF3Vk9BSTVjUmp5R2x6SDJfbnZxcHI1bTJnQlZTRFRHQjczUElzd2lBTkJvUVByVmI5UlRjMjVmbURxV2VoSWNCWVpaWDV6cXBnWXJQUGhfcS1URmVHT0w2amtpcWNSNG1pUkE2SFRvZ3R2QzJOQl82TnBzSUkyVzRlVTdqeGlDQmN2dw?oc=5",
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHp0ektwNUlOOVVLSlNXYkd0NEVSR1E2VkRNMURHdEwwX0prNnFHbGxGWlh3Zk9IVXlQRU9wUGdJUzkzVEpnVndHQXRadkFHWHRDZlNuRnk5Z0pOR2k1S2d3Qzg3bHJtM3NOWDZsMnlPRE1pQjlydlhZUTlzTTNEZjAtQXFFdTFEbGk0bDNHQ1p6Qk82OE9ZZDdkSS1hY1pudUZ0REdFZGhmOXVaeENKaWZpaENaNjFBenlQVVFQVjl4Qm8?oc=5"
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHp0ektwNUlOOVVLSlNXYkd0NEVSR1E2VkRNMURHdEwwX0prNnFHbGxGWlh3Zk9IVXlQRU9wUGdJUzkzVEpnVndHQXRadkFHWHRDZlNuRnk5Z0pOR2k1S2d3Qzg3bHJtM3NOWDZsMnlPRE1pQjlydlhZUTlzTTNEZjAtQXFFdTFEbGk0bDNHQ1p6Qk82OE9ZZDdkSS1hY1pudUZ0REdFZGhmOXVaeENKaWZpaENaNjFBenlQVVFQVjl4Qm8?oc=5",
+    "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
   ],
   "processedSignatures": [
+    {
+      "title": "SWISS BANK SEES CENTRAL BANK CYBERATTACK IN 2027",
+      "normalizedTokens": [
+        "swiss",
+        "bank",
+        "sees",
+        "central",
+        "bank",
+        "cyberattack",
+        "2027"
+      ],
+      "date": "2026-12-27T03:02:02.888Z"
+    },
+    {
+      "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+      "normalizedTokens": [
+        "attack",
+        "central",
+        "bank",
+        "ubs",
+        "miami",
+        "one",
+        "bank",
+        "wild",
+        "predictions",
+        "2027"
+      ],
+      "date": "2026-12-27T03:02:02.886Z"
+    },
     {
       "title": "SOUTH KOREA INITIATES NUCLEAR SUBMARINE PROGRAM SEEKING US FUEL",
       "normalizedTokens": [
@@ -7392,32 +7422,6 @@
         "website"
       ],
       "date": "2026-12-05T00:10:50.947Z"
-    },
-    {
-      "title": "WALL STREET PREPARES FOR 23-HOUR DAILY TRADING SYSTEM",
-      "normalizedTokens": [
-        "wall",
-        "street",
-        "prepares",
-        "hour",
-        "daily",
-        "trading",
-        "system"
-      ],
-      "date": "2026-12-04T23:05:39.520Z"
-    },
-    {
-      "title": "Wall Street gears up for 23/5 trading: What investors need to know",
-      "normalizedTokens": [
-        "wall",
-        "street",
-        "gears",
-        "trading",
-        "investors",
-        "need",
-        "know"
-      ],
-      "date": "2026-12-04T23:05:39.518Z"
     }
   ]
 }
