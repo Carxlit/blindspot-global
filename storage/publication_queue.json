@@ -24588,5 +24588,129 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-27T03:02:02.873Z"
+  },
+  {
+    "id": "queue-1798347715812-95vp1",
+    "news": {
+      "id": "6ps95sj8l",
+      "originalUrl": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbk85cjNxczZfbklRbk1SRVVCZkMzUEQtaFkxc1hiZFFxcjBzMTFfWnVDMkFuRmRidzB5YmsxOFR5aDJUVlFXRnZoa3FwU2RXNlI0NFE5clpmYlp3NjViRW1uendtTWlJa0ROUEpwNlRWa1BnbzlaalJRZ3EtWWUzRVFaRnVYYkFqdUJwWG1JSHlCcElGbEpSYzA0Y2JTQlRu?oc=5",
+      "originalTitle": "Hurricane Ridge Opening Delayed by Snowstorm",
+      "sourceName": "KIRO 7 News Seattle",
+      "category": "POWER & SOCIETY",
+      "urgencyScore": 62,
+      "headline": "HURRICANE RIDGE SEASON OPENING DELAYED BY PERSISTENT SNOWSTORM",
+      "subHeadline": "Operational schedules at Olympic National Park face disruption as severe late-season weather blocks essential mountain access.",
+      "blindSpotAngle": "While public discourse focuses on recreational inconveniences for visitors, the deeper friction lies in how regional tourism economies and park service budgets absorb unexpected climate shocks. Seasonal delays expose structural vulnerabilities in infrastructure maintenance funding for high-altitude public lands.",
+      "facebookPost": "The official narrative frames the Hurricane Ridge delay as a simple weather event, a temporary inconvenience for mountain visitors waiting out a severe snowstorm.\n\nYet the blind spot centers on the financial resilience of local tourism economies that rely on predictable seasonal openings to sustain small businesses throughout the year.\n\nHow can regional infrastructure adapt when seasonal climate volatility disrupts standard operational timelines?\n\nSource: KIRO 7 News Seattle\n\n#PowerAndSociety #TourismEconomics #Blindspot",
+      "telegramPost": "<b>HURRICANE RIDGE SEASON OPENING DELAYED BY PERSISTENT SNOWSTORM</b>\n\n• <b>What happened:</b> Olympic National Park confirmed that the scheduled opening of Hurricane Ridge has been postponed due to a heavy snowstorm impacting mountain access.\n• <b>Why it matters:</b> Beyond minor recreational delays, unpredictable high-altitude weather exposes the fragility of localized seasonal economies dependent on steady visitor flows.\n• <b>What is next:</b> Park authorities will reassess snowpack and road conditions as weather systems clear, determining a revised timeline for public access.",
+      "linkedInPost": "Seasonal access restrictions at major public attractions highlight underlying vulnerabilities in regional economic planning. When weather events disrupt scheduled openings at destinations like Hurricane Ridge, downstream impacts ripple across local supply chains, hospitality providers, and seasonal labor markets. Managing climate-driven volatility requires a fundamental shift in how public-private stakeholders calculate operational risk.\n\nSource: KIRO 7 News Seattle\n\n#PowerAndSociety #RiskManagement #Blindspot",
+      "blueskyPost": "Hurricane Ridge's snow delay is more than a weather story; it highlights the financial fragility of regional tourism dependent on predictable seasonal access. #PowerAndSociety #Blindspot",
+      "copies": {
+        "facebook": "The official narrative frames the Hurricane Ridge delay as a simple weather event, a temporary inconvenience for mountain visitors waiting out a severe snowstorm.\n\nYet the blind spot centers on the financial resilience of local tourism economies that rely on predictable seasonal openings to sustain small businesses throughout the year.\n\nHow can regional infrastructure adapt when seasonal climate volatility disrupts standard operational timelines? \n\n#PowerAndSociety #TourismEconomics #Blindspot",
+        "telegram": "<b>HURRICANE RIDGE SEASON OPENING DELAYED BY PERSISTENT SNOWSTORM</b>\n\n• <b>What happened:</b> Olympic National Park confirmed that the scheduled opening of Hurricane Ridge has been postponed due to a heavy snowstorm impacting mountain access.\n• <b>Why it matters:</b> Beyond minor recreational delays, unpredictable high-altitude weather exposes the fragility of localized seasonal economies dependent on steady visitor flows.\n• <b>What is next:</b> Park authorities will reassess snowpack and road conditions as weather systems clear, determining a revised timeline for public access.",
+        "bluesky": "Hurricane Ridge's snow delay is more than a weather story; it highlights the financial fragility of regional tourism dependent on predictable seasonal access. #PowerAndSociety #Blindspot",
+        "linkedIn": "Seasonal access restrictions at major public attractions highlight underlying vulnerabilities in regional economic planning. When weather events disrupt scheduled openings at destinations like Hurricane Ridge, downstream impacts ripple across local supply chains, hospitality providers, and seasonal labor markets. Managing climate-driven volatility requires a fundamental shift in how public-private stakeholders calculate operational risk.\n\n#PowerAndSociety #RiskManagement #Blindspot"
+      },
+      "article": {
+        "slug": "hurricane-ridge-opening-delayed-heavy-snowstorm-2jk5",
+        "title": "Hurricane ridge opening delayed by heavy snowstorm as mountain access remains blocked",
+        "dek": "Olympic National Park postpones seasonal access to Hurricane Ridge following a significant snowstorm. The delay exposes the operational vulnerability of high-altitude tourism economies.",
+        "keyFacts": [
+          "The opening of Hurricane Ridge was officially delayed by a severe snowstorm.",
+          "The disruption was reported by KIRO 7 News Seattle.",
+          "Olympic National Park manages the affected high-altitude access routes."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "According to KIRO 7 News Seattle, Olympic National Park has been forced to delay the seasonal opening of Hurricane Ridge following a severe snowstorm that swept through the region. Heavy accumulation and hazardous conditions rendered mountain access routes impassable, prompting park officials to postpone operations.",
+              "The abrupt halt to the opening schedule disrupted planned recreational access, leaving visitors and local operators waiting for road-clearing operations to make headway against persistent winter weather at high elevations."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "Hurricane Ridge serves as one of the primary access points for visitors to Olympic National Park, offering sweeping views and vital infrastructure for regional tourism. Maintaining roads at such high elevations routinely demands intensive deployment of snow-removal equipment and constant monitoring of avalanche risks.",
+              "While late-season snowstorms are a recognized factor in mountain environments, unpredictable weather patterns continue to challenge standard park service maintenance schedules and operational readiness."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "Mainstream coverage typically frames these weather delays as isolated travel advisories or minor inconveniences for tourists. However, the blind spot lies in the immediate financial strain placed on local hospitality and seasonal businesses that depend on precise calendar openings to offset off-season losses.",
+              "When park access is restricted, regional micro-economies absorb the shock without public compensation, revealing an underappreciated vulnerability in how communities adjacent to public lands manage climate-driven economic friction."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "In the immediate term, local tourism operators, hotels, and guide services absorb the economic losses from canceled bookings and deferred tourist spending.",
+              "Conversely, park management avoids premature road openings that could compromise public safety, trading short-term economic activity for risk mitigation, though at the expense of regional business momentum."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Observers should monitor upcoming updates from Olympic National Park regarding road clearance progress and revised opening dates for Hurricane Ridge. Additionally, tracking regional tourism revenue reports will clarify the true economic toll of extended weather-related disruptions on local economies."
+            ]
+          }
+        ],
+        "tags": [
+          "Power and Society",
+          "Tourism",
+          "Climate Risk",
+          "Infrastructure",
+          "Blindspot"
+        ],
+        "sources": [
+          {
+            "name": "KIRO 7 News Seattle",
+            "title": "Hurricane Ridge Opening Delayed by Snowstorm",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbk85cjNxczZfbklRbk1SRVVCZkMzUEQtaFkxc1hiZFFxcjBzMTFfWnVDMkFuRmRidzB5YmsxOFR5aDJUVlFXRnZoa3FwU2RXNlI0NFE5clpmYlp3NjViRW1uendtTWlJa0ROUEpwNlRWa1BnbzlaalJRZ3EtWWUzRVFaRnVYYkFqdUJwWG1JSHlCcElGbEpSYzA0Y2JTQlRu?oc=5"
+          }
+        ],
+        "wordCount": 325
+      },
+      "videoScript": {
+        "hook": "Severe weather has delayed the seasonal opening of Hurricane Ridge.",
+        "beats": [
+          "Olympic National Park postponed access following a heavy mountain snowstorm.",
+          "Standard coverage treats this as a simple travel advisory.",
+          "The real story is how local businesses absorb the hidden cost of climate delays."
+        ],
+        "close": "Read the full analysis at the link in our bio."
+      },
+      "rawImageUrl": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2knzej.img?w=960&h=540&m=4&q=80",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "UcrBveZQg6g",
+        "title": "Hurricane Ridge Opening Delayed by Snowstorm #shorts",
+        "channel": "KIRO 7 News"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-27T05:01:53.248Z",
+      "cardImageUrl": "/news-cards/news-6ps95sj8l-1798347713248.jpg",
+      "reelCoverUrl": "/news-cards/news-6ps95sj8l-1798347713924-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-6ps95sj8l-1798347714561-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/hurricane-ridge-opening-delayed-heavy-snowstorm-2jk5/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-27T05:01:55.812Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-27T05:01:55.812Z",
+    "isBreaking": true
   }
 ]

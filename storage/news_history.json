@@ -519,9 +519,34 @@
     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXI4TzgycDdSQnppVFkzYmpBaTlfSnB1a1d2cGF4WnZZa0xFVWtWRzlsT1JJUlV4bEg3Y0puTHF3Vk9BSTVjUmp5R2x6SDJfbnZxcHI1bTJnQlZTRFRHQjczUElzd2lBTkJvUVByVmI5UlRjMjVmbURxV2VoSWNCWVpaWDV6cXBnWXJQUGhfcS1URmVHT0w2amtpcWNSNG1pUkE2SFRvZ3R2QzJOQl82TnBzSUkyVzRlVTdqeGlDQmN2dw?oc=5",
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHp0ektwNUlOOVVLSlNXYkd0NEVSR1E2VkRNMURHdEwwX0prNnFHbGxGWlh3Zk9IVXlQRU9wUGdJUzkzVEpnVndHQXRadkFHWHRDZlNuRnk5Z0pOR2k1S2d3Qzg3bHJtM3NOWDZsMnlPRE1pQjlydlhZUTlzTTNEZjAtQXFFdTFEbGk0bDNHQ1p6Qk82OE9ZZDdkSS1hY1pudUZ0REdFZGhmOXVaeENKaWZpaENaNjFBenlQVVFQVjl4Qm8?oc=5",
-    "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html"
+    "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbk85cjNxczZfbklRbk1SRVVCZkMzUEQtaFkxc1hiZFFxcjBzMTFfWnVDMkFuRmRidzB5YmsxOFR5aDJUVlFXRnZoa3FwU2RXNlI0NFE5clpmYlp3NjViRW1uendtTWlJa0ROUEpwNlRWa1BnbzlaalJRZ3EtWWUzRVFaRnVYYkFqdUJwWG1JSHlCcElGbEpSYzA0Y2JTQlRu?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "HURRICANE RIDGE SEASON OPENING DELAYED BY PERSISTENT SNOWSTORM",
+      "normalizedTokens": [
+        "hurricane",
+        "ridge",
+        "season",
+        "opening",
+        "delayed",
+        "persistent",
+        "snowstorm"
+      ],
+      "date": "2026-12-27T05:01:55.823Z"
+    },
+    {
+      "title": "Hurricane Ridge Opening Delayed by Snowstorm",
+      "normalizedTokens": [
+        "hurricane",
+        "ridge",
+        "opening",
+        "delayed",
+        "snowstorm"
+      ],
+      "date": "2026-12-27T05:01:55.821Z"
+    },
     {
       "title": "SWISS BANK SEES CENTRAL BANK CYBERATTACK IN 2027",
       "normalizedTokens": [
@@ -7391,37 +7416,6 @@
         "takeaways"
       ],
       "date": "2026-12-05T01:11:37.175Z"
-    },
-    {
-      "title": "FBI INTERVIEWS EX-USAID STAFF FOLLOWING WHITE HOUSE DOCUMENT LEAK",
-      "normalizedTokens": [
-        "fbi",
-        "interviews",
-        "usaid",
-        "staff",
-        "following",
-        "white",
-        "house",
-        "document",
-        "leak"
-      ],
-      "date": "2026-12-05T00:10:50.949Z"
-    },
-    {
-      "title": "FBI interviews former USAID officials about documents newly posted on agency website",
-      "normalizedTokens": [
-        "fbi",
-        "interviews",
-        "former",
-        "usaid",
-        "officials",
-        "documents",
-        "newly",
-        "posted",
-        "agency",
-        "website"
-      ],
-      "date": "2026-12-05T00:10:50.947Z"
     }
   ]
 }

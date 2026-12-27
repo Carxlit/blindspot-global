@@ -1,9 +1,4 @@
 {
-  "332fe87f4c2b25d7:sqjmqxtp2": {
-    "relevant": true,
-    "reason": "The image clearly shows Greta Thunberg appearing at a climate summit, accompanied by security personnel, which directly illustrates her presence and public reappearance at the COP",
-    "at": "2026-11-13T06:31:50.537Z"
-  },
   "ffda623aeef27eef:ma20hnqsp": {
     "relevant": true,
     "reason": "The image displays the flag of Ukraine, directly representing the main subject and protagonist nation of the headline regarding Ukrainian drone strikes.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows Miami, which is directly mentioned in the context summary regarding UBS relocating its headquarters there.",
     "at": "2026-12-27T03:02:00.163Z"
+  },
+  "916e06ffa5a5f8d6:6ps95sj8l": {
+    "relevant": true,
+    "reason": "The image clearly shows a red snow removal vehicle operating in heavy snow at Hurricane Ridge, directly illustrating the delayed opening caused by the snowstorm.",
+    "at": "2026-12-27T05:01:53.246Z"
   }
 }
