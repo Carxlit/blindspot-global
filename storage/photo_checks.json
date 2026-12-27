@@ -1,14 +1,4 @@
 {
-  "ffda623aeef27eef:ma20hnqsp": {
-    "relevant": true,
-    "reason": "The image displays the flag of Ukraine, directly representing the main subject and protagonist nation of the headline regarding Ukrainian drone strikes.",
-    "at": "2026-11-13T08:17:14.056Z"
-  },
-  "44d780aaf4395c9c:68iezphx0": {
-    "relevant": true,
-    "reason": "The image shows Nvidia CEO Jensen Huang, directly representing the company central to the export control delays mentioned in the headline.",
-    "at": "2026-11-13T11:02:40.391Z"
-  },
   "74266f8d5c68cd74:0f4colxwy": {
     "relevant": true,
     "reason": "The image shows a Microsoft storefront and people outside, directly connecting to a global Microsoft infrastructure story.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "The image clearly shows a red snow removal vehicle operating in heavy snow at Hurricane Ridge, directly illustrating the delayed opening caused by the snowstorm.",
     "at": "2026-12-27T05:01:53.246Z"
+  },
+  "1e1cab2ad836009c:tsr6s698n": {
+    "relevant": false,
+    "reason": "The image is too blurry, abstract, and unclear to reasonably illustrate a news story about an airstrike.",
+    "at": "2026-12-27T05:17:07.924Z"
+  },
+  "ac6f75d52ee0236c:tsr6s698n": {
+    "relevant": false,
+    "reason": "The image depicts a different news story about the assassination of a Hamas official named Shakeeb Owewi, not a strike in Syria.",
+    "at": "2026-12-27T05:17:13.835Z"
   }
 }

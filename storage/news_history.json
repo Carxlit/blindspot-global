@@ -520,9 +520,35 @@
     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
     "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHp0ektwNUlOOVVLSlNXYkd0NEVSR1E2VkRNMURHdEwwX0prNnFHbGxGWlh3Zk9IVXlQRU9wUGdJUzkzVEpnVndHQXRadkFHWHRDZlNuRnk5Z0pOR2k1S2d3Qzg3bHJtM3NOWDZsMnlPRE1pQjlydlhZUTlzTTNEZjAtQXFFdTFEbGk0bDNHQ1p6Qk82OE9ZZDdkSS1hY1pudUZ0REdFZGhmOXVaeENKaWZpaENaNjFBenlQVVFQVjl4Qm8?oc=5",
     "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbk85cjNxczZfbklRbk1SRVVCZkMzUEQtaFkxc1hiZFFxcjBzMTFfWnVDMkFuRmRidzB5YmsxOFR5aDJUVlFXRnZoa3FwU2RXNlI0NFE5clpmYlp3NjViRW1uendtTWlJa0ROUEpwNlRWa1BnbzlaalJRZ3EtWWUzRVFaRnVYYkFqdUJwWG1JSHlCcElGbEpSYzA0Y2JTQlRu?oc=5"
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbk85cjNxczZfbklRbk1SRVVCZkMzUEQtaFkxc1hiZFFxcjBzMTFfWnVDMkFuRmRidzB5YmsxOFR5aDJUVlFXRnZoa3FwU2RXNlI0NFE5clpmYlp3NjViRW1uendtTWlJa0ROUEpwNlRWa1BnbzlaalJRZ3EtWWUzRVFaRnVYYkFqdUJwWG1JSHlCcElGbEpSYzA0Y2JTQlRu?oc=5",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "ISRAEL RELEASES FOOTAGE OF DEADLY STRIKE IN SYRIA",
+      "normalizedTokens": [
+        "israel",
+        "releases",
+        "footage",
+        "deadly",
+        "strike",
+        "syria"
+      ],
+      "date": "2026-12-27T05:17:17.960Z"
+    },
+    {
+      "title": "Israel releases footage of deadly airstrike in southern Syria",
+      "normalizedTokens": [
+        "israel",
+        "releases",
+        "footage",
+        "deadly",
+        "airstrike",
+        "southern",
+        "syria"
+      ],
+      "date": "2026-12-27T05:17:17.959Z"
+    },
     {
       "title": "HURRICANE RIDGE SEASON OPENING DELAYED BY PERSISTENT SNOWSTORM",
       "normalizedTokens": [
@@ -7387,35 +7413,6 @@
         "decision"
       ],
       "date": "2026-12-05T02:07:29.438Z"
-    },
-    {
-      "title": "NVIDIA CEO CLAIMS MEMORY LOSS IN CONGRESSIONAL CHIP INQUIRY",
-      "normalizedTokens": [
-        "nvidia",
-        "ceo",
-        "claims",
-        "memory",
-        "loss",
-        "congressional",
-        "chip",
-        "inquiry"
-      ],
-      "date": "2026-12-05T01:11:37.184Z"
-    },
-    {
-      "title": "Jensen Huang said ‘I do not recall’ more than 100 times in House testimony — and other new takeaways",
-      "normalizedTokens": [
-        "jensen",
-        "huang",
-        "recall",
-        "100",
-        "times",
-        "house",
-        "testimony",
-        "other",
-        "takeaways"
-      ],
-      "date": "2026-12-05T01:11:37.175Z"
     }
   ]
 }
