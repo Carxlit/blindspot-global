@@ -528,9 +528,37 @@
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYW9lcVlMb00zcjh0MXlRTDZUUG03NExQZG54bzRidC15T2FxSVZ1MUNTVmdZa3dEUnRyRkZtMDRxMEQ4YWFrWWlWQW9jNDVRaGU1TG9VZHoxX2EzZGM0NmI1Z3RhYlYwbjNIWGhfeHpuVElSNVBuc0xvTGZYbFJCaVBXcWdzZFJySzdaTk1PcEpGUFNhZGRURTlXa1lxTXc2eDJfVWdCZnEyVm8wc3MxNloxbjc3Qm8tX0FnZFdKVmV1cWpUX0dB?oc=5",
-    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5"
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "US CHIP RESTRICTIONS CAST SHADOW OVER GLOBAL STOCKS",
+      "normalizedTokens": [
+        "chip",
+        "restrictions",
+        "cast",
+        "shadow",
+        "global",
+        "stocks"
+      ],
+      "date": "2026-12-28T03:03:35.217Z"
+    },
+    {
+      "title": "Stocks hesitant as US bill to curb China's chip access casts shadow",
+      "normalizedTokens": [
+        "stocks",
+        "hesitant",
+        "bill",
+        "curb",
+        "china",
+        "chip",
+        "access",
+        "casts",
+        "shadow"
+      ],
+      "date": "2026-12-28T03:03:35.215Z"
+    },
     {
       "title": "TRUMP REFUSES TO SIGN CHINA CHIP EXPORT BILL",
       "normalizedTokens": [
@@ -7393,35 +7421,6 @@
         "warfare"
       ],
       "date": "2026-12-05T23:55:50.206Z"
-    },
-    {
-      "title": "SUPREME COURT CLEARS FIRST MILITARY EXECUTION IN SIXTY-FIVE YEARS",
-      "normalizedTokens": [
-        "supreme",
-        "court",
-        "clears",
-        "first",
-        "military",
-        "execution",
-        "sixty",
-        "five",
-        "years"
-      ],
-      "date": "2026-12-05T23:06:15.258Z"
-    },
-    {
-      "title": "US Supreme Court clears way for Fort Hood shooter's execution",
-      "normalizedTokens": [
-        "supreme",
-        "court",
-        "clears",
-        "way",
-        "fort",
-        "hood",
-        "shooter",
-        "execution"
-      ],
-      "date": "2026-12-05T23:06:15.256Z"
     }
   ]
 }
