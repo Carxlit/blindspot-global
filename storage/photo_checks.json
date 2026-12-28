@@ -1,9 +1,4 @@
 {
-  "b17f3d03b2b749af:mr3m6w0af": {
-    "relevant": true,
-    "reason": "The image shows European leaders gathered at an EU summit, directly relevant to the European diplomatic context and warnings regarding Ukraine peace talks.",
-    "at": "2026-11-13T18:29:16.397Z"
-  },
   "6a0c11f7525271ae:blxpq4yju": {
     "relevant": true,
     "reason": "The photo shows Treasury Secretary Scott Bessent alongside Commerce Secretary Howard Lutnick, directly representing the primary figures and department involved in the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image depicts a heavy snow-covered landscape consistent with a severe blizzard in the Kashmir region.",
     "at": "2026-12-28T05:49:56.487Z"
+  },
+  "be22ef0223e960b8:i3zw0m6rb": {
+    "relevant": true,
+    "reason": "The image clearly depicts an eruption of Mount Fuji, directly illustrating the main headline about a potential eruption paralyzing Tokyo.",
+    "at": "2026-12-28T06:09:31.902Z"
   }
 }
