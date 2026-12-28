@@ -537,6 +537,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "TRUMP REFUSES TO SIGN CHINA CHIP EXPORT BILL",
+      "normalizedTokens": [
+        "trump",
+        "refuses",
+        "sign",
+        "china",
+        "chip",
+        "export",
+        "bill"
+      ],
+      "date": "2026-12-28T11:26:24.990Z"
+    },
+    {
+      "title": "Trump won't sign China AI chip bill but will let it become law",
+      "normalizedTokens": [
+        "trump",
+        "won",
+        "sign",
+        "china",
+        "chip",
+        "bill",
+        "let",
+        "become",
+        "law"
+      ],
+      "date": "2026-12-28T11:26:24.987Z"
+    },
+    {
       "title": "US LAWMAKERS WARN AGAINST POTENTIAL TRUMP ATTACK ON CUBA",
       "normalizedTokens": [
         "lawmakers",
@@ -7384,35 +7412,6 @@
         "australia"
       ],
       "date": "2026-12-06T05:19:50.462Z"
-    },
-    {
-      "title": "BALUCH SEPARATISTS LAUNCH DEADLY ATTACK ON REKO DIQ MINE",
-      "normalizedTokens": [
-        "baluch",
-        "separatists",
-        "launch",
-        "deadly",
-        "attack",
-        "reko",
-        "diq",
-        "mine"
-      ],
-      "date": "2026-12-06T05:01:40.735Z"
-    },
-    {
-      "title": "Militantes separatistas del Baluchistán reivindican ataque con toma de rehenes en mina en Pakistán",
-      "normalizedTokens": [
-        "militantes",
-        "separatistas",
-        "baluchistan",
-        "reivindican",
-        "ataque",
-        "toma",
-        "rehenes",
-        "mina",
-        "pakistan"
-      ],
-      "date": "2026-12-06T05:01:40.733Z"
     }
   ]
 }
