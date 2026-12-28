@@ -1,9 +1,4 @@
 {
-  "7c9f11a49afcd408:k1rw68pw4": {
-    "relevant": false,
-    "reason": "The image shows a public commercial street and a large advertising screen in Beijing (The Place), rather than military drills in the Pacific targeting Taiwan.",
-    "at": "2026-11-13T15:10:13.965Z"
-  },
   "e1e7f1dd877626f2:k1rw68pw4": {
     "relevant": true,
     "reason": "The image clearly shows a Taiwanese military vessel and personnel, directly illustrating a news story about military exercises targeting Taiwan.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image combines factory sketches, industrial materials (copper sheets and circuit boards), and a growth chart, which visually captures the theme of China's industrial profit gro",
     "at": "2026-12-27T23:56:34.759Z"
+  },
+  "3e5f192b01f4fe86:owmgba8wu": {
+    "relevant": true,
+    "reason": "The image shows the production of a Ukrainian cruise missile (Neptune), directly illustrating the use of domestic missiles mentioned in the headline.",
+    "at": "2026-12-28T00:58:05.513Z"
   }
 }

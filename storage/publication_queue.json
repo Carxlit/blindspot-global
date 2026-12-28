@@ -24504,5 +24504,150 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-27T23:56:39.088Z"
+  },
+  {
+    "id": "queue-1798419488026-vs0ke",
+    "news": {
+      "id": "owmgba8wu",
+      "originalUrl": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYW9lcVlMb00zcjh0MXlRTDZUUG03NExQZG54bzRidC15T2FxSVZ1MUNTVmdZa3dEUnRyRkZtMDRxMEQ4YWFrWWlWQW9jNDVRaGU1TG9VZHoxX2EzZGM0NmI1Z3RhYlYwbjNIWGhfeHpuVElSNVBuc0xvTGZYbFJCaVBXcWdzZFJySzdaTk1PcEpGUFNhZGRURTlXa1lxTXc2eDJfVWdCZnEyVm8wc3MxNloxbjc3Qm8tX0FnZFdKVmV1cWpUX0dB?oc=5",
+      "originalTitle": "Ukraine war latest: For first time, Ukraine strikes Russian plant with exclusively Ukrainian missiles",
+      "sourceName": "The Kyiv Independent",
+      "category": "SECURITY & DEFENSE",
+      "urgencyScore": 92,
+      "headline": "UKRAINE STRIKES RUSSIAN PLANT USING DOMESTIC MISSILES",
+      "subHeadline": "President Volodymyr Zelensky reported that Ukrainian forces hit an electronics manufacturing facility in Bryansk Oblast using exclusively domestically produced missiles for the first time.",
+      "blindSpotAngle": "While mainstream coverage focuses on the technological milestone of domestic missile production, the deeper strategic shift is Kyiv's deliberate bypassing of Western export restrictions. By striking the Elektrodetal plant with sovereign weaponry, Ukraine reduces its strategic dependency on allied permission and long-range supply chains.",
+      "facebookPost": "Ukraine has struck the Elektrodetal electronics manufacturing plant in Russia's Bryansk Oblast using exclusively domestically produced missiles, marking a significant milestone announced by President Volodymyr Zelensky on Dec. 27.\n\nWhile public attention focuses on the deployment of FP-5 Flamingo, Neptune, Sapsan, and FP-7 missiles against a facility producing components for Iskander and Kinzhal systems, the operational reality reveals a deeper shift. This capability allows Kyiv to strike inside Russian territory without relying on western-supplied munitions, effectively neutralizing allied restrictions on long-range targeting.\n\nHow does this shift in sovereign strike capability alter the strategic calculus of both Washington and Moscow as the conflict enters its next phase?\n\nSource: The Kyiv Independent\n\n#SecurityAndDefense #UkraineWar #Blindspot",
+      "telegramPost": "<b>UKRAINE STRIKES RUSSIAN PLANT USING DOMESTIC MISSILES</b>\n\n• <b>What happened:</b> Ukraine struck the Elektrodetal electronics plant in Russia's Bryansk Oblast using exclusively domestically produced missiles, including FP-7 ballistic and Neptune cruise missiles, according to President Volodymyr Zelensky.\n• <b>Why it matters:</b> The facility produces critical components for Iskander and Kinzhal missiles. More importantly, it marks the first time Kyiv has executed a deep strike inside Russia without relying on western weaponry, bypassing allied restrictions.\n• <b>What is next:</b> Expect increased Russian air defense repositioning around key defense manufacturing nodes and heightened friction over western weapons limitations.",
+      "linkedInPost": "Ukraine's deployment of domestically produced ballistic and cruise missiles against Russian defense manufacturing infrastructure represents a critical inflection point in the war's technological and strategic dimensions.\n\nBy successfully striking the Elektrodetal facility in Bryansk Oblast using sovereign systems like the FP-7, Kyiv has demonstrated indigenous supply chain viability in advanced rocketry. This operational independence fundamentally alters the procurement and deployment dynamics of the conflict, insulating domestic tactical planning from allied political constraints on imported weapon systems.\n\nAssessing country risk and defense sector resilience now requires factoring in decentralized, sovereign missile manufacturing capabilities capable of bypassing traditional export controls and diplomatic leverage points.\n\nSource: The Kyiv Independent\n\n#DefenseIndustry #Geopolitics #Blindspot",
+      "blueskyPost": "Ukraine's strike on a Russian missile component plant using exclusively domestic rockets bypasses western export controls, granting Kyiv operational autonomy. #Blindspot #SecurityAndDefense",
+      "copies": {
+        "facebook": "Ukraine has struck the Elektrodetal electronics manufacturing plant in Russia's Bryansk Oblast using exclusively domestically produced missiles, marking a significant milestone announced by President Volodymyr Zelensky on Dec. 27.\n\nWhile public attention focuses on the deployment of FP-5 Flamingo, Neptune, Sapsan, and FP-7 missiles against a facility producing components for Iskander and Kinzhal systems, the operational reality reveals a deeper shift. This capability allows Kyiv to strike inside Russian territory without relying on western-supplied munitions, effectively neutralizing allied restrictions on long-range targeting.\n\nHow does this shift in sovereign strike capability alter the strategic calculus of both Washington and Moscow as the conflict enters its next phase?\n\n#SecurityAndDefense #UkraineWar #Blindspot",
+        "telegram": "<b>UKRAINE STRIKES RUSSIAN PLANT USING DOMESTIC MISSILES</b>\n\n• <b>What happened:</b> Ukraine struck the Elektrodetal electronics plant in Russia's Bryansk Oblast using exclusively domestically produced missiles, including FP-7 ballistic and Neptune cruise missiles, according to President Volodymyr Zelensky.\n• <b>Why it matters:</b> The facility produces critical components for Iskander and Kinzhal missiles. More importantly, it marks the first time Kyiv has executed a deep strike inside Russia without relying on western weaponry, bypassing allied restrictions.\n• <b>What is next:</b> Expect increased Russian air defense repositioning around key defense manufacturing nodes and heightened friction over western weapons limitations.",
+        "bluesky": "Ukraine's strike on a Russian missile component plant using exclusively domestic rockets bypasses western export controls, granting Kyiv operational autonomy. #Blindspot #SecurityAndDefense",
+        "linkedIn": "Ukraine's deployment of domestically produced ballistic and cruise missiles against Russian defense manufacturing infrastructure represents a critical inflection point in the war's technological and strategic dimensions.\n\nBy successfully striking the Elektrodetal facility in Bryansk Oblast using sovereign systems like the FP-7, Kyiv has demonstrated indigenous supply chain viability in advanced rocketry. This operational independence fundamentally alters the procurement and deployment dynamics of the conflict, insulating domestic tactical planning from allied political constraints on imported weapon systems.\n\nAssessing country risk and defense sector resilience now requires factoring in decentralized, sovereign missile manufacturing capabilities capable of bypassing traditional export controls and diplomatic leverage points.\n\n#DefenseIndustry #Geopolitics #Blindspot"
+      },
+      "article": {
+        "slug": "ukraine-strikes-russian-electronics-plant-using-qq8c",
+        "title": "Ukraine strikes Russian electronics plant using exclusively domestic missiles",
+        "dek": "President Volodymyr Zelensky announced the first successful strike on Russian territory using entirely domestic missile capabilities, targeting a facility that supplies components for Iskander and Kinzhal systems.",
+        "keyFacts": [
+          "The attack targeted the Elektrodetal plant in Karachev, Bryansk Oblast, located about 115 kilometers from the Ukrainian border.",
+          "President Volodymyr Zelensky reported the strike on Dec. 27, noting it used exclusively domestically produced missiles.",
+          "The military operation employed a combination of FP-5 Flamingo and Neptune cruise missiles, along with Sapsan and FP-7 ballistic missiles.",
+          "The Elektrodetal plant previously suffered an attack in September 2025 and produces electrical connectors for Russian Iskander-K and Kinzhal missiles."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "Ukraine's military struck an electronics manufacturing plant located in Russia's Bryansk Oblast using exclusively domestically produced missiles, according to a statement by President Volodymyr Zelensky on Dec. 27. The target was the Elektrodetal plant situated in the town of Karachev, roughly 115 kilometers from the Ukrainian border.",
+              "The operation utilized a mixed arsenal of Ukrainian-developed weaponry, including FP-5 Flamingo and Neptune cruise missiles alongside Sapsan and FP-7 ballistic missiles. Denys Shtilierman, co-owner and chief engineer of the Ukrainian defense manufacturer Fire Point, confirmed the deployment of the FP-7 missile in a video shared on social media."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The Elektrodetal facility produces a wide array of electrical connectors used in both military and industrial sectors, including low-frequency and high-frequency components for aerospace, electronics, and instrumentation. Crucially, these parts feed directly into Russia's military supply chain, outfitting Iskander-K and Kinzhal missiles, aircraft, and various measuring systems.",
+              "The site is a recurring target, having previously sustained damage during an attack in September 2025. The latest strike follows just five days after Zelensky confirmed the first successful deployment of the domestically produced FP-7 ballistic missile against a Russian military target, marking the realization of Kyiv's 2026 operational rollout goals."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While international reports emphasize the technological milestone of homegrown ballistic missile deployment, mainstream coverage largely overlooks the strategic autonomy this grants Kyiv. For months, the primary constraint on Ukrainian deep-strike operations has been the strict export and targeting limitations imposed by Western allies supplying long-range hardware.",
+              "By successfully executing complex strikes deep inside Russian territory using entirely sovereign supply chains, Ukraine effectively insulated its tactical planning from allied political hesitation. This diminishes Washington and European capitals' leverage over Kyiv's military strategy, establishing a precedent for independent deterrence."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Ukraine's domestic defense manufacturing sector emerges as the clear institutional winner, validating state investments and private engineering partnerships like Fire Point. Conversely, Russian military planners face mounting vulnerabilities as domestic supply chains for high-precision missile components prove susceptible to sovereign Ukrainian strike packages.",
+              "Western capitals find their diplomatic leverage diminished, as their capacity to condition the war's trajectory via arms supply restrictions erodes with every iteration of indigenous Ukrainian missile production."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Intelligence reports indicate that Russia is preparing a massive retaliatory strike ahead of scheduled holiday ceasefires, placing renewed focus on air defense readiness. Observers should monitor the scale of serial production for the FP-7 and Sapsan ballistic missile programs to gauge whether Kyiv can sustain high-tempo domestic strikes without relying on foreign resupply."
+            ]
+          }
+        ],
+        "tags": [
+          "Ukraine",
+          "Russia",
+          "Missiles",
+          "Defense",
+          "Geopolitics"
+        ],
+        "sources": [
+          {
+            "name": "The Kyiv Independent",
+            "title": "Ukraine war latest: For first time, Ukraine strikes Russian plant with exclusively Ukrainian missiles",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYW9lcVlMb00zcjh0MXlRTDZUUG03NExQZG54bzRidC15T2FxSVZ1MUNTVmdZa3dEUnRyRkZtMDRxMEQ4YWFrWWlWQW9jNDVRaGU1TG9VZHoxX2EzZGM0NmI1Z3RhYlYwbjNIWGhfeHpuVElSNVBuc0xvTGZYbFJCaVBXcWdzZFJySzdaTk1PcEpGUFNhZGRURTlXa1lxTXc2eDJfVWdCZnEyVm8wc3MxNloxbjc3Qm8tX0FnZFdKVmV1cWpUX0dB?oc=5"
+          },
+          {
+            "name": "CNN",
+            "title": "Ukraine strikes inside Russia using its own ballistic missile for first time, Zelensky says",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQREV4a2NQdTVDQU5KVVVITkd0WVFIaXRPeW4zZE5EU3RsZkpwVDVMeXNyY2pEbDVEaGdFX2hvSHRyQXZrTzFVSERJcEpRTng5YVJDWHJLT0Z0aGNqODN5bm5VS0RYcW1zR2R5WEJ1TE9xclo3Vll0a1Z4RWRWYmV4dw?oc=5"
+          },
+          {
+            "name": "DW.com",
+            "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSXdnanIwMjdKenFmLVllTU96R2gxeHE3X0Z6dk1OY09qcHVtcjlkTkRGSVBRTldIQ0U0aENib3A3OXVSYlN3UzZJSmpVS1FPYzEwZU9LODFEVXFFQUx1R2JlZ2ZneTJyOU9pUkUwbE1LTHI4aVJ3enZ5SUFzM255V1VJTG1YaFR50gGIAUFVX3lxTFBtVjl0VGVoSWpzT3Y3a05wdXZUQkFqUUpyeFJwaFlieWJnVUt4c3MyZFJyLVBFdmZpbzJNMjk5ZFFZbVEwdHc4U29iYTBZRFI0NVgyWTZmVDBTY1dxZE5LUnM0aWRkQmdQWEI0bHhBck9qV0s2NTB0clN3Vm9iQmhHTFN6bTZ0MGo?oc=5"
+          },
+          {
+            "name": "Newsweek",
+            "title": "Zelensky Reveals War First as Ukrainian Ballistic Missile Strikes in Russia",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdlVhNVBjMmhzc2hmUHprSjF0ZENBb2l0SklfMzFHXzU5R3JYXzdHVjNIQUstNU9WZG9JN3RrMUcxSWZMUWFDMjNyV2gzRFlUMmNXcEFzLWZTc3dJbkpkZVZaYTJYeGUzZnZHNEpLZDFhOUZyTTN6dWl2TXg3YVJVWXJNektTQnRQU3pIZ1otd0hPMExSQ3RPakZ6XzY5RjB0a1F2UkVfeHNXVGcteEE?oc=5"
+          },
+          {
+            "name": "Around Prague",
+            "title": "Ukraine strikes Russia with only its own missiles for first time",
+            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdHhjUk0tMlItcnpSaExIR2VQaHJPZ0hxR2gwcTFnckg4cHMxeDZrOVI0S2ljZjZHZlBDa2NZQVVMLU1EZ2JxQzF1X25jZTFNei1NQ0J3eWR2UTMyU09MczU3SzNKcXBNbEpiWWUwX2lnamJnVUJoWXZGSzhkWlJZY3FlaEJjSFY0ODFDcVBoQnRWZjBpRG5DcVpKT21pU1U1cS00NWR5ckQ3NmRvZXRBbXFYd3BpbVd5UjNMSDFDZEcwYmM?oc=5"
+          }
+        ],
+        "wordCount": 432
+      },
+      "videoScript": {
+        "hook": "Ukraine just hit Russia using exclusively its own missiles for the first time.",
+        "beats": [
+          "President Zelensky confirmed the strike targeted the Elektrodetal electronics plant in Bryansk Oblast.",
+          "The facility manufactures critical electrical components for Russian Iskander and Kinzhal missile systems.",
+          "The real story is how this domestic production allows Kyiv to bypass western restrictions on long range strikes."
+        ],
+        "close": "Read the full analysis at the link in our bio."
+      },
+      "rawImageUrl": "https://assets.kyivindependent.com/content/images/2026/12/AP25282316400708_20261227-163417-16x9.jpg",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "D77_KRRSdAY",
+        "title": "Russian military facility that was successfully hit by an FP-7 missile for the first time",
+        "channel": "Kanal13",
+        "license": "cc-by"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-28T00:58:05.515Z",
+      "cardImageUrl": "/news-cards/news-owmgba8wu-1798419485515.jpg",
+      "reelCoverUrl": "/news-cards/news-owmgba8wu-1798419486152-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-owmgba8wu-1798419486837-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/ukraine-strikes-russian-electronics-plant-using-qq8c/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-28T02:51:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-28T00:58:08.026Z"
   }
 ]

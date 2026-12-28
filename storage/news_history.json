@@ -526,9 +526,41 @@
     "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
     "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
-    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5"
+    "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYW9lcVlMb00zcjh0MXlRTDZUUG03NExQZG54bzRidC15T2FxSVZ1MUNTVmdZa3dEUnRyRkZtMDRxMEQ4YWFrWWlWQW9jNDVRaGU1TG9VZHoxX2EzZGM0NmI1Z3RhYlYwbjNIWGhfeHpuVElSNVBuc0xvTGZYbFJCaVBXcWdzZFJySzdaTk1PcEpGUFNhZGRURTlXa1lxTXc2eDJfVWdCZnEyVm8wc3MxNloxbjc3Qm8tX0FnZFdKVmV1cWpUX0dB?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "UKRAINE STRIKES RUSSIAN PLANT USING DOMESTIC MISSILES",
+      "normalizedTokens": [
+        "ukraine",
+        "strikes",
+        "russian",
+        "plant",
+        "using",
+        "domestic",
+        "missiles"
+      ],
+      "date": "2026-12-28T00:58:08.037Z"
+    },
+    {
+      "title": "Ukraine war latest: For first time, Ukraine strikes Russian plant with exclusively Ukrainian missiles",
+      "normalizedTokens": [
+        "ukraine",
+        "war",
+        "latest",
+        "first",
+        "time",
+        "ukraine",
+        "strikes",
+        "russian",
+        "plant",
+        "exclusively",
+        "ukrainian",
+        "missiles"
+      ],
+      "date": "2026-12-28T00:58:08.035Z"
+    },
     {
       "title": "CHINA INDUSTRIAL PROFIT GROWTH SLOWS TO 4.9 PERCENT",
       "normalizedTokens": [
@@ -7388,35 +7420,6 @@
         "warns"
       ],
       "date": "2026-12-05T12:13:34.539Z"
-    },
-    {
-      "title": "US ECONOMY UNEXPECTEDLY LOSES 6,000 JOBS AHEAD OF FED DECISION",
-      "normalizedTokens": [
-        "economy",
-        "unexpectedly",
-        "loses",
-        "000",
-        "jobs",
-        "ahead",
-        "fed",
-        "decision"
-      ],
-      "date": "2026-12-05T11:00:24.555Z"
-    },
-    {
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "normalizedTokens": [
-        "surprise",
-        "000",
-        "fall",
-        "jobs",
-        "november",
-        "ahead",
-        "fed",
-        "rate",
-        "decision"
-      ],
-      "date": "2026-12-05T11:00:24.553Z"
     }
   ]
 }
