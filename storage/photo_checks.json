@@ -1,9 +1,4 @@
 {
-  "6a0c11f7525271ae:blxpq4yju": {
-    "relevant": true,
-    "reason": "The photo shows Treasury Secretary Scott Bessent alongside Commerce Secretary Howard Lutnick, directly representing the primary figures and department involved in the headline.",
-    "at": "2026-11-13T19:32:35.174Z"
-  },
   "cdda5c74c4702390:s4eeddvpp": {
     "relevant": false,
     "reason": "The image shows a funeral in the Middle East with caskets and mourners, which does not directly represent the main headline about Trump's foreign policy pivot regarding the Iran wa",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image clearly depicts an eruption of Mount Fuji, directly illustrating the main headline about a potential eruption paralyzing Tokyo.",
     "at": "2026-12-28T06:09:31.902Z"
+  },
+  "30d67bc0d1c5ffa9:dwcw7i0n5": {
+    "relevant": true,
+    "reason": "The image shows U.S. lawmakers speaking at a press conference, which directly relates to the story about U.S. politicians issuing a warning regarding Cuba.",
+    "at": "2026-12-28T07:02:14.777Z"
   }
 }
