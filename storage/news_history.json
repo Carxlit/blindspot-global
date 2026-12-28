@@ -537,6 +537,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "US CHIP RESTRICTIONS CAST SHADOW OVER GLOBAL STOCKS",
+      "normalizedTokens": [
+        "chip",
+        "restrictions",
+        "cast",
+        "shadow",
+        "global",
+        "stocks"
+      ],
+      "date": "2026-12-28T12:21:41.226Z"
+    },
+    {
+      "title": "Stocks hesitant as US bill to curb China's chip access casts shadow",
+      "normalizedTokens": [
+        "stocks",
+        "hesitant",
+        "bill",
+        "curb",
+        "china",
+        "chip",
+        "access",
+        "casts",
+        "shadow"
+      ],
+      "date": "2026-12-28T12:21:41.223Z"
+    },
+    {
       "title": "TRUMP REFUSES TO SIGN CHINA CHIP EXPORT BILL",
       "normalizedTokens": [
         "trump",
@@ -7387,31 +7414,6 @@
         "mine"
       ],
       "date": "2026-12-06T05:31:22.312Z"
-    },
-    {
-      "title": "AUSTRALIAN COASTAL SAFETY FAILS AMID SURGING SHARK ATTACKS",
-      "normalizedTokens": [
-        "australian",
-        "coastal",
-        "safety",
-        "fails",
-        "surging",
-        "shark",
-        "attacks"
-      ],
-      "date": "2026-12-06T05:19:50.465Z"
-    },
-    {
-      "title": "Surfer dies in shark attack in eastern Australia",
-      "normalizedTokens": [
-        "surfer",
-        "dies",
-        "shark",
-        "attack",
-        "eastern",
-        "australia"
-      ],
-      "date": "2026-12-06T05:19:50.462Z"
     }
   ]
 }
