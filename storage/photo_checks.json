@@ -1,14 +1,4 @@
 {
-  "e2fe251a3fdbd5a9:nijetrdv4": {
-    "relevant": false,
-    "reason": "The image shows political figures including Volodymyr Zelenskyy and Jared Kushner at a diplomatic meeting, which does not illustrate a military drone strike.",
-    "at": "2026-11-13T16:40:53.356Z"
-  },
-  "a376481f5ae4ee29:nijetrdv4": {
-    "relevant": false,
-    "reason": "The image shows political figures (Jared Kushner, Volodymyr Zelenskyy, and others) in a diplomatic setting, which does not depict the military drone strike mentioned in the headlin",
-    "at": "2026-11-13T16:41:48.870Z"
-  },
   "ef44a2b4fa9296cb:m7v3lxid4": {
     "relevant": true,
     "reason": "The image displays the Microsoft Outlook logo on a smartphone in front of the Microsoft logo, directly illustrating the services affected by the global outage mentioned in the head",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "The image depicts Asian markets, which are directly related to global stocks and China's semiconductor access mentioned in the headline and context.",
     "at": "2026-12-28T03:03:31.377Z"
+  },
+  "d6d115d50946dd69:hfrp5uuc3": {
+    "relevant": false,
+    "reason": "The image shows a major traffic accident scene with Thai text and emergency vehicles in Asia, completely unrelated to a New York family returning from a dismissed jail charge.",
+    "at": "2026-12-28T05:01:51.764Z"
+  },
+  "f37eddfe0f5ed128:hfrp5uuc3": {
+    "relevant": false,
+    "reason": "The image shows a New York State Police emblem, which is a generic logo and does not visually represent the specific family or the fatal traffic collision mentioned in the headline",
+    "at": "2026-12-28T05:01:57.040Z"
   }
 }
