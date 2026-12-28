@@ -1,9 +1,4 @@
 {
-  "e1e7f1dd877626f2:k1rw68pw4": {
-    "relevant": true,
-    "reason": "The image clearly shows a Taiwanese military vessel and personnel, directly illustrating a news story about military exercises targeting Taiwan.",
-    "at": "2026-11-13T15:10:36.884Z"
-  },
   "a8e6e34b1c608201:nijetrdv4": {
     "relevant": false,
     "reason": "The image shows bomb damage in Ukraine, whereas the headline is about Ukrainian drone strikes hitting Russia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows the production of a Ukrainian cruise missile (Neptune), directly illustrating the use of domestic missiles mentioned in the headline.",
     "at": "2026-12-28T00:58:05.513Z"
+  },
+  "a8d3d335ba35a179:07b35fyq0": {
+    "relevant": true,
+    "reason": "The image features Donald Trump, the central figure mentioned in the headline regarding the China chip export bill.",
+    "at": "2026-12-28T02:06:37.047Z"
   }
 }

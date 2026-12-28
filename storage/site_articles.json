@@ -1,5 +1,107 @@
 [
   {
+    "slug": "trump-refuses-sign-china-chip-export-18ec",
+    "path": "news/trump-refuses-sign-china-chip-export-18ec/",
+    "title": "Trump refuses to sign China chip export bill while letting it become law",
+    "headline": "TRUMP REFUSES TO SIGN CHINA CHIP EXPORT BILL",
+    "dek": "Donald Trump announced he will not sign the chip export control bill targeting China, choosing instead to let the measure become law without his signature. The maneuver highlights a growing tension between legislative containment and executive diplomacy.",
+    "category": "GEOPOLITICS",
+    "sourceName": "Reuters",
+    "image": "img/trump-refuses-sign-china-chip-export-18ec.jpg",
+    "photo": "img/trump-refuses-sign-china-chip-export-18ec-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "JKOdxB-7_NY",
+      "title": "Trump won't sign China chip control bill #Trump #China #Shorts",
+      "channel": "Urgent in the World"
+    },
+    "publishedAt": "2026-12-28T02:06:40.277Z",
+    "article": {
+      "slug": "trump-refuses-sign-china-chip-export-18ec",
+      "title": "Trump refuses to sign China chip export bill while letting it become law",
+      "dek": "Donald Trump announced he will not sign the chip export control bill targeting China, choosing instead to let the measure become law without his signature. The maneuver highlights a growing tension between legislative containment and executive diplomacy.",
+      "keyFacts": [
+        "Donald Trump stated he will not sign the chip export control bill.",
+        "The legislation will become law without the presidential signature.",
+        "Trump asserted the bill does serious damage to US-China relations.",
+        "The position marks a policy reversal from a pledge made three days prior."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Donald Trump announced that he will not sign the chip export control bill directed at China, according to reporting from Reuters, AP News, Yahoo Finance, the South China Morning Post, and CBS News. Despite his refusal to endorse the legislation, the measure will proceed to become law without his formal signature.",
+            "The decision represents a sharp pivot from statements made just three days prior, reflecting sudden friction within the broader strategy regarding technological decoupling and trade restrictions with Beijing."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The legislation at the center of the dispute involves stringent export controls designed to limit China's access to advanced semiconductor technology and cutting-edge artificial intelligence hardware.",
+            "Mainstream coverage has largely framed the development as a sudden about-face or a personal disagreement over trade optics. However, the mechanism of allowing a bill to become law via inaction is a well-established constitutional route that permits contested legislation to take effect without executive ownership."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Beneath the surface of public friction lies a calculated institutional hedge. By refusing to affix his signature, Trump distances the executive branch from the direct authorship of policies he characterizes as damaging to US-China relations.",
+            "Simultaneously, the administration ensures that the hardline technological barriers demanded by security hawks remain firmly codified in federal statute. This dual-track approach keeps trade restrictions legally binding while preserving diplomatic deniability."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Legislative hawks and national security hardliners emerge as the primary beneficiaries, as their statutory framework for technological containment is successfully locked into law despite executive reservations.",
+            "Conversely, multinational corporations and semiconductor supply chain operators face persistent regulatory uncertainty, navigating an environment where the executive publicly criticizes the very restrictions it permits to take effect."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Observers should monitor how federal agencies interpret and enforce the newly enacted export controls, particularly regarding waiver applications and licensing exceptions.",
+            "Additionally, Beijing's retaliatory posture will reveal whether foreign regulators distinguish between executive rhetoric and the hard reality of statutory trade barriers."
+          ]
+        }
+      ],
+      "tags": [
+        "Geopolitics",
+        "Semiconductors",
+        "Trade",
+        "United States",
+        "China"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Trump won't sign China AI chip bill but will let it become law",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5"
+        },
+        {
+          "name": "Yahoo Finance",
+          "title": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOVFsZzlUeHd5b2VsSlVtNC1ITE4zTU94U2xQODVWbEtUek9IWTFCUU9kaF9ScU9YbnVQVktoaEdvcFluZVZWdlhmWVpHQVliVVFQUzAzcXhmbFh5WHVxNTJfNHFnNG8zcXgycTRBNHZpZGxVcDVGam9PZzJSX0R3QUlVcW9iLUtCUEV4OW5zNXlLWmJzdWhyTnJPQkxHblN4LXYwLWktN0dXamtlWC1nQW9oN0dkQVJGV0ZqVEN3QUFjeUVYYXlJdU9OQ3p2TFJQZnk4Z01WaUxlVTVZYl9XbmduOA?oc=5"
+        },
+        {
+          "name": "AP News",
+          "title": "Trump says he won’t sign chips export control bill but it will become law without him",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5"
+        },
+        {
+          "name": "South China Morning Post",
+          "title": "Trump won’t sign ‘misguided’ China chip bill, reversing pledge from 3 days ago",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOXBtekt3RVNVMzFwTjBFQ2x6R1ZocjFZeFUzRXFEWlp5eFF5NU1QVVE5b0ljQlV0dmFSNHgzc2NIdndVNV94NmpYOW15ZG9icU81Y0F4NzdGMWsyaGtFN0RCQ3kxNHNuWU1DYVZFYXEwRnpzMXdNM0x1YXRSYldoUlBWLUJKYTFzZEVGZWxjQzcyZXh6WUdHQlN2S3h6SlpHeU5MamU3R2J2UEpveHNWZ0RzRU1rWDBfQ3NNRjB2X19tNXdG0gHEAUFVX3lxTFB0VkYybUNVbjg1b2k1eEdaVGhYems3YkVMcXVVUl9sSVdveHp1SUkySDVmRjgyMWp3UC1FbEVDVjBEV3Q5VDctakpWYUljX0otMTJ6VTNCT3ZVX1BZNFBoQTV6RXdMU3c4dmY0dTF2TVI1WFdTb3JfaG1SRkhjTVVfeTVsalp4MXFuR0VLanJ6WS1CSXB6Z2tWX1FTQzFpV0x5Nm1lUnllQkw2R1JwVVhQY3o4dHhmUkxpeG9vajcxWFptMkI?oc=5"
+        },
+        {
+          "name": "CBS News",
+          "title": "Trump says he won't sign chip export control bill, but will allow it to move forward",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNGdqNFQtUHdTc0FINnJDUkZmcGNyQnh6QU0za3RqYkNOVEViQjA0bS01S0Z2TFpyNnJLczhhUDR0REt0QWNFb0dWWDE0eURnMVktRnJzUmxiTjF5aXdxT1FuRHM2T3NQN3dlbHFzLUR1dG5SSUlVNGl0RklHWGo1YnNlX0ZGLUF1Wk9uZ1hiT1pvdw?oc=5"
+        }
+      ],
+      "wordCount": 349
+    },
+    "blindSpot": "By refusing to sign while allowing the bill to pass, the administration executes a calculated political hedge. This maneuver permits hawkish trade restrictions to take legal effect while shielding the executive from direct accountability for the severe diplomatic fallout."
+  },
+  {
     "slug": "ukraine-strikes-russian-electronics-plant-using-qq8c",
     "path": "news/ukraine-strikes-russian-electronics-plant-using-qq8c/",
     "title": "Ukraine strikes Russian electronics plant using exclusively domestic missiles",

@@ -527,9 +527,38 @@
     "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
     "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
     "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYW9lcVlMb00zcjh0MXlRTDZUUG03NExQZG54bzRidC15T2FxSVZ1MUNTVmdZa3dEUnRyRkZtMDRxMEQ4YWFrWWlWQW9jNDVRaGU1TG9VZHoxX2EzZGM0NmI1Z3RhYlYwbjNIWGhfeHpuVElSNVBuc0xvTGZYbFJCaVBXcWdzZFJySzdaTk1PcEpGUFNhZGRURTlXa1lxTXc2eDJfVWdCZnEyVm8wc3MxNloxbjc3Qm8tX0FnZFdKVmV1cWpUX0dB?oc=5"
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYW9lcVlMb00zcjh0MXlRTDZUUG03NExQZG54bzRidC15T2FxSVZ1MUNTVmdZa3dEUnRyRkZtMDRxMEQ4YWFrWWlWQW9jNDVRaGU1TG9VZHoxX2EzZGM0NmI1Z3RhYlYwbjNIWGhfeHpuVElSNVBuc0xvTGZYbFJCaVBXcWdzZFJySzdaTk1PcEpGUFNhZGRURTlXa1lxTXc2eDJfVWdCZnEyVm8wc3MxNloxbjc3Qm8tX0FnZFdKVmV1cWpUX0dB?oc=5",
+    "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "TRUMP REFUSES TO SIGN CHINA CHIP EXPORT BILL",
+      "normalizedTokens": [
+        "trump",
+        "refuses",
+        "sign",
+        "china",
+        "chip",
+        "export",
+        "bill"
+      ],
+      "date": "2026-12-28T02:06:40.426Z"
+    },
+    {
+      "title": "Trump won't sign China AI chip bill but will let it become law",
+      "normalizedTokens": [
+        "trump",
+        "won",
+        "sign",
+        "china",
+        "chip",
+        "bill",
+        "let",
+        "become",
+        "law"
+      ],
+      "date": "2026-12-28T02:06:40.424Z"
+    },
     {
       "title": "UKRAINE STRIKES RUSSIAN PLANT USING DOMESTIC MISSILES",
       "normalizedTokens": [
@@ -7393,33 +7422,6 @@
         "execution"
       ],
       "date": "2026-12-05T23:06:15.256Z"
-    },
-    {
-      "title": "ANTHROPIC INVESTOR JAAN TALLINN WARNS OF AI EXTINCTION RISKS",
-      "normalizedTokens": [
-        "anthropic",
-        "investor",
-        "jaan",
-        "tallinn",
-        "warns",
-        "extinction",
-        "risks"
-      ],
-      "date": "2026-12-05T12:13:34.546Z"
-    },
-    {
-      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-      "normalizedTokens": [
-        "keep",
-        "human",
-        "control",
-        "risk",
-        "extinction",
-        "anthropic",
-        "investor",
-        "warns"
-      ],
-      "date": "2026-12-05T12:13:34.539Z"
     }
   ]
 }
