@@ -1,9 +1,4 @@
 {
-  "ef44a2b4fa9296cb:m7v3lxid4": {
-    "relevant": true,
-    "reason": "The image displays the Microsoft Outlook logo on a smartphone in front of the Microsoft logo, directly illustrating the services affected by the global outage mentioned in the head",
-    "at": "2026-11-13T17:35:27.627Z"
-  },
   "b17f3d03b2b749af:mr3m6w0af": {
     "relevant": true,
     "reason": "The image shows European leaders gathered at an EU summit, directly relevant to the European diplomatic context and warnings regarding Ukraine peace talks.",
@@ -2498,5 +2493,10 @@
     "relevant": false,
     "reason": "The image shows a New York State Police emblem, which is a generic logo and does not visually represent the specific family or the fatal traffic collision mentioned in the headline",
     "at": "2026-12-28T05:01:57.040Z"
+  },
+  "7d039d365de969e2:9yi6vrslb": {
+    "relevant": true,
+    "reason": "The image depicts a heavy snow-covered landscape consistent with a severe blizzard in the Kashmir region.",
+    "at": "2026-12-28T05:49:56.487Z"
   }
 }
