@@ -1,5 +1,101 @@
 [
   {
+    "slug": "wall-street-indexes-fall-following-us-jdfm",
+    "path": "news/wall-street-indexes-fall-following-us-jdfm/",
+    "title": "Wall Street Indexes Fall Following US Military Action in Cuba and Expanded Chip Controls",
+    "headline": "WALL STREET FALLS AS US CUBA STRIKES SHAKE GLOBAL MARKETS",
+    "dek": "U.S. equity markets ended lower after military strikes in Cuba rattled investor confidence. Behind the headlines, the concurrent push for semiconductor export restrictions signals a deeper structural shift in global trade risk.",
+    "category": "GLOBAL ECONOMY",
+    "sourceName": "Reuters",
+    "image": "img/wall-street-indexes-fall-following-us-jdfm.jpg",
+    "photo": "img/wall-street-indexes-fall-following-us-jdfm-foto.jpg",
+    "publishedAt": "2026-12-28T23:04:19.646Z",
+    "article": {
+      "slug": "wall-street-indexes-fall-following-us-jdfm",
+      "title": "Wall Street Indexes Fall Following US Military Action in Cuba and Expanded Chip Controls",
+      "dek": "U.S. equity markets ended lower after military strikes in Cuba rattled investor confidence. Behind the headlines, the concurrent push for semiconductor export restrictions signals a deeper structural shift in global trade risk.",
+      "keyFacts": [
+        "Major U.S. equity indexes ended lower following military strikes conducted by the United States against Cuba.",
+        "The market retreat coincided with steps by the Trump administration to clear the path for stricter semiconductor export controls.",
+        "Corroborating reports from Reuters, Seeking Alpha, and The Wall Street Journal confirmed widespread market losses tied to geopolitical risk aversion."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Major U.S. equity indexes closed lower following U.S. military strikes against targets in Cuba, triggering a visible reduction in risk appetite among global investors, according to reports from Reuters and The Wall Street Journal. The market downturn reflected immediate investor uncertainty regarding geopolitical escalation in the Caribbean.",
+            "Concurrently, reports from MarketScreener noted that the administrative leadership cleared the path for stricter semiconductor control policies. The simultaneous emergence of military action and regulatory tightening created a difficult environment for equity markets, with defensive sectors outperforming growth assets."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Geopolitical friction between Washington and Havana has historically generated localized economic ripple effects, but direct military strikes represent a severe escalation in regional posture. Major financial outlets including Seeking Alpha and Kiplinger emphasized that the equity market drop was driven primarily by rapid portfolio de-risking as asset managers evaluated potential wider instability.",
+            "This military action arrives amidst ongoing structural changes to international trade policy. The administration's renewed focus on restricting technology transfers underscores an aggressive stance that links sovereign national security directly with cross-border commerce."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Mainstream market commentary has focused almost exclusively on immediate headline-driven volatility and short-term equities pricing. However, the critical blind spot lies in the dual application of kinetic power and regulatory trade containment as a unified policy tool.",
+            "By combining direct military actions in the Caribbean with semiconductor export controls, Washington is signalling to global markets that supply chains and international investments must operate under permanent security oversight. This strategy threatens to entrench a permanent geopolitical risk premium on international transactions and foreign direct investment."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Defensive asset classes, domestic defense contractors, and sovereign debt instruments stand to gain short-term capital inflows as market participants seek safety amid rising volatility. Energy markets may also capture risk premiums dependent on regional maritime security.",
+            "Conversely, high-tech manufacturers, global supply chain operators, and emerging market equities bear the heaviest burden. Companies reliant on cross-border technology transfers face escalating regulatory scrutiny and higher operational compliance costs."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "In the coming weeks, market analysts will observe whether diplomatic or military responses from regional actors further escalate risk parameters in Caribbean shipping routes. Secondary policy announcements regarding technology trade controls will also serve as a key metric for institutional investors.",
+            "Furthermore, institutional capital allocation will indicate whether this downturn remains a momentary reaction to geopolitical headlines or marks a longer-term repricing of emerging market assets and foreign supply chains."
+          ]
+        }
+      ],
+      "tags": [
+        "Wall Street",
+        "Cuba",
+        "Semiconductors",
+        "Global Trade",
+        "Geopolitics",
+        "Supply Chains"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5"
+        },
+        {
+          "name": "Seeking Alpha",
+          "title": "Wall Street ends modestly lower as the U.S. strikes Cuba",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWThoLVlqVFJqUExyV1lzZzlvbUtVRkl6VEt5LURlTFpidXg2TDhrVHZTSjgtbGJ6VHZlaVozc3EyR0FELXhlZTk4ZUxlaXF4YTd2ZFJqQkhhT1R3QnA3NmQ2WlNQZlYyOFFvTHBwZnE0eElCREh2Q2QwazZrN19pclpnLXI2eEx1UGl3T05HbC11bkRLU0xZ?oc=5"
+        },
+        {
+          "name": "WSJ",
+          "title": "U.S. Stocks Decline Slightly After Cuba Strike",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWWNpUE81RzdBRlMtN2Qxb0FLNjg3TjZuMW00YTZWcmU3RGtuLS1oOXZObXV5bDU3WUdidkFRdFBlbFA1UjJiZkZ1X2oteWhCUlMwWF80amtVSjFKcU45M3FHd0pfUTlMdXU4V0RnTzZIa1YtYmxqeU9tWGRzMGlWWmJBQTlrX1VUYzhvd3l6VnJGWXM?oc=5"
+        },
+        {
+          "name": "Kiplinger",
+          "title": "Stocks End Lower After US Attacks Cuba: Stock Market Today",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVhfLUNHTUJPNFBma3RTSjZvWlpyckl4M3RDZnlibkRCUWVOWWRnX3ZRRTBSVWdEMGxTblF4UWJTeTIxaURJT1pIcXlTeWF6dWloN3pJanJYWW1JVGM4R1N3Ui15d1R3Qk03aHZ0bkpScGJSTVJqVktjQTdNaDJmZy1NS0ZZVm95ZkxMN3FSc2F5R09FMVBEb2JnTlBCdnpjVEE?oc=5"
+        },
+        {
+          "name": "marketscreener.com",
+          "title": "US Equity Indexes End Lower as Trump Clears Path for Chip Controls, Investors Weigh Cuba Strike",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQVhNVFhLSUU5eDBYZHBQYWdyMWVaeVNiQXJZYlY1cUZ6MjNlYWY2SUVGUmdPVjRNV2J3LWx1SV9rVmhxM25veGhvMm82MHpWczBGem1Xc09IV1hkZkJQZWNfNzlLUU85dnZMM0VGYUVSNE1JcWltN3JtWWwxZXphSWhXcDF4V1BXSElCNmpWQXNNaHQ1Z3F1VUdxbUFLdVluY3EyanBxcEtxUkxsNmxfZWNKRFNpOXFId0tWM2JuWm9jN0Nfa1NNTlpMRmhQelB6QVpuYVRKUzN1TnB4Z1VZcA?oc=5"
+        }
+      ],
+      "wordCount": 423
+    },
+    "blindSpot": "While mainstream financial outlets treat the market decline as temporary news-driven volatility, the real story is the dual application of kinetic military power and technology trade restrictions. Washington is establishing a precedent where cross-border trade and supply chains are subjected to explicit security intervention, embedding a permanent geopolitical risk premium into global equity markets."
+  },
+  {
     "slug": "us-lawmakers-issue-bipartisan-warnings-against-aera",
     "path": "news/us-lawmakers-issue-bipartisan-warnings-against-aera/",
     "title": "US lawmakers issue bipartisan warnings against potential aggressive actions toward Cuba",
