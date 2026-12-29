@@ -1,5 +1,107 @@
 [
   {
+    "slug": "deadly-east-coast-storm-exposes-infrastructural-zzm5",
+    "path": "news/deadly-east-coast-storm-exposes-infrastructural-zzm5/",
+    "title": "Deadly East Coast storm exposes infrastructural fragility and transit chaos",
+    "headline": "POWERFUL STORM KILLS THREE AND PARALYZES US EAST COAST",
+    "dek": "A powerful winter storm left three dead and motorists stranded for hours on major highways, highlighting mounting strains on regional emergency response and transport networks.",
+    "category": "GEOPOLITICS",
+    "sourceName": "Al Jazeera",
+    "image": "img/deadly-east-coast-storm-exposes-infrastructural-zzm5.jpg",
+    "photo": "img/deadly-east-coast-storm-exposes-infrastructural-zzm5-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "O3Dk_6lWoHE",
+      "title": "BREAKING NEWS: Nor'easter Turns Deadly — At Least 3 Killed on the East Coast",
+      "channel": "News in 20"
+    },
+    "publishedAt": "2026-12-29T05:47:13.348Z",
+    "article": {
+      "slug": "deadly-east-coast-storm-exposes-infrastructural-zzm5",
+      "title": "Deadly East Coast storm exposes infrastructural fragility and transit chaos",
+      "dek": "A powerful winter storm left three dead and motorists stranded for hours on major highways, highlighting mounting strains on regional emergency response and transport networks.",
+      "keyFacts": [
+        "At least three people were killed by falling trees in Virginia and New York during the storm.",
+        "The National Weather Service reported 46 to 51cm of snow in parts of western Virginia and West Virginia.",
+        "New Jersey Governor Mikie Sherrill declared a state of emergency for all 21 counties on Monday afternoon.",
+        "A previous storm cut power for more than 250,000 households on Christmas Eve."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "A powerful winter storm battered the United States East Coast, resulting in at least three fatalities and widespread travel disruption following the Christmas holiday, according to authorities and the Associated Press. Two people died in rural Virginia after being struck by a falling tree while attempting to clear roadways, and a third person was killed in a New York City suburb when a tree crushed his vehicle.",
+            "The storm system brought heavy rain, strong winds, and severe snowfall to the region. According to the National Weather Service, areas of western Virginia and West Virginia received 46 to 51cm of snow. The severe weather triggered extensive traffic gridlock, notably leaving travellers stranded for up to 12 hours on Interstate 81 in western Virginia."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The extreme weather arrived just days after another major cross-country storm system cut power for more than 250,000 households on Christmas Eve, according to data from PowerOutage.us. In response to mounting flood risks along swollen rivers, New Jersey Governor Mikie Sherrill declared a state of emergency covering all 21 counties on Monday afternoon.",
+            "Meteorologists and experts indicate that an especially strong El Nino, which temporarily warms much of the central Pacific, is contributing significantly to the volatile weather patterns across the United States. Meanwhile, subsequent storm systems are already moving ashore, with forecasts predicting heavy rains in Northern California and blizzard conditions bringing up to 3.7 metres of snow to Lake Tahoe and the Sierra Nevada."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While public discourse remains focused on immediate rescue efforts, localized weather impacts, and individual transit delays, mainstream coverage consistently overlooks the cumulative toll these sequential events take on structural maintenance budgets. The ability of municipal and state governments to absorb consecutive weather shocks without permanent degradation of core transit capacity is rapidly diminishing.",
+            "Furthermore, the reliance on reactive emergency declarations rather than proactive infrastructural overhauls underscores a systemic policy lag. As extreme weather events increase in frequency, the baseline cost of maintaining uninterrupted domestic commerce and transport continues to escalate invisibly."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Emergency management agencies, local contractors, and snow removal equipment suppliers absorb immediate public outlays, while stranded commuters and regional logistics operators bear the immediate financial and temporal costs of gridlocked transport corridors.",
+            "Insurers and municipal bond markets face increasing exposure as the frequency of declared states of emergency disrupts local economic activity and necessitates recurring capital diversions toward emergency repairs."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Observers should monitor the progression of the incoming Pacific storm system as it moves into Northern California and dumps heavy snow across the Sierra Nevada through the end of the week.",
+            "Key indicators will include state-level legislative responses regarding emergency reserve funding and whether federal transit authorities introduce new resilience mandates for major interstate corridors like I-81."
+          ]
+        }
+      ],
+      "tags": [
+        "Geopolitics",
+        "Infrastructure",
+        "Weather",
+        "Economy",
+        "Blindspot"
+      ],
+      "sources": [
+        {
+          "name": "Al Jazeera",
+          "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+          "url": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss"
+        },
+        {
+          "name": "DW.com",
+          "title": "US: Powerful storm kills several people on East Coast",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdWtxYUI0QjJ4MnE2QXhjZ056ck5ia2hlckwzX3lwMlZRUW5uNFJTcTgtZm1Yc01zZkx4WGJBa2hMNzVOeGs1aVJCcG84RGdCZkc5T0RXQ2pEYXRHQnhMLWtFejVrYk8wZmlqV3BjMVowYnZSNXFuZnlITEJBTlU5NmRiZFZtQVBPTmRjLVVR0gGOAUFVX3lxTE9KdXVJUG1WbjJmWXZpdU84X25pYnBFTlZEV1dWNk5YcHE0X0FfVGVMWmZxUGNxTUxhbTJTdmlNNjE4Qm1Ca3dZTGFzQWJLVDdFbnd0T1gtRFlOUU90dThXRUFNQkhTRjFoS3JwTE9NWkw4b1ZXWGRzT3RySUJqWWMtLUFUUVBKaFJiUU9xWkE?oc=5"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Nor’easter Batters the East Coast With Rain, Snow and High Winds",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOVJ2b0NpS2ZKaFNQLWh6MHUwRUJlY2pzNEJUbVdlNFpYTWd1cTJZZ2JjRVBEWmVpd2VvbzNRMmd4UEtHbVlxeUs2bGFvVHBDV0RERzIzUWRoWVE3T1NQZmVycU1oQUNHUl84ZzZSaWtRUnUwT3lVSHVJQVd2eVV5TWJmbUw?oc=5"
+        },
+        {
+          "name": "Daily Voice Of Asia",
+          "title": "US East Coast storm kills three, cuts power and strands drivers",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNldqSFFkZUNteUVFeFFvV2xZdkIxWVhYV0dLNzY0YjNqNG5QZTJ3M0JVX0dFRWRoMmJtVkRTekFVc3E0aldkTEdGOVIwNzNlZG44R1ljV2p5VWRlenViUWJzX0lZTXVVNWRqVm9FMlVLQmxnZFhwMmk0ZV8yVm81VUZQZUhQeWxGcXZjR1lJRFF6Q1VRdUVIR0oyUjJoZw?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "title": "At least three killed as powerful storm batters US east coast",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UVFNScGdnRG5CdzVpUkg3OHQySjBlTElHYjhham1LTlU0OGY5bldxZG0tX1p5R1BDVkhGQmZGSGN0cU5YU1NMWTZFQm02V090aURVSmRiU0NpZnpxWFlnSFNwSkk5dlhnMVZoRHN2ZmtablprUUdMYW9JRzh1blE?oc=5"
+        }
+      ],
+      "wordCount": 471
+    },
+    "blindSpot": "While mainstream coverage focuses on immediate rescue efforts and localized traffic delays, the compounding frequency of these multi-system weather events exposes severe vulnerabilities in interstate supply chains and municipal emergency response readiness. Successive storms over consecutive weeks are stretching federal disaster response capabilities thin long before the fiscal year's peak weather cycle begins."
+  },
+  {
     "slug": "us-military-strikes-cuba-divide-washington-52v6",
     "path": "news/us-military-strikes-cuba-divide-washington-52v6/",
     "title": "US military strikes on Cuba divide Washington's allies and ignite UN scrutiny",

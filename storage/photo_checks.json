@@ -1,9 +1,4 @@
 {
-  "937f043dab09d377:wwc3n9084": {
-    "relevant": true,
-    "reason": "The image depicts Helen Toner, a key protagonist as a former OpenAI board member central to the discussion on the board's failure and AI safety.",
-    "at": "2026-11-14T17:18:11.758Z"
-  },
   "8425a08a7bec9828:eyuu12m6i": {
     "relevant": true,
     "reason": "The image depicts emergency personnel assisting an elderly civilian amidst debris and a damaged residential building following Russian strikes in Ukraine.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image is a map illustrating a US military strike on Havana, Cuba, directly matching the main headline and context summary.",
     "at": "2026-12-29T05:38:25.992Z"
+  },
+  "aae7e184ba44b141:iaq8g6dgi": {
+    "relevant": true,
+    "reason": "The image shows a snow-covered road blocked by fallen trees, illustrating the severe winter storm and hazardous driving conditions mentioned in the story.",
+    "at": "2026-12-29T05:47:09.034Z"
   }
 }

@@ -542,9 +542,39 @@
     "https://www.thehindu.com/news/international/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/article71867329.ece",
     "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzlIQ3k4TThaZ1Y0dnhGX0dnNmJTT1hrTXliRWtfRndxY0pWeGZ2M004WkZ5ODhZT2ViNmh3MHJRcXpwZ2N6Qk9XTnhENEpUa3FrcGtqRTBNSnRKRlczcnBfaXZJMVNaTUxLZkZwbV94NHdMakpuTmJKd0FXT1lUSXZRRGlzWUh3NnRJVk1jbmozZDBPYXc?oc=5",
-    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFvV2d2dy1JbDQ2blNscnI2eDJROTJYbE41dGhRdFdGSkp0OWxUa3ZrQnRub0NSQUotalVwTGx6TVo2T1h4UTFGNWVBTVpDWHcwd0NKeHl3QWdBY2lVazJyTFhieWdkZkl5TndNdkZCem1jaDNUZDNsa05vcGVodGFRLTBkZ2xkMVN4dEo1V052eTg?oc=5"
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFvV2d2dy1JbDQ2blNscnI2eDJROTJYbE41dGhRdFdGSkp0OWxUa3ZrQnRub0NSQUotalVwTGx6TVo2T1h4UTFGNWVBTVpDWHcwd0NKeHl3QWdBY2lVazJyTFhieWdkZkl5TndNdkZCem1jaDNUZDNsa05vcGVodGFRLTBkZ2xkMVN4dEo1V052eTg?oc=5",
+    "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "POWERFUL STORM KILLS THREE AND PARALYZES US EAST COAST",
+      "normalizedTokens": [
+        "powerful",
+        "storm",
+        "kills",
+        "three",
+        "paralyzes",
+        "east",
+        "coast"
+      ],
+      "date": "2026-12-29T05:47:13.486Z"
+    },
+    {
+      "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+      "normalizedTokens": [
+        "storm",
+        "kills",
+        "least",
+        "three",
+        "east",
+        "coast",
+        "strands",
+        "drivers",
+        "heavy",
+        "snow"
+      ],
+      "date": "2026-12-29T05:47:13.484Z"
+    },
     {
       "title": "US MILITARY STRIKES ON CUBA FRACTURE WESTERN ALLIANCES",
       "normalizedTokens": [
@@ -7404,30 +7434,6 @@
         "residents"
       ],
       "date": "2026-12-07T05:17:01.982Z"
-    },
-    {
-      "title": "UPDATE: US MILITARY KILLS TWO IN CARIBBEAN BOAT STRIKE",
-      "normalizedTokens": [
-        "update",
-        "military",
-        "kills",
-        "two",
-        "caribbean",
-        "boat",
-        "strike"
-      ],
-      "date": "2026-12-07T05:02:36.268Z"
-    },
-    {
-      "title": "US military kills 2 in Caribbean boat strike",
-      "normalizedTokens": [
-        "military",
-        "kills",
-        "caribbean",
-        "boat",
-        "strike"
-      ],
-      "date": "2026-12-07T05:02:36.266Z"
     }
   ]
 }
