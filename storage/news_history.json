@@ -535,9 +535,36 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbEh5MUhiVTQwVVFISUc0QzctaTZ0emtnWmlpYnpKZzNtcG9FZmZkZjZvX0pIdTdLUFg0UU9nMkFSNnl0RktwcjVGOVZkLS1GM1QySUgtSnExcjRfRi1TbjVjekNXeWVwXzBhY2hQNThOZHFZM2ZoN1hJRHAzQ0t5Um5FMHpGZ3I3Y1lGaU5tS3lFVlB0bUZ5TG5FNl9QZGNW?oc=5",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
-    "https://news.google.com/rss/articles/CBMilwFBVV95cUxObG1fb1VWNnlOLS1PNktCQ1FtbGdZbEpLcjZ0RjV5WXlBYmZuNG5YU0xaMk5zZFk1TGVqRFRjc0ViMjlNRnQ5aWNVcWRoUnQzY3hjLXhpSXBZVUIyNThLcFBwNlc2TVdHUTh5WUd6X3BRMXdtUGVGMEx1OEh5eWc1RF9BQjVZaDZ4WlVEYVVLVkkzcjlLZ1NR?oc=5"
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxObG1fb1VWNnlOLS1PNktCQ1FtbGdZbEpLcjZ0RjV5WXlBYmZuNG5YU0xaMk5zZFk1TGVqRFRjc0ViMjlNRnQ5aWNVcWRoUnQzY3hjLXhpSXBZVUIyNThLcFBwNlc2TVdHUTh5WUd6X3BRMXdtUGVGMEx1OEh5eWc1RF9BQjVZaDZ4WlVEYVVLVkkzcjlLZ1NR?oc=5",
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "SINGAPORE PROSECUTORS CHARGE MEGASPEED OVER NVIDIA CHIPS",
+      "normalizedTokens": [
+        "singapore",
+        "prosecutors",
+        "charge",
+        "megaspeed",
+        "nvidia",
+        "chips"
+      ],
+      "date": "2026-12-29T01:11:06.813Z"
+    },
+    {
+      "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+      "normalizedTokens": [
+        "singapore",
+        "prosecutors",
+        "charge",
+        "megaspeed",
+        "case",
+        "linked",
+        "nvidia",
+        "chips"
+      ],
+      "date": "2026-12-29T01:11:06.812Z"
+    },
     {
       "title": "RUSSIAN BATTLEFIELD ADVANCES STALL INTO EXHAUSTING WAR OF ATTRITION",
       "normalizedTokens": [
@@ -7384,37 +7411,6 @@
         "boost"
       ],
       "date": "2026-12-06T12:19:23.603Z"
-    },
-    {
-      "title": "TRUMP NAMES MIKE WALTZ AS WHITE HOUSE PRESS SECRETARY",
-      "normalizedTokens": [
-        "trump",
-        "names",
-        "mike",
-        "waltz",
-        "white",
-        "house",
-        "press",
-        "secretary"
-      ],
-      "date": "2026-12-06T11:10:25.760Z"
-    },
-    {
-      "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
-      "normalizedTokens": [
-        "trump",
-        "picks",
-        "ambassador",
-        "mike",
-        "waltz",
-        "added",
-        "journalist",
-        "signal",
-        "chat",
-        "press",
-        "secretary"
-      ],
-      "date": "2026-12-06T11:10:25.759Z"
     }
   ]
 }
