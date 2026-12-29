@@ -536,9 +536,39 @@
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxObG1fb1VWNnlOLS1PNktCQ1FtbGdZbEpLcjZ0RjV5WXlBYmZuNG5YU0xaMk5zZFk1TGVqRFRjc0ViMjlNRnQ5aWNVcWRoUnQzY3hjLXhpSXBZVUIyNThLcFBwNlc2TVdHUTh5WUd6X3BRMXdtUGVGMEx1OEh5eWc1RF9BQjVZaDZ4WlVEYVVLVkkzcjlLZ1NR?oc=5",
-    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5"
+    "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
+    "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html"
   ],
   "processedSignatures": [
+    {
+      "title": "DUBAI CRYPTO HUB WEATHERS GULF WAR DESPITE LIQUIDITY STRAINS",
+      "normalizedTokens": [
+        "dubai",
+        "crypto",
+        "hub",
+        "weathers",
+        "gulf",
+        "war",
+        "despite",
+        "liquidity",
+        "strains"
+      ],
+      "date": "2026-12-29T02:08:49.292Z"
+    },
+    {
+      "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+      "normalizedTokens": [
+        "iran",
+        "war",
+        "tested",
+        "crypto",
+        "here",
+        "dubai",
+        "bitcoin",
+        "fared"
+      ],
+      "date": "2026-12-29T02:08:49.289Z"
+    },
     {
       "title": "SINGAPORE PROSECUTORS CHARGE MEGASPEED OVER NVIDIA CHIPS",
       "normalizedTokens": [
@@ -7385,32 +7415,6 @@
         "strike"
       ],
       "date": "2026-12-06T23:04:35.314Z"
-    },
-    {
-      "title": "US DEFENSE CHIEF PUSHES MASSIVE PENTAGON BUDGET EXPANSION",
-      "normalizedTokens": [
-        "defense",
-        "chief",
-        "pushes",
-        "massive",
-        "pentagon",
-        "budget",
-        "expansion"
-      ],
-      "date": "2026-12-06T12:19:23.605Z"
-    },
-    {
-      "title": "US defense chief presses for massive Pentagon spending boost",
-      "normalizedTokens": [
-        "defense",
-        "chief",
-        "presses",
-        "massive",
-        "pentagon",
-        "spending",
-        "boost"
-      ],
-      "date": "2026-12-06T12:19:23.603Z"
     }
   ]
 }
