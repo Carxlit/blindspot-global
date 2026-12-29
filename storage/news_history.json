@@ -537,9 +537,38 @@
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxObG1fb1VWNnlOLS1PNktCQ1FtbGdZbEpLcjZ0RjV5WXlBYmZuNG5YU0xaMk5zZFk1TGVqRFRjc0ViMjlNRnQ5aWNVcWRoUnQzY3hjLXhpSXBZVUIyNThLcFBwNlc2TVdHUTh5WUd6X3BRMXdtUGVGMEx1OEh5eWc1RF9BQjVZaDZ4WlVEYVVLVkkzcjlLZ1NR?oc=5",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
-    "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html"
+    "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSXVUNXNncHN3TVFaSUo2MWFzM0ZfT0RqbDVjaWRVVDUzTURGQ3o4R0dtV3B1RktOV01UQWxzLWx4MVQ2eERoT24yUnRCdktQaDhXX3B2ZnFscXFlRWNRck5oQVhNS3dRX3o5bElMcTk0VE9qSVNzZDFBSDAzbzlQUElyOHdzaE95MUlnRjRFQ05SeDhMTUNLUzZYMmlONGJTU01IcWhMUGpNWGZaaG44YUFmN0tCbzdvWlZ0aTdhaGNpVmFZekE?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "CUBA REJECTS US STRIKE JUSTIFICATION AND DECLARES MILITARY READINESS",
+      "normalizedTokens": [
+        "cuba",
+        "rejects",
+        "strike",
+        "justification",
+        "declares",
+        "military",
+        "readiness"
+      ],
+      "date": "2026-12-29T03:00:38.112Z"
+    },
+    {
+      "title": "Cuba's Diaz-Canel rejects US justification for strike, says military ready to respond",
+      "normalizedTokens": [
+        "cuba",
+        "diaz",
+        "canel",
+        "rejects",
+        "justification",
+        "strike",
+        "military",
+        "ready",
+        "respond"
+      ],
+      "date": "2026-12-29T03:00:38.109Z"
+    },
     {
       "title": "DUBAI CRYPTO HUB WEATHERS GULF WAR DESPITE LIQUIDITY STRAINS",
       "normalizedTokens": [
@@ -7389,32 +7418,6 @@
         "they"
       ],
       "date": "2026-12-07T00:10:25.268Z"
-    },
-    {
-      "title": "ISRAEL TARGETS TOP HAMAS COMMANDER IN GAZA STRIKE",
-      "normalizedTokens": [
-        "israel",
-        "targets",
-        "top",
-        "hamas",
-        "commander",
-        "gaza",
-        "strike"
-      ],
-      "date": "2026-12-06T23:04:35.318Z"
-    },
-    {
-      "title": "Israel says it killed a top Hamas militant in Gaza strike",
-      "normalizedTokens": [
-        "israel",
-        "killed",
-        "top",
-        "hamas",
-        "militant",
-        "gaza",
-        "strike"
-      ],
-      "date": "2026-12-06T23:04:35.314Z"
     }
   ]
 }

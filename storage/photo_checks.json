@@ -1,9 +1,4 @@
 {
-  "7b30a736d0fc79ac:255c8wn7x": {
-    "relevant": true,
-    "reason": "The image clearly depicts Qatari Emir Sheikh Tamim and Turkish President Erdogan, the two leaders involved in the agreement mentioned in the headline, shaking hands.",
-    "at": "2026-11-14T11:16:32.720Z"
-  },
   "c08b67914a11de8b:j4fo0d5pd": {
     "relevant": false,
     "reason": "The image shows an ON AIR sign and a monitor in a hallway, not the House chamber or Pete Hegseth, making it too abstract and disconnected from the specific political story.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image clearly shows the iconic skyline of Dubai, which is the main location featured in the headline.",
     "at": "2026-12-29T02:08:45.054Z"
+  },
+  "aa5239e2685b3af0:pjipkq30v": {
+    "relevant": true,
+    "reason": "The image clearly shows Cuban President Miguel Díaz-Canel holding a white flower during a public gathering, directly illustrating the central subject of the news story regarding Cu",
+    "at": "2026-12-29T03:00:35.862Z"
   }
 }
