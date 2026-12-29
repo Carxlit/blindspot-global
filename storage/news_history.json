@@ -543,9 +543,40 @@
     "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzlIQ3k4TThaZ1Y0dnhGX0dnNmJTT1hrTXliRWtfRndxY0pWeGZ2M004WkZ5ODhZT2ViNmh3MHJRcXpwZ2N6Qk9XTnhENEpUa3FrcGtqRTBNSnRKRlczcnBfaXZJMVNaTUxLZkZwbV94NHdMakpuTmJKd0FXT1lUSXZRRGlzWUh3NnRJVk1jbmozZDBPYXc?oc=5",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFvV2d2dy1JbDQ2blNscnI2eDJROTJYbE41dGhRdFdGSkp0OWxUa3ZrQnRub0NSQUotalVwTGx6TVo2T1h4UTFGNWVBTVpDWHcwd0NKeHl3QWdBY2lVazJyTFhieWdkZkl5TndNdkZCem1jaDNUZDNsa05vcGVodGFRLTBkZ2xkMVN4dEo1V052eTg?oc=5",
-    "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss"
+    "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
+    "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "UPDATE: BOMB CYCLONE FAILS PREDICTIVE MODELS EXPOSING INFRASTRUCTURE GRID",
+      "normalizedTokens": [
+        "update",
+        "bomb",
+        "cyclone",
+        "fails",
+        "predictive",
+        "models",
+        "exposing",
+        "infrastructure",
+        "grid"
+      ],
+      "date": "2026-12-29T23:05:28.608Z"
+    },
+    {
+      "title": "Four dead after storms in US northeast as West Coast braces for more severe weather",
+      "normalizedTokens": [
+        "four",
+        "dead",
+        "storms",
+        "northeast",
+        "west",
+        "coast",
+        "braces",
+        "severe",
+        "weather"
+      ],
+      "date": "2026-12-29T23:05:28.606Z"
+    },
     {
       "title": "EAST COAST NOR EASTER EXPOSES CRITICAL INFRASTRUCTURE FRAGILITY",
       "normalizedTokens": [
@@ -7409,34 +7440,6 @@
         "approval"
       ],
       "date": "2026-12-07T11:23:24.838Z"
-    },
-    {
-      "title": "WOOLWORTHS DATA BREACH EXPOSES MILLIONS OF AUSTRALIAN CONSUMERS",
-      "normalizedTokens": [
-        "woolworths",
-        "data",
-        "breach",
-        "exposes",
-        "millions",
-        "australian",
-        "consumers"
-      ],
-      "date": "2026-12-07T05:48:45.818Z"
-    },
-    {
-      "title": "Australia's Woolworths says customer data sample published online after cyber attack",
-      "normalizedTokens": [
-        "australia",
-        "woolworths",
-        "customer",
-        "data",
-        "sample",
-        "published",
-        "online",
-        "cyber",
-        "attack"
-      ],
-      "date": "2026-12-07T05:48:45.816Z"
     }
   ]
 }
