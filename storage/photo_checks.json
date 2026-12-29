@@ -1,9 +1,4 @@
 {
-  "8a83557084a5d7d3:ho8lqwk1f": {
-    "relevant": true,
-    "reason": "The graphic explicitly features the AP Elections branding, a map of California, and text for live race calls, directly illustrating AP's election monitoring in California.",
-    "at": "2026-11-14T12:49:17.120Z"
-  },
   "12017f810e06a0f4:47n9nodq8": {
     "relevant": true,
     "reason": "The image shows a large cargo ship loaded with international shipping containers, effectively illustrating global trade and tariffs.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows heavily damaged buildings and people in Gaza, directly illustrating the ongoing military operations and casualties mentioned in the headline and context.",
     "at": "2026-12-29T05:02:32.967Z"
+  },
+  "0ddf0d8e7fa06b60:f5ia68va6": {
+    "relevant": true,
+    "reason": "The image shows a commercial airliner taking off near an airport control tower, directly representing commercial flight operations and airspace disruptions.",
+    "at": "2026-12-29T05:22:43.256Z"
   }
 }

@@ -540,9 +540,36 @@
     "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSXVUNXNncHN3TVFaSUo2MWFzM0ZfT0RqbDVjaWRVVDUzTURGQ3o4R0dtV3B1RktOV01UQWxzLWx4MVQ2eERoT24yUnRCdktQaDhXX3B2ZnFscXFlRWNRck5oQVhNS3dRX3o5bElMcTk0VE9qSVNzZDFBSDAzbzlQUElyOHdzaE95MUlnRjRFQ05SeDhMTUNLUzZYMmlONGJTU01IcWhMUGpNWGZaaG44YUFmN0tCbzdvWlZ0aTdhaGNpVmFZekE?oc=5",
     "https://www.thehindu.com/news/international/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/article71867329.ece",
-    "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says"
+    "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzlIQ3k4TThaZ1Y0dnhGX0dnNmJTT1hrTXliRWtfRndxY0pWeGZ2M004WkZ5ODhZT2ViNmh3MHJRcXpwZ2N6Qk9XTnhENEpUa3FrcGtqRTBNSnRKRlczcnBfaXZJMVNaTUxLZkZwbV94NHdMakpuTmJKd0FXT1lUSXZRRGlzWUh3NnRJVk1jbmozZDBPYXc?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "US STRIKE ON CUBA TRIGGERS AIRSPACE DISRUPTIONS ACROSS AMERICAS",
+      "normalizedTokens": [
+        "strike",
+        "cuba",
+        "triggers",
+        "airspace",
+        "disruptions",
+        "across",
+        "americas"
+      ],
+      "date": "2026-12-29T05:22:46.097Z"
+    },
+    {
+      "title": "Flight disruptions ripple across the Americas after US attack on Cuba",
+      "normalizedTokens": [
+        "flight",
+        "disruptions",
+        "ripple",
+        "across",
+        "americas",
+        "attack",
+        "cuba"
+      ],
+      "date": "2026-12-29T05:22:46.094Z"
+    },
     {
       "title": "PALESTINIAN DEATH TOLL REACHES 75,000 AMID ONGOING GAZA OPERATIONS",
       "normalizedTokens": [
@@ -7402,31 +7429,6 @@
         "china"
       ],
       "date": "2026-12-07T03:21:43.986Z"
-    },
-    {
-      "title": "ISRAELI OPPOSITION LEADER EISENKOT CLAIMS NEW GOVERNMENT FORMED",
-      "normalizedTokens": [
-        "israeli",
-        "opposition",
-        "leader",
-        "eisenkot",
-        "claims",
-        "government",
-        "formed"
-      ],
-      "date": "2026-12-07T02:16:54.641Z"
-    },
-    {
-      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
-      "normalizedTokens": [
-        "israel",
-        "eisenkot",
-        "formed",
-        "government",
-        "parliament",
-        "approval"
-      ],
-      "date": "2026-12-07T02:16:54.638Z"
     }
   ]
 }
