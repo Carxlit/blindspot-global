@@ -534,9 +534,37 @@
     "https://www.france24.com/es/video/20261228-intensa-nevada-en-la-cachemira-india-deja-muertos-desaparecidos-y-zonas-sin-electricidad",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbEh5MUhiVTQwVVFISUc0QzctaTZ0emtnWmlpYnpKZzNtcG9FZmZkZjZvX0pIdTdLUFg0UU9nMkFSNnl0RktwcjVGOVZkLS1GM1QySUgtSnExcjRfRi1TbjVjekNXeWVwXzBhY2hQNThOZHFZM2ZoN1hJRHAzQ0t5Um5FMHpGZ3I3Y1lGaU5tS3lFVlB0bUZ5TG5FNl9QZGNW?oc=5",
     "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5"
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
+    "https://news.google.com/rss/articles/CBMilwFBVV95cUxObG1fb1VWNnlOLS1PNktCQ1FtbGdZbEpLcjZ0RjV5WXlBYmZuNG5YU0xaMk5zZFk1TGVqRFRjc0ViMjlNRnQ5aWNVcWRoUnQzY3hjLXhpSXBZVUIyNThLcFBwNlc2TVdHUTh5WUd6X3BRMXdtUGVGMEx1OEh5eWc1RF9BQjVZaDZ4WlVEYVVLVkkzcjlLZ1NR?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "RUSSIAN BATTLEFIELD ADVANCES STALL INTO EXHAUSTING WAR OF ATTRITION",
+      "normalizedTokens": [
+        "russian",
+        "battlefield",
+        "advances",
+        "stall",
+        "exhausting",
+        "war",
+        "attrition"
+      ],
+      "date": "2026-12-29T00:03:58.276Z"
+    },
+    {
+      "title": "Analysis: The year Russia's war hit a dead end on the battlefield",
+      "normalizedTokens": [
+        "analysis",
+        "year",
+        "russia",
+        "war",
+        "hit",
+        "dead",
+        "end",
+        "battlefield"
+      ],
+      "date": "2026-12-29T00:03:58.274Z"
+    },
     {
       "title": "WALL STREET FALLS AS US CUBA STRIKES SHAKE GLOBAL MARKETS",
       "normalizedTokens": [
@@ -7387,33 +7415,6 @@
         "secretary"
       ],
       "date": "2026-12-06T11:10:25.759Z"
-    },
-    {
-      "title": "UK INTELLIGENCE ESTIMATES RUSSIAN CASUALTIES EXCEED 600,000 DEAD",
-      "normalizedTokens": [
-        "intelligence",
-        "estimates",
-        "russian",
-        "casualties",
-        "exceed",
-        "600",
-        "000",
-        "dead"
-      ],
-      "date": "2026-12-06T05:47:06.817Z"
-    },
-    {
-      "title": "Más de 600.000 militares rusos han muerto en Ucrania",
-      "normalizedTokens": [
-        "600",
-        "000",
-        "militares",
-        "rusos",
-        "han",
-        "muerto",
-        "ucrania"
-      ],
-      "date": "2026-12-06T05:47:06.815Z"
     }
   ]
 }
