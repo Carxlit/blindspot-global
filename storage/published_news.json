@@ -1,5 +1,115 @@
 [
   {
+    "id": "6197po5yc",
+    "originalUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
+    "originalTitle": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+    "sourceName": "Reuters",
+    "category": "TECHNOLOGY & AI",
+    "urgencyScore": 84,
+    "headline": "SINGAPORE PROSECUTORS CHARGE MEGASPEED OVER NVIDIA CHIPS",
+    "subHeadline": "Singaporean authorities have filed formal charges against Megaspeed in a high-stakes legal case involving restricted high-performance hardware.",
+    "blindSpotAngle": "While mainstream headlines focus on the corporate liability of a single trading entity, the real narrative lies in how secondary maritime logistics hubs in Southeast Asia continue to serve as vital transit vectors for restricted semiconductor technology moving toward sanctioned markets. These legal actions often obscure the broader, systemic failure of export control regimes to monitor intermediate warehousing.",
+    "facebookPost": "Singapore prosecutors have formally charged Megaspeed in a high-profile case linked directly to restricted Nvidia semiconductor hardware, specifically involving 576 Nvidia H800 servers. While official reports frame this as an isolated corporate compliance failure, it underscores the persistent vulnerability of Southeast Asian trade corridors acting as transit points for sensitive technology.\n\nHow effectively can enforcement agencies police semiconductor routing when intermediate logistics nodes operate across multiple jurisdictions with conflicting regulatory incentives?\n\nSource: Reuters\n\n#Technology #Semiconductors #Blindspot",
+    "telegramPost": "<b>SINGAPORE PROSECUTORS CHARGE MEGASPEED OVER NVIDIA CHIPS</b>\n\n• <b>What happened:</b> Singaporean prosecutors have filed criminal charges against Megaspeed in a case directly involving 576 restricted Nvidia H800 servers.\n• <b>Why it matters:</b> It highlights the ongoing leakage of high-performance artificial intelligence hardware through secondary trade hubs in Southeast Asia, testing the limits of global export controls.\n• <b>What is next:</b> Expect increased regulatory scrutiny on transshipment intermediaries and heightened pressure on regional authorities to audit semiconductor supply chains.",
+    "linkedInPost": "The filing of criminal charges against Megaspeed in Singapore over 576 restricted Nvidia H800 servers marks a significant escalation in the enforcement of semiconductor export controls. Beyond the immediate legal fallout for the firm involved, this case exposes the fragility of supply chain transparency across Southeast Asian logistics corridors. Enterprises relying on hardware intermediaries must reassess their third-party risk exposure as regulatory frameworks tighten around dual-use technology.\n\nSource: Reuters\n\n#Technology #GlobalEconomy #Blindspot",
+    "blueskyPost": "Singapore charges Megaspeed over 576 restricted Nvidia H800 servers, exposing vulnerabilities in Southeast Asian semiconductor logistics hubs. #Blindspot #Technology",
+    "copies": {
+      "facebook": "Singapore prosecutors have formally charged Megaspeed in a high-profile case linked directly to restricted Nvidia semiconductor hardware, specifically involving 576 Nvidia H800 servers. While official reports frame this as an isolated corporate compliance failure, it underscores the persistent vulnerability of Southeast Asian trade corridors acting as transit points for sensitive technology.\n\nHow effectively can enforcement agencies police semiconductor routing when intermediate logistics nodes operate across multiple jurisdictions with conflicting regulatory incentives? #Technology #Semiconductors #Blindspot",
+      "telegram": "<b>SINGAPORE PROSECUTORS CHARGE MEGASPEED OVER NVIDIA CHIPS</b>\n\n• <b>What happened:</b> Singaporean prosecutors have filed criminal charges against Megaspeed in a case directly involving 576 restricted Nvidia H800 servers.\n• <b>Why it matters:</b> It highlights the ongoing leakage of high-performance artificial intelligence hardware through secondary trade hubs in Southeast Asia, testing the limits of global export controls.\n• <b>What is next:</b> Expect increased regulatory scrutiny on transshipment intermediaries and heightened pressure on regional authorities to audit semiconductor supply chains.",
+      "bluesky": "Singapore charges Megaspeed over 576 restricted Nvidia H800 servers, exposing vulnerabilities in Southeast Asian semiconductor logistics hubs. #Blindspot #Technology",
+      "linkedIn": "The filing of criminal charges against Megaspeed in Singapore over 576 restricted Nvidia H800 servers marks a significant escalation in the enforcement of semiconductor export controls. Beyond the immediate legal fallout for the firm involved, this case exposes the fragility of supply chain transparency across Southeast Asian logistics corridors. Enterprises relying on hardware intermediaries must reassess their third-party risk exposure as regulatory frameworks tighten around dual-use technology. #Technology #GlobalEconomy #Blindspot"
+    },
+    "article": {
+      "slug": "singapore-charges-megaspeed-legal-case-tied-2rj4",
+      "title": "Singapore charges Megaspeed in legal case tied to restricted Nvidia servers",
+      "dek": "Singaporean prosecutors have brought formal charges against Megaspeed in a case centered on 576 restricted Nvidia H800 servers. The enforcement action exposes ongoing vulnerabilities in secondary logistics hubs used to route advanced artificial intelligence hardware.",
+      "keyFacts": [
+        "Singapore prosecutors charged the firm Megaspeed.",
+        "The case is directly linked to Nvidia chips.",
+        "The legal action involves 576 Nvidia H800 servers."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to reports from Reuters and Meteora Web, Singaporean prosecutors have formally charged the entity known as Megaspeed in connection with a legal case involving restricted Nvidia semiconductor technology. The proceedings focus specifically on the handling and deployment of 576 Nvidia H800 servers.",
+            "The charges mark a rare public enforcement action within a major Asian financial and logistics hub, bringing the clandestine movement of advanced computing hardware into formal legal scrutiny."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The semiconductor industry has faced intense geopolitical friction following the implementation of strict export controls by Western governments designed to limit the flow of advanced artificial intelligence hardware to restricted jurisdictions.",
+            "Because direct export routes are tightly monitored, secondary trading hubs and transshipment centers in Southeast Asia have frequently emerged as critical pressure points in global technology supply chains, offering pathways for grey-market rerouting."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While public attention centers on the corporate culpability of Megaspeed, mainstream coverage frequently overlooks the systemic inability of current export control architectures to track hardware once it clears initial customs checkpoints.",
+            "The involvement of 576 high-end servers points to sophisticated procurement networks that rely on localized shell companies and fragmented jurisdictions to obscure the ultimate end-user of dual-use hardware."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Regulatory compliance firms and specialized trade auditing entities stand to gain as regional authorities demand tighter visibility over technology shipments. Conversely, regional logistics intermediaries operating in secondary trade hubs face heightened compliance costs and severe legal exposure.",
+            "Hardware manufacturers also face the persistent challenge of policing secondary markets where enforcement remains unevenly distributed across international borders."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Observers should monitor subsequent legal hearings in Singapore to determine whether additional entities or individuals are implicated in the supply chain network behind the shipments.",
+            "Further regulatory announcements from regional trade authorities will indicate whether Singapore intends to implement broader audits on high-performance technology passing through its ports."
+          ]
+        }
+      ],
+      "tags": [
+        "Technology",
+        "Semiconductors",
+        "Singapore",
+        "Supply Chain",
+        "Geopolitics"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5"
+        },
+        {
+          "name": "Meteora Web",
+          "title": "Megaspeed accused in Singapore over 576 Nvidia H800 servers",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYTJJMHpZTGh6WXNwSDhkSGttVnIzWFBJZnhKdE9wSWVMdWZDbmtlSElXck54NmVCVUdOelBiN2dwT3FsZkVRaGdqd2JRaVYwZ01WdkVSWTgzVXJRakVJT3NraFZ1aWVpSU5GRzd4ckZIaXJxRWRTUmlfc3ZJSVRtOC03QVkyT0dzY0w1R3d2andpaExz?oc=5"
+        }
+      ],
+      "wordCount": 333
+    },
+    "videoScript": {
+      "hook": "Singapore prosecutors just hit Megaspeed with criminal charges over restricted technology.",
+      "beats": [
+        "The legal case centers on 576 Nvidia H800 servers moving through regional trade hubs.",
+        "Mainstream reports frame this as a simple corporate compliance failure.",
+        "What nobody is talking about is how easily advanced artificial intelligence hardware bypasses export controls through secondary logistics networks."
+      ],
+      "close": "Read the full analysis at the link in our bio."
+    },
+    "sourceVideo": {
+      "provider": "youtube",
+      "id": "qXVpwVN8Th8",
+      "title": "Singapore charges Megaspeed in Nvidia chip case",
+      "channel": "NBC News"
+    },
+    "status": "published",
+    "createdAt": "2026-12-29T01:11:04.934Z",
+    "cardImageUrl": "/news-cards/news-6197po5yc-1798506664934.jpg",
+    "reelCoverUrl": "/news-cards/news-6197po5yc-1798506665546-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-6197po5yc-1798506666101-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/singapore-charges-megaspeed-legal-case-tied-2rj4/",
+    "publishedAt": "2026-12-29T02:56:38.123Z"
+  },
+  {
     "id": "l873c8nme",
     "originalUrl": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObG1fb1VWNnlOLS1PNktCQ1FtbGdZbEpLcjZ0RjV5WXlBYmZuNG5YU0xaMk5zZFk1TGVqRFRjc0ViMjlNRnQ5aWNVcWRoUnQzY3hjLXhpSXBZVUIyNThLcFBwNlc2TVdHUTh5WUd6X3BRMXdtUGVGMEx1OEh5eWc1RF9BQjVZaDZ4WlVEYVVLVkkzcjlLZ1NR?oc=5",
     "originalTitle": "Analysis: The year Russia's war hit a dead end on the battlefield",
@@ -24222,133 +24332,5 @@
     "instagramCardUrl": "/news-cards/news-gplubr7qe-1796692104463-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/bbc-investigation-exposes-severe-ai-safety-sisa/",
     "publishedAt": "2026-12-08T03:05:24.890Z"
-  },
-  {
-    "id": "jzh77u7xk",
-    "originalUrl": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5",
-    "originalTitle": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
-    "sourceName": "Reuters",
-    "category": "SECURITY & DEFENSE",
-    "urgencyScore": 84,
-    "headline": "US F-16 DOWNED BY FRIENDLY FIRE NEAR STRAIT OF HORMUZ",
-    "subHeadline": "U.S. Central Command confirmed that an American F-16 fighter jet operating near the Strait of Hormuz was brought down due to incorrect targeting by another U.S. military aircraft.",
-    "blindSpotAngle": "While military authorities frame the incident as an operational error during routine patrols, the downing highlights critical tactical friction within congested airspace near Iranian territory. The failure of identification friend-or-foe systems during high-readiness deployments reveals structural command-and-control vulnerabilities that adversaries could exploit through saturation tactics or electronic warfare.",
-    "facebookPost": "U.S. Central Command has confirmed that an American F-16 fighter jet operating near the Strait of Hormuz was brought down by friendly fire. According to military statements, another U.S. aircraft mistakenly targeted and shot down the fighter jet during operations adjacent to Iranian airspace.\n\nWhile defense officials characterize the downing as an isolated operational error, the incident exposes severe tactical strain in one of the world's most congested military corridors. Maintaining continuous high-tempo combat patrols near foreign air defenses has placed immense stress on automated target recognition systems, revealing how fast-paced operational environments can trigger catastrophic misidentifications without adversary intervention.\n\nAs forward-deployed assets crowd critical maritime choke points, does hyper-readiness inadvertently generate greater operational risk than the external threats it seeks to counter?\n\nSource: Reuters\n\n#SecurityDefense #StraitOfHormuz #Blindspot",
-    "telegramPost": "<b>US F-16 DOWNED BY FRIENDLY FIRE NEAR STRAIT OF HORMUZ</b>\n\n• <b>What happened:</b> U.S. Central Command confirmed an American F-16 fighter jet was downed near the Strait of Hormuz after being mistakenly targeted by another U.S. aircraft.\n• <b>Why it matters:</b> The incident highlights severe operational friction and tactical miscommunication within congested airspace near Iran, demonstrating that high-tempo deterrence carries significant risk of self-inflicted losses.\n• <b>What is next:</b> CENTCOM has initiated a flight safety investigation to review target identification procedures and joint data link protocols across the Persian Gulf theater.",
-    "linkedInPost": "The accidental downing of a U.S. F-16 fighter jet by another American aircraft near the Strait of Hormuz represents a critical failure in airspace management and target verification. U.S. Central Command confirmed the friendly fire incident resulted from incorrect targeting during high-density operations adjacent to Iranian territory.\n\nFor defense analysts and risk evaluators, this event underscores the operational fragility of forward maritime containment strategies. When multi-role combat aircraft operate under elevated readiness states in narrow maritime choke points, sensor integration networks face extreme operational pressure. The strategic impact extends beyond the immediate loss of hardware; it forces a recalculation of tactical response latency and exposes data-sharing vulnerabilities in contested sectors.\n\nHow will military planners balance rapid intercept capability with stringent target verification protocols in high-risk zones?\n\nSource: Reuters\n\n#DefenseAnalysis #Geopolitics #Blindspot",
-    "blueskyPost": "A US F-16 was downed near the Strait of Hormuz by another American jet due to incorrect targeting. High-tempo Gulf operations are exposing lethal command-and-control limits. #Blindspot #SecurityDefense",
-    "copies": {
-      "facebook": "U.S. Central Command has confirmed that an American F-16 fighter jet operating near the Strait of Hormuz was brought down by friendly fire. According to military statements, another U.S. aircraft mistakenly targeted and shot down the fighter jet during operations adjacent to Iranian airspace.\n\nWhile defense officials characterize the downing as an isolated operational error, the incident exposes severe tactical strain in one of the world's most congested military corridors. Maintaining continuous high-tempo combat patrols near foreign air defenses has placed immense stress on automated target recognition systems, revealing how fast-paced operational environments can trigger catastrophic misidentifications without adversary intervention.\n\nAs forward-deployed assets crowd critical maritime choke points, does hyper-readiness inadvertently generate greater operational risk than the external threats it seeks to counter?\n\n#SecurityDefense #StraitOfHormuz #Blindspot",
-      "telegram": "<b>US F-16 DOWNED BY FRIENDLY FIRE NEAR STRAIT OF HORMUZ</b>\n\n• <b>What happened:</b> U.S. Central Command confirmed an American F-16 fighter jet was downed near the Strait of Hormuz after being mistakenly targeted by another U.S. aircraft.\n• <b>Why it matters:</b> The incident highlights severe operational friction and tactical miscommunication within congested airspace near Iran, demonstrating that high-tempo deterrence carries significant risk of self-inflicted losses.\n• <b>What is next:</b> CENTCOM has initiated a flight safety investigation to review target identification procedures and joint data link protocols across the Persian Gulf theater.",
-      "bluesky": "A US F-16 was downed near the Strait of Hormuz by another American jet due to incorrect targeting. High-tempo Gulf operations are exposing lethal command-and-control limits. #Blindspot #SecurityDefense",
-      "linkedIn": "The accidental downing of a U.S. F-16 fighter jet by another American aircraft near the Strait of Hormuz represents a critical failure in airspace management and target verification. U.S. Central Command confirmed the friendly fire incident resulted from incorrect targeting during high-density operations adjacent to Iranian territory.\n\nFor defense analysts and risk evaluators, this event underscores the operational fragility of forward maritime containment strategies. When multi-role combat aircraft operate under elevated readiness states in narrow maritime choke points, sensor integration networks face extreme operational pressure. The strategic impact extends beyond the immediate loss of hardware; it forces a recalculation of tactical response latency and exposes data-sharing vulnerabilities in contested sectors.\n\nHow will military planners balance rapid intercept capability with stringent target verification protocols in high-risk zones?\n\n#DefenseAnalysis #Geopolitics #Blindspot"
-    },
-    "article": {
-      "slug": "friendly-fire-downs-u-s-f-16-k1qz",
-      "title": "Friendly Fire Downs U.S. F-16 Fighter Jet Near Strait of Hormuz",
-      "dek": "An American fighter jet was brought down by another U.S. aircraft near Iranian airspace, according to defense officials. The incident highlights critical command-and-control vulnerabilities within congested maritime corridors.",
-      "keyFacts": [
-        "U.S. Central Command confirmed an American F-16 fighter jet was brought down near the Strait of Hormuz.",
-        "The aircraft was downed due to incorrect targeting by another U.S. military aircraft.",
-        "The friendly fire incident occurred in high-density airspace adjacent to Iranian territory.",
-        "Military authorities have launched an investigation into the misidentification error."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "U.S. Central Command confirmed that an American F-16 fighter jet was brought down near the Strait of Hormuz following an engagement with another U.S. military aircraft. According to official statements reported by Reuters, BBC, and DW, the incident was caused by incorrect targeting by friendly forces during operations near the Persian Gulf.",
-            "Military authorities stated that the downing was strictly the result of a friendly fire error rather than hostile action by regional forces. A military inquiry has been opened to evaluate the technical failures and human factors that led to the misidentification."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "The Strait of Hormuz remains one of the world's most heavily monitored strategic choke points, accommodating vital commercial shipping alongside heavy military deployments. U.S. forces conduct routine combat air patrols throughout the corridor to maintain regional maritime security and counter potential threat vectors.",
-            "Operating in close proximity to foreign air defense radars requires aircrews to operate under heightened readiness postures. In such high-stress environments, modern combat aircraft rely on automated target recognition, tactical data links, and identification friend-or-foe systems to manage congested airspace."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "While official reports focus on individual operational errors, the incident reveals broader structural stress within joint air operations maintaining continuous alert status. In dense sensor environments with tight decision windows, automated tracking networks can experience data corruption or target ambiguity, creating tactical blind spots.",
-            "The loss of an advanced fighter jet to friendly fire demonstrates that prolonged high-tempo deterrence strategies can induce self-inflicted friction. If target identification protocols fail during standard containment patrols, their robustness under actual saturation attacks remains an unaddressed risk for military planners."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "Regional adversaries gain valuable operational insights into the tactical friction points and target-verification limits of forward-deployed U.S. forces without engaging in direct conflict.",
-            "U.S. Central Command faces immediate operational constraints, as procedural reviews and added verification checks may slow tactical response times during future intercepts in the Gulf."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "Subsequent updates will depend on the findings of the CENTCOM investigation, particularly whether the misidentification stemmed from pilot error, sensor malfunction, or tactical data network latency. Analysts will monitor whether updated rules of engagement are implemented for air operations across the Persian Gulf."
-          ]
-        }
-      ],
-      "tags": [
-        "Security & Defense",
-        "US Military",
-        "Strait of Hormuz",
-        "Persian Gulf",
-        "CENTCOM",
-        "Aviation"
-      ],
-      "sources": [
-        {
-          "name": "Reuters",
-          "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVzVVcGFqTmltRmM3UnN1eEZyYVhLUlRaLVUtamtsNWJ5SGFPZjk0NlZwdG1YWDJ5WEdNZXJtLW9zX3c5NjBQMFc3bHpIbWhjQU9IeUF0dnZHN1BYN1FEekU3RGJIdzJZQkVMQVctMWdPTVM1MDBvSFpDMGJDVXo2YzQ0WTExdmtvQVlQQ3Y0TTVLcU15ODBmLXY2WlRURGMwc05oa2plT2tqMlJtdHAzS3FOUVlROW5vMlppcGxONWNBNU80OV83d1Fhc0hlenBP?oc=5"
-        },
-        {
-          "name": "アラブニュース",
-          "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQb2wzcHFYN01Jd2g4T0QwLWI0U0J2ckRVNmNBQlNWaHZITlljZzFLVk9lV211ck9XbzdTOXJxQnp0OU1uVDVuWlBSN3N6YXRBVi1ORVphbmo2R0R4WFNRRXBVV0gxTlh6NFBWWnV3WGdyTHZMeU00TFZELWYzVWRwdXM5ME95X2h5WlZ4UTN5a1dXeVlhVERPeDNaVTczU3dNVFVYdm5hc0NYTVFxdzlST0FkN2NIbmxGLUZuTEtnSzRjZnI1X2FsdjRNUmZMOHhZQnc?oc=5"
-        },
-        {
-          "name": "DW.com",
-          "title": "US F-16 jet downed near Iran was due to 'incorrect targeting' by another US aircraft, CENTCOM says",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUXIwU2w4UUk5aUNVMXgza3diUDVRVHNYbnRyWUdVNUZ4SG5YMEZHTjdIWHhuakh6d0RmWWRDTXI0c2pscWZyVngxaFRscjV0Ulc3WlQyRUNMOWlEMDItLXpCRmtqLVR4YkIzbDVhVW9qelgtLXpzV3NxSkEwQndYMFRwbWZjTWlidzNNTlFWV2xvV2RQX2Q4NTZCZnNKUdIBngFBVV95cUxNcm8wUEN3MkJUSzRTYmN3WWZRWDFtbnZ3aUxnRFh0VHRlelp0a0pHRi1MNko3U1FJTENHcGFnSVlOYXFsTktrSmduY2lEWXlhb2lKaFhsOGVTQ29ydUpEXzlyRy0tdGhYV3lPTDFUdXpHamZhSWE2Z3d1MVJwVzIzMmhvQ2ZNSjhzSVJUVXBxZjVQOHY5Y1FSbFd5N1pvUQ?oc=5"
-        },
-        {
-          "name": "BBC",
-          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWDlMeUNTNlhEMnFTRFpadTIxdDBTamdTSlUzck5UQWNJTnU1cUVReXhXdG4zR1l5c1FTS0ZiQnY5STFLSGwtdDdjUlIyRWh0a2lQS3ROX1Q4blk?oc=5"
-        },
-        {
-          "name": "WBKB11.com",
-          "title": "Another American aircraft brought down F-16",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMjl2OWotaWs2SllzM2dmal9FQnFVaUwyazdpbE40Qm15dFdFbl8wSUNka0ItLWw2ZFRTb0xGU2hHZ25aUUxBZEIzUUJXQjV1OGo1b3lmU1dseVNzY1Y4cVl5cjhGZW0yZW85ZE1IMGZOdWNpdzR3cWtxNzFBZlRiTlJrY1hCZmZxd3FPMVN0MzBRQm45XzlIQWgxaFpuOVNQRGdCVHlDWm1jQm9PUWRkejhrR2YzWHJQMVRRenNlNU5ZNlczYXVkRUlR?oc=5"
-        }
-      ],
-      "wordCount": 381
-    },
-    "videoScript": {
-      "hook": "A US fighter jet was just shot down over the Persian Gulf.",
-      "beats": [
-        "CENTCOM confirmed a US F-16 was brought down near the Strait of Hormuz.",
-        "Here is the catch: another American aircraft fired the shot due to incorrect targeting.",
-        "What nobody is talking about is how high-tempo operations are breaking target identification systems."
-      ],
-      "close": "Read the full strategic breakdown at the link in our bio."
-    },
-    "rawImageUrl": "https://assets.maestronewsroom.com/media/c4aa1a27-6688-419d-801f-352634a88afc/proxies/425be05e-ecec-4c3e-966b-64173c6fe47c.webp",
-    "sourceVideo": {
-      "provider": "youtube",
-      "id": "oBHi1-fkGLQ",
-      "title": "Pilot Rescued After U.S. F-16 Goes Down Near Strait of Hormuz",
-      "channel": "US Gazette",
-      "license": "cc-by"
-    },
-    "status": "published",
-    "createdAt": "2026-12-08T00:04:05.733Z",
-    "cardImageUrl": "/news-cards/news-jzh77u7xk-1796688245733.jpg",
-    "reelCoverUrl": "/news-cards/news-jzh77u7xk-1796688246442-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-jzh77u7xk-1796688247100-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/friendly-fire-downs-u-s-f-16-k1qz/",
-    "publishedAt": "2026-12-08T01:58:24.178Z"
   }
 ]
