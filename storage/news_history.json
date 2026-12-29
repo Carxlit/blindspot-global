@@ -541,9 +541,33 @@
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSXVUNXNncHN3TVFaSUo2MWFzM0ZfT0RqbDVjaWRVVDUzTURGQ3o4R0dtV3B1RktOV01UQWxzLWx4MVQ2eERoT24yUnRCdktQaDhXX3B2ZnFscXFlRWNRck5oQVhNS3dRX3o5bElMcTk0VE9qSVNzZDFBSDAzbzlQUElyOHdzaE95MUlnRjRFQ05SeDhMTUNLUzZYMmlONGJTU01IcWhMUGpNWGZaaG44YUFmN0tCbzdvWlZ0aTdhaGNpVmFZekE?oc=5",
     "https://www.thehindu.com/news/international/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/article71867329.ece",
     "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzlIQ3k4TThaZ1Y0dnhGX0dnNmJTT1hrTXliRWtfRndxY0pWeGZ2M004WkZ5ODhZT2ViNmh3MHJRcXpwZ2N6Qk9XTnhENEpUa3FrcGtqRTBNSnRKRlczcnBfaXZJMVNaTUxLZkZwbV94NHdMakpuTmJKd0FXT1lUSXZRRGlzWUh3NnRJVk1jbmozZDBPYXc?oc=5"
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzlIQ3k4TThaZ1Y0dnhGX0dnNmJTT1hrTXliRWtfRndxY0pWeGZ2M004WkZ5ODhZT2ViNmh3MHJRcXpwZ2N6Qk9XTnhENEpUa3FrcGtqRTBNSnRKRlczcnBfaXZJMVNaTUxLZkZwbV94NHdMakpuTmJKd0FXT1lUSXZRRGlzWUh3NnRJVk1jbmozZDBPYXc?oc=5",
+    "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFvV2d2dy1JbDQ2blNscnI2eDJROTJYbE41dGhRdFdGSkp0OWxUa3ZrQnRub0NSQUotalVwTGx6TVo2T1h4UTFGNWVBTVpDWHcwd0NKeHl3QWdBY2lVazJyTFhieWdkZkl5TndNdkZCem1jaDNUZDNsa05vcGVodGFRLTBkZ2xkMVN4dEo1V052eTg?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "US MILITARY STRIKES ON CUBA FRACTURE WESTERN ALLIANCES",
+      "normalizedTokens": [
+        "military",
+        "strikes",
+        "cuba",
+        "fracture",
+        "western",
+        "alliances"
+      ],
+      "date": "2026-12-29T05:38:28.579Z"
+    },
+    {
+      "title": "US attack on Cuba divides Washington's allies",
+      "normalizedTokens": [
+        "attack",
+        "cuba",
+        "divides",
+        "washington",
+        "allies"
+      ],
+      "date": "2026-12-29T05:38:28.576Z"
+    },
     {
       "title": "US STRIKE ON CUBA TRIGGERS AIRSPACE DISRUPTIONS ACROSS AMERICAS",
       "normalizedTokens": [
@@ -7404,31 +7428,6 @@
         "strike"
       ],
       "date": "2026-12-07T05:02:36.266Z"
-    },
-    {
-      "title": "TAIWAN AND UNITED STATES PROBE AI SERVER SHIPMENTS TO CHINA",
-      "normalizedTokens": [
-        "taiwan",
-        "united",
-        "states",
-        "probe",
-        "server",
-        "shipments",
-        "china"
-      ],
-      "date": "2026-12-07T03:21:43.987Z"
-    },
-    {
-      "title": "Taiwan working with US to investigate transshipment of AI servers to China",
-      "normalizedTokens": [
-        "taiwan",
-        "working",
-        "investigate",
-        "transshipment",
-        "servers",
-        "china"
-      ],
-      "date": "2026-12-07T03:21:43.986Z"
     }
   ]
 }
