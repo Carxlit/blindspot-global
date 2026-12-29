@@ -24480,5 +24480,144 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2026-12-29T03:00:38.097Z"
+  },
+  {
+    "id": "queue-1798516684014-34j6i",
+    "news": {
+      "id": "zfqiyt1nn",
+      "originalUrl": "https://www.thehindu.com/news/international/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/article71867329.ece",
+      "originalTitle": "Several dead as powerful storm hits U.S. East Coast with rain and snow",
+      "sourceName": "The Hindu",
+      "category": "POWER & SOCIETY",
+      "urgencyScore": 78,
+      "headline": "EAST COAST NOR EASTER EXPOSES CRITICAL INFRASTRUCTURE FRAGILITY",
+      "subHeadline": "A severe winter storm killed at least three people and cut power to over 600,000 homes and businesses across the U.S. East Coast. More than 1,000 domestic flights were cancelled as heavy snow and rain paralyzed major transit corridors.",
+      "blindSpotAngle": "While public attention focuses on emergency response efforts, the storm highlights the systemic vulnerability of aging power grids and key interstate corridors under compounded climate pressures. The recurrence of severe weather driven by El Niño exposes a severe gap between municipal preparedness and federal infrastructure investment, shifting heavy economic costs onto local emergency services.",
+      "facebookPost": "A massive post-holiday nor'easter swept across the U.S. East Coast, leaving at least three people dead, cutting power to over 600,000 homes and businesses, and grounding more than 1,000 flights. Heavy snow stranded motorists for up to 12 hours on Interstate 81 in Virginia while heavy rain threatened coastal communities from North Carolina to Maine.\n\nBehind the immediate weather headlines lies a predictable structural failure. Aging energy distribution lines and vulnerable interstate transport hubs continue to collapse under seasonal shocks amplified by a strong El Niño pattern. Federal infrastructure funding remains disproportionately tied to reactive disaster relief rather than proactive grid hardening, leaving local municipalities to bear the brunt of regional gridlock.\n\nAs extreme weather events become more frequent, how long can critical transport and energy networks operate without systemic modernization?\n\nSource: The Hindu\n\n#Infrastructure #GridResilience #Blindspot",
+      "telegramPost": "<b>EAST COAST NOR EASTER EXPOSES CRITICAL INFRASTRUCTURE FRAGILITY</b>\n\n• <b>What happened:</b> A powerful winter storm killed three people, severed electricity to over 600,000 properties, and caused over 1,000 flight cancellations across the U.S. East Coast.\n• <b>Why it matters:</b> The storm exposed structural vulnerabilities in the electrical grid and highway transit systems, stranding drivers on Interstate 81 for up to 12 hours during peak holiday travel.\n• <b>What is next:</b> Municipalities facing severe budgetary strain will press state and federal authorities for targeted energy grid modernization and winter corridor protection.",
+      "linkedInPost": "The recent post-holiday storm across the U.S. East Coast serves as a stark case study in supply chain and grid vulnerability. With over 600,000 power outages, 1,000 flight cancellations, and severe ground transport delays across 14 states, the operational disruption underscores the fragility of regional logistics hubs.\n\nFor enterprise risk managers and policy leaders, the takeaway extends beyond meteorology. Infrastructure resiliency is now a frontline financial variable. As El Niño-driven weather patterns intensify, relying on emergency response protocols rather than hardened power distribution and adaptive transit management introduces mounting counterparty and supply chain risk.\n\nSource: The Hindu\n\n#MacroEconomics #InfrastructureRisk #Blindspot",
+      "blueskyPost": "A severe nor'easter left 600,000 without power and canceled over 1,000 flights. Beyond the weather lies chronic grid underinvestment that paralyzes regional commerce. #Blindspot #PowerAndSociety",
+      "copies": {
+        "facebook": "A massive post-holiday nor'easter swept across the U.S. East Coast, leaving at least three people dead, cutting power to over 600,000 homes and businesses, and grounding more than 1,000 flights. Heavy snow stranded motorists for up to 12 hours on Interstate 81 in Virginia while heavy rain threatened coastal communities from North Carolina to Maine.\n\nBehind the immediate weather headlines lies a predictable structural failure. Aging energy distribution lines and vulnerable interstate transport hubs continue to collapse under seasonal shocks amplified by a strong El Niño pattern. Federal infrastructure funding remains disproportionately tied to reactive disaster relief rather than proactive grid hardening, leaving local municipalities to bear the brunt of regional gridlock.\n\nAs extreme weather events become more frequent, how long can critical transport and energy networks operate without systemic modernization? #Infrastructure #GridResilience #Blindspot",
+        "telegram": "<b>EAST COAST NOR EASTER EXPOSES CRITICAL INFRASTRUCTURE FRAGILITY</b>\n\n• <b>What happened:</b> A powerful winter storm killed three people, severed electricity to over 600,000 properties, and caused over 1,000 flight cancellations across the U.S. East Coast.\n• <b>Why it matters:</b> The storm exposed structural vulnerabilities in the electrical grid and highway transit systems, stranding drivers on Interstate 81 for up to 12 hours during peak holiday travel.\n• <b>What is next:</b> Municipalities facing severe budgetary strain will press state and federal authorities for targeted energy grid modernization and winter corridor protection.",
+        "bluesky": "A severe nor'easter left 600,000 without power and canceled over 1,000 flights. Beyond the weather lies chronic grid underinvestment that paralyzes regional commerce. #Blindspot #PowerAndSociety",
+        "linkedIn": "The recent post-holiday storm across the U.S. East Coast serves as a stark case study in supply chain and grid vulnerability. With over 600,000 power outages, 1,000 flight cancellations, and severe ground transport delays across 14 states, the operational disruption underscores the fragility of regional logistics hubs.\n\nFor enterprise risk managers and policy leaders, the takeaway extends beyond meteorology. Infrastructure resiliency is now a frontline financial variable. As El Niño-driven weather patterns intensify, relying on emergency response protocols rather than hardened power distribution and adaptive transit management introduces mounting counterparty and supply chain risk.\n\n#MacroEconomics #InfrastructureRisk #Blindspot"
+      },
+      "article": {
+        "slug": "severe-nor-easter-exposes-infrastructure-weaknesses-vju6",
+        "title": "Severe Nor'easter Exposes Infrastructure Weaknesses Across 14 Eastern States",
+        "dek": "A post-holiday winter storm left three dead, 600,000 without electricity, and grounded over 1,000 flights. The disaster highlights chronic grid vulnerabilities under increasing climate pressure.",
+        "keyFacts": [
+          "At least three people were killed by falling trees in Virginia and New York.",
+          "More than 600,000 homes and businesses lost power, primarily in Virginia and West Virginia.",
+          "FlightAware recorded over 1,000 flight cancellations across major eastern U.S. hubs.",
+          "Drivers were stranded for up to 12 hours on Interstate 81 in Virginia due to severe snow.",
+          "The storm affected a region home to approximately 60 million people across 14 states and Washington D.C."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "A powerful winter storm barrelled through the East Coast of the United States on Monday, causing widespread disruption, severe travel delays, and at least three casualties following the Christmas holiday weekend. According to local authorities, two people, Richard Schwenk, 68, and Susan Schwenk, 73, were killed in Rockbridge County, Virginia, when a tree fell while they attempted to clear a road. In Clarkstown, New York, a man was killed when a falling tree crushed his vehicle.",
+              "The storm brought heavy rain, high winds, and dense snow across 14 states and Washington D.C., impacting an estimated 60 million residents. According to tracking site PowerOutage.us, over 600,000 homes and businesses lost electricity, with Virginia and West Virginia bearing the brunt of the outages. Meanwhile, air travel saw more than 1,000 domestic flights cancelled, according to FlightAware, affecting airports in Miami, Philadelphia, New York, and Boston."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The severe meteorological event hit during one of the busiest travel periods of the year. Interstate 81 in western Virginia saw multi-mile traffic jams where motorists remained stuck in freezing conditions for up to 12 hours. Similar climate-driven weather was reported in Central and Northern California, where the National Weather Service warned of severe flooding and Sierra Nevada snowfall.",
+              "Meteorologists attribute the nationwide volatility to a particularly strong El Niño pattern, which warms central Pacific waters and feeds moisture into seasonal winter storms across North America. The convergence of rain in coastal areas from North Carolina to Maine has heightened flooding risks across regions already saturated by December storms."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While media coverage focuses on immediate rescue operations and weather forecasts, the underlying issue remains the chronic fragility of regional infrastructure. Utility providers and state transportation departments consistently operate on reactive models, spending billions on post-disaster repairs rather than preventative grid hardening and automated traffic diversion infrastructure.",
+              "Furthermore, the strain on local emergency services exposes a widening governance gap. Rural counties, such as Rockbridge County in Virginia, are forced to absorb frontline physical and financial risks during severe weather events while lacking the capital reserves required to upgrade vulnerable power lines and tree-clearing operations along major thoroughfares."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "The immediate losers include utility customers, stranded travelers, and local emergency management agencies facing soaring operational costs. Commercial airlines and logistics providers also face substantial financial hits from flight cancellations and delayed regional freight operations along key Eastern transit corridors.",
+              "Conversely, private disaster restoration firms and emergency equipment contractors stand to capture short-term capital allocations as state and municipal governments scramble to restore services and clear impacted roadways."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "In the coming weeks, state regulatory commissions in Virginia, West Virginia, and New York will face increased scrutiny regarding power grid reliability and utility restoration timelines. Attention will also turn to state legislative sessions where infrastructure spending bills may be introduced to address grid vulnerabilities exposed by recurring El Niño weather cycles."
+            ]
+          }
+        ],
+        "tags": [
+          "Infrastructure",
+          "Power Grid",
+          "Extreme Weather",
+          "Supply Chain",
+          "US News"
+        ],
+        "sources": [
+          {
+            "name": "The Hindu",
+            "title": "Several dead as powerful storm hits U.S. East Coast with rain and snow",
+            "url": "https://www.thehindu.com/news/international/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/article71867329.ece"
+          },
+          {
+            "name": "RiverBender.com",
+            "title": "Several dead as powerful storm hits East Coast with rain and snow",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVVBUWlhmVjdCNFRKUXl4TnJMNE9YbGRpcnVuREdTdEh4UkVoSnZ2ZGtGZU9IVE5vVGVDYmFkU2hVMUNzaEtYM3ZQdHJwcnF2ZmJUeUtLQTJpaFhpX3BCaHF1RWpJMC1RZkZUOWU5ejlEaHN3T2huV2lDTjlVQndRM0d3bUphVVVDWjlmOXV2X0ZKVnE0MHJWdXJsXy1iQWZHQ3Rxc1F4M01IY2NC?oc=5"
+          },
+          {
+            "name": "The Seattle Times",
+            "title": "Several dead as powerful storm hits East Coast with rain and snow",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcmpDQmF5T0I4TWJhX2RaZWdmUVJJa3NNRDQxeG1DS1lXWTNTVzNlWWVGelJ0LWpSZ0ZDMkk3aFZiM3l1cGwzQVo1SENZNjFpa1hmVjF2T0JxNl9Kcy1ZYTNSWWRCdy1ncWJzLUF4T3JnRUE2UUJld1U4OE9jSmo5REJtV0s4OTJLenZ2OUQwNHpNQThUU25YemtnUmlYcEdxWllwQkxSNWUzVDJHNE92QmRFUjdxQ0ZCMkt4T3l3?oc=5"
+          },
+          {
+            "name": "TribLIVE.com",
+            "title": "Several dead as powerful storm hits East Coast with rain and snow",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTFFnSVFMMzNEclhJZnFzOTd3UFNLRWNEQ2NTbUhsLXFoNWJ1LXl6RGNwRWZyeklZal8tamJBU3RnT080SnhqTUFiV3ZWQ1JfUWR6NWYtUEhMNDdEbEdWaFZNOEdDWl9DZlJVVEJtNHFxc1lrLURaRDZLOGxpdEZScVlnLTNJbkVRR3BWdGljMDNLbFRMUkZVeEQ4Z19OTXI5ejNzXw?oc=5"
+          },
+          {
+            "name": "Loudoun Times-Mirror",
+            "title": "Several dead as powerful storm hits East Coast with rain and snow",
+            "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWGZJc2Q4MW9TaDNReXMxV3AwcUNxeGtDNm56Ym9TeDBOWmhCUjZwVVc2Rmg3bDZsaHA0Snd0aUJVRjlaeUk3SU5DSlZLYVlYZ0FXVUlxR3pnV1lHeVNoR1dNNzlHTmJYcTg5Um1uMERER09GRGREZU40YS1RLWQ1RnJKTmRuOHRGQnVqSG9rQVotTnh1NFo2cmJvaGZKRFhwRzVELXpCa2cyTWVoajNOZDJDMDFQd2NXR1dSYUY4VThUak1BdTEzUnZ3dW9zZkZodjVLQ1pLUnVmdnIxVEdIUEN1SlIyWXhoNk02SDZrdHB6emdpY0E?oc=5"
+          }
+        ],
+        "wordCount": 494
+      },
+      "videoScript": {
+        "hook": "Why does a standard winter storm paralyze the entire East Coast?",
+        "beats": [
+          "A severe nor'easter left 600,000 homes without power and grounded flights across 14 states.",
+          "Drivers were stranded for 12 hours on freezing highways during peak holiday travel.",
+          "Here is the catch: chronic underinvestment leaves our vital energy grid vulnerable to predictable climate shocks."
+        ],
+        "close": "Read the complete strategic analysis at the link in our bio."
+      },
+      "rawImageUrl": "https://th-i.thgim.com/public/incoming/cf27ca/article71867344.ece/alternates/LANDSCAPE_1200/Standalone_4colG0OFKMVEN.3.jpg.jpg",
+      "status": "pending",
+      "createdAt": "2026-12-29T03:58:01.950Z",
+      "cardImageUrl": "/news-cards/news-zfqiyt1nn-1798516681950.jpg",
+      "reelCoverUrl": "/news-cards/news-zfqiyt1nn-1798516682456-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-zfqiyt1nn-1798516682931-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/severe-nor-easter-exposes-infrastructure-weaknesses-vju6/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-29T12:33:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-29T03:58:04.014Z"
   }
 ]

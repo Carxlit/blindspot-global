@@ -1,9 +1,4 @@
 {
-  "c08b67914a11de8b:j4fo0d5pd": {
-    "relevant": false,
-    "reason": "The image shows an ON AIR sign and a monitor in a hallway, not the House chamber or Pete Hegseth, making it too abstract and disconnected from the specific political story.",
-    "at": "2026-11-14T11:40:40.762Z"
-  },
   "a2d93ce58c22ab6f:j4fo0d5pd": {
     "relevant": true,
     "reason": "The image clearly depicts Pete Hegseth, the central figure of the impeachment resolution mentioned in the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image clearly shows Cuban President Miguel Díaz-Canel holding a white flower during a public gathering, directly illustrating the central subject of the news story regarding Cu",
     "at": "2026-12-29T03:00:35.862Z"
+  },
+  "b93647d30458e292:zfqiyt1nn": {
+    "relevant": true,
+    "reason": "The image visually depicts heavy snow and severe winter storm conditions affecting the U.S. East Coast, directly supporting the news story.",
+    "at": "2026-12-29T03:58:00.505Z"
   }
 }

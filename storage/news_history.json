@@ -538,9 +538,39 @@
     "https://news.google.com/rss/articles/CBMilwFBVV95cUxObG1fb1VWNnlOLS1PNktCQ1FtbGdZbEpLcjZ0RjV5WXlBYmZuNG5YU0xaMk5zZFk1TGVqRFRjc0ViMjlNRnQ5aWNVcWRoUnQzY3hjLXhpSXBZVUIyNThLcFBwNlc2TVdHUTh5WUd6X3BRMXdtUGVGMEx1OEh5eWc1RF9BQjVZaDZ4WlVEYVVLVkkzcjlLZ1NR?oc=5",
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
     "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSXVUNXNncHN3TVFaSUo2MWFzM0ZfT0RqbDVjaWRVVDUzTURGQ3o4R0dtV3B1RktOV01UQWxzLWx4MVQ2eERoT24yUnRCdktQaDhXX3B2ZnFscXFlRWNRck5oQVhNS3dRX3o5bElMcTk0VE9qSVNzZDFBSDAzbzlQUElyOHdzaE95MUlnRjRFQ05SeDhMTUNLUzZYMmlONGJTU01IcWhMUGpNWGZaaG44YUFmN0tCbzdvWlZ0aTdhaGNpVmFZekE?oc=5"
+    "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSXVUNXNncHN3TVFaSUo2MWFzM0ZfT0RqbDVjaWRVVDUzTURGQ3o4R0dtV3B1RktOV01UQWxzLWx4MVQ2eERoT24yUnRCdktQaDhXX3B2ZnFscXFlRWNRck5oQVhNS3dRX3o5bElMcTk0VE9qSVNzZDFBSDAzbzlQUElyOHdzaE95MUlnRjRFQ05SeDhMTUNLUzZYMmlONGJTU01IcWhMUGpNWGZaaG44YUFmN0tCbzdvWlZ0aTdhaGNpVmFZekE?oc=5",
+    "https://www.thehindu.com/news/international/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/article71867329.ece"
   ],
   "processedSignatures": [
+    {
+      "title": "EAST COAST NOR EASTER EXPOSES CRITICAL INFRASTRUCTURE FRAGILITY",
+      "normalizedTokens": [
+        "east",
+        "coast",
+        "nor",
+        "easter",
+        "exposes",
+        "critical",
+        "infrastructure",
+        "fragility"
+      ],
+      "date": "2026-12-29T03:58:04.026Z"
+    },
+    {
+      "title": "Several dead as powerful storm hits U.S. East Coast with rain and snow",
+      "normalizedTokens": [
+        "several",
+        "dead",
+        "powerful",
+        "storm",
+        "hits",
+        "east",
+        "coast",
+        "rain",
+        "snow"
+      ],
+      "date": "2026-12-29T03:58:04.024Z"
+    },
     {
       "title": "CUBA REJECTS US STRIKE JUSTIFICATION AND DECLARES MILITARY READINESS",
       "normalizedTokens": [
@@ -7394,30 +7424,6 @@
         "outage"
       ],
       "date": "2026-12-07T01:19:30.797Z"
-    },
-    {
-      "title": "US JUSTICE DEPARTMENT INVESTIGATES NVIDIA DESPITE NO EVIDENCE OF CRIME",
-      "normalizedTokens": [
-        "justice",
-        "department",
-        "investigates",
-        "nvidia",
-        "despite",
-        "evidence",
-        "crime"
-      ],
-      "date": "2026-12-07T00:10:25.270Z"
-    },
-    {
-      "title": "Blanche says US is investigating Nvidia 'because of who they are'",
-      "normalizedTokens": [
-        "blanche",
-        "investigating",
-        "nvidia",
-        "because",
-        "they"
-      ],
-      "date": "2026-12-07T00:10:25.268Z"
     }
   ]
 }
