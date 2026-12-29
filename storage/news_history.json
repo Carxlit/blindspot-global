@@ -547,6 +547,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "CUBA REJECTS US STRIKE JUSTIFICATION AND DECLARES MILITARY READINESS",
+      "normalizedTokens": [
+        "cuba",
+        "rejects",
+        "strike",
+        "justification",
+        "declares",
+        "military",
+        "readiness"
+      ],
+      "date": "2026-12-29T11:29:20.992Z"
+    },
+    {
+      "title": "Cuba's Diaz-Canel rejects US justification for strike, says military ready to respond",
+      "normalizedTokens": [
+        "cuba",
+        "diaz",
+        "canel",
+        "rejects",
+        "justification",
+        "strike",
+        "military",
+        "ready",
+        "respond"
+      ],
+      "date": "2026-12-29T11:29:20.990Z"
+    },
+    {
       "title": "POWERFUL STORM KILLS THREE AND PARALYZES US EAST COAST",
       "normalizedTokens": [
         "powerful",
@@ -7405,35 +7433,6 @@
         "rises"
       ],
       "date": "2026-12-07T05:31:51.142Z"
-    },
-    {
-      "title": "GUNMA AUTHORITIES EXECUTE EMERGENCY SHOOTING FOLLOWING URBAN BEAR ATTACKS",
-      "normalizedTokens": [
-        "gunma",
-        "authorities",
-        "execute",
-        "emergency",
-        "shooting",
-        "following",
-        "urban",
-        "bear",
-        "attacks"
-      ],
-      "date": "2026-12-07T05:17:01.985Z"
-    },
-    {
-      "title": "Bear shot dead in Gunma Prefecture after attacks on local residents",
-      "normalizedTokens": [
-        "bear",
-        "shot",
-        "dead",
-        "gunma",
-        "prefecture",
-        "attacks",
-        "local",
-        "residents"
-      ],
-      "date": "2026-12-07T05:17:01.982Z"
     }
   ]
 }
