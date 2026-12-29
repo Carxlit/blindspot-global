@@ -547,6 +547,35 @@
   ],
   "processedSignatures": [
     {
+      "title": "EAST COAST NOR EASTER EXPOSES CRITICAL INFRASTRUCTURE FRAGILITY",
+      "normalizedTokens": [
+        "east",
+        "coast",
+        "nor",
+        "easter",
+        "exposes",
+        "critical",
+        "infrastructure",
+        "fragility"
+      ],
+      "date": "2026-12-29T12:33:25.409Z"
+    },
+    {
+      "title": "Several dead as powerful storm hits U.S. East Coast with rain and snow",
+      "normalizedTokens": [
+        "several",
+        "dead",
+        "powerful",
+        "storm",
+        "hits",
+        "east",
+        "coast",
+        "rain",
+        "snow"
+      ],
+      "date": "2026-12-29T12:33:25.406Z"
+    },
+    {
       "title": "CUBA REJECTS US STRIKE JUSTIFICATION AND DECLARES MILITARY READINESS",
       "normalizedTokens": [
         "cuba",
@@ -7408,31 +7437,6 @@
         "attack"
       ],
       "date": "2026-12-07T05:48:45.816Z"
-    },
-    {
-      "title": "NIGERIA VILLAGE ATTACKS KILL 98 AHEAD OF ELECTIONS",
-      "normalizedTokens": [
-        "nigeria",
-        "village",
-        "attacks",
-        "kill",
-        "ahead",
-        "elections"
-      ],
-      "date": "2026-12-07T05:31:51.145Z"
-    },
-    {
-      "title": "Death toll in central Nigeria village attacks rises to 98",
-      "normalizedTokens": [
-        "death",
-        "toll",
-        "central",
-        "nigeria",
-        "village",
-        "attacks",
-        "rises"
-      ],
-      "date": "2026-12-07T05:31:51.142Z"
     }
   ]
 }
