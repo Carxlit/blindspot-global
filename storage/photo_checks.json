@@ -1,9 +1,4 @@
 {
-  "a2d93ce58c22ab6f:j4fo0d5pd": {
-    "relevant": true,
-    "reason": "The image clearly depicts Pete Hegseth, the central figure of the impeachment resolution mentioned in the headline.",
-    "at": "2026-11-14T11:40:54.364Z"
-  },
   "8a83557084a5d7d3:ho8lqwk1f": {
     "relevant": true,
     "reason": "The graphic explicitly features the AP Elections branding, a map of California, and text for live race calls, directly illustrating AP's election monitoring in California.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image visually depicts heavy snow and severe winter storm conditions affecting the U.S. East Coast, directly supporting the news story.",
     "at": "2026-12-29T03:58:00.505Z"
+  },
+  "b3a30128761cccf3:fzxuqe5w7": {
+    "relevant": true,
+    "reason": "The image shows heavily damaged buildings and people in Gaza, directly illustrating the ongoing military operations and casualties mentioned in the headline and context.",
+    "at": "2026-12-29T05:02:32.967Z"
   }
 }

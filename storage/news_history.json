@@ -539,9 +539,41 @@
     "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
     "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
     "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSXVUNXNncHN3TVFaSUo2MWFzM0ZfT0RqbDVjaWRVVDUzTURGQ3o4R0dtV3B1RktOV01UQWxzLWx4MVQ2eERoT24yUnRCdktQaDhXX3B2ZnFscXFlRWNRck5oQVhNS3dRX3o5bElMcTk0VE9qSVNzZDFBSDAzbzlQUElyOHdzaE95MUlnRjRFQ05SeDhMTUNLUzZYMmlONGJTU01IcWhMUGpNWGZaaG44YUFmN0tCbzdvWlZ0aTdhaGNpVmFZekE?oc=5",
-    "https://www.thehindu.com/news/international/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/article71867329.ece"
+    "https://www.thehindu.com/news/international/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/article71867329.ece",
+    "https://www.pbs.org/newshour/world/palestinian-death-toll-from-israel-hamas-war-has-reached-75000-gazas-health-ministry-says"
   ],
   "processedSignatures": [
+    {
+      "title": "PALESTINIAN DEATH TOLL REACHES 75,000 AMID ONGOING GAZA OPERATIONS",
+      "normalizedTokens": [
+        "palestinian",
+        "death",
+        "toll",
+        "reaches",
+        "000",
+        "ongoing",
+        "gaza",
+        "operations"
+      ],
+      "date": "2026-12-29T05:02:36.373Z"
+    },
+    {
+      "title": "Palestinian death toll from Israel-Hamas war has reached 75,000, Gaza's Health Ministry says",
+      "normalizedTokens": [
+        "palestinian",
+        "death",
+        "toll",
+        "israel",
+        "hamas",
+        "war",
+        "reached",
+        "000",
+        "gaza",
+        "health",
+        "ministry"
+      ],
+      "date": "2026-12-29T05:02:36.371Z"
+    },
     {
       "title": "EAST COAST NOR EASTER EXPOSES CRITICAL INFRASTRUCTURE FRAGILITY",
       "normalizedTokens": [
@@ -7395,35 +7427,6 @@
         "approval"
       ],
       "date": "2026-12-07T02:16:54.638Z"
-    },
-    {
-      "title": "STANDARD CHARTERED RESTORES DIGITAL BANKING SERVICES AFTER WIDESPREAD OUTAGE",
-      "normalizedTokens": [
-        "standard",
-        "chartered",
-        "restores",
-        "digital",
-        "banking",
-        "services",
-        "widespread",
-        "outage"
-      ],
-      "date": "2026-12-07T01:19:30.799Z"
-    },
-    {
-      "title": "Standard Chartered restores digital banking services in some countries after outage",
-      "normalizedTokens": [
-        "standard",
-        "chartered",
-        "restores",
-        "digital",
-        "banking",
-        "services",
-        "some",
-        "countries",
-        "outage"
-      ],
-      "date": "2026-12-07T01:19:30.797Z"
     }
   ]
 }
