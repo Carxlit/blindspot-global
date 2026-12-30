@@ -550,9 +550,35 @@
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR29CZDBZaGRTZUtSV1V6SlQzblJxQkV4dmQ2bDVtYWJCc25mSjFsNC1wZVJLRF94Y3ozOHZtOVc3LTdYbjZQZ092QlhaaVY0STZzN3hhQUpQeTlDV0pMbHc3SnZ5RXk0MU5iTTZsa2J2LWZRZ2NMU01Wb2drRHNUS3pPMDJHbDlsUFJQVUlQaFc?oc=5",
     "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
     "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-    "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
+    "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "TRUCK CRASH IN NIGERIA EXPOSES SYSTEMIC INFRASTRUCTURE FAILURE",
+      "normalizedTokens": [
+        "truck",
+        "crash",
+        "nigeria",
+        "exposes",
+        "systemic",
+        "infrastructure",
+        "failure"
+      ],
+      "date": "2026-12-30T05:34:29.472Z"
+    },
+    {
+      "title": "At least 41 killed in truck crash in central Nigeria",
+      "normalizedTokens": [
+        "least",
+        "killed",
+        "truck",
+        "crash",
+        "central",
+        "nigeria"
+      ],
+      "date": "2026-12-30T05:34:29.470Z"
+    },
     {
       "title": "RUSSIAN MISSILES HIT KYIV AHEAD OF NEW YEAR CEASEFIRE",
       "normalizedTokens": [
@@ -7412,36 +7438,6 @@
         "somalia"
       ],
       "date": "2026-12-08T05:01:59.712Z"
-    },
-    {
-      "title": "TESLA AND SPACEX ABANDON RECORD BREAKING MERGER TALKS OVER VALUATION",
-      "normalizedTokens": [
-        "tesla",
-        "spacex",
-        "abandon",
-        "record",
-        "breaking",
-        "merger",
-        "talks",
-        "valuation"
-      ],
-      "date": "2026-12-08T03:08:16.811Z"
-    },
-    {
-      "title": "Tesla, SpaceX end merger talks: mapping Musk's vast business empire",
-      "normalizedTokens": [
-        "tesla",
-        "spacex",
-        "end",
-        "merger",
-        "talks",
-        "mapping",
-        "musk",
-        "vast",
-        "business",
-        "empire"
-      ],
-      "date": "2026-12-08T03:08:16.809Z"
     }
   ]
 }
