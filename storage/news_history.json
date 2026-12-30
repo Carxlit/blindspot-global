@@ -544,9 +544,35 @@
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVzlIQ3k4TThaZ1Y0dnhGX0dnNmJTT1hrTXliRWtfRndxY0pWeGZ2M004WkZ5ODhZT2ViNmh3MHJRcXpwZ2N6Qk9XTnhENEpUa3FrcGtqRTBNSnRKRlczcnBfaXZJMVNaTUxLZkZwbV94NHdMakpuTmJKd0FXT1lUSXZRRGlzWUh3NnRJVk1jbmozZDBPYXc?oc=5",
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFvV2d2dy1JbDQ2blNscnI2eDJROTJYbE41dGhRdFdGSkp0OWxUa3ZrQnRub0NSQUotalVwTGx6TVo2T1h4UTFGNWVBTVpDWHcwd0NKeHl3QWdBY2lVazJyTFhieWdkZkl5TndNdkZCem1jaDNUZDNsa05vcGVodGFRLTBkZ2xkMVN4dEo1V052eTg?oc=5",
     "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
-    "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+    "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei"
   ],
   "processedSignatures": [
+    {
+      "title": "TECH LEADERS FACING CONGRESSIONAL HEARING ON AI REGULATION",
+      "normalizedTokens": [
+        "tech",
+        "leaders",
+        "facing",
+        "congressional",
+        "hearing",
+        "regulation"
+      ],
+      "date": "2026-12-30T00:04:53.729Z"
+    },
+    {
+      "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+      "normalizedTokens": [
+        "musk",
+        "zuckerberg",
+        "altman",
+        "amodei",
+        "face",
+        "congressional",
+        "hearing"
+      ],
+      "date": "2026-12-30T00:04:53.727Z"
+    },
     {
       "title": "UPDATE: BOMB CYCLONE FAILS PREDICTIVE MODELS EXPOSING INFRASTRUCTURE GRID",
       "normalizedTokens": [
@@ -7415,31 +7441,6 @@
         "china"
       ],
       "date": "2026-12-07T12:25:27.412Z"
-    },
-    {
-      "title": "ISRAELI OPPOSITION LEADER EISENKOT CLAIMS NEW GOVERNMENT FORMED",
-      "normalizedTokens": [
-        "israeli",
-        "opposition",
-        "leader",
-        "eisenkot",
-        "claims",
-        "government",
-        "formed"
-      ],
-      "date": "2026-12-07T11:23:24.841Z"
-    },
-    {
-      "title": "Israel’s Eisenkot says he has formed a new government for parliament approval",
-      "normalizedTokens": [
-        "israel",
-        "eisenkot",
-        "formed",
-        "government",
-        "parliament",
-        "approval"
-      ],
-      "date": "2026-12-07T11:23:24.838Z"
     }
   ]
 }

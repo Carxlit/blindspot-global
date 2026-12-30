@@ -1,9 +1,4 @@
 {
-  "5569b9d6b88c0387:woxb7d1dh": {
-    "relevant": true,
-    "reason": "The image clearly depicts U.S. President Donald Trump, who is the central subject of the headline regarding decisions on Iran strikes.",
-    "at": "2026-11-14T19:42:51.827Z"
-  },
   "88f2d7447dae9e29:n4t9rzoez": {
     "relevant": false,
     "reason": "The image is an AI-generated fantasy illustration featuring logos of Anthropic, OpenAI, Google, and X, which does not depict actual real-world reporting or events.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows severe flooding and submerged cars from the storm in the US Northeast, illustrating the impact of the bomb cyclone on local infrastructure.",
     "at": "2026-12-29T23:05:23.355Z"
+  },
+  "0b940d789e8f8887:572ycggwo": {
+    "relevant": true,
+    "reason": "The image shows prominent artificial intelligence executives (Elon Musk, Dario Amodei/representative, and Sam Altman) who are the key subjects summoned to testify before Congress r",
+    "at": "2026-12-30T00:04:49.063Z"
   }
 }

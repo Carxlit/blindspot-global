@@ -1,5 +1,101 @@
 [
   {
+    "slug": "five-tech-ceos-face-congressional-ai-xt2x",
+    "path": "news/five-tech-ceos-face-congressional-ai-xt2x/",
+    "title": "Five Tech CEOs to Face Congressional AI Hearing Amid Infrastructure Clash",
+    "headline": "TECH LEADERS FACING CONGRESSIONAL HEARING ON AI REGULATION",
+    "dek": "House Democrats have summoned top AI leaders to testify on safety and datacenter expansion on February 9. Behind the hearing lies a critical fight over federal preemption and national energy infrastructure.",
+    "category": "GLOBAL ECONOMY",
+    "sourceName": "The Guardian Business",
+    "image": "img/five-tech-ceos-face-congressional-ai-xt2x.jpg",
+    "photo": "img/five-tech-ceos-face-congressional-ai-xt2x-foto.jpg",
+    "publishedAt": "2026-12-30T00:04:53.570Z",
+    "article": {
+      "slug": "five-tech-ceos-face-congressional-ai-xt2x",
+      "title": "Five Tech CEOs to Face Congressional AI Hearing Amid Infrastructure Clash",
+      "dek": "House Democrats have summoned top AI leaders to testify on safety and datacenter expansion on February 9. Behind the hearing lies a critical fight over federal preemption and national energy infrastructure.",
+      "keyFacts": [
+        "Incoming House Energy and Commerce Committee Chair Frank Pallone scheduled the hearing for February 9.",
+        "Witnesses include Sam Altman (OpenAI), Mark Zuckerberg (Meta), Sundar Pichai (Alphabet), Dario Amodei (Anthropic), and Elon Musk (xAI).",
+        "In December 2025, Donald Trump issued an executive order directing federal agencies to challenge restrictive state AI laws.",
+        "Congress overwhelmingly passed legislation restricting advanced US AI chip exports to China following an espionage scandal involving Nvidia technology."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to reports by Reuters and The Guardian, five prominent artificial intelligence executives have been called to testify before the US House Energy and Commerce Committee on February 9. Incoming Committee Chair Frank Pallone announced the hearing as part of a renewed push by House Democrats to institute federal guardrails on rapidly advancing AI technologies.",
+            "The witness list brings together key industry leaders: OpenAI chief executive Sam Altman, Meta chief executive Mark Zuckerberg, Alphabet chief executive Sundar Pichai, Anthropic chief executive Dario Amodei, and xAI owner Elon Musk. Proposed legislative measures under consideration include independent safety audits for frontier models, consumer protection standards, worker safeguards, and defenses against AI-driven cyber-attacks."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The scheduled hearing follows November's midterm elections, where community opposition to massive datacenter expansion emerged as a primary political issue. Voters in several districts expressed mounting frustration over rising electricity prices, elevated water consumption, and land use dedicated to powering computational hubs.",
+            "Simultaneously, the regulatory environment is strained by policy divergence between Washington and state capitals. In December 2025, President Donald Trump issued an executive order instructing federal agencies to challenge state-level AI regulations deemed overly restrictive, advocating instead for federal legislation to establish national uniformity."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While public proceedings will highlight consumer protection and model safety, the strategic nexus of the hearing centers on federal preemption. Leading technology developers are facing a fragmented patchwork of state environmental regulations and localized utility restrictions that threaten to slow datacenter deployment.",
+            "By engaging with federal lawmakers, tech firms aim to establish an overarching federal regulatory baseline that legally overrides state restrictions. Executives are leveraging national security arguments—reinforced by recent congressional legislation restricting chip exports to China following leaks of Nvidia hardware—to position aggressive datacenter expansion as a national security imperative that supersedes local grid and environmental governance."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Major technological incumbents stand to gain if federal preemption is codified, as unified national standards create compliance moats that smaller competitors cannot easily navigate while neutralizing state-level legal challenges. Defense-aligned AI developers also benefit from framing computational infrastructure as vital national assets.",
+            "Conversely, local municipalities and state regulatory authorities lose legislative leverage over energy distribution and resource allocations within their jurisdictions. Consumers and regional utility customers face continued upward pressure on power tariffs as grid infrastructure prioritizes high-volume datacenter demands."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "In the lead-up to the February 9 hearing, analysts should monitor draft text from the House Energy and Commerce Committee regarding specific language on preemption clauses and mandatory safety disclosures. The interplay between congressional Democrats seeking strict safety audits and administration efforts to accelerate infrastructure buildouts will determine the ultimate trajectory of US artificial intelligence policy."
+          ]
+        }
+      ],
+      "tags": [
+        "AI Regulation",
+        "Big Tech",
+        "Capitol Hill",
+        "Energy Infrastructure",
+        "National Security",
+        "Semiconductors"
+      ],
+      "sources": [
+        {
+          "name": "The Guardian Business",
+          "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+          "url": "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei"
+        },
+        {
+          "name": "The Guardian",
+          "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONVQyeERYUWs4d1pqWExia01fb0V0VGsxV2Z5a2VHeHBwYzRGcGpPNDlFd0t4T3pZUmU4bGpKN3RrMXlVczlITnRKVXJ4OXg3VExBN3hOa3l6Nl9LUVQ1VmNIZ0ZubFJsU3RjSkpOTGVfQ2hhQkx0S2RfdTZoclZYVkYzaTZCd1BpZzF6elE4ZENnV3pZQUlHRU9lZHg4Q2R4LWFDXw?oc=5"
+        },
+        {
+          "name": "The New York Times",
+          "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj?oc=5"
+        },
+        {
+          "name": "NBC News",
+          "title": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZFZsUkI4ajNFcjdDZzFsZmI2MkdOTkZNVFhHd29UVkg2cTU4M3Z0RTdIUXk4RVZESlh1b05DLTlZemNISWI2Uk53S1N3Zm5kZnZNTm5zOE5oV0ZSelhOQkJ2MG92WEpxOTVSY1g1VEIzSWFHdFoycV8tb2ozM013aVVJRHRMbXlaRTQxc29Pa0dmNlN5Wk5TeXlGd1hQSUFSU0pUNXdMaUp6UzRrbkQ3WQ?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTEd1ZGJyaTBFdUxJMlFyZVBPWE9SNDAxWTAtbHlmdXF0X1FXVE5ZT0VDRllQS2FzXzRGMnFzYmpIdENnazlUSzFJdTg4NW1PQW0wRmNxWm5BaDZNa0tlYTNLQ3dUVVpWZ1JPbmpOMFpGQ0laNkVsc3RLbTRmN0FIbjhzY1lUZlZrOW9Dd3BKRWk0a3RUYnVTaDRjYjdNUDMtUzZYVXBkR3Y?oc=5"
+        }
+      ],
+      "wordCount": 461
+    },
+    "blindSpot": "While Capitol Hill frames the hearing around consumer protection and datacenter power grid strains, the real battle is over federal preemption. Big Tech platforms facing local opposition to datacenter expansion and state-level regulatory patchworks are leveraging national security arguments and competition with China to secure federal rules that override state restrictions."
+  },
+  {
     "slug": "algorithmic-forecasting-deficits-exposed-bomb-cyclone-y1ta",
     "path": "news/algorithmic-forecasting-deficits-exposed-bomb-cyclone-y1ta/",
     "title": "Algorithmic Forecasting Deficits Exposed as Bomb Cyclone Paralyzes East Coast Infrastructure",
