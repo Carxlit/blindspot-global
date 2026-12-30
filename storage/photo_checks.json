@@ -1,9 +1,4 @@
 {
-  "703bde2e67b642ce:vb4nl1hqf": {
-    "relevant": true,
-    "reason": "The image shows Pope Francis interacting with indigenous Peruvian children in traditional attire during his visit to Peru.",
-    "at": "2026-11-15T23:16:54.785Z"
-  },
   "666cc6e1b97ebe85:eg0m97j96": {
     "relevant": true,
     "reason": "The image shows Jensen Huang, who is the central protagonist mentioned in the main headline regarding his resignation from Nvidia.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image depicts the aftermath of a severe crash involving emergency responders assisting victims and dealing with the overloaded vehicle described in the text.",
     "at": "2026-12-30T05:34:25.145Z"
+  },
+  "adb6518612f18219:2s1ml45rc": {
+    "relevant": true,
+    "reason": "The image depicts Philomena Lee, the subject of the news story about her life and passing.",
+    "at": "2026-12-30T05:47:31.959Z"
   }
 }
