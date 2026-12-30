@@ -546,9 +546,36 @@
     "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
     "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
     "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
-    "https://elpais.com/america/2026-12-29/miedo-incertidumbre-y-lagrimas-en-casablanca-tras-el-bombardeo-de-trump.html"
+    "https://elpais.com/america/2026-12-29/miedo-incertidumbre-y-lagrimas-en-casablanca-tras-el-bombardeo-de-trump.html",
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR29CZDBZaGRTZUtSV1V6SlQzblJxQkV4dmQ2bDVtYWJCc25mSjFsNC1wZVJLRF94Y3ozOHZtOVc3LTdYbjZQZ092QlhaaVY0STZzN3hhQUpQeTlDV0pMbHc3SnZ5RXk0MU5iTTZsa2J2LWZRZ2NMU01Wb2drRHNUS3pPMDJHbDlsUFJQVUlQaFc?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "HAVANA NEIGHBORHOOD BEARS SCARS FOLLOWING US STRIKE",
+      "normalizedTokens": [
+        "havana",
+        "neighborhood",
+        "bears",
+        "scars",
+        "following",
+        "strike"
+      ],
+      "date": "2026-12-30T02:20:26.910Z"
+    },
+    {
+      "title": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike",
+      "normalizedTokens": [
+        "havana",
+        "neighborhood",
+        "doors",
+        "pocked",
+        "shrapnel",
+        "sleepless",
+        "night",
+        "strike"
+      ],
+      "date": "2026-12-30T02:20:26.908Z"
+    },
     {
       "title": "US AIRSTRIKES IN HAVANA EXPOSE CUBAN CIVILIAN VULNERABILITY AND DISSENT",
       "normalizedTokens": [
@@ -7417,31 +7444,6 @@
         "military"
       ],
       "date": "2026-12-08T00:04:08.455Z"
-    },
-    {
-      "title": "OPENAI CHIEF SCIENTIST FLOATS PLAN TO ENFORCE AI SLOWDOWN",
-      "normalizedTokens": [
-        "openai",
-        "chief",
-        "scientist",
-        "floats",
-        "plan",
-        "enforce",
-        "slowdown"
-      ],
-      "date": "2026-12-07T23:05:40.504Z"
-    },
-    {
-      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
-      "normalizedTokens": [
-        "download",
-        "openai",
-        "chief",
-        "scientist",
-        "slowdown",
-        "plan"
-      ],
-      "date": "2026-12-07T23:05:40.502Z"
     }
   ]
 }
