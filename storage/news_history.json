@@ -556,6 +556,27 @@
   ],
   "processedSignatures": [
     {
+      "title": "THE AI CYBERSECURITY TAX BILL IS COMING DUE",
+      "normalizedTokens": [
+        "cybersecurity",
+        "tax",
+        "bill",
+        "coming",
+        "due"
+      ],
+      "date": "2026-12-30T12:26:21.508Z"
+    },
+    {
+      "title": "Four predictions for cybersecurity in 2027",
+      "normalizedTokens": [
+        "four",
+        "predictions",
+        "cybersecurity",
+        "2027"
+      ],
+      "date": "2026-12-30T12:26:21.506Z"
+    },
+    {
       "title": "HAVANA NEIGHBORHOOD BEARS SCARS FOLLOWING US STRIKE",
       "normalizedTokens": [
         "havana",
@@ -7404,37 +7425,6 @@
         "official"
       ],
       "date": "2026-12-08T06:32:08.508Z"
-    },
-    {
-      "title": "UPDATE: PROSECUTOR DEMANDS DEATH PENALTY IN BUFFALO RACIST MASSACRE",
-      "normalizedTokens": [
-        "update",
-        "prosecutor",
-        "demands",
-        "death",
-        "penalty",
-        "buffalo",
-        "racist",
-        "massacre"
-      ],
-      "date": "2026-12-08T05:32:09.794Z"
-    },
-    {
-      "title": "New York gunman showed 'no mercy' in killing 10 Black people, prosecutor says in death penalty case",
-      "normalizedTokens": [
-        "york",
-        "gunman",
-        "showed",
-        "mercy",
-        "killing",
-        "black",
-        "people",
-        "prosecutor",
-        "death",
-        "penalty",
-        "case"
-      ],
-      "date": "2026-12-08T05:32:09.792Z"
     }
   ]
 }

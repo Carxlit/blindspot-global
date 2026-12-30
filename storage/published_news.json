@@ -1,5 +1,125 @@
 [
   {
+    "id": "j9bbxorsv",
+    "originalUrl": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+    "originalTitle": "Four predictions for cybersecurity in 2027",
+    "sourceName": "MIT Technology Review",
+    "category": "TECHNOLOGY & AI",
+    "urgencyScore": 92,
+    "headline": "THE AI CYBERSECURITY TAX BILL IS COMING DUE",
+    "subHeadline": "AI-assisted vulnerability discovery doubled the number of newly disclosed bugs from 2025 to 2026, exposing decades of deferred software security decisions.",
+    "blindSpotAngle": "The real crisis is not sophisticated foreign cyber weapons, but self-inflicted infrastructural collapse. Rushing out automated patches to fix AI-found bugs across antiquated legacy systems creates cascading domestic outages that security teams can no longer absorb.",
+    "facebookPost": "Over a single week in November, software update failures and rushed patches hit Microsoft, AWS, JPMorgan Chase, Apple, United Airlines, the NSA, and grounded flights nationwide at the FAA. The official narrative blames automated attacks and state actors for exploiting digital vulnerabilities.\n\nYet the blind spot reveals that the crisis is largely self-inflicted. As organizations race to patch decades of foundational code using automated tools, the sheer volume of alerts is overwhelming security teams and collapsing fragile legacy systems from within.\n\nAre we looking at external cyber warfare, or are we simply paying the long-overdue tax bill for decades of deferred software safety?\n\nSource: MIT Technology Review\n\n#Technology #Cybersecurity #Blindspot",
+    "telegramPost": "<b>THE AI CYBERSECURITY TAX BILL IS COMING DUE</b>\n\n• <b>What happened:</b> A wave of major software outages and cyber incidents hit institutions ranging from the NSA and FAA to Amazon Web Services and Microsoft following a surge in AI-discovered vulnerabilities.\n• <b>Why it matters:</b> AI is accelerating vulnerability discovery and attack automation exponentially, forcing organizations into frantic patching cycles that frequently break antiquated legacy systems from the inside.\n• <b>What is next:</b> Expect a prolonged tail of operational outages as global digital infrastructure undergoes a turbulent, automated transformation while security teams drown in alerts.",
+    "linkedInPost": "The recent wave of high-profile outages across major financial institutions, cloud providers, and federal agencies is a stark reminder of enterprise structural risk. AI-assisted vulnerability discovery has more than doubled newly disclosed bugs in foundational codebases like PHP, Java, and OpenSSL.\n\nWhile corporate communications frame these incidents as isolated technical glitches or external threats, the underlying reality points to systemic vulnerability: decades of deferred software architecture decisions combined with rushed, automated patching cycles.\n\nOrganizations must move beyond reactive alert-treading and address foundational systemic debt before the speed of machine intelligence completely outpaces human operational capacity.\n\nSource: MIT Technology Review\n\n#Technology #Cybersecurity #EnterpriseRisk #Blindspot",
+    "blueskyPost": "AI hacking tools have spiked intrusions nearly 100-fold, but the real crisis is self-inflicted: rushed patches for decades-old code are crashing critical infrastructure from the inside. #Technology #Blindspot",
+    "copies": {
+      "facebook": "Over a single week in November, software update failures and rushed patches hit Microsoft, AWS, JPMorgan Chase, Apple, United Airlines, the NSA, and grounded flights nationwide at the FAA. The official narrative blames automated attacks and state actors for exploiting digital vulnerabilities.\n\nYet the blind spot reveals that the crisis is largely self-inflicted. As organizations race to patch decades of foundational code using automated tools, the sheer volume of alerts is overwhelming security teams and collapsing fragile legacy systems from within.\n\nAre we looking at external cyber warfare, or are we simply paying the long-overdue tax bill for decades of deferred software safety?\n\n#Technology #Cybersecurity #Blindspot",
+      "telegram": "<b>THE AI CYBERSECURITY TAX BILL IS COMING DUE</b>\n\n• <b>What happened:</b> A wave of major software outages and cyber incidents hit institutions ranging from the NSA and FAA to Amazon Web Services and Microsoft following a surge in AI-discovered vulnerabilities.\n• <b>Why it matters:</b> AI is accelerating vulnerability discovery and attack automation exponentially, forcing organizations into frantic patching cycles that frequently break antiquated legacy systems from the inside.\n• <b>What is next:</b> Expect a prolonged tail of operational outages as global digital infrastructure undergoes a turbulent, automated transformation while security teams drown in alerts.",
+      "bluesky": "AI hacking tools have spiked intrusions nearly 100-fold, but the real crisis is self-inflicted: rushed patches for decades-old code are crashing critical infrastructure from the inside. #Technology #Blindspot",
+      "linkedIn": "The recent wave of high-profile outages across major financial institutions, cloud providers, and federal agencies is a stark reminder of enterprise structural risk. AI-assisted vulnerability discovery has more than doubled newly disclosed bugs in foundational codebases like PHP, Java, and OpenSSL.\n\nWhile corporate communications frame these incidents as isolated technical glitches or external threats, the underlying reality points to systemic vulnerability: decades of deferred software architecture decisions combined with rushed, automated patching cycles.\n\nOrganizations must move beyond reactive alert-treading and address foundational systemic debt before the speed of machine intelligence completely outpaces human operational capacity.\n\n#Technology #Cybersecurity #EnterpriseRisk #Blindspot"
+    },
+    "article": {
+      "slug": "coming-cyber-tax-bill-automated-vulnerability-6lw2",
+      "title": "The coming cyber tax bill of automated vulnerability discovery",
+      "dek": "A wave of major outages across global enterprises and federal agencies exposes how automated AI patching is collapsing legacy infrastructure from within. The real crisis is not sophisticated foreign hacking, but decades of deferred software safety coming due.",
+      "keyFacts": [
+        "AI-assisted vulnerability discovery more than doubled newly disclosed bugs from 2025 to 2026.",
+        "CrowdStrike reports AI-assisted intrusions spiked almost 100-fold since July.",
+        "Over a single week in November, software update outages hit Microsoft, AWS, JPMorgan Chase, Apple, United Airlines, the NSA, and the FAA.",
+        "Incidents included AI attacks on at least 17 states' unemployment systems and a reported breach at US Cyber Command."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "In the final stretch of 2026, global digital infrastructure experienced an unprecedented cascade of outages, breaches, and system failures. Over a single week in November, major disruptions tied to software updates hit high-profile targets including Microsoft, Amazon Web Services, JPMorgan Chase, Apple, United Airlines, the National Security Agency, and the Federal Aviation Administration, which was forced to ground flights nationwide.",
+            "Further compounding the alarm, reports emerged in December of AI-driven attacks targeting at least 17 state unemployment systems, alongside a reported security breach at US Cyber Command, the military's dedicated cyber force. Rumors also circulated regarding potential encryption-breaking discoveries, though major AI labs such as OpenAI and Anthropic asserted those specific findings posed no imminent danger."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "According to reports from MIT Technology Review, the surge in security alerts is directly tied to the rapid acceleration of artificial intelligence. Existing models like Anthropic's Mythos function as exhaustive amalgams of historical hacking knowledge operating at machine speed. As Microsoft president Brad Smith noted on CBS, the entire information infrastructure of the world is currently undergoing a frantic upgrade cycle in response to AI.",
+            "AI-assisted vulnerability discovery more than doubled the count of newly disclosed bugs between 2025 and 2026. Many of these flaws have resided for decades inside the internet's most foundational codebases, including PHP, Java, and OpenSSL. During an episode dubbed 'Black October,' numerous breaches were linked to automated hacking tools such as ARTEX, while security firm CrowdStrike observed a nearly 100-fold spike in AI-assisted intrusions since July."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While mainstream coverage tends to treat each outage as the result of a coordinated malicious cyberattack, a significant proportion of recent system failures are entirely self-inflicted. Organizations are rushing out software patches and upgrades to fix AI-discovered flaws without adequate testing. Layering rapid updates across decades-old, antiquated systems dramatically increases the risk of catastrophic internal failure.",
+            "As Bob Lord, an enterprise security chief and former head of CISA's 'Secure by Design' program, observed, AI is simply shining a brighter light on foundational vulnerabilities that have existed for years. It represents a accumulated tax bill for decades of deferred decisions that could have made software inherently safer. Security teams are now drowning in alerts and bug-bounty findings, falling critically behind on strategic resilience."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Automated defense vendors, advanced AI security tool developers, and specialized compliance firms stand to gain commercial momentum as corporations scramble to automate their own remediation pipelines. Conversely, traditional IT departments, legacy software maintainers, and federal agencies operating antiquated infrastructure bear the immediate operational cost.",
+            "Citizens and consumers absorb the secondary economic and logistical toll, evidenced by grounded commercial flights, disrupted banking services, and compromised state unemployment systems resulting from administrative and technical overload."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Analysts should monitor the long-tail operational friction of software transformations as organizations attempt to stabilize their codebases. The central question for 2027 is whether enterprise leadership will pivot toward genuine architectural rebuilding or continue relying on fragile, automated band-aids to manage an ever-accelerating mountain of vulnerabilities."
+          ]
+        }
+      ],
+      "tags": [
+        "Technology",
+        "Cybersecurity",
+        "Artificial Intelligence",
+        "Infrastructure",
+        "Blindspot"
+      ],
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "title": "Four predictions for cybersecurity in 2027",
+          "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+        },
+        {
+          "name": "TechTarget",
+          "title": "3 data protection and identity security predictions for 2027",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQWxMcmpaTmxjN3paVWlhbWZSVW1mZnhYeHkyd1BmYThnOG1uZkxqX2JFekYwUUR5aG9FTURxS0Nrb2dlTS1GZl9xd20td3VoMS1ycXJLQTY1ZEFWY2ltTURoQkJnbk9lTXl0d054aDNfRDhkYVZUUGIzYzJiVWpkcWJaSmhGZnlMRWtNMzhXSzRKbVhXZUducHFvYmZaUnoyWEE?oc=5"
+        },
+        {
+          "name": "eWeek",
+          "title": "4 Enterprise AI Predictions for 2027: The Agent Demo Won’t Be Enough",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4ySTNQMUtneVppcWpwVjYwa3NjalRSZFhfdnNtbEg4RGlfRS1DVnYtNFo1OXloTlQtZzc3ZG10NGdRR2RWT0tLU29ZLUJ3a2tRLWc2RGFkZy1aLWNQYnRVdjhrbEV3ZHFYMkEtbGxNUldqUQ?oc=5"
+        },
+        {
+          "name": "GovTech",
+          "title": "The Top 27 Security Predictions for 2027 (Part 2)",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbEtXNkhYMW82bnNLczctR0lQbkQ2RXZJblN4c082c3ViQXg0WDU0MzRVSEMtV2dyQjcxdnMwUUVtM05DajdCaWZ0N2JZdGNqSmdrN1lKZTRoS2ZfMkswSmZQcnNhd08xQTNjTWNZMzhIUUY3MWpPdy1VTmhJdkZUTVVOYWltLUNYVFljaEtZV3FmRlpFcEJ1SjZxOHVydWNJUGlIeS13?oc=5"
+        },
+        {
+          "name": "shattered.io",
+          "title": "Slime Rancher 2 Switch 2: January 2027, Date Disputed",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMTc5cThjN2xQcmt0dEtBLUhuVGNaYTZqaWFreHRNTG9sMDRWdTVzMGE0VXNPMFA2RXJJanZ1YlNiWEpLRWRtTl8wel9Xa0J6ekVBMUdid1VlWXR0bktGRkpVTEhUemdENHhzUlFZdkRSNTdlWElGcGhzNjdRT29nd01mNW41NmxjaHFhMUhB?oc=5"
+        }
+      ],
+      "wordCount": 526
+    },
+    "videoScript": {
+      "hook": "AI hacking tools have spiked intrusions almost 100-fold, but the real crisis is self-inflicted.",
+      "beats": [
+        "AI-assisted vulnerability discovery more than doubled newly disclosed software bugs from 2025 to 2026.",
+        "Rushed patches for decades-old code have recently crashed systems at the NSA, FAA, and major tech giants.",
+        "Security teams are drowning in alerts while fixing legacy code, paying the tax bill for decades of deferred safety."
+      ],
+      "close": "Read the full analysis at the link in bio."
+    },
+    "rawImageUrl": "https://wp.technologyreview.com/wp-content/uploads/2026/12/cybersecurity27d.jpg?resize=1200,600",
+    "status": "published",
+    "createdAt": "2026-12-30T03:32:17.121Z",
+    "cardImageUrl": "/news-cards/news-j9bbxorsv-1798601537122.jpg",
+    "reelCoverUrl": "/news-cards/news-j9bbxorsv-1798601538208-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-j9bbxorsv-1798601538710-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/coming-cyber-tax-bill-automated-vulnerability-6lw2/",
+    "publishedAt": "2026-12-30T12:26:21.549Z"
+  },
+  {
     "id": "juime1c7x",
     "originalUrl": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR29CZDBZaGRTZUtSV1V6SlQzblJxQkV4dmQ2bDVtYWJCc25mSjFsNC1wZVJLRF94Y3ozOHZtOVc3LTdYbjZQZ092QlhaaVY0STZzN3hhQUpQeTlDV0pMbHc3SnZ5RXk0MU5iTTZsa2J2LWZRZ2NMU01Wb2drRHNUS3pPMDJHbDlsUFJQVUlQaFc?oc=5",
     "originalTitle": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike",
@@ -24272,127 +24392,5 @@
     "instagramCardUrl": "/news-cards/news-1vjyyox8q-1796857548645-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/inside-federal-reserve-s-final-rate-xhok/",
     "publishedAt": "2026-12-10T01:16:40.734Z"
-  },
-  {
-    "id": "idyoe13yq",
-    "originalUrl": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis",
-    "originalTitle": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
-    "sourceName": "Xataka",
-    "category": "TECHNOLOGY & AI",
-    "urgencyScore": 84,
-    "headline": "MICROSOFT DEMANDS CONGRESS BAN HAZARDOUS ARTIFICIAL INTELLIGENCE CAPABILITIES",
-    "subHeadline": "Brad Smith presented a five-point legislative proposal asking the United States Congress to pass bipartisan AI safety legislation by the first half of 2027.",
-    "blindSpotAngle": "Behind Microsoft's advocacy for legal bans on encryption-breaking AI and recursive self-improvement lies a calculated push for regulatory capture. By insisting on mandatory government evaluations and cloud compute oversight, Microsoft creates high regulatory barriers for open-source competitors while cementing Azure's role as state-sanctioned AI infrastructure.",
-    "facebookPost": "Microsoft President Brad Smith has presented a five-point plan urging the U.S. Congress to pass bipartisan AI safety legislation by the first half of 2027. The proposal calls for explicit legal prohibitions on high-risk capabilities, such as AI systems designed to break digital encryption or engage in unmonitored recursive self-improvement. This follows revelations that OpenAI and Anthropic independently identified mathematical weaknesses in foundational cryptographic systems during pre-release model testing. While presented as a public safety measure inspired by nuclear material controls, the initiative signals a shift toward corporate moat-building. By mandating federal pre-deployment audits and heavy oversight of high-performance cloud platforms, Microsoft effectively raises compliance costs beyond the reach of open-source developers. Should sovereign states regulate access to raw compute power, or does state licensing simply lock in incumbent cloud monopolies?\n\nSource: Xataka\n\n#TechnologyAI #DigitalSovereignty #Blindspot",
-    "telegramPost": "<b>MICROSOFT DEMANDS CONGRESS BAN HAZARDOUS ARTIFICIAL INTELLIGENCE CAPABILITIES</b><br/><br/>• <b>What happened:</b> Microsoft President Brad Smith urged U.S. lawmakers to pass a 5-point legislative framework by the first half of 2027 to legally ban encryption-breaking AI and autonomous recursive self-improvement.<br/>• <b>Why it matters:</b> By pushing for government pre-screening of advanced models and strict cloud compute auditing, Microsoft creates insurmountable compliance costs for open-source rivals.<br/>• <b>What is next:</b> Congressional debates on cloud-level infrastructure monitoring and mandatory pre-deployment regulatory approvals.",
-    "linkedInPost": "Microsoft's latest policy push—calling on U.S. Congress to mandate legal bans on dangerous AI capabilities by the first half of 2027—marks a turning point in tech governance. Presented by President Brad Smith, the five-point framework targets autonomous recursive self-improvement and encryption-breaking models, drawing explicit parallels to nuclear material regulation. From a strategic perspective, this initiative extends far beyond safety mitigation. Mandating state evaluation prior to deployment and enforcing compliance frameworks on high-performance compute infrastructure creates major moats for dominant cloud providers. Startups and open-source models will face severe friction, accelerating consolidation across sovereign cloud networks. As advanced compute intersects with national security infrastructure, executive leaders must anticipate how federal regulatory gates will alter cloud procurement, vendor risk, and cryptographic defenses.\n\nSource: Xataka\n\n#TechnologyAI #CorporateStrategy #Blindspot",
-    "blueskyPost": "Microsoft wants Congress to ban encryption-breaking AI and self-improving models by H1 2027. The real play? Mandating cloud oversight to build regulatory moats against open-source rivals. #TechnologyAI #Blindspot",
-    "copies": {
-      "facebook": "Microsoft President Brad Smith has presented a five-point plan urging the U.S. Congress to pass bipartisan AI safety legislation by the first half of 2027. The proposal calls for explicit legal prohibitions on high-risk capabilities, such as AI systems designed to break digital encryption or engage in unmonitored recursive self-improvement. This follows revelations that OpenAI and Anthropic independently identified mathematical weaknesses in foundational cryptographic systems during pre-release model testing. While presented as a public safety measure inspired by nuclear material controls, the initiative signals a shift toward corporate moat-building. By mandating federal pre-deployment audits and heavy oversight of high-performance cloud platforms, Microsoft effectively raises compliance costs beyond the reach of open-source developers. Should sovereign states regulate access to raw compute power, or does state licensing simply lock in incumbent cloud monopolies? #TechnologyAI #DigitalSovereignty #Blindspot",
-      "telegram": "<b>MICROSOFT DEMANDS CONGRESS BAN HAZARDOUS ARTIFICIAL INTELLIGENCE CAPABILITIES</b><br/><br/>• <b>What happened:</b> Microsoft President Brad Smith urged U.S. lawmakers to pass a 5-point legislative framework by the first half of 2027 to legally ban encryption-breaking AI and autonomous recursive self-improvement.<br/>• <b>Why it matters:</b> By pushing for government pre-screening of advanced models and strict cloud compute auditing, Microsoft creates insurmountable compliance costs for open-source rivals.<br/>• <b>What is next:</b> Congressional debates on cloud-level infrastructure monitoring and mandatory pre-deployment regulatory approvals.",
-      "bluesky": "Microsoft wants Congress to ban encryption-breaking AI and self-improving models by H1 2027. The real play? Mandating cloud oversight to build regulatory moats against open-source rivals. #TechnologyAI #Blindspot",
-      "linkedIn": "Microsoft's latest policy push—calling on U.S. Congress to mandate legal bans on dangerous AI capabilities by the first half of 2027—marks a turning point in tech governance. Presented by President Brad Smith, the five-point framework targets autonomous recursive self-improvement and encryption-breaking models, drawing explicit parallels to nuclear material regulation. From a strategic perspective, this initiative extends far beyond safety mitigation. Mandating state evaluation prior to deployment and enforcing compliance frameworks on high-performance compute infrastructure creates major moats for dominant cloud providers. Startups and open-source models will face severe friction, accelerating consolidation across sovereign cloud networks. As advanced compute intersects with national security infrastructure, executive leaders must anticipate how federal regulatory gates will alter cloud procurement, vendor risk, and cryptographic defenses. #TechnologyAI #CorporateStrategy #Blindspot"
-    },
-    "article": {
-      "slug": "microsoft-urges-congressional-ban-high-risk-ai-nu8r",
-      "title": "Microsoft Urges Congressional Ban on High-Risk AI as Regulatory Battle Intensifies",
-      "dek": "Microsoft's five-point legislative proposal calls for immediate federal bans on encryption-breaking models and autonomous self-improvement. Beneath the public safety framing lies a strategic bid to control cloud infrastructure oversight.",
-      "keyFacts": [
-        "Brad Smith presented a 5-point proposal targeting U.S. Congressional passage by the first half of 2027.",
-        "OpenAI and Anthropic independently identified mathematical weaknesses in foundational cryptographic systems during pre-release testing.",
-        "The U.S. National Security Agency urged accelerated adoption of post-quantum cryptography standards.",
-        "Microsoft advocates nuclear-style regulatory tiers and mandatory government pre-deployment evaluations for frontier models."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "Microsoft President and Vice Chair Brad Smith has presented a five-point legislative proposal urging the U.S. Congress to enact bipartisan artificial intelligence safety legislation by the first half of 2027.",
-            "Moving beyond voluntary commitments, Microsoft advocates for explicit legal prohibitions against hazardous capabilities. The proposal specifically targets AI systems designed to break digital encryption and advanced models capable of autonomous recursive self-improvement without human oversight."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "The policy push comes after OpenAI and Anthropic independently discovered mathematical vulnerabilities in traditional cryptographic foundations during pre-release model evaluations.",
-            "While public authorities like the U.S. National Security Agency noted these findings do not immediately compromise NIST post-quantum standards, the discovery highlighted how rapidly frontier models advance mathematical analysis. Smith explicitly cited nuclear material regulation as a model, arguing that access to high-performance computing should be tiered by societal risk."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "Mainstream coverage frames Microsoft’s plan as a public-spirited attempt to prevent technological catastrophe. However, the operational reality of the proposal points toward an aggressive regulatory capture strategy.",
-            "By mandating government evaluations prior to commercial deployment and placing cloud compute clusters under federal auditing, Microsoft leverages safety concerns to solidify its market position. The compliance infrastructure required for such oversight favors incumbent hyper-scalers with deep state ties, while severely limiting open-source alternatives."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "The clear beneficiaries of this policy framework are dominant cloud infrastructure providers and legacy defense vendors, which possess the capital and institutional alignment necessary to meet federal auditing rules.",
-            "Conversely, open-source AI developers, academic institutions, and early-stage startups face massive administrative barriers and legal limits on their research models."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "Attention shifts to Capitol Hill to see whether lawmakers adopt Microsoft's proposed H1 2027 legislative window.",
-            "Concurrently, regulatory agencies will begin defining the reporting thresholds for high-performance computing clusters, establishing a precedent for state oversight of cloud infrastructure."
-          ]
-        }
-      ],
-      "tags": [
-        "artificial intelligence",
-        "tech regulation",
-        "cybersecurity",
-        "cloud computing",
-        "microsoft",
-        "cryptography"
-      ],
-      "sources": [
-        {
-          "name": "Xataka",
-          "title": "Microsoft Urges Congressional Ban on High-Risk AI as Regulatory Battle Intensifies",
-          "url": "https://www.xataka.com/robotica-e-ia/microsoft-pide-prohibir-ley-usos-peligrosos-ia-alerta-riesgo-esperar-a-crisis"
-        },
-        {
-          "name": "El Ecosistema Startup",
-          "title": "Microsoft Urges Congressional Ban on High-Risk AI as Regulatory Battle Intensifies (El Ecosistema Startup)",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbEpsTlk5OVRHT0dpNkRzcTdxbE5uR1pFTDBUai01RWxEVkd3cm1wUDdXRnVpQlR3Qzl3bjJvbURQWFREVGVSaVZuVlRiMGlFRmhXT1NqMDNmd19zQ3VHdGhUSk4tUVhKUzFQYkl3TWMxRVY1a05jdUpEVjY5MjRCTXN5QXpKUkVvdWI4YXFPQQ?oc=5"
-        },
-        {
-          "name": "CNN en Español",
-          "title": "Microsoft Urges Congressional Ban on High-Risk AI as Regulatory Battle Intensifies (CNN en Español)",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82WUxsT0lnWGRkZ2VUbTZpQmUxTE96Sm8wQi1GcmQ3eFRMTl9SQWZDWXBzcDRSQzFRMDdSUHBObnZHZi1hM3E5YVNLUTU0QTN6VU1QT2tQM1hyMGtlYTdEN2lFTnBQdl80VHpRaWNkN0xiUTV2VlUwcGJHV1M3Nm8?oc=5"
-        },
-        {
-          "name": "» Cholila Online",
-          "title": "Microsoft Urges Congressional Ban on High-Risk AI as Regulatory Battle Intensifies (» Cholila Online)",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTWVlMkhZV0NNLU1jaTl0REp4TjZ5NTk5d09tWVJMalg0QUxSNVExREZsdEQxWHM4N0dxNzZOWFNhdnJ1X2RzenBrc2tCZFB2ODFPbzVxQVktYlEtTmZkUW9ZT2htWnd2dlJnRmJTVDNMa2tNTm5FWkQ0QnBtTklRRFFwMHNtUnUzcGJ2eA?oc=5"
-        },
-        {
-          "name": "ElPeriodico.digital",
-          "title": "Microsoft Urges Congressional Ban on High-Risk AI as Regulatory Battle Intensifies (ElPeriodico.digital)",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdDVyN0J1eTJrdkVUdXR3aG56bkdZTlhfM0M3TGQ2QVc3NWQ1QUNNc0lSSTBVMzFKYW04dzNtdnNvLXM3RWNmVWktZlo5VXFNc2VDcklHeGtUMHY0OFEzWDFBUk5yRldWOHM1V2J2ekJaVXJpRjBKWkF2NmJHRVZWY1lodkh4UjRtR3JVdHNrdEJ6Z1h4NWF5SHdBNHJuNVRORUZZNXQzVHV2WHNyOTRBZ0xDYW85Q3hVN3Z3?oc=5"
-        }
-      ],
-      "wordCount": 322
-    },
-    "videoScript": {
-      "hook": "Should governments outright ban certain artificial intelligence capabilities right now?",
-      "beats": [
-        "Microsoft presented a 5-point plan asking Congress to legally ban encryption-breaking AI by 2027.",
-        "This follows disclosures that OpenAI and Anthropic discovered mathematical flaws in cryptographic systems during internal tests.",
-        "Here is the catch: mandatory state evaluations for compute power effectively block out open-source competitors."
-      ],
-      "close": "Read the full analysis of tech policy and cloud power at the link in bio."
-    },
-    "rawImageUrl": "https://i.blogs.es/ba446f/2022_-_press_conferences_sz9_3996_-52473601822-/840_560.jpeg",
-    "status": "published",
-    "createdAt": "2026-12-09T03:36:54.716Z",
-    "cardImageUrl": "/news-cards/news-idyoe13yq-1796787414717.jpg",
-    "reelCoverUrl": "/news-cards/news-idyoe13yq-1796787415300-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-idyoe13yq-1796787415844-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/microsoft-urges-congressional-ban-high-risk-ai-nu8r/",
-    "publishedAt": "2026-12-09T12:16:25.110Z"
   }
 ]
