@@ -556,6 +556,32 @@
   ],
   "processedSignatures": [
     {
+      "title": "HAVANA NEIGHBORHOOD BEARS SCARS FOLLOWING US STRIKE",
+      "normalizedTokens": [
+        "havana",
+        "neighborhood",
+        "bears",
+        "scars",
+        "following",
+        "strike"
+      ],
+      "date": "2026-12-30T11:29:23.167Z"
+    },
+    {
+      "title": "In Havana neighborhood, doors pocked by shrapnel and a sleepless night after the US strike",
+      "normalizedTokens": [
+        "havana",
+        "neighborhood",
+        "doors",
+        "pocked",
+        "shrapnel",
+        "sleepless",
+        "night",
+        "strike"
+      ],
+      "date": "2026-12-30T11:29:23.165Z"
+    },
+    {
       "title": "PHILOMENA LEE DIES AT 93 AFTER LIFELONG ADVOCACY",
       "normalizedTokens": [
         "philomena",
@@ -7409,35 +7435,6 @@
         "case"
       ],
       "date": "2026-12-08T05:32:09.792Z"
-    },
-    {
-      "title": "CANNES MAYOR DISRUPTS FRENCH PRESIDENTIAL RACE WITH ANTI-BUREAUCRACY PLATFORM",
-      "normalizedTokens": [
-        "cannes",
-        "mayor",
-        "disrupts",
-        "french",
-        "presidential",
-        "race",
-        "anti",
-        "bureaucracy",
-        "platform"
-      ],
-      "date": "2026-12-08T05:16:54.140Z"
-    },
-    {
-      "title": "David Lisnard’s week of truth as he crashes the French election race",
-      "normalizedTokens": [
-        "david",
-        "lisnard",
-        "week",
-        "truth",
-        "crashes",
-        "french",
-        "election",
-        "race"
-      ],
-      "date": "2026-12-08T05:16:54.138Z"
     }
   ]
 }
