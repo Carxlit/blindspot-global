@@ -1,14 +1,4 @@
 {
-  "88f2d7447dae9e29:n4t9rzoez": {
-    "relevant": false,
-    "reason": "The image is an AI-generated fantasy illustration featuring logos of Anthropic, OpenAI, Google, and X, which does not depict actual real-world reporting or events.",
-    "at": "2026-11-14T20:52:28.055Z"
-  },
-  "835c27e577666980:n4t9rzoez": {
-    "relevant": false,
-    "reason": "The image depicts a futuristic concept art or prediction of an Anthropic IPO 2026 with speculative valuations, whereas the news story is a real financial report about current inves",
-    "at": "2026-11-14T20:52:34.017Z"
-  },
   "0cfa2a28a356b5d5:khnwo73pp": {
     "relevant": true,
     "reason": "The image displays a financial news screen prominently featuring NVIDIA stock data and market coverage, fitting the story about market reactions to NVIDIA.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "The image shows prominent artificial intelligence executives (Elon Musk, Dario Amodei/representative, and Sam Altman) who are the key subjects summoned to testify before Congress r",
     "at": "2026-12-30T00:04:49.063Z"
+  },
+  "4785584855f3a217:6an2aj3v8": {
+    "relevant": false,
+    "reason": "The image shows rescue workers searching through rubble following a building explosion/collapse in Havana, not the aftermath of U.S. airstrikes.",
+    "at": "2026-12-30T01:06:44.247Z"
+  },
+  "d2e05a3a7d996ca9:6an2aj3v8": {
+    "relevant": true,
+    "reason": "The image shows men working amid heavy structural damage and rubble in Havana, which visually depicts the aftermath and civilian impact described in the headline.",
+    "at": "2026-12-30T01:07:02.585Z"
   }
 }

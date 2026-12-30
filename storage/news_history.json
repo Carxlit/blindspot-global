@@ -545,9 +545,35 @@
     "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWXFvV2d2dy1JbDQ2blNscnI2eDJROTJYbE41dGhRdFdGSkp0OWxUa3ZrQnRub0NSQUotalVwTGx6TVo2T1h4UTFGNWVBTVpDWHcwd0NKeHl3QWdBY2lVazJyTFhieWdkZkl5TndNdkZCem1jaDNUZDNsa05vcGVodGFRLTBkZ2xkMVN4dEo1V052eTg?oc=5",
     "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
     "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-    "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei"
+    "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+    "https://elpais.com/america/2026-12-29/miedo-incertidumbre-y-lagrimas-en-casablanca-tras-el-bombardeo-de-trump.html"
   ],
   "processedSignatures": [
+    {
+      "title": "US AIRSTRIKES IN HAVANA EXPOSE CUBAN CIVILIAN VULNERABILITY AND DISSENT",
+      "normalizedTokens": [
+        "airstrikes",
+        "havana",
+        "expose",
+        "cuban",
+        "civilian",
+        "vulnerability",
+        "dissent"
+      ],
+      "date": "2026-12-30T01:07:06.529Z"
+    },
+    {
+      "title": "Miedo, incertidumbre y lágrimas en Casablanca tras el bombardeo de Trump",
+      "normalizedTokens": [
+        "miedo",
+        "incertidumbre",
+        "lagrimas",
+        "casablanca",
+        "bombardeo",
+        "trump"
+      ],
+      "date": "2026-12-30T01:07:06.527Z"
+    },
     {
       "title": "TECH LEADERS FACING CONGRESSIONAL HEARING ON AI REGULATION",
       "normalizedTokens": [
@@ -7416,31 +7442,6 @@
         "plan"
       ],
       "date": "2026-12-07T23:05:40.502Z"
-    },
-    {
-      "title": "TAIWAN AND UNITED STATES PROBE AI SERVER SHIPMENTS TO CHINA",
-      "normalizedTokens": [
-        "taiwan",
-        "united",
-        "states",
-        "probe",
-        "server",
-        "shipments",
-        "china"
-      ],
-      "date": "2026-12-07T12:25:27.415Z"
-    },
-    {
-      "title": "Taiwan working with US to investigate transshipment of AI servers to China",
-      "normalizedTokens": [
-        "taiwan",
-        "working",
-        "investigate",
-        "transshipment",
-        "servers",
-        "china"
-      ],
-      "date": "2026-12-07T12:25:27.412Z"
     }
   ]
 }
