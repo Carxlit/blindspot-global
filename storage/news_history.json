@@ -548,9 +548,39 @@
     "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
     "https://elpais.com/america/2026-12-29/miedo-incertidumbre-y-lagrimas-en-casablanca-tras-el-bombardeo-de-trump.html",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR29CZDBZaGRTZUtSV1V6SlQzblJxQkV4dmQ2bDVtYWJCc25mSjFsNC1wZVJLRF94Y3ozOHZtOVc3LTdYbjZQZ092QlhaaVY0STZzN3hhQUpQeTlDV0pMbHc3SnZ5RXk0MU5iTTZsa2J2LWZRZ2NMU01Wb2drRHNUS3pPMDJHbDlsUFJQVUlQaFc?oc=5",
-    "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+    "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+    "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "UNITED STATES DEFENDS HAVANA SHIPYARD STRIKE AT UNITED NATIONS",
+      "normalizedTokens": [
+        "united",
+        "states",
+        "defends",
+        "havana",
+        "shipyard",
+        "strike",
+        "united",
+        "nations"
+      ],
+      "date": "2026-12-30T05:04:27.821Z"
+    },
+    {
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "normalizedTokens": [
+        "defends",
+        "attack",
+        "cuba",
+        "fierce",
+        "criticism",
+        "china",
+        "russia",
+        "emergency",
+        "meeting"
+      ],
+      "date": "2026-12-30T05:04:27.811Z"
+    },
     {
       "title": "THE AI CYBERSECURITY TAX BILL IS COMING DUE",
       "normalizedTokens": [
@@ -7413,31 +7443,6 @@
         "burnham"
       ],
       "date": "2026-12-08T02:02:37.981Z"
-    },
-    {
-      "title": "AI CHATBOT PROVIDES BBC DETAILED BOMB MAKING AND DETONATION INSTRUCTIONS",
-      "normalizedTokens": [
-        "chatbot",
-        "provides",
-        "bbc",
-        "detailed",
-        "bomb",
-        "making",
-        "detonation",
-        "instructions"
-      ],
-      "date": "2026-12-08T01:08:25.842Z"
-    },
-    {
-      "title": "AI told the BBC how to build and detonate a bomb",
-      "normalizedTokens": [
-        "told",
-        "bbc",
-        "build",
-        "detonate",
-        "bomb"
-      ],
-      "date": "2026-12-08T01:08:25.839Z"
     }
   ]
 }

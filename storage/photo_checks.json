@@ -1,9 +1,4 @@
 {
-  "6d9e1b8426fe538c:beif2ykdo": {
-    "relevant": true,
-    "reason": "The image depicts Private William Douglas Dal Bianco, the Canadian soldier who died following the training exercise.",
-    "at": "2026-11-15T09:31:33.973Z"
-  },
   "2cf3e372452d2496:etbfjf8gz": {
     "relevant": true,
     "reason": "The image clearly features both Elon Musk and Nvidia CEO Jensen Huang, who are the main subjects of the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The surreal collage of highways, data streams, and an airplane effectively captures the abstract concepts of AI cybersecurity vulnerability discovery and software security challeng",
     "at": "2026-12-30T03:32:15.472Z"
+  },
+  "8ae8e26ef05470a7:a9rznanc8": {
+    "relevant": true,
+    "reason": "The image depicts a White House official presenting a graphic about Cuba at a UN meeting, directly relating to the U.S. defense of the strike in Havana at the United Nations.",
+    "at": "2026-12-30T05:04:25.011Z"
   }
 }
