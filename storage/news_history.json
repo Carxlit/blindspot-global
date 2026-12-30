@@ -547,9 +547,31 @@
     "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
     "https://www.theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
     "https://elpais.com/america/2026-12-29/miedo-incertidumbre-y-lagrimas-en-casablanca-tras-el-bombardeo-de-trump.html",
-    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR29CZDBZaGRTZUtSV1V6SlQzblJxQkV4dmQ2bDVtYWJCc25mSjFsNC1wZVJLRF94Y3ozOHZtOVc3LTdYbjZQZ092QlhaaVY0STZzN3hhQUpQeTlDV0pMbHc3SnZ5RXk0MU5iTTZsa2J2LWZRZ2NMU01Wb2drRHNUS3pPMDJHbDlsUFJQVUlQaFc?oc=5"
+    "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR29CZDBZaGRTZUtSV1V6SlQzblJxQkV4dmQ2bDVtYWJCc25mSjFsNC1wZVJLRF94Y3ozOHZtOVc3LTdYbjZQZ092QlhaaVY0STZzN3hhQUpQeTlDV0pMbHc3SnZ5RXk0MU5iTTZsa2J2LWZRZ2NMU01Wb2drRHNUS3pPMDJHbDlsUFJQVUlQaFc?oc=5",
+    "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
   ],
   "processedSignatures": [
+    {
+      "title": "THE AI CYBERSECURITY TAX BILL IS COMING DUE",
+      "normalizedTokens": [
+        "cybersecurity",
+        "tax",
+        "bill",
+        "coming",
+        "due"
+      ],
+      "date": "2026-12-30T03:32:19.841Z"
+    },
+    {
+      "title": "Four predictions for cybersecurity in 2027",
+      "normalizedTokens": [
+        "four",
+        "predictions",
+        "cybersecurity",
+        "2027"
+      ],
+      "date": "2026-12-30T03:32:19.839Z"
+    },
     {
       "title": "HAVANA NEIGHBORHOOD BEARS SCARS FOLLOWING US STRIKE",
       "normalizedTokens": [
@@ -7416,34 +7438,6 @@
         "bomb"
       ],
       "date": "2026-12-08T01:08:25.839Z"
-    },
-    {
-      "title": "US F-16 DOWNED BY FRIENDLY FIRE NEAR STRAIT OF HORMUZ",
-      "normalizedTokens": [
-        "downed",
-        "friendly",
-        "fire",
-        "near",
-        "strait",
-        "hormuz"
-      ],
-      "date": "2026-12-08T00:04:08.458Z"
-    },
-    {
-      "title": "Another American aircraft brought down US F-16 jet near Strait of Hormuz, US military says",
-      "normalizedTokens": [
-        "another",
-        "american",
-        "aircraft",
-        "brought",
-        "down",
-        "jet",
-        "near",
-        "strait",
-        "hormuz",
-        "military"
-      ],
-      "date": "2026-12-08T00:04:08.455Z"
     }
   ]
 }

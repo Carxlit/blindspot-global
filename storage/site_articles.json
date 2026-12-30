@@ -1,5 +1,100 @@
 [
   {
+    "slug": "coming-cyber-tax-bill-automated-vulnerability-6lw2",
+    "path": "news/coming-cyber-tax-bill-automated-vulnerability-6lw2/",
+    "title": "The coming cyber tax bill of automated vulnerability discovery",
+    "headline": "THE AI CYBERSECURITY TAX BILL IS COMING DUE",
+    "dek": "A wave of major outages across global enterprises and federal agencies exposes how automated AI patching is collapsing legacy infrastructure from within. The real crisis is not sophisticated foreign hacking, but decades of deferred software safety coming due.",
+    "category": "TECHNOLOGY & AI",
+    "sourceName": "MIT Technology Review",
+    "image": "img/coming-cyber-tax-bill-automated-vulnerability-6lw2.jpg",
+    "photo": "img/coming-cyber-tax-bill-automated-vulnerability-6lw2-foto.jpg",
+    "publishedAt": "2026-12-30T03:32:19.662Z",
+    "article": {
+      "slug": "coming-cyber-tax-bill-automated-vulnerability-6lw2",
+      "title": "The coming cyber tax bill of automated vulnerability discovery",
+      "dek": "A wave of major outages across global enterprises and federal agencies exposes how automated AI patching is collapsing legacy infrastructure from within. The real crisis is not sophisticated foreign hacking, but decades of deferred software safety coming due.",
+      "keyFacts": [
+        "AI-assisted vulnerability discovery more than doubled newly disclosed bugs from 2025 to 2026.",
+        "CrowdStrike reports AI-assisted intrusions spiked almost 100-fold since July.",
+        "Over a single week in November, software update outages hit Microsoft, AWS, JPMorgan Chase, Apple, United Airlines, the NSA, and the FAA.",
+        "Incidents included AI attacks on at least 17 states' unemployment systems and a reported breach at US Cyber Command."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "In the final stretch of 2026, global digital infrastructure experienced an unprecedented cascade of outages, breaches, and system failures. Over a single week in November, major disruptions tied to software updates hit high-profile targets including Microsoft, Amazon Web Services, JPMorgan Chase, Apple, United Airlines, the National Security Agency, and the Federal Aviation Administration, which was forced to ground flights nationwide.",
+            "Further compounding the alarm, reports emerged in December of AI-driven attacks targeting at least 17 state unemployment systems, alongside a reported security breach at US Cyber Command, the military's dedicated cyber force. Rumors also circulated regarding potential encryption-breaking discoveries, though major AI labs such as OpenAI and Anthropic asserted those specific findings posed no imminent danger."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "According to reports from MIT Technology Review, the surge in security alerts is directly tied to the rapid acceleration of artificial intelligence. Existing models like Anthropic's Mythos function as exhaustive amalgams of historical hacking knowledge operating at machine speed. As Microsoft president Brad Smith noted on CBS, the entire information infrastructure of the world is currently undergoing a frantic upgrade cycle in response to AI.",
+            "AI-assisted vulnerability discovery more than doubled the count of newly disclosed bugs between 2025 and 2026. Many of these flaws have resided for decades inside the internet's most foundational codebases, including PHP, Java, and OpenSSL. During an episode dubbed 'Black October,' numerous breaches were linked to automated hacking tools such as ARTEX, while security firm CrowdStrike observed a nearly 100-fold spike in AI-assisted intrusions since July."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While mainstream coverage tends to treat each outage as the result of a coordinated malicious cyberattack, a significant proportion of recent system failures are entirely self-inflicted. Organizations are rushing out software patches and upgrades to fix AI-discovered flaws without adequate testing. Layering rapid updates across decades-old, antiquated systems dramatically increases the risk of catastrophic internal failure.",
+            "As Bob Lord, an enterprise security chief and former head of CISA's 'Secure by Design' program, observed, AI is simply shining a brighter light on foundational vulnerabilities that have existed for years. It represents a accumulated tax bill for decades of deferred decisions that could have made software inherently safer. Security teams are now drowning in alerts and bug-bounty findings, falling critically behind on strategic resilience."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Automated defense vendors, advanced AI security tool developers, and specialized compliance firms stand to gain commercial momentum as corporations scramble to automate their own remediation pipelines. Conversely, traditional IT departments, legacy software maintainers, and federal agencies operating antiquated infrastructure bear the immediate operational cost.",
+            "Citizens and consumers absorb the secondary economic and logistical toll, evidenced by grounded commercial flights, disrupted banking services, and compromised state unemployment systems resulting from administrative and technical overload."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Analysts should monitor the long-tail operational friction of software transformations as organizations attempt to stabilize their codebases. The central question for 2027 is whether enterprise leadership will pivot toward genuine architectural rebuilding or continue relying on fragile, automated band-aids to manage an ever-accelerating mountain of vulnerabilities."
+          ]
+        }
+      ],
+      "tags": [
+        "Technology",
+        "Cybersecurity",
+        "Artificial Intelligence",
+        "Infrastructure",
+        "Blindspot"
+      ],
+      "sources": [
+        {
+          "name": "MIT Technology Review",
+          "title": "Four predictions for cybersecurity in 2027",
+          "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+        },
+        {
+          "name": "TechTarget",
+          "title": "3 data protection and identity security predictions for 2027",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPQWxMcmpaTmxjN3paVWlhbWZSVW1mZnhYeHkyd1BmYThnOG1uZkxqX2JFekYwUUR5aG9FTURxS0Nrb2dlTS1GZl9xd20td3VoMS1ycXJLQTY1ZEFWY2ltTURoQkJnbk9lTXl0d054aDNfRDhkYVZUUGIzYzJiVWpkcWJaSmhGZnlMRWtNMzhXSzRKbVhXZUducHFvYmZaUnoyWEE?oc=5"
+        },
+        {
+          "name": "eWeek",
+          "title": "4 Enterprise AI Predictions for 2027: The Agent Demo Won’t Be Enough",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4ySTNQMUtneVppcWpwVjYwa3NjalRSZFhfdnNtbEg4RGlfRS1DVnYtNFo1OXloTlQtZzc3ZG10NGdRR2RWT0tLU29ZLUJ3a2tRLWc2RGFkZy1aLWNQYnRVdjhrbEV3ZHFYMkEtbGxNUldqUQ?oc=5"
+        },
+        {
+          "name": "GovTech",
+          "title": "The Top 27 Security Predictions for 2027 (Part 2)",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbEtXNkhYMW82bnNLczctR0lQbkQ2RXZJblN4c082c3ViQXg0WDU0MzRVSEMtV2dyQjcxdnMwUUVtM05DajdCaWZ0N2JZdGNqSmdrN1lKZTRoS2ZfMkswSmZQcnNhd08xQTNjTWNZMzhIUUY3MWpPdy1VTmhJdkZUTVVOYWltLUNYVFljaEtZV3FmRlpFcEJ1SjZxOHVydWNJUGlIeS13?oc=5"
+        },
+        {
+          "name": "shattered.io",
+          "title": "Slime Rancher 2 Switch 2: January 2027, Date Disputed",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMTc5cThjN2xQcmt0dEtBLUhuVGNaYTZqaWFreHRNTG9sMDRWdTVzMGE0VXNPMFA2RXJJanZ1YlNiWEpLRWRtTl8wel9Xa0J6ekVBMUdid1VlWXR0bktGRkpVTEhUemdENHhzUlFZdkRSNTdlWElGcGhzNjdRT29nd01mNW41NmxjaHFhMUhB?oc=5"
+        }
+      ],
+      "wordCount": 526
+    },
+    "blindSpot": "The real crisis is not sophisticated foreign cyber weapons, but self-inflicted infrastructural collapse. Rushing out automated patches to fix AI-found bugs across antiquated legacy systems creates cascading domestic outages that security teams can no longer absorb."
+  },
+  {
     "slug": "inside-havana-s-shrapnel-scarred-streets-following-umvg",
     "path": "news/inside-havana-s-shrapnel-scarred-streets-following-umvg/",
     "title": "Inside Havana's shrapnel-scarred streets following the unexpected U.S. strike",

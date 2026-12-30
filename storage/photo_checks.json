@@ -1,9 +1,4 @@
 {
-  "42e095777e389f7c:f0bux7hrs": {
-    "relevant": true,
-    "reason": "The image shows the interior of a church with broken glass, which directly illustrates the aftermath of the church terror attack mentioned in the headline and context.",
-    "at": "2026-11-15T09:17:06.374Z"
-  },
   "6d9e1b8426fe538c:beif2ykdo": {
     "relevant": true,
     "reason": "The image depicts Private William Douglas Dal Bianco, the Canadian soldier who died following the training exercise.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The photo depicts a street scene in a Havana neighborhood matching the headline's location and setting.",
     "at": "2026-12-30T02:20:21.668Z"
+  },
+  "da8350d9552c3fb3:j9bbxorsv": {
+    "relevant": true,
+    "reason": "The surreal collage of highways, data streams, and an airplane effectively captures the abstract concepts of AI cybersecurity vulnerability discovery and software security challeng",
+    "at": "2026-12-30T03:32:15.472Z"
   }
 }
