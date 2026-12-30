@@ -552,9 +552,34 @@
     "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
     "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
     "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
-    "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE13d1U0M0R3REFLSnpaMU5tT1M3ZE04WTdnWHNETThWWGh6WGVMcFlXTjVrTGYyNEs1OGNTVllrNGdnM2dGNXl6MHlsWGFmdloySDFqMy1HaEZidDhvLWtXMkVJcWhYcmlNM1MxTzVKYi1ob3Ji?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "US STRIKES ON CUBA EXPOSE SEVERE MILITARY DISPARITY",
+      "normalizedTokens": [
+        "strikes",
+        "cuba",
+        "expose",
+        "severe",
+        "military",
+        "disparity"
+      ],
+      "date": "2026-12-30T23:05:40.957Z"
+    },
+    {
+      "title": "The US says Cuba's weapons are a ‘deadly’ threat. Here is what Cuba has.",
+      "normalizedTokens": [
+        "cuba",
+        "weapons",
+        "deadly",
+        "threat",
+        "here",
+        "cuba"
+      ],
+      "date": "2026-12-30T23:05:40.955Z"
+    },
     {
       "title": "THE AI CYBERSECURITY TAX BILL IS COMING DUE",
       "normalizedTokens": [
@@ -7397,34 +7422,6 @@
         "burnham"
       ],
       "date": "2026-12-08T11:10:24.056Z"
-    },
-    {
-      "title": "PAKISTANI AIR STRIKE KILLS AFGHAN SOLDIERS IN NIMROZ",
-      "normalizedTokens": [
-        "pakistani",
-        "air",
-        "strike",
-        "kills",
-        "afghan",
-        "soldiers",
-        "nimroz"
-      ],
-      "date": "2026-12-08T06:32:08.510Z"
-    },
-    {
-      "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
-      "normalizedTokens": [
-        "pakistani",
-        "air",
-        "strike",
-        "kills",
-        "three",
-        "afghan",
-        "soldiers",
-        "nimroz",
-        "official"
-      ],
-      "date": "2026-12-08T06:32:08.508Z"
     }
   ]
 }
