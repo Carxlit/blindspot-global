@@ -549,9 +549,37 @@
     "https://elpais.com/america/2026-12-29/miedo-incertidumbre-y-lagrimas-en-casablanca-tras-el-bombardeo-de-trump.html",
     "https://news.google.com/rss/articles/CBMikAFBVV95cUxOR29CZDBZaGRTZUtSV1V6SlQzblJxQkV4dmQ2bDVtYWJCc25mSjFsNC1wZVJLRF94Y3ozOHZtOVc3LTdYbjZQZ092QlhaaVY0STZzN3hhQUpQeTlDV0pMbHc3SnZ5RXk0MU5iTTZsa2J2LWZRZ2NMU01Wb2drRHNUS3pPMDJHbDlsUFJQVUlQaFc?oc=5",
     "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-    "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+    "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
   ],
   "processedSignatures": [
+    {
+      "title": "RUSSIAN MISSILES HIT KYIV AHEAD OF NEW YEAR CEASEFIRE",
+      "normalizedTokens": [
+        "russian",
+        "missiles",
+        "hit",
+        "kyiv",
+        "ahead",
+        "year",
+        "ceasefire"
+      ],
+      "date": "2026-12-30T05:16:37.079Z"
+    },
+    {
+      "title": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+      "normalizedTokens": [
+        "russian",
+        "missile",
+        "attack",
+        "hits",
+        "kyiv",
+        "hours",
+        "year",
+        "ceasefire"
+      ],
+      "date": "2026-12-30T05:16:37.078Z"
+    },
     {
       "title": "UNITED STATES DEFENDS HAVANA SHIPYARD STRIKE AT UNITED NATIONS",
       "normalizedTokens": [
@@ -7414,35 +7442,6 @@
         "empire"
       ],
       "date": "2026-12-08T03:08:16.809Z"
-    },
-    {
-      "title": "UNITED KINGDOM COMMITS NEW STORM SHADOW MISSILES TO UKRAINE",
-      "normalizedTokens": [
-        "united",
-        "kingdom",
-        "commits",
-        "storm",
-        "shadow",
-        "missiles",
-        "ukraine"
-      ],
-      "date": "2026-12-08T02:02:37.984Z"
-    },
-    {
-      "title": "Ukraine war latest: UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
-      "normalizedTokens": [
-        "ukraine",
-        "war",
-        "latest",
-        "supply",
-        "ukraine",
-        "storm",
-        "shadow",
-        "missiles",
-        "january",
-        "burnham"
-      ],
-      "date": "2026-12-08T02:02:37.981Z"
     }
   ]
 }
