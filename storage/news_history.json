@@ -560,9 +560,38 @@
     "https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states/",
     "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMFNST2R1V25CMWdRb3c2cXpBWkNmU0JlQW0zdlNRS20tNVZKb3hUVFhsblFYZV9KUVJoamVqd1FuS1F2aXZkZWhQZWdqOFBENXFxaGljcVBjaXEwbnpPa1FtNHBxZEx0T1AyZzI4ZHR6ejk5dllzckdtYjFEMHlnamZNYTh1WEVZWDdKNDVaU3dSZjI1dlE?oc=5"
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMFNST2R1V25CMWdRb3c2cXpBWkNmU0JlQW0zdlNRS20tNVZKb3hUVFhsblFYZV9KUVJoamVqd1FuS1F2aXZkZWhQZWdqOFBENXFxaGljcVBjaXEwbnpPa1FtNHBxZEx0T1AyZzI4ZHR6ejk5dllzckdtYjFEMHlnamZNYTh1WEVZWDdKNDVaU3dSZjI1dlE?oc=5",
+    "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros"
   ],
   "processedSignatures": [
+    {
+      "title": "GERMAN BUILDING COLLAPSE LEAVES EIGHT DEAD IN LEVERKUSEN EXPLOSION",
+      "normalizedTokens": [
+        "german",
+        "building",
+        "collapse",
+        "leaves",
+        "eight",
+        "dead",
+        "leverkusen",
+        "explosion"
+      ],
+      "date": "2026-12-31T06:04:35.740Z"
+    },
+    {
+      "title": "Derrumbe de edificio en Leverkusen deja 8 muertos mientras retiran los escombros",
+      "normalizedTokens": [
+        "derrumbe",
+        "edificio",
+        "leverkusen",
+        "deja",
+        "muertos",
+        "mientras",
+        "retiran",
+        "escombros"
+      ],
+      "date": "2026-12-31T06:04:35.737Z"
+    },
     {
       "title": "GAMBIA VULTURE POACHING CRISIS ACCELERATES ACROSS WEST AFRICA",
       "normalizedTokens": [
@@ -7404,34 +7433,6 @@
         "injures"
       ],
       "date": "2026-12-09T05:16:26.171Z"
-    },
-    {
-      "title": "NEW RUSSIAN STRIKE TACTICS TRANSFORM KYIV DAILY LIFE",
-      "normalizedTokens": [
-        "russian",
-        "strike",
-        "tactics",
-        "transform",
-        "kyiv",
-        "daily",
-        "life"
-      ],
-      "date": "2026-12-09T05:02:05.605Z"
-    },
-    {
-      "title": "New Russian tactics have killed Ukrainians, damaged buildings and changed life in Kyiv",
-      "normalizedTokens": [
-        "russian",
-        "tactics",
-        "killed",
-        "ukrainians",
-        "damaged",
-        "buildings",
-        "changed",
-        "life",
-        "kyiv"
-      ],
-      "date": "2026-12-09T05:02:05.603Z"
     }
   ]
 }

@@ -1,9 +1,4 @@
 {
-  "b3f63a11cd3161f1:bkfz7rjas": {
-    "relevant": true,
-    "reason": "The image depicts a large explosion and smoke over a city skyline, visually representing a massive drone barrage and strike inside Russia as mentioned in the headline.",
-    "at": "2026-11-17T00:13:02.964Z"
-  },
   "71ea4f90ad7e15ff:j9qz4h3ga": {
     "relevant": true,
     "reason": "The image clearly shows multiple United Airlines aircraft grounded and parked at airport gates, directly illustrating a nationwide flight grounding and airline infrastructure disru",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image clearly shows a vulture, which is the central subject of the news story regarding the poaching crisis targeting these birds.",
     "at": "2026-12-31T05:47:08.402Z"
+  },
+  "36418db23d4d9b7e:865k8s8yv": {
+    "relevant": true,
+    "reason": "The image shows emergency responders working at the site of a building collapse, which directly illustrates the aftermath of the explosion mentioned in the headline.",
+    "at": "2026-12-31T06:04:32.926Z"
   }
 }
