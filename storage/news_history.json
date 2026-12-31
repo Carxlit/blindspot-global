@@ -559,9 +559,39 @@
     "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
     "https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states/",
     "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
-    "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMFNST2R1V25CMWdRb3c2cXpBWkNmU0JlQW0zdlNRS20tNVZKb3hUVFhsblFYZV9KUVJoamVqd1FuS1F2aXZkZWhQZWdqOFBENXFxaGljcVBjaXEwbnpPa1FtNHBxZEx0T1AyZzI4ZHR6ejk5dllzckdtYjFEMHlnamZNYTh1WEVZWDdKNDVaU3dSZjI1dlE?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "GAMBIA VULTURE POACHING CRISIS ACCELERATES ACROSS WEST AFRICA",
+      "normalizedTokens": [
+        "gambia",
+        "vulture",
+        "poaching",
+        "crisis",
+        "accelerates",
+        "across",
+        "west",
+        "africa"
+      ],
+      "date": "2026-12-31T05:47:11.891Z"
+    },
+    {
+      "title": "Gambia was a safe haven for vultures. Now they are turning up dead without their heads",
+      "normalizedTokens": [
+        "gambia",
+        "safe",
+        "haven",
+        "vultures",
+        "they",
+        "turning",
+        "dead",
+        "without",
+        "heads"
+      ],
+      "date": "2026-12-31T05:47:11.889Z"
+    },
     {
       "title": "AUSTRALIAN RETAIL GIANT WOOLWORTHS REPORTS MASSIVE CYBERSECURITY LOSSES",
       "normalizedTokens": [
@@ -7402,36 +7432,6 @@
         "kyiv"
       ],
       "date": "2026-12-09T05:02:05.603Z"
-    },
-    {
-      "title": "MICROSOFT DEMANDS CONGRESS BAN HAZARDOUS ARTIFICIAL INTELLIGENCE CAPABILITIES",
-      "normalizedTokens": [
-        "microsoft",
-        "demands",
-        "congress",
-        "ban",
-        "hazardous",
-        "artificial",
-        "intelligence",
-        "capabilities"
-      ],
-      "date": "2026-12-09T03:36:57.107Z"
-    },
-    {
-      "title": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
-      "normalizedTokens": [
-        "microsoft",
-        "pide",
-        "prohibir",
-        "ley",
-        "usos",
-        "peligrosos",
-        "alerta",
-        "riesgo",
-        "esperar",
-        "crisis"
-      ],
-      "date": "2026-12-09T03:36:57.104Z"
     }
   ]
 }

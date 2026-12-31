@@ -1,9 +1,4 @@
 {
-  "788dc434619f12d8:2jf74pyol": {
-    "relevant": true,
-    "reason": "The image depicts Sam Altman, the OpenAI chief referenced in the headline and context.",
-    "at": "2026-11-16T23:04:55.401Z"
-  },
   "b3f63a11cd3161f1:bkfz7rjas": {
     "relevant": true,
     "reason": "The image depicts a large explosion and smoke over a city skyline, visually representing a massive drone barrage and strike inside Russia as mentioned in the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image clearly displays a Woolworths storefront, directly representing the retail giant mentioned in the headline.",
     "at": "2026-12-31T05:32:18.489Z"
+  },
+  "d6d5912b395fc19b:zh4k8kofj": {
+    "relevant": true,
+    "reason": "The image clearly shows a vulture, which is the central subject of the news story regarding the poaching crisis targeting these birds.",
+    "at": "2026-12-31T05:47:08.402Z"
   }
 }
