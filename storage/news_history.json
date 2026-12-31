@@ -557,9 +557,37 @@
     "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
     "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
     "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-    "https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states/"
+    "https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states/",
+    "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "AL JAZEERA CAMERAMAN KILLED IN TARGETED SUDAN HOTEL DRONE STRIKE",
+      "normalizedTokens": [
+        "jazeera",
+        "cameraman",
+        "killed",
+        "targeted",
+        "sudan",
+        "hotel",
+        "drone",
+        "strike"
+      ],
+      "date": "2026-12-31T05:17:44.262Z"
+    },
+    {
+      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+      "normalizedTokens": [
+        "jazeera",
+        "cameraman",
+        "killed",
+        "drone",
+        "strike",
+        "hotel",
+        "sudan"
+      ],
+      "date": "2026-12-31T05:17:44.258Z"
+    },
     {
       "title": "TRUMP STRIKES CUBA AS THE DONROE DOCTRINE RESHAPES HEMISPHERE",
       "normalizedTokens": [
@@ -7402,37 +7430,6 @@
         "wounded"
       ],
       "date": "2026-12-09T02:24:47.852Z"
-    },
-    {
-      "title": "OCASIO CORTEZ LAUNCHES 2028 SENATE BID TO REPLACE SCHUMER",
-      "normalizedTokens": [
-        "ocasio",
-        "cortez",
-        "launches",
-        "2028",
-        "senate",
-        "bid",
-        "replace",
-        "schumer"
-      ],
-      "date": "2026-12-09T01:32:00.256Z"
-    },
-    {
-      "title": "Ocasio-Cortez announces 2028 Senate campaign to replace Schumer, passing on a presidential run",
-      "normalizedTokens": [
-        "ocasio",
-        "cortez",
-        "announces",
-        "2028",
-        "senate",
-        "campaign",
-        "replace",
-        "schumer",
-        "passing",
-        "presidential",
-        "run"
-      ],
-      "date": "2026-12-09T01:32:00.247Z"
     }
   ]
 }

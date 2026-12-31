@@ -1,5 +1,108 @@
 [
   {
+    "slug": "targeted-drone-strike-gedaref-hotel-kills-hj4k",
+    "path": "news/targeted-drone-strike-gedaref-hotel-kills-hj4k/",
+    "title": "Targeted Drone Strike on Gedaref Hotel Kills Al Jazeera Cameraman in Eastern Sudan",
+    "headline": "AL JAZEERA CAMERAMAN KILLED IN TARGETED SUDAN HOTEL DRONE STRIKE",
+    "dek": "A double-drone attack on a hotel in eastern Sudan has taken the life of Al Jazeera cameraman Al-Tayeb Hassan. The strike signals a violent expansion of the war into border havens previously spared from heavy combat.",
+    "category": "GEOPOLITICS",
+    "sourceName": "BBC News",
+    "image": "img/targeted-drone-strike-gedaref-hotel-kills-hj4k.jpg",
+    "photo": "img/targeted-drone-strike-gedaref-hotel-kills-hj4k-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "1JNyzHo4XvQ",
+      "title": "Al Jazeera journalist killed in drone strike on hotel in eastern Sudan",
+      "channel": "Al Jazeera English"
+    },
+    "publishedAt": "2026-12-31T05:17:44.008Z",
+    "article": {
+      "slug": "targeted-drone-strike-gedaref-hotel-kills-hj4k",
+      "title": "Targeted Drone Strike on Gedaref Hotel Kills Al Jazeera Cameraman in Eastern Sudan",
+      "dek": "A double-drone attack on a hotel in eastern Sudan has taken the life of Al Jazeera cameraman Al-Tayeb Hassan. The strike signals a violent expansion of the war into border havens previously spared from heavy combat.",
+      "keyFacts": [
+        "Al Jazeera cameraman Al-Tayeb Hassan was killed at the Al-Rabwa hotel in Gedaref by a coordinated two-drone strike.",
+        "Gedaref is located approximately 215 miles (350km) east of Sudan's capital, Khartoum, near the border with Ethiopia.",
+        "More than 150,000 people have died since Sudan's civil war broke out in April 2023.",
+        "Sudan's military accuses the Rapid Support Forces of staging attacks from inside Ethiopian territory, which Addis Ababa denies."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to statements from Al Jazeera and reporting by the BBC, cameraman Al-Tayeb Hassan died following a precision drone attack on the Al-Rabwa hotel in the eastern Sudanese city of Gedaref. The facility was hosting media crews and civilians fleeing active combat zones elsewhere in the country.",
+            "Network correspondent Hiba Morgan reported that the initial drone strike impacted Hassan's room directly. As colleagues attempted an emergency evacuation, a second drone struck the exact same location, killing the cameraman and injuring several other occupants across the compound."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Gedaref, the capital of Gedaref State, lies roughly 215 miles east of Khartoum. Until recent weeks, the region had functioned as a primary sanctuary, accommodating hundreds of thousands of internally displaced persons who fled heavy fighting in central and western Sudan.",
+            "The assault comes amid escalating warfare between the Sudanese Armed Forces and the paramilitary Rapid Support Forces, a war that has claimed at least 150,000 lives and displaced millions since April 2023. Military officials in Khartoum claim the RSF has advanced into Gedaref State from positions near the Ethiopian border."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Beyond the tragedy of press casualties lies a calculating operational strategy. By expanding precision strike operations into eastern Sudan, warring factions are actively dismantling the final logistical safe zones that allow humanitarian agencies and international journalists to operate.",
+            "Furthermore, the geographic proximity of Gedaref to Ethiopia raises the specter of cross-border escalation. Sudanese military claims of foreign staging grounds suggest that eastern Sudan is turning into an arena for proxy friction, where independent press coverage presents an uncomfortable barrier to covert troop movements."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Paramilitary forces and state actors utilizing untraceable drone systems gain tactical dominance by controlling the information ecosystem and forcing neutral observers out of sensitive border regions.",
+            "The primary victims are civilian refugees and international aid organizations. The destruction of sanctuary status in Gedaref leaves millions of displaced Sudanese with no secure territory inside the country, overwhelming already strained humanitarian operations."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Watch for diplomatic friction between Khartoum and Addis Ababa over border integrity and alleged staging grounds. Any confirmation of cross-border drone launches will risk broadening the conflict into a regional war.",
+            "Additionally, monitor whether international news organizations withdraw remaining crews from eastern Sudan, which would create a complete information black hole across critical transit corridors."
+          ]
+        }
+      ],
+      "tags": [
+        "Sudan",
+        "Gedaref",
+        "Al Jazeera",
+        "Drone Warfare",
+        "Horn of Africa",
+        "Geopolitics"
+      ],
+      "sources": [
+        {
+          "name": "BBC News",
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+          "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOemVIUE8xUWJmUmNXQkJlcHlJalJFV3ptbkIyN1VQVzktT1NndF92VTZJNmhpekFPTWpFbFRmMlNOLUtKZC1kamE5QmU2OFNPQVJCSlc3bjdHTmhDMXFUWnhuNVdoa0ppanZ6aXZoZFFxcXlndkk2VWxVN2xEOEhaanNvSEt5YjI1STFzTjluVklyWEhmWGNsNGhqQXg4VXZEOTBsaXBJT2U1aWJnVGNFTNIBtgFBVV95cUxOVFJwXzNuMGVNbXd5WDNuT3FGSlZMbzZ1azZDV1l0bmVnVVFybDJ0YTRiRTRDSlozVGs4MUVaUG8wNDRIdG1jenk0RXBJa3g2bUFWcXJNMVNaTXVremQzbGhIQkIxN3lMTm41RzljTGhBTXY5eDdXbktTbmt6V1d4VWVqbDg3bVU0UGRheWVHcWxtczBLWkVZZlFhZnpmdVBRSmEzZXdTNWlMdVhwY0M2XzRSS1dUZw?oc=5"
+        },
+        {
+          "name": "BBC",
+          "title": "Al Jazeera cameraman Al-Tayeb Hassan killed in drone strike on hotel in Sudan",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02MlBNZjNodExWT1pyRXN3bzI3dXJlMlNvME5USVdHTDRqNTNSUHZDcjB5U2pJYWZ5WVBSRzU1VkhJQm5ObEpNOW9hSWZlWUp5NjZNVEpobzJhT0k?oc=5"
+        },
+        {
+          "name": "Anadolu Ajansı",
+          "title": "Al Jazeera cameraman killed in drone strike on hotel in eastern Sudan",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWHZTZDVQU204eGk4di0yc3Y3ZXRUd0NnS0ZEOWZqRDdBWkdHQUdJWU1sNUNuR0tKN1BqNTRhaHpPOHNMQ2F3b1pldDBad2ZGb2psRnRqN2Zjd21KOXdnZDFncjRwbktYdlRJS3NqRzJMNVlJV1E3ZHlrMWVzZHFlT2NiMjgzLWZWeDlNN084LVRzanJBQmpQYTJOVEhfbk9uYkRhdGtrNA?oc=5"
+        },
+        {
+          "name": "Reuters",
+          "title": "Al Jazeera says its cameraman killed in drone attack on hotel in eastern Sudan",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbzVuc1JieGJKbnh1bDRyU0M4blUtSG1GcFNuN0JXak1fRDZUTTJLUjhqUHJ4bGZmTVB6NGVDbUdIOFlfLTZuSTRUakIyYU9zNEthWTRKTUs4THlkcmlmTk9BT1N2OEt3WnA3VVRITFpHTklqVThISTdPRmtBZ1d2N0NIRENKMUNuVTBLU09wTHpSMFNIb0lPYWZBQ3F4THVWZUZTM0ZESnFoUEl0Z1pCU0lrdU9ORTEweGF0RnpjRTc?oc=5"
+        }
+      ],
+      "wordCount": 411
+    },
+    "blindSpot": "The expansion of high-precision drone warfare into Gedaref marks a dangerous widening of Sudan's war into the eastern border corridor near Ethiopia. As the conflict engulfs safe havens and cross-border staging grounds, media housing is being targeted to blackout coverage of disputed frontier maneuvers and proxy involvement."
+  },
+  {
     "slug": "trump-can-still-strike-deal-cuba-qh2a",
     "path": "news/trump-can-still-strike-deal-cuba-qh2a/",
     "title": "Trump Can Still Strike a Deal With Cuba, But the Cost of Force is Rising",
