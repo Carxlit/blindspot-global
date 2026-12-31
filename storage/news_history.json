@@ -565,6 +565,30 @@
   ],
   "processedSignatures": [
     {
+      "title": "TRUMP STRIKES CUBA AS THE DONROE DOCTRINE RESHAPES HEMISPHERE",
+      "normalizedTokens": [
+        "trump",
+        "strikes",
+        "cuba",
+        "donroe",
+        "doctrine",
+        "reshapes",
+        "hemisphere"
+      ],
+      "date": "2026-12-31T12:04:24.527Z"
+    },
+    {
+      "title": "Trump Can Still Strike a Deal With Cuba",
+      "normalizedTokens": [
+        "trump",
+        "still",
+        "strike",
+        "deal",
+        "cuba"
+      ],
+      "date": "2026-12-31T12:04:24.524Z"
+    },
+    {
       "title": "TWENTY-SIX-YEAR-OLD LINUX GLIBC FLAW GIVES HACKERS ROOT ACCESS",
       "normalizedTokens": [
         "twenty",
@@ -7412,33 +7436,6 @@
         "detection"
       ],
       "date": "2026-12-09T05:46:37.056Z"
-    },
-    {
-      "title": "NIGERIAN SECURITY FORCES ACCUSED OF INACTION IN PLATEAU MASSACRE",
-      "normalizedTokens": [
-        "nigerian",
-        "security",
-        "forces",
-        "accused",
-        "inaction",
-        "plateau",
-        "massacre"
-      ],
-      "date": "2026-12-09T05:32:03.412Z"
-    },
-    {
-      "title": "Plateau attack victims say security forces didn't help",
-      "normalizedTokens": [
-        "plateau",
-        "attack",
-        "victims",
-        "say",
-        "security",
-        "forces",
-        "didn",
-        "help"
-      ],
-      "date": "2026-12-09T05:32:03.410Z"
     }
   ]
 }
