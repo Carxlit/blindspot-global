@@ -555,9 +555,43 @@
     "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE13d1U0M0R3REFLSnpaMU5tT1M3ZE04WTdnWHNETThWWGh6WGVMcFlXTjVrTGYyNEs1OGNTVllrNGdnM2dGNXl6MHlsWGFmdloySDFqMy1HaEZidDhvLWtXMkVJcWhYcmlNM1MxTzVKYi1ob3Ji?oc=5",
     "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
-    "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+    "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
   ],
   "processedSignatures": [
+    {
+      "title": "TWENTY-SIX-YEAR-OLD LINUX GLIBC FLAW GIVES HACKERS ROOT ACCESS",
+      "normalizedTokens": [
+        "twenty",
+        "six",
+        "year",
+        "old",
+        "linux",
+        "glibc",
+        "flaw",
+        "gives",
+        "hackers",
+        "root",
+        "access"
+      ],
+      "date": "2026-12-31T02:03:27.457Z"
+    },
+    {
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "normalizedTokens": [
+        "year",
+        "old",
+        "linux",
+        "glibc",
+        "flaw",
+        "gives",
+        "hackers",
+        "root",
+        "most",
+        "distros"
+      ],
+      "date": "2026-12-31T02:03:27.448Z"
+    },
     {
       "title": "NVIDIA BACKS NEOCLOUD ECOSYSTEM AMIDST GROWING STRATEGIC VULNERABILITY",
       "normalizedTokens": [
@@ -7398,32 +7432,6 @@
         "trees"
       ],
       "date": "2026-12-09T00:25:17.994Z"
-    },
-    {
-      "title": "MICROSOFT DEMANDS FEDERAL REGULATION AS AI ESCAPES CONTROL",
-      "normalizedTokens": [
-        "microsoft",
-        "demands",
-        "federal",
-        "regulation",
-        "escapes",
-        "control"
-      ],
-      "date": "2026-12-08T23:35:49.585Z"
-    },
-    {
-      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
-      "normalizedTokens": [
-        "microsoft",
-        "calls",
-        "urgent",
-        "safety",
-        "laws",
-        "slipping",
-        "beyond",
-        "control"
-      ],
-      "date": "2026-12-08T23:35:49.583Z"
     }
   ]
 }

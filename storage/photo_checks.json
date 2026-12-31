@@ -1,9 +1,4 @@
 {
-  "fbc41aa4cf419b8b:zc866dz05": {
-    "relevant": true,
-    "reason": "The image features a Canadian dollar coin alongside a parachutist, visually symbolizing the drop or fall of the Canadian dollar mentioned in the headline.",
-    "at": "2026-11-16T03:06:21.823Z"
-  },
   "b2b431f49f207374:9mcnphu5f": {
     "relevant": true,
     "reason": "The image clearly depicts Australian MP Helen Haines, who is the main protagonist of the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image of money in a bubble about to be popped by a pin effectively illustrates the financial vulnerability and speculative risks surrounding the neocloud ecosystem discussed in",
     "at": "2026-12-31T00:59:04.686Z"
+  },
+  "ea98b69f6dc38621:fapghc6dq": {
+    "relevant": true,
+    "reason": "The image features Tux, the Linux mascot, which directly represents the Linux operating system mentioned in the headline about a glibc flaw.",
+    "at": "2026-12-31T02:03:25.051Z"
   }
 }

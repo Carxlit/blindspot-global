@@ -1,5 +1,109 @@
 [
   {
+    "slug": "26-year-old-linux-glibc-flaw-exposes-major-nw7m",
+    "path": "news/26-year-old-linux-glibc-flaw-exposes-major-nw7m/",
+    "title": "A 26-year-old Linux glibc flaw exposes major enterprise distributions to root compromise",
+    "headline": "TWENTY-SIX-YEAR-OLD LINUX GLIBC FLAW GIVES HACKERS ROOT ACCESS",
+    "dek": "Security researchers have uncovered a quarter-century-old vulnerability in the GNU C Library using AI agents, enabling local attackers to bypass passwords and seize root privileges. Official patches are now available, but the discovery exposes deep risks in foundational software.",
+    "category": "SECURITY & DEFENSE",
+    "sourceName": "BleepingComputer",
+    "image": "img/26-year-old-linux-glibc-flaw-exposes-major-nw7m.jpg",
+    "photo": "img/26-year-old-linux-glibc-flaw-exposes-major-nw7m-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "UJpFDSuC3So",
+      "title": "A 26-Year-Old Linux Bug Turns One Variable Into Root (CVE-2026-136270)",
+      "channel": "Mr and Mrs Linux",
+      "license": "cc-by"
+    },
+    "publishedAt": "2026-12-31T02:03:27.212Z",
+    "article": {
+      "slug": "26-year-old-linux-glibc-flaw-exposes-major-nw7m",
+      "title": "A 26-year-old Linux glibc flaw exposes major enterprise distributions to root compromise",
+      "dek": "Security researchers have uncovered a quarter-century-old vulnerability in the GNU C Library using AI agents, enabling local attackers to bypass passwords and seize root privileges. Official patches are now available, but the discovery exposes deep risks in foundational software.",
+      "keyFacts": [
+        "CVE-2026-136270 is a high-severity local privilege escalation flaw dubbed 'glib*hit'.",
+        "The vulnerability affects Linux devices running glibc version 2.32 or newer with language translations installed.",
+        "Wakefield security researchers discovered the issue last month using AI agents to test character-set handling.",
+        "Affected distributions include Debian, Ubuntu Desktop, Red Hat Enterprise Linux, Fedora, Amazon Linux, openSUSE, and Arch Linux.",
+        "Glibc released an official patch on December 8 that blocks OUTPUT_CHARSET in secure execution mode."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to reports from BleepingComputer and corroborating outlets, security researchers Yigit Colakoglu, Toon Kling, Ozgun Kultekin, and Taha Biyikli identified a 26-year-old local privilege escalation flaw residing within the GNU C Library (glibc). Tracked as CVE-2026-136270 and dubbed 'glib*hit', the high-severity vulnerability enables unprivileged local attackers to gain root access on default installations of major Linux distributions.",
+            "The researchers utilized AI agents to test character-set handling and successfully developed a proof-of-concept exploit. On Ubuntu systems, attacks take tens of milliseconds, translating to root access within seconds. Real-world virtual machine tests on Red Hat Enterprise Linux took roughly half an hour on average."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The core of the vulnerability stems from the OUTPUT_CHARSET environment variable, which permits users to select text encoding for error messages when running privileged setuid programs such as su, sudo, passwd, and umount. Normally, memory strings terminate with an invisible stop sign. However, forcing programs to translate error messages into UTF-7 corrupts this boundary, turning the stop sign into ordinary text characters.",
+            "This malfunction forces the affected program to read past the end of the message into neighboring memory containing attacker-planted commands, delivering full administrator access without requiring a password. Glibc versions from 2.2 to 2.44 fail to sanitize the OUTPUT_CHARSET variable during secure execution."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While technical writeups focus on the mechanics of character encoding and memory corruption, the more significant narrative is methodological: human auditors missed this flaw for 26 years because manual code reviews rarely test obscure legacy interactions between localization packages and setuid binaries.",
+            "The deployment of AI agents by security researchers to systematically probe character-set handling marks a turning point in vulnerability discovery. Bad actors equipped with similar automated tools can now unearth decades-old structural weaknesses across open-source dependencies faster than maintainers can audit them."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Distributions relying on alternative C standard libraries, such as Alpine Linux which uses musl, or minimal server images lacking localization files, remain unaffected by this specific flaw. Conversely, standard enterprise desktop and server deployments across Debian, Ubuntu, and Red Hat bear immediate exposure.",
+            "System administrators and IT operations teams shoulder the immediate operational cost, forced to rapidly push package updates across fleets of servers. Meanwhile, proactive security research firms utilizing AI-driven fuzzing stand to gain significant market authority."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Administrators must immediately update the glibc library through their respective Linux distribution package managers. The patch issued on December 8 successfully blocks OUTPUT_CHARSET in secure execution mode.",
+            "Moving forward, enterprise security strategies must account for the accelerated discovery rate of legacy vulnerabilities driven by artificial intelligence. Monitoring how quickly downstream vendors integrate upstream glibc patches will serve as a key metric for organizational resilience."
+          ]
+        }
+      ],
+      "tags": [
+        "Cybersecurity",
+        "Linux",
+        "Vulnerability",
+        "Artificial Intelligence",
+        "Enterprise IT"
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+          "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+        },
+        {
+          "name": "Hardware Busters",
+          "title": "A 26-Year-Old glibc Bug Gives Linux Users Root Without a Password, and Ubuntu Desktops Fall in Seconds",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaFUtNDRVT29LWFgxYWhUYzZVSVpVRXNoSktSZ1p1UzNHclNZM3pMd0gwanhZb0I4Vl9VMHR6bU1VWF9HSjlSZ2dXZTNQdERSdl9SUl9qaUxxUGltbzZfRFJyZDJiMnlEYjkwdGpXcGNra19hYjVsYW1malluWDdFNFhhd29JVDBDaVFNa0NtUWcyZGpvMDdrWkRHZ01aSXFKY1BxYnJ3NFd1MXBJRWF0SUtPdzN0NnhIV25NaFFhc0t2bXktVTF4TQ?oc=5"
+        },
+        {
+          "name": "The Defiant",
+          "title": "Major Linux Distributions Patch 26-Year-Old Glibc Flaw",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUVc0ZXNQcUJIeGpLbk02NnI2VmdCbEQ5TEkzZmNQMWJiSHJYNjQ5N3dsWXhEaVB0eGNzdGxUcEpTNV9KVjQ4cTVxLUtEMHZRY1pSWndhOVZtNjhYd3RXRF9EQUEwQW1uSmhWTUZFVm1DWV9sNE9vYUpJMmhWcXhJWlRaemFHLWlkMDJFektYUnNUM29fNXdjeDlIN1c?oc=5"
+        },
+        {
+          "name": "Meteora Web",
+          "title": "CVE-2026-136270 glibc – Root on Linux, How to Fix It",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTFpSWTN6aXAwZTlFT1hnZ2dZeHNGTGJfWElPMFRVb0xBTVBMdFNMRmNfd0FERHQ5SVBHaU1YU1V0RTJQRGhUcWN0RVFRUjNPSUJtN1B4MUhIbDBrWjJPcy1vYU1mcndidS1oZ3BFTERjY20xNGhrWmVGWmY2Y1NwcmFoS05xVFhDUGpJVklhUUNlZEVDN1E?oc=5"
+        },
+        {
+          "name": "GBHackers News",
+          "title": "26-Year-Old Linux glibc Flaw Allows Attackers to Gain Root Privileges",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAySlcyam4yNVV6YUlibTRONGJHMDQ0eTZPLTFFS0tWQzJQREI5MDBxRnhnbGRobG1ERHlNaUdlMlhreW5JNmgtcUxiY01lZW8wU2FnbmRPeEFmS2xlZTBLM9IBZkFVX3lxTE5Da0dFOUtVVXRmQmowZEE3azJhYmlYMWROaG1xWWU4QVNkZWJZeXQ4Q0ZyU2NGUHZ0MVBKdmkwR2RyS3ZmZ2cyV3V4VHZlTnFxa3lLZERaVzdBaDFMVm4zLWNjOEVndw?oc=5"
+        }
+      ],
+      "wordCount": 472
+    },
+    "blindSpot": "The real story is not the age of the bug, but how artificial intelligence agents are being weaponized by researchers to discover legacy flaws that human auditors missed for over two decades. This proves that code written in the late 1990s harbors systemic risks that automated fuzzing and translation testing will continue to unearth."
+  },
+  {
     "slug": "fragile-architecture-nvidia-s-neocloud-ecosystem-ls4u",
     "path": "news/fragile-architecture-nvidia-s-neocloud-ecosystem-ls4u/",
     "title": "The fragile architecture of Nvidia's neocloud ecosystem",
