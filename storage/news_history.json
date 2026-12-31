@@ -556,9 +556,34 @@
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE13d1U0M0R3REFLSnpaMU5tT1M3ZE04WTdnWHNETThWWGh6WGVMcFlXTjVrTGYyNEs1OGNTVllrNGdnM2dGNXl6MHlsWGFmdloySDFqMy1HaEZidDhvLWtXMkVJcWhYcmlNM1MxTzVKYi1ob3Ji?oc=5",
     "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
     "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-    "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+    "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states/"
   ],
   "processedSignatures": [
+    {
+      "title": "TRUMP STRIKES CUBA AS THE DONROE DOCTRINE RESHAPES HEMISPHERE",
+      "normalizedTokens": [
+        "trump",
+        "strikes",
+        "cuba",
+        "donroe",
+        "doctrine",
+        "reshapes",
+        "hemisphere"
+      ],
+      "date": "2026-12-31T03:12:17.340Z"
+    },
+    {
+      "title": "Trump Can Still Strike a Deal With Cuba",
+      "normalizedTokens": [
+        "trump",
+        "still",
+        "strike",
+        "deal",
+        "cuba"
+      ],
+      "date": "2026-12-31T03:12:17.338Z"
+    },
     {
       "title": "TWENTY-SIX-YEAR-OLD LINUX GLIBC FLAW GIVES HACKERS ROOT ACCESS",
       "normalizedTokens": [
@@ -7408,30 +7433,6 @@
         "run"
       ],
       "date": "2026-12-09T01:32:00.247Z"
-    },
-    {
-      "title": "INDIAN SOAPNUT EXPORTS SURGE AS EUROPEAN CHEMICAL REGULATIONS TIGHTEN",
-      "normalizedTokens": [
-        "indian",
-        "soapnut",
-        "exports",
-        "surge",
-        "european",
-        "chemical",
-        "regulations",
-        "tighten"
-      ],
-      "date": "2026-12-09T00:25:17.998Z"
-    },
-    {
-      "title": "A resurgence for the soap that grows on trees",
-      "normalizedTokens": [
-        "resurgence",
-        "soap",
-        "grows",
-        "trees"
-      ],
-      "date": "2026-12-09T00:25:17.994Z"
     }
   ]
 }

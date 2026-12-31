@@ -1,9 +1,4 @@
 {
-  "b2b431f49f207374:9mcnphu5f": {
-    "relevant": true,
-    "reason": "The image clearly depicts Australian MP Helen Haines, who is the main protagonist of the headline.",
-    "at": "2026-11-16T05:01:46.529Z"
-  },
   "e3eb6136f23bc584:oes1p6md4": {
     "relevant": true,
     "reason": "The image depicts a heavily fire-damaged building matching the context of a shophouse fire in Phuket.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image features Tux, the Linux mascot, which directly represents the Linux operating system mentioned in the headline about a glibc flaw.",
     "at": "2026-12-31T02:03:25.051Z"
+  },
+  "87fda9f6ef9f0287:xcsickiju": {
+    "relevant": true,
+    "reason": "The image shows the Capitol building in Havana, Cuba, which directly relates to the news story about a U.S. strike targeting Cuba under the Monroe Doctrine.",
+    "at": "2026-12-31T03:12:14.739Z"
   }
 }
