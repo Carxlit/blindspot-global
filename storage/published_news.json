@@ -1,5 +1,134 @@
 [
   {
+    "id": "fapghc6dq",
+    "originalUrl": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+    "originalTitle": "26-year-old Linux glibc flaw gives hackers root on most distros",
+    "sourceName": "BleepingComputer",
+    "category": "SECURITY & DEFENSE",
+    "urgencyScore": 94,
+    "headline": "TWENTY-SIX-YEAR-OLD LINUX GLIBC FLAW GIVES HACKERS ROOT ACCESS",
+    "subHeadline": "Tracked as CVE-2026-136270, the high-severity vulnerability exposes default installations of major Linux distributions to local privilege escalation.",
+    "blindSpotAngle": "The real story is not the age of the bug, but how artificial intelligence agents are being weaponized by researchers to discover legacy flaws that human auditors missed for over two decades. This proves that code written in the late 1990s harbors systemic risks that automated fuzzing and translation testing will continue to unearth.",
+    "facebookPost": "A quarter-century-old local privilege escalation flaw in the GNU C Library has been weaponized by security researchers using AI agents to achieve root access on default installations of major Linux distributions.\n\nWhile official patches have been released, the discovery highlights how decades of legacy code remain silently exposed through unmitigated environment variables like OUTPUT_CHARSET, allowing local attackers to bypass password prompts entirely.\n\nHow many other foundational components of open-source infrastructure harbor unpatched logic errors waiting to be uncovered by automated auditing tools?\n\nSource: BleepingComputer\n\n#SecurityDefense #Cybersecurity #Blindspot",
+    "telegramPost": "<b>TWENTY-SIX-YEAR-OLD LINUX GLIBC FLAW GIVES HACKERS ROOT ACCESS</b>\n\n• <b>What happened:</b> Researchers discovered a high-severity flaw tracked as CVE-2026-136270 in the GNU C Library, allowing unprivileged local attackers to gain root access on major Linux distributions without a password.\n• <b>Why it matters:</b> The vulnerability exploits the unsanitized OUTPUT_CHARSET environment variable in setuid programs, turning text translation memory boundaries into an execution vector.\n• <b>What is next:</b> System administrators must immediately apply patches released by glibc through their distribution package managers before automated exploits are weaponized in the wild.",
+    "linkedInPost": "The discovery of CVE-2026-136270 underscores a persistent vulnerability in foundational software supply chains: legacy codebases audited by human engineers for 26 years can still yield critical exploits when interrogated by AI agents.\n\nEnterprise risk managers relying on default Linux distributions must accelerate patch management cycles for core libraries like glibc. Supply chain security now requires continuous automated auditing of legacy binaries, not just perimeter defense.\n\nSource: BleepingComputer\n\n#Cybersecurity #Linux #SupplyChainSecurity #Blindspot",
+    "blueskyPost": "AI agents found a 26-year-old glibc flaw giving local attackers root access on default Linux distributions in seconds. Legacy code is hiding systemic risks. #SecurityDefense #Blindspot",
+    "copies": {
+      "facebook": "A quarter-century-old local privilege escalation flaw in the GNU C Library has been weaponized by security researchers using AI agents to achieve root access on default installations of major Linux distributions.\n\nWhile official patches have been released, the discovery highlights how decades of legacy code remain silently exposed through unmitigated environment variables like OUTPUT_CHARSET, allowing local attackers to bypass password prompts entirely.\n\nHow many other foundational components of open-source infrastructure harbor unpatched logic errors waiting to be uncovered by automated auditing tools?\n\n#SecurityDefense #Cybersecurity #Blindspot",
+      "telegram": "<b>TWENTY-SIX-YEAR-OLD LINUX GLIBC FLAW GIVES HACKERS ROOT ACCESS</b>\n\n• <b>What happened:</b> Researchers discovered a high-severity flaw tracked as CVE-2026-136270 in the GNU C Library, allowing unprivileged local attackers to gain root access on major Linux distributions without a password.\n• <b>Why it matters:</b> The vulnerability exploits the unsanitized OUTPUT_CHARSET environment variable in setuid programs, turning text translation memory boundaries into an execution vector.\n• <b>What is next:</b> System administrators must immediately apply patches released by glibc through their distribution package managers before automated exploits are weaponized in the wild.",
+      "bluesky": "AI agents found a 26-year-old glibc flaw giving local attackers root access on default Linux distributions in seconds. Legacy code is hiding systemic risks. #SecurityDefense #Blindspot",
+      "linkedIn": "The discovery of CVE-2026-136270 underscores a persistent vulnerability in foundational software supply chains: legacy codebases audited by human engineers for 26 years can still yield critical exploits when interrogated by AI agents.\n\nEnterprise risk managers relying on default Linux distributions must accelerate patch management cycles for core libraries like glibc. Supply chain security now requires continuous automated auditing of legacy binaries, not just perimeter defense.\n\n#Cybersecurity #Linux #SupplyChainSecurity #Blindspot"
+    },
+    "article": {
+      "slug": "26-year-old-linux-glibc-flaw-exposes-major-nw7m",
+      "title": "A 26-year-old Linux glibc flaw exposes major enterprise distributions to root compromise",
+      "dek": "Security researchers have uncovered a quarter-century-old vulnerability in the GNU C Library using AI agents, enabling local attackers to bypass passwords and seize root privileges. Official patches are now available, but the discovery exposes deep risks in foundational software.",
+      "keyFacts": [
+        "CVE-2026-136270 is a high-severity local privilege escalation flaw dubbed 'glib*hit'.",
+        "The vulnerability affects Linux devices running glibc version 2.32 or newer with language translations installed.",
+        "Wakefield security researchers discovered the issue last month using AI agents to test character-set handling.",
+        "Affected distributions include Debian, Ubuntu Desktop, Red Hat Enterprise Linux, Fedora, Amazon Linux, openSUSE, and Arch Linux.",
+        "Glibc released an official patch on December 8 that blocks OUTPUT_CHARSET in secure execution mode."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "According to reports from BleepingComputer and corroborating outlets, security researchers Yigit Colakoglu, Toon Kling, Ozgun Kultekin, and Taha Biyikli identified a 26-year-old local privilege escalation flaw residing within the GNU C Library (glibc). Tracked as CVE-2026-136270 and dubbed 'glib*hit', the high-severity vulnerability enables unprivileged local attackers to gain root access on default installations of major Linux distributions.",
+            "The researchers utilized AI agents to test character-set handling and successfully developed a proof-of-concept exploit. On Ubuntu systems, attacks take tens of milliseconds, translating to root access within seconds. Real-world virtual machine tests on Red Hat Enterprise Linux took roughly half an hour on average."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The core of the vulnerability stems from the OUTPUT_CHARSET environment variable, which permits users to select text encoding for error messages when running privileged setuid programs such as su, sudo, passwd, and umount. Normally, memory strings terminate with an invisible stop sign. However, forcing programs to translate error messages into UTF-7 corrupts this boundary, turning the stop sign into ordinary text characters.",
+            "This malfunction forces the affected program to read past the end of the message into neighboring memory containing attacker-planted commands, delivering full administrator access without requiring a password. Glibc versions from 2.2 to 2.44 fail to sanitize the OUTPUT_CHARSET variable during secure execution."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While technical writeups focus on the mechanics of character encoding and memory corruption, the more significant narrative is methodological: human auditors missed this flaw for 26 years because manual code reviews rarely test obscure legacy interactions between localization packages and setuid binaries.",
+            "The deployment of AI agents by security researchers to systematically probe character-set handling marks a turning point in vulnerability discovery. Bad actors equipped with similar automated tools can now unearth decades-old structural weaknesses across open-source dependencies faster than maintainers can audit them."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Distributions relying on alternative C standard libraries, such as Alpine Linux which uses musl, or minimal server images lacking localization files, remain unaffected by this specific flaw. Conversely, standard enterprise desktop and server deployments across Debian, Ubuntu, and Red Hat bear immediate exposure.",
+            "System administrators and IT operations teams shoulder the immediate operational cost, forced to rapidly push package updates across fleets of servers. Meanwhile, proactive security research firms utilizing AI-driven fuzzing stand to gain significant market authority."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Administrators must immediately update the glibc library through their respective Linux distribution package managers. The patch issued on December 8 successfully blocks OUTPUT_CHARSET in secure execution mode.",
+            "Moving forward, enterprise security strategies must account for the accelerated discovery rate of legacy vulnerabilities driven by artificial intelligence. Monitoring how quickly downstream vendors integrate upstream glibc patches will serve as a key metric for organizational resilience."
+          ]
+        }
+      ],
+      "tags": [
+        "Cybersecurity",
+        "Linux",
+        "Vulnerability",
+        "Artificial Intelligence",
+        "Enterprise IT"
+      ],
+      "sources": [
+        {
+          "name": "BleepingComputer",
+          "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+          "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+        },
+        {
+          "name": "Hardware Busters",
+          "title": "A 26-Year-Old glibc Bug Gives Linux Users Root Without a Password, and Ubuntu Desktops Fall in Seconds",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaFUtNDRVT29LWFgxYWhUYzZVSVpVRXNoSktSZ1p1UzNHclNZM3pMd0gwanhZb0I4Vl9VMHR6bU1VWF9HSjlSZ2dXZTNQdERSdl9SUl9qaUxxUGltbzZfRFJyZDJiMnlEYjkwdGpXcGNra19hYjVsYW1malluWDdFNFhhd29JVDBDaVFNa0NtUWcyZGpvMDdrWkRHZ01aSXFKY1BxYnJ3NFd1MXBJRWF0SUtPdzN0NnhIV25NaFFhc0t2bXktVTF4TQ?oc=5"
+        },
+        {
+          "name": "The Defiant",
+          "title": "Major Linux Distributions Patch 26-Year-Old Glibc Flaw",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUVc0ZXNQcUJIeGpLbk02NnI2VmdCbEQ5TEkzZmNQMWJiSHJYNjQ5N3dsWXhEaVB0eGNzdGxUcEpTNV9KVjQ4cTVxLUtEMHZRY1pSWndhOVZtNjhYd3RXRF9EQUEwQW1uSmhWTUZFVm1DWV9sNE9vYUpJMmhWcXhJWlRaemFHLWlkMDJFektYUnNUM29fNXdjeDlIN1c?oc=5"
+        },
+        {
+          "name": "Meteora Web",
+          "title": "CVE-2026-136270 glibc – Root on Linux, How to Fix It",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTFpSWTN6aXAwZTlFT1hnZ2dZeHNGTGJfWElPMFRVb0xBTVBMdFNMRmNfd0FERHQ5SVBHaU1YU1V0RTJQRGhUcWN0RVFRUjNPSUJtN1B4MUhIbDBrWjJPcy1vYU1mcndidS1oZ3BFTERjY20xNGhrWmVGWmY2Y1NwcmFoS05xVFhDUGpJVklhUUNlZEVDN1E?oc=5"
+        },
+        {
+          "name": "GBHackers News",
+          "title": "26-Year-Old Linux glibc Flaw Allows Attackers to Gain Root Privileges",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAySlcyam4yNVV6YUlibTRONGJHMDQ0eTZPLTFFS0tWQzJQREI5MDBxRnhnbGRobG1ERHlNaUdlMlhreW5JNmgtcUxiY01lZW8wU2FnbmRPeEFmS2xlZTBLM9IBZkFVX3lxTE5Da0dFOUtVVXRmQmowZEE3azJhYmlYMWROaG1xWWU4QVNkZWJZeXQ4Q0ZyU2NGUHZ0MVBKdmkwR2RyS3ZmZ2cyV3V4VHZlTnFxa3lLZERaVzdBaDFMVm4zLWNjOEVndw?oc=5"
+        }
+      ],
+      "wordCount": 472
+    },
+    "videoScript": {
+      "hook": "Hackers can get root access on most Linux distributions using a 26-year-old flaw.",
+      "beats": [
+        "Security researchers used AI agents to uncover a vulnerability in the GNU C Library.",
+        "The bug exploits how privileged programs handle old text encodings like UTF-7.",
+        "Ubuntu systems take seconds to compromise without needing any password."
+      ],
+      "close": "Read the full analysis at the link in our bio."
+    },
+    "rawImageUrl": "https://www.bleepstatic.com/content/hl-images/2025/10/31/Linux.jpg",
+    "sourceVideo": {
+      "provider": "youtube",
+      "id": "UJpFDSuC3So",
+      "title": "A 26-Year-Old Linux Bug Turns One Variable Into Root (CVE-2026-136270)",
+      "channel": "Mr and Mrs Linux",
+      "license": "cc-by"
+    },
+    "status": "published",
+    "createdAt": "2026-12-31T02:03:25.054Z",
+    "cardImageUrl": "/news-cards/news-fapghc6dq-1798682605054.jpg",
+    "reelCoverUrl": "/news-cards/news-fapghc6dq-1798682605644-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-fapghc6dq-1798682606195-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/26-year-old-linux-glibc-flaw-exposes-major-nw7m/",
+    "publishedAt": "2026-12-31T11:06:28.004Z"
+  },
+  {
     "id": "865k8s8yv",
     "originalUrl": "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros",
     "originalTitle": "Derrumbe de edificio en Leverkusen deja 8 muertos mientras retiran los escombros",
@@ -24234,133 +24363,5 @@
     "instagramCardUrl": "/news-cards/news-9mnwrzhhi-1796873116259-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/federal-reserve-defies-executive-pressure-rate-j3hc/",
     "publishedAt": "2026-12-10T12:14:25.303Z"
-  },
-  {
-    "id": "1rmdlwj2u",
-    "originalUrl": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcV9JUFhkY3pxSVJKWGN4cjJFcEpkQm9fMGZYQ25JdkFRU1o4cXRvSkc3c0JLaE8zLXFWUk80eVlLdXFpTHZ3LXRSZk5XWEZfbEZLaFlRSlFhb1hXb0hhVElMdklnQm9kSm5jdGhVTVNlMkVlVFo0UWxEZFRwYmY4VXhVREdUeG1ORWJCTjhfQkc3SlotRGVKMk5WZTlNalRzUnpoc2R0elYxRE1kZXc?oc=5",
-    "originalTitle": "The House passes a short-term government funding bill to avoid a looming shutdown",
-    "sourceName": "AP News",
-    "category": "POWER & SOCIETY",
-    "urgencyScore": 78,
-    "headline": "US HOUSE PASSES SHORT TERM BILL TO AVERT SHUTDOWN",
-    "subHeadline": "The U.S. House of Representatives approved a stopgap spending measure to keep federal agencies open, temporarily forestalling a partial government shutdown as long-term budget negotiations remain stalled in the Senate.",
-    "blindSpotAngle": "While mainstream coverage framing celebrates the immediate avoidance of a shutdown, the continuous reliance on short-term funding resolutions reveals institutional paralysis. Repeated stopgap measures freeze multi-billion dollar long-term federal contracts, restrict strategic defense planning, and defer fiscal governance, effectively delegating statutory budget authority to perpetual crisis deadlines.",
-    "facebookPost": "The U.S. House of Representatives has passed a short-term funding measure to avoid an immediate federal government shutdown. Official commentary frames the vote as a pragmatic compromise that keeps federal operations running and preserves basic services for millions of citizens.\n\nYet beneath the procedural relief lies a governance model operating on permanent emergency footings. By repeatedly relying on temporary stopgap extensions rather than passing full annual appropriations, Congress paralyzes long-term infrastructure, defense planning, and agency programming while broader fiscal deals stall in the Senate.\n\nDoes continuous governance by stopgap resolution signal functional political compromise, or is it a structural failure that corrodes national stability?\n\nSource: AP News\n\n#PowerAndSociety #USPolitics #Blindspot",
-    "telegramPost": "<b>US HOUSE PASSES SHORT TERM BILL TO AVERT SHUTDOWN</b>\n\n• <b>What happened:</b> The U.S. House passed a short-term spending bill to avoid a looming government shutdown, bridging funding while broader Senate negotiation deals remain stalled.\n• <b>Why it matters:</b> Governance by recurring stopgap measures creates operational paralysis across federal agencies, disrupting multi-year capital projects and strategic planning.\n• <b>What is next:</b> The spending bill moves to the Senate, where lawmakers face a tight deadline to enact the measure before current funding expires.",
-    "linkedInPost": "The passage of a short-term funding bill by the U.S. House of Representatives temporarily averts a costly government shutdown, but underscores ongoing structural friction in federal budget governance. For defense contractors, capital project managers, and public sector stakeholders, governing through brief stopgap extensions creates substantial policy uncertainty and administrative inefficiencies.\n\nWhile market disruption is managed in the immediate term, persistent delays in passing full-year spending bills hinder strategic capital allocation, public sector procurement, and long-term regulatory planning. As broader agreements stall in the Senate, sovereign operational stability remains contingent on repeated short-term compromises.\n\nSource: AP News\n\n#FiscalPolicy #USCongress #Blindspot",
-    "blueskyPost": "The US House passed a short-term bill to avert a shutdown. Stopgap funding keeps agencies open, but perpetual temporary spending freezes strategic planning and delegitimizes governance. #Blindspot #PowerAndSociety",
-    "copies": {
-      "facebook": "The U.S. House of Representatives has passed a short-term funding measure to avoid an immediate federal government shutdown. Official commentary frames the vote as a pragmatic compromise that keeps federal operations running and preserves basic services for millions of citizens.\n\nYet beneath the procedural relief lies a governance model operating on permanent emergency footings. By repeatedly relying on temporary stopgap extensions rather than passing full annual appropriations, Congress paralyzes long-term infrastructure, defense planning, and agency programming while broader fiscal deals stall in the Senate.\n\nDoes continuous governance by stopgap resolution signal functional political compromise, or is it a structural failure that corrodes national stability? #PowerAndSociety #USPolitics #Blindspot",
-      "telegram": "<b>US HOUSE PASSES SHORT TERM BILL TO AVERT SHUTDOWN</b>\n\n• <b>What happened:</b> The U.S. House passed a short-term spending bill to avoid a looming government shutdown, bridging funding while broader Senate negotiation deals remain stalled.\n• <b>Why it matters:</b> Governance by recurring stopgap measures creates operational paralysis across federal agencies, disrupting multi-year capital projects and strategic planning.\n• <b>What is next:</b> The spending bill moves to the Senate, where lawmakers face a tight deadline to enact the measure before current funding expires.",
-      "bluesky": "The US House passed a short-term bill to avert a shutdown. Stopgap funding keeps agencies open, but perpetual temporary spending freezes strategic planning and delegitimizes governance. #Blindspot #PowerAndSociety",
-      "linkedIn": "The passage of a short-term funding bill by the U.S. House of Representatives temporarily averts a costly government shutdown, but underscores ongoing structural friction in federal budget governance. For defense contractors, capital project managers, and public sector stakeholders, governing through brief stopgap extensions creates substantial policy uncertainty and administrative inefficiencies.\n\nWhile market disruption is managed in the immediate term, persistent delays in passing full-year spending bills hinder strategic capital allocation, public sector procurement, and long-term regulatory planning. As broader agreements stall in the Senate, sovereign operational stability remains contingent on repeated short-term compromises.\n\n#FiscalPolicy #USCongress #Blindspot"
-    },
-    "article": {
-      "slug": "house-passes-temporary-funding-resolution-senate-y8ck",
-      "title": "House Passes Temporary Funding Resolution as Senate Negotiations Stall on Broader Deal",
-      "dek": "Lawmakers approved a short-term spending bill to prevent an immediate federal shutdown. Behind the temporary compromise lies a structural reliance on stopgap funding that threatens long-term governance.",
-      "keyFacts": [
-        "The House of Representatives passed a short-term spending bill to maintain government operations.",
-        "The measure was passed to avert an imminent partial government shutdown.",
-        "Broader, full-year spending legislation remains stalled due to ongoing disagreements in the Senate.",
-        "The short-term bill extends federal agency funding at current operational levels."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "The U.S. House of Representatives passed a short-term funding measure designed to keep federal agencies open and avoid a looming government shutdown, according to reporting from AP News and C-SPAN. The decision provides temporary funding to sustain critical federal operations while lawmakers attempt to resolve broader budget disagreements.",
-            "The short-term resolution was introduced following days of heightened political uncertainty on Capitol Hill. According to CBS News, the legislation moves forward even as comprehensive, full-year appropriations deals remain stalled in the Senate due to ideological fractures over federal spending priorities."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "Federal funding mechanisms require Congress to pass 12 distinct appropriations bills each fiscal year to fund discretionary government spending. In recent years, deep institutional division has routinely prevented the timely passage of these comprehensive measures.",
-            "To prevent full government shutdowns, Congress has increasingly turned to continuing resolutions—temporary extensions that fund federal departments at previous spending levels. While continuing resolutions keep the lights on, they block agencies from starting new initiatives or reallocating capital to emerging national priorities."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "While media coverage focuses on the dramatic countdown to potential government closures, the systemic damage caused by constant stopgap management is rarely scrutinized. Operating under temporary extensions systematically degrades administrative efficiency across the federal civil service.",
-            "Defense analysts and budget experts emphasize that stopgap funding prevents multi-year procurement, delays capital investment in technology, and creates operational friction for government contractors. By prioritizing immediate crisis mitigation over functional fiscal management, legislative leaders have normalized a model of institutional governance defined by perpetual short-term survival."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "In the short term, federal workers and public services avoid immediate disruption, preserving operations for regulatory bodies and public institutions. Congressional leadership also secures brief political breathing room to negotiate broader legislative compromises.",
-            "Conversely, state-level governments, military program managers, and private contractors lose financial predictability. Long-term strategic planning is postponed, administrative costs rise, and systemic confidence in fiscal institutions continues to erode under recurring budget brinkmanship."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "The short-term bill now requires Senate consideration and passage before current funding lapses. Observers will monitor whether Senate leaders can broker a broader deal on full-year appropriations or if additional short-term extensions will be necessary.",
-            "Key metrics to track include legislative amendments attached to final appropriations, the timeline for full-year budget approvals, and whether fiscal debates trigger further disruptions to essential administrative agencies."
-          ]
-        }
-      ],
-      "tags": [
-        "US Governance",
-        "Congress",
-        "Fiscal Policy",
-        "Budget Crisis",
-        "Power and Society"
-      ],
-      "sources": [
-        {
-          "name": "AP News",
-          "title": "The House passes a short-term government funding bill to avoid a looming shutdown",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcV9JUFhkY3pxSVJKWGN4cjJFcEpkQm9fMGZYQ25JdkFRU1o4cXRvSkc3c0JLaE8zLXFWUk80eVlLdXFpTHZ3LXRSZk5XWEZfbEZLaFlRSlFhb1hXb0hhVElMdklnQm9kSm5jdGhVTVNlMkVlVFo0UWxEZFRwYmY4VXhVREdUeG1ORWJCTjhfQkc3SlotRGVKMk5WZTlNalRzUnpoc2R0elYxRE1kZXc?oc=5"
-        },
-        {
-          "name": "PBS",
-          "title": "WATCH LIVE: House passes short-term government funding bill in bid to avoid shutdown",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVWRzMDFWaU5OVFBQbzc4d1VCYk1TSDR3Qm5nc0JYTE4tZjVpbVdIOGtrN1VsRGVGRHpucnBlclpnQk91TUgyZnYwMEo0ZVo1V2oxVldNZkJrMVN0XzdZbzN4Ul9KZDgzV19IQVpLcllnMUphenQ5M202N2s4SDNmazNEc05KRGNtTGl4Wk1FbkgwZUo4WVV6RU44MThLQlh5Nlk5VzZVUXZYUWxOZ0x2NlBweHdoZm1yMzhQcGZ3?oc=5"
-        },
-        {
-          "name": "C-SPAN",
-          "title": "House Passes Short-Term Spending Bill to Fund Government and Avert Shutdown",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObVJLWGtySGMzT3NSSVB4TnRwVG9qcW9yNTJZangxUEdQSGtvaElzZjVuc19ucHRscG8yU2dHNm4wOGFjcGY1dEdXT1FaSU84N2VTcWl1WlBOa3pvY21JRFB5cElBcVJHOF85RHhna1FrOU13ekc4LU9OaU5HUXMxV1d5czZFYUw2bkVyand0dUxtamc5Z2gtZ3VtbHJwbVU1YzVGSjhJcTRRdWtpRHpJR014RjhpcG5VSU9SRTFncFNOb3p5YU93aERhS1EtRWNYaVpuZDNR?oc=5"
-        },
-        {
-          "name": "CBS News",
-          "title": "House passes short-term funding bill to avoid shutdown as broader Senate deal stalls",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVdHRjZ4eTA3NzU2WldjQVpwa1ZnX181c1Jsd1RBSVlkZ0l1SVAwVEtnd1hoNENHNFNhNlB6SnQ4NnhjSVROVnY2dGN2ZDF5VzVUaExoVnRjWl8wZ0x3NVF5a0lFblgwc09MQUlDa2g3Y21DTEtad05ZUkt3ckdyR19mZXhUZlJKWFhKWHRyN0pDamZycHc?oc=5"
-        },
-        {
-          "name": "NBC10 Philadelphia",
-          "title": "House passes short-term government funding bill to avoid looming shutdown",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVHdhRF81MGloamtucHM5WUU5eVpzTjZQajU3WGo5akZMd2Q3Sjl3bHRfTFd0RFlvWGR2SmtsRE13WkpsWThHTnFsenMwLVBlOFo0enh3YmNjaUhZdGYzUHJvMlF5a3duWWo1cThtY1ZzS1FSaERNZVJId25oNHc4RmQyMEpUWXUxOEdwdFBtZ0xYbHVEeF93bkZYdjlocXd3WE5rc21RQUxwOVdWM2dNRUFrU21WYVhMMWYxaG9Xb3U2UzVfWFcwWWlOb0YtZ9IB1gFBVV95cUxQQ05VZzd6cUREdG5PNjg5YmFmQzNadXc3aHk4VkVYdVpBb2s1NGgtbHhnR2U3VnMtNmlQVThXMk9mU0QtNUZJX2gzRTNjQ1dVbnBkc0VzclFZTnNkVXJfc0pYT1lzbFJLM0NFaS1VRFZlRFIwRjBEc3RBTTZ1Um80OW9vQzc2bVlvUXhKbDRkV2hTMnV5TWZZQlQ4Y1FCdUdoMnQzX3pXbmNGWi11dWtCUDZWMGVEVnE2bE9JQ29TZE1vV0ViREc5b2JLZUREc2NsLU9iYWlB?oc=5"
-        }
-      ],
-      "wordCount": 405
-    },
-    "videoScript": {
-      "hook": "The US House just passed a stopgap bill to prevent a government shutdown.",
-      "beats": [
-        "Congress averted an immediate shutdown by approving a short-term government spending resolution.",
-        "Broader, full-year budget negotiations remain completely stalled in the Senate due to partisan disagreement.",
-        "The catch is that relying on stopgap spending freezes long-term contracts and degrades government planning."
-      ],
-      "close": "Read the complete intelligence analysis on our website via the link in bio."
-    },
-    "rawImageUrl": "https://assets3.cbsnewsstatic.com/hub/i/r/2026/12/09/5603b75e-f88b-4f3f-9330-ddbdcc244c7c/thumbnail/1200x630/be43185ab45923aaa481462f4fe79223/gettyimages-2308440685.jpg",
-    "sourceVideo": {
-      "provider": "youtube",
-      "id": "W_SD5rGadFg",
-      "title": "House Passes Stopgap Funding Bill 344–74 Ahead of Friday Deadline",
-      "channel": "US Gazette",
-      "license": "cc-by"
-    },
-    "status": "published",
-    "createdAt": "2026-12-10T02:26:37.312Z",
-    "cardImageUrl": "/news-cards/news-1rmdlwj2u-1796869597312.jpg",
-    "reelCoverUrl": "/news-cards/news-1rmdlwj2u-1796869597881-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-1rmdlwj2u-1796869598384-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/house-passes-temporary-funding-resolution-senate-y8ck/",
-    "publishedAt": "2026-12-10T11:06:24.510Z"
   }
 ]

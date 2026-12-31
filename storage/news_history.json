@@ -565,6 +565,39 @@
   ],
   "processedSignatures": [
     {
+      "title": "TWENTY-SIX-YEAR-OLD LINUX GLIBC FLAW GIVES HACKERS ROOT ACCESS",
+      "normalizedTokens": [
+        "twenty",
+        "six",
+        "year",
+        "old",
+        "linux",
+        "glibc",
+        "flaw",
+        "gives",
+        "hackers",
+        "root",
+        "access"
+      ],
+      "date": "2026-12-31T11:06:25.988Z"
+    },
+    {
+      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "normalizedTokens": [
+        "year",
+        "old",
+        "linux",
+        "glibc",
+        "flaw",
+        "gives",
+        "hackers",
+        "root",
+        "most",
+        "distros"
+      ],
+      "date": "2026-12-31T11:06:25.986Z"
+    },
+    {
       "title": "GERMAN BUILDING COLLAPSE LEAVES EIGHT DEAD IN LEVERKUSEN EXPLOSION",
       "normalizedTokens": [
         "german",
@@ -7406,33 +7439,6 @@
         "help"
       ],
       "date": "2026-12-09T05:32:03.410Z"
-    },
-    {
-      "title": "HOUTHI MISSILE STRIKE HITS RIYADH LANDMARK",
-      "normalizedTokens": [
-        "houthi",
-        "missile",
-        "strike",
-        "hits",
-        "riyadh",
-        "landmark"
-      ],
-      "date": "2026-12-09T05:16:26.174Z"
-    },
-    {
-      "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
-      "normalizedTokens": [
-        "houthi",
-        "missile",
-        "attack",
-        "riyadh",
-        "kingdom",
-        "tower",
-        "saudi",
-        "arabia",
-        "injures"
-      ],
-      "date": "2026-12-09T05:16:26.171Z"
     }
   ]
 }
