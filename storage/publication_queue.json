@@ -24649,5 +24649,131 @@
       }
     },
     "publishedAt": "2026-12-31T05:23:35.949Z"
+  },
+  {
+    "id": "queue-1798695141181-fyfob",
+    "news": {
+      "id": "jmw44bol2",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+      "originalTitle": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "sourceName": "BBC News",
+      "category": "SECURITY & DEFENSE",
+      "urgencyScore": 88,
+      "headline": "AUSTRALIAN RETAIL GIANT WOOLWORTHS REPORTS MASSIVE CYBERSECURITY LOSSES",
+      "subHeadline": "Woolworths suffered a $647 million loss after a breach exposed the personal data of 14 million customers and crippled its supply chain. The incident occurred amid a wider wave of cyberattacks targeting major Australian firms and government departments.",
+      "blindSpotAngle": "The catastrophic financial impact reveals how fragile modern retail logistics are when dependent on centralized digital databases. Beyond the immediate theft of data, the crisis highlights the systemic vulnerability of national infrastructure to automated, AI-accelerated intrusion tactics that now bypass traditional defense timelines.",
+      "facebookPost": "Woolworths has confirmed a $647 million loss following a massive cyberattack that paralyzed its online operations during the peak Christmas shopping period. While the firm struggles to restore delivery services and distribution networks, 14 million customers face the reality of their personal data—including birth dates and addresses—being sold on the dark web.\n\nThe breach is not an isolated malfunction but part of a wider, systemic failure currently sweeping through Australia’s corporate and government sectors. When a retail giant's distribution network can be brought to its knees in days, are we witnessing the collapse of the 'just-in-time' digital economy under the weight of modern cyber warfare?\n\nIs the current pace of corporate security investment fundamentally incompatible with the speed of AI-driven threat actors?\n\nSource: BBC News\n\n#CyberSecurity #Australia #Blindspot",
+      "telegramPost": "<b>AUSTRALIAN RETAIL GIANT WOOLWORTHS REPORTS MASSIVE CYBERSECURITY LOSSES</b>\n\n• <b>What happened:</b> Woolworths suffered a $647 million financial hit after a cyberattack forced a total shutdown of its online operations and distribution networks during the Christmas peak, with 14 million customer records exposed.\n• <b>Why it matters:</b> The attack is part of a broader wave of breaches hitting Australian infrastructure, including government departments, signaling a systemic vulnerability to accelerated cyber-threats.\n• <b>What is next:</b> With restoration expected by late January, the firm faces long-term reputational damage and increased pressure on Canberra to overhaul national cybersecurity protocols against AI-enabled adversaries.",
+      "linkedInPost": "The $647 million loss reported by Woolworths is a stark case study in the fragility of modern retail supply chains. The breach, which compromised the data of 14 million customers, highlights a critical failure in the intersection of digital transformation and operational resilience. As AI-powered threat actors reduce the time required for successful breaches from years to minutes, the risk profile for large-scale enterprise networks has fundamentally shifted. Boards must now account for the reality that centralizing consumer data is a strategic liability that can bring national distribution to a standstill.\n\nSource: BBC News\n\n#CyberSecurity #RiskManagement #Blindspot",
+      "blueskyPost": "Woolworths' $647M loss isn't just a hack; it's a systemic warning. AI-accelerated threats are now outpacing corporate defenses, turning retail giants into national security liabilities. #CyberSecurity #Blindspot",
+      "copies": {
+        "facebook": "Woolworths has confirmed a $647 million loss following a massive cyberattack that paralyzed its online operations during the peak Christmas shopping period. While the firm struggles to restore delivery services and distribution networks, 14 million customers face the reality of their personal data—including birth dates and addresses—being sold on the dark web.\n\nThe breach is not an isolated malfunction but part of a wider, systemic failure currently sweeping through Australia’s corporate and government sectors. When a retail giant's distribution network can be brought to its knees in days, are we witnessing the collapse of the 'just-in-time' digital economy under the weight of modern cyber warfare?\n\nIs the current pace of corporate security investment fundamentally incompatible with the speed of AI-driven threat actors? \n\n#CyberSecurity #Australia #Blindspot",
+        "telegram": "<b>AUSTRALIAN RETAIL GIANT WOOLWORTHS REPORTS MASSIVE CYBERSECURITY LOSSES</b>\n\n• <b>What happened:</b> Woolworths suffered a $647 million financial hit after a cyberattack forced a total shutdown of its online operations and distribution networks during the Christmas peak, with 14 million customer records exposed.\n• <b>Why it matters:</b> The attack is part of a broader wave of breaches hitting Australian infrastructure, including government departments, signaling a systemic vulnerability to accelerated cyber-threats.\n• <b>What is next:</b> With restoration expected by late January, the firm faces long-term reputational damage and increased pressure on Canberra to overhaul national cybersecurity protocols against AI-enabled adversaries.",
+        "bluesky": "Woolworths' $647M loss isn't just a hack; it's a systemic warning. AI-accelerated threats are now outpacing corporate defenses, turning retail giants into national security liabilities. #CyberSecurity #Blindspot",
+        "linkedIn": "The $647 million loss reported by Woolworths is a stark case study in the fragility of modern retail supply chains. The breach, which compromised the data of 14 million customers, highlights a critical failure in the intersection of digital transformation and operational resilience. As AI-powered threat actors reduce the time required for successful breaches from years to minutes, the risk profile for large-scale enterprise networks has fundamentally shifted. Boards must now account for the reality that centralizing consumer data is a strategic liability that can bring national distribution to a standstill. #CyberSecurity #RiskManagement #Blindspot"
+      },
+      "article": {
+        "slug": "high-cost-digital-failure-inside-woolworths-cori",
+        "title": "The high cost of digital failure: Inside the Woolworths cyber breach",
+        "dek": "Woolworths reports $647 million in losses after a cyberattack exposed 14 million customers and disrupted critical supply chains. The incident exposes the growing vulnerability of Australian institutions to high-speed digital warfare.",
+        "keyFacts": [
+          "Woolworths reported a total loss of A$1 billion ($647 million) following a cyberattack.",
+          "The breach exposed the personal data of 14 million customers, including names, addresses, and dates of birth.",
+          "Online operations for Woolworths and Big W were shut down, with restoration expected by the end of January.",
+          "Australian Home Affairs Minister Tony Burke noted that cyber-attacks that once took years to prepare can now be executed in 31 minutes.",
+          "Other major entities affected include Australia Post, Coles, and the Department of Home Affairs."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "Australian retail giant Woolworths has confirmed losses totaling A$1 billion ($647 million) following a debilitating cyberattack that forced the company to suspend its online operations during the critical pre-Christmas trading period. The impact was most severe between December 8 and December 30, a window representing the company's highest demand of the year.",
+              "The breach did not merely disrupt online shopping; it incapacitated the firm's distribution network, resulting in empty shelves in physical locations across regional Australia. While the company has begun restoring its website and Milkrun delivery services, the full operational recovery is not expected until the end of January."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The Woolworths incident is part of a broader, persistent wave of cyber-intrusions targeting Australia's private and public sectors. In recent weeks, companies ranging from Australia Post and Bunnings to David Jones and Electrolux have reported similar security breaches. The government has not been spared, with both the Department of Home Affairs and the Attorney General’s department confirming incidents just before Christmas.",
+              "Reports from the Australian national broadcaster, ABC, indicate that the personal data of 10 million Woolworths customers has already been listed for sale on the dark web. The data includes sensitive personal identifiers such as names, physical addresses, and dates of birth."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "The mainstream focus has remained largely on the immediate financial loss and the inconvenience to shoppers. However, the true vulnerability lies in the accelerating speed of the attackers. As Home Affairs Minister Tony Burke warned on December 9, advancements in artificial intelligence have fundamentally changed the threat environment.",
+              "Tools now available to cybercriminals allow for attacks that previously took two and a half years to prepare to be executed in as little as 31 minutes. This shift suggests that traditional corporate cybersecurity models are currently obsolete, failing to keep pace with an automated, high-velocity threat landscape that can jeopardize national infrastructure providers as easily as a grocery store."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "The primary losers are the 14 million customers whose private data is now circulating on the dark web, and the shareholders of Woolworths, who are absorbing a billion-dollar hit to the company’s bottom line. Regional consumers also bore the immediate burden of empty shelves due to the disruption of distribution networks.",
+              "The 'winners' in this scenario are the threat actors, who have demonstrated an ability to penetrate both private and government databases with impunity. These groups are effectively setting the pace for a new era of digital extortion where the speed of attack far exceeds the speed of institutional response."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Expect significant regulatory pressure to follow this incident. The Australian government is under intense scrutiny to define how it will protect critical infrastructure from AI-enabled breaches. Furthermore, the operational recovery of Woolworths throughout January will serve as a bellwether for how quickly large-scale retail entities can regain consumer trust after a catastrophic data failure."
+            ]
+          }
+        ],
+        "tags": [
+          "Cybersecurity",
+          "Australia",
+          "Retail",
+          "DataPrivacy",
+          "Infrastructure"
+        ],
+        "sources": [
+          {
+            "name": "BBC News",
+            "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+            "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "wordCount": 496
+      },
+      "videoScript": {
+        "hook": "What if a cyberattack could wipe out a retail giant's entire network in minutes?",
+        "beats": [
+          "Woolworths just reported a massive 647 million dollar loss after hackers breached the data of 14 million customers.",
+          "The attack didn't just leak personal information; it paralyzed their entire distribution network and left shelves empty across Australia.",
+          "The real issue is that AI-powered tools have cut the time needed for these massive hacks from years to just 31 minutes."
+        ],
+        "close": "Read the full analysis on how these systems are failing at the link below."
+      },
+      "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "DgcKpgM1CNc",
+        "title": "$1 billion sales loss for Woolworths after cyber attacks | 9 News Australia",
+        "channel": "9 News Australia"
+      },
+      "status": "pending",
+      "createdAt": "2026-12-31T05:32:18.492Z",
+      "cardImageUrl": "/news-cards/news-jmw44bol2-1798695138492.jpg",
+      "reelCoverUrl": "/news-cards/news-jmw44bol2-1798695139310-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-jmw44bol2-1798695139925-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/high-cost-digital-failure-inside-woolworths-cori/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2026-12-31T05:32:21.181Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2026-12-31T05:32:21.181Z",
+    "isBreaking": true
   }
 ]

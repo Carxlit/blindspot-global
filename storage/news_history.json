@@ -558,9 +558,38 @@
     "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
     "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
     "https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states/",
-    "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "AUSTRALIAN RETAIL GIANT WOOLWORTHS REPORTS MASSIVE CYBERSECURITY LOSSES",
+      "normalizedTokens": [
+        "australian",
+        "retail",
+        "giant",
+        "woolworths",
+        "reports",
+        "massive",
+        "cybersecurity",
+        "losses"
+      ],
+      "date": "2026-12-31T05:32:21.200Z"
+    },
+    {
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "normalizedTokens": [
+        "australian",
+        "supermarket",
+        "giant",
+        "woolworths",
+        "cyber",
+        "attack",
+        "cost",
+        "647m"
+      ],
+      "date": "2026-12-31T05:32:21.198Z"
+    },
     {
       "title": "AL JAZEERA CAMERAMAN KILLED IN TARGETED SUDAN HOTEL DRONE STRIKE",
       "normalizedTokens": [
@@ -7403,33 +7432,6 @@
         "crisis"
       ],
       "date": "2026-12-09T03:36:57.104Z"
-    },
-    {
-      "title": "UPDATE: AFGHAN RETALIATORY STRIKES HIT PAKISTAN INTELLIGENCE",
-      "normalizedTokens": [
-        "update",
-        "afghan",
-        "retaliatory",
-        "strikes",
-        "hit",
-        "pakistan",
-        "intelligence"
-      ],
-      "date": "2026-12-09T02:24:47.855Z"
-    },
-    {
-      "title": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24",
-      "normalizedTokens": [
-        "afghanistan",
-        "retaliatory",
-        "strikes",
-        "pakistan",
-        "intelligence",
-        "site",
-        "killed",
-        "wounded"
-      ],
-      "date": "2026-12-09T02:24:47.852Z"
     }
   ]
 }
