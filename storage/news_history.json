@@ -553,9 +553,41 @@
     "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire",
     "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
     "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE13d1U0M0R3REFLSnpaMU5tT1M3ZE04WTdnWHNETThWWGh6WGVMcFlXTjVrTGYyNEs1OGNTVllrNGdnM2dGNXl6MHlsWGFmdloySDFqMy1HaEZidDhvLWtXMkVJcWhYcmlNM1MxTzVKYi1ob3Ji?oc=5"
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE13d1U0M0R3REFLSnpaMU5tT1M3ZE04WTdnWHNETThWWGh6WGVMcFlXTjVrTGYyNEs1OGNTVllrNGdnM2dGNXl6MHlsWGFmdloySDFqMy1HaEZidDhvLWtXMkVJcWhYcmlNM1MxTzVKYi1ob3Ji?oc=5",
+    "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement"
   ],
   "processedSignatures": [
+    {
+      "title": "SNAP SETTLES US CHILD PRIVACY SUIT FOR 500 MILLION DOLLARS",
+      "normalizedTokens": [
+        "snap",
+        "settles",
+        "child",
+        "privacy",
+        "suit",
+        "500",
+        "million",
+        "dollars"
+      ],
+      "date": "2026-12-31T00:06:55.302Z"
+    },
+    {
+      "title": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
+      "normalizedTokens": [
+        "snapchat",
+        "owner",
+        "settles",
+        "child",
+        "privacy",
+        "lawsuit",
+        "500m",
+        "agrees",
+        "add",
+        "safety",
+        "features"
+      ],
+      "date": "2026-12-31T00:06:55.300Z"
+    },
     {
       "title": "US STRIKES ON CUBA EXPOSE SEVERE MILITARY DISPARITY",
       "normalizedTokens": [
@@ -7393,35 +7425,6 @@
         "empire"
       ],
       "date": "2026-12-08T12:11:24.746Z"
-    },
-    {
-      "title": "UNITED KINGDOM COMMITS NEW STORM SHADOW MISSILES TO UKRAINE",
-      "normalizedTokens": [
-        "united",
-        "kingdom",
-        "commits",
-        "storm",
-        "shadow",
-        "missiles",
-        "ukraine"
-      ],
-      "date": "2026-12-08T11:10:24.058Z"
-    },
-    {
-      "title": "Ukraine war latest: UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
-      "normalizedTokens": [
-        "ukraine",
-        "war",
-        "latest",
-        "supply",
-        "ukraine",
-        "storm",
-        "shadow",
-        "missiles",
-        "january",
-        "burnham"
-      ],
-      "date": "2026-12-08T11:10:24.056Z"
     }
   ]
 }

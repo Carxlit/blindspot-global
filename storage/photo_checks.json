@@ -1,9 +1,4 @@
 {
-  "ad733dc5d8117c2b:q3zmay442": {
-    "relevant": true,
-    "reason": "The image shows the office entrance and logo of Megaspeed, the company featured in the headline.",
-    "at": "2026-11-16T01:07:38.433Z"
-  },
   "07da65342c2be12f:zz8sgx5jj": {
     "relevant": true,
     "reason": "The image depicts people queuing and filling yellow containers with fuel from a pump in Sudan, directly illustrating a severe fuel crisis and shortages.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The graphic visually illustrates the massive disparity in scale/military capability between the U.S. and Cuba highlighted in the headline.",
     "at": "2026-12-30T23:05:35.697Z"
+  },
+  "29f9d734b99fa19b:zui2s827z": {
+    "relevant": true,
+    "reason": "Evan Spiegel, CEO of Snap Inc., is directly pictured as the central figure of the company involved in the $500 million lawsuit.",
+    "at": "2026-12-31T00:06:51.502Z"
   }
 }
