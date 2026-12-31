@@ -1,5 +1,121 @@
 [
   {
+    "id": "0jvrsvlrl",
+    "originalUrl": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+    "originalTitle": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+    "sourceName": "The Verge",
+    "category": "TECHNOLOGY & AI",
+    "urgencyScore": 88,
+    "headline": "NVIDIA BACKS NEOCLOUD ECOSYSTEM AMIDST GROWING STRATEGIC VULNERABILITY",
+    "subHeadline": "Nvidia has funneled capital into a network of neocloud startups to bypass hyperscaler dominance, yet these entities now face mounting scrutiny over export compliance and market sustainability.",
+    "blindSpotAngle": "Nvidia's strategy of backstopping neocloud demand functions less like a market play and more like a circular financing loop designed to prop up artificial revenue. The reliance on these entities to prevent hyperscaler price suppression creates a structural dependency that risks unraveling if export control investigations or capital expenditure contractions intensify.",
+    "facebookPost": "Nvidia’s strategy to maintain its market grip involves more than just selling chips; it involves financing a network of 'neocloud' providers like CoreWeave and Lambda. By propping up these companies, Nvidia prevents hyperscalers like Amazon and Google from dictating chip pricing and supply terms.\n\nHowever, this ecosystem is increasingly fragile. Beyond the circular nature of these investments, the sector is now entangled in geopolitical scandal, with allegations that certain neoclouds acted as conduits for diverted hardware into China. This creates a precarious liability for Nvidia.\n\nIs Nvidia’s reliance on these mid-tier cloud providers a masterstroke of market control, or is it a house of cards waiting for the next regulatory audit?\n\nSource: The Verge\n\n#Technology #Nvidia #Blindspot",
+    "telegramPost": "<b>NVIDIA BACKS NEOCLOUD ECOSYSTEM AMIDST GROWING STRATEGIC VULNERABILITY</b>\n\n• <b>What happened:</b> Nvidia has aggressively funded a network of neocloud startups to act as a buffer against the pricing power of hyperscalers like Microsoft and Meta.\n• <b>Why it matters:</b> These firms are now central to inquiries regarding the diversion of restricted hardware to Chinese entities, threatening Nvidia’s regulatory standing and market stability.\n• <b>What is next:</b> With capital expenditure expected to peak and then contract, the survival of these heavily indebted neoclouds remains the primary risk factor for the chipmaker's valuation.",
+    "linkedInPost": "Nvidia’s aggressive capitalization of the 'neocloud' sector represents a calculated attempt to break the oligopsony of the major hyperscalers. By financing startups that purchase their hardware and simultaneously serve as independent compute providers, Nvidia has created a synthetic competitive environment. \n\nHowever, the strategic risk is shifting. The recent association of neocloud executives with potential export control violations adds a layer of geopolitical liability that institutional investors have largely overlooked. As capital expenditure cycles for AI infrastructure face headwinds, the sustainability of this circular financing model will be tested. Institutional stability depends on whether these neoclouds can achieve independent profitability or if they remain mere extensions of Nvidia's balance sheet.\n\nSource: The Verge\n\n#Geopolitics #Technology #SupplyChain #Blindspot",
+    "blueskyPost": "Nvidia’s neocloud strategy isn't just about market share; it’s a circular financing loop now threatened by export control scandals and potential capital expenditure contraction. #Technology #Blindspot",
+    "copies": {
+      "facebook": "Nvidia’s strategy to maintain its market grip involves more than just selling chips; it involves financing a network of 'neocloud' providers like CoreWeave and Lambda. By propping up these companies, Nvidia prevents hyperscalers like Amazon and Google from dictating chip pricing and supply terms.\n\nHowever, this ecosystem is increasingly fragile. Beyond the circular nature of these investments, the sector is now entangled in geopolitical scandal, with allegations that certain neoclouds acted as conduits for diverted hardware into China. This creates a precarious liability for Nvidia.\n\nIs Nvidia’s reliance on these mid-tier cloud providers a masterstroke of market control, or is it a house of cards waiting for the next regulatory audit?\n\n#Technology #Nvidia #Blindspot",
+      "telegram": "<b>NVIDIA BACKS NEOCLOUD ECOSYSTEM AMIDST GROWING STRATEGIC VULNERABILITY</b>\n\n• <b>What happened:</b> Nvidia has aggressively funded a network of neocloud startups to act as a buffer against the pricing power of hyperscalers like Microsoft and Meta.\n• <b>Why it matters:</b> These firms are now central to inquiries regarding the diversion of restricted hardware to Chinese entities, threatening Nvidia’s regulatory standing and market stability.\n• <b>What is next:</b> With capital expenditure expected to peak and then contract, the survival of these heavily indebted neoclouds remains the primary risk factor for the chipmaker's valuation.",
+      "bluesky": "Nvidia’s neocloud strategy isn't just about market share; it’s a circular financing loop now threatened by export control scandals and potential capital expenditure contraction. #Technology #Blindspot",
+      "linkedIn": "Nvidia’s aggressive capitalization of the 'neocloud' sector represents a calculated attempt to break the oligopsony of the major hyperscalers. By financing startups that purchase their hardware and simultaneously serve as independent compute providers, Nvidia has created a synthetic competitive environment. \n\nHowever, the strategic risk is shifting. The recent association of neocloud executives with potential export control violations adds a layer of geopolitical liability that institutional investors have largely overlooked. As capital expenditure cycles for AI infrastructure face headwinds, the sustainability of this circular financing model will be tested. Institutional stability depends on whether these neoclouds can achieve independent profitability or if they remain mere extensions of Nvidia's balance sheet.\n\n#Geopolitics #Technology #SupplyChain #Blindspot"
+    },
+    "article": {
+      "slug": "fragile-architecture-nvidia-s-neocloud-ecosystem-ls4u",
+      "title": "The fragile architecture of Nvidia's neocloud ecosystem",
+      "dek": "Nvidia has cultivated a network of cloud startups to challenge hyperscaler dominance, but the strategy is now fraying under the weight of regulatory scrutiny and market volatility.",
+      "keyFacts": [
+        "Nvidia has invested in multiple neoclouds including CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN.",
+        "CoreWeave counted Nvidia as both an investor and its fourth-largest customer during its IPO process.",
+        "The Megaspeed scandal involving allegations of Chinese export control circumvention has cast a shadow over the sector's operational integrity.",
+        "Market analysts, including those cited by BigGo Finance, suggest capital expenditure for AI infrastructure is poised to peak and subsequently contract."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Nvidia has spent the last several years building a private ecosystem of cloud providers, known as 'neoclouds'. These firms purchase high-end Nvidia chips and rent out the compute power to various AI developers. According to Pitchbook data, the chipmaker has directly invested in a roster of companies including CoreWeave, Lambda, and Nebius to ensure these smaller players remain viable competitors to the massive cloud infrastructure of hyperscalers like Amazon, Google, and Microsoft."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The logic behind this strategy is twofold: it creates a secondary market for Nvidia hardware and prevents hyperscalers from holding a monopoly on compute access. By fostering competition, Nvidia avoids being forced into significant price discounts by the tech giants who would otherwise control the entire supply chain. CoreWeave serves as the primary example of this symbiosis, having received direct financial support and demand backstopping from Nvidia."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "The deeper issue, as noted by Columbia University professor Mattan Griffel, is that these neoclouds are often beholden to a single supplier that is also their financier. This circular relationship hides the true market demand for AI compute. Furthermore, the sector has become entangled in a scandal involving the alleged diversion of chips to Chinese entities, potentially bypassing stringent export controls. This places Nvidia in the crosshairs of regulators, shifting the narrative from market expansion to compliance risk."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The winners thus far have been the neoclouds themselves, which have secured capital and hardware in a constrained market. However, the losers may include investors who failed to account for the volatility inherent in this artificial ecosystem. If the capital expenditure cycle peaks as projected, these startups may find themselves unable to service their debt, leaving Nvidia with a portfolio of distressed assets."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "The primary indicator for the health of this strategy is the upcoming capital expenditure reports from major tech firms. A contraction in spending, combined with ongoing investigations into chip diversion, could force a consolidation in the neocloud space. Whether Nvidia continues to backstop these firms as market conditions tighten will reveal the limits of its current growth strategy."
+          ]
+        }
+      ],
+      "tags": [
+        "Nvidia",
+        "AI",
+        "Cloud",
+        "ExportControls",
+        "Finance"
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+        },
+        {
+          "name": "TechCrunch",
+          "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkF0ME5YVzJ5Q3o1d0x5TE83aFZsZEZ6Q1FIcERDdW1wU05XbzVyUVVDUUF0ZnFHeTBISkJvRjZLM3lkVi1OTVpBNm9XQV9TaEg0TnY3bUtZYXRjbEJFM25WbThWM2VmLUpJTUU1TzhlUHlaemJVZkt1eG5GT05RdEU4czFSRktLYzRvWnRGZnExRXBr?oc=5"
+        },
+        {
+          "name": "investingLive",
+          "title": "Burry says the AI bubble has burst. So why isn't he shorting Nvidia?",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUjVpMVlQOTlzdER6M2JCTFd1aExTTHNDNHZwTndLTXVham1uZWFfdE96X0JaZnB0Wlczb1N6Y1doMnVfOU9sbWtsd0U5MkdJcGZsSk5KV2RhckNXUzV6bDV4azNfTGlVZ09HZ245Q3A5d190YXk0SXo2LUpUVW9qdVB2dGpXWFY4RmhfT25PVXNZcmFRX2c4VTVwb0FRYkwzSXc?oc=5"
+        },
+        {
+          "name": "BigGo Finance",
+          "title": "'Big Short' Investor Burry: \"The AI Bubble Has Already Burst… Capex to Peak Next Year, Then Contract for Years\"",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1OMVVXUU5VUmFnaTV2YkZsdUJZc0R0VjdtdUFVaWZha0wxTzhKbmFFRVRFY0Z2QURXeFhKd1Fld2c2QTI4MDNCeUd3M0RqeXlYTXg1NWx3dzJsUkR4X1AyZkpjdmVGUXVQcjNwd3c2VFZWVVd0YXc?oc=5"
+        },
+        {
+          "name": "The Motley Fool",
+          "title": "Best AI Stocks to Buy in 2026: 10 Top Picks & How to Invest",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcTN4SWRQbVZpY1lwSnJjN3YxWmY5LU5Qck5ia2psWWRwcWplZ0RGTFo3ZmJrZDZ1S1RQZFF2NUcwOTh0NXA3NlM0a25ieHhPWHprdTBmbWxzY2FtdHRIMlpSY1pzcTU5ZkhfN0wtcF9UeDg4WnZVYTZPSkRtcDNZaUJ1djdPQ1RVRkVQeVFUTnJrMFJ5VXdj?oc=5"
+        }
+      ],
+      "wordCount": 365
+    },
+    "videoScript": {
+      "hook": "Nvidia is funding its own customers, but the strategy is starting to crack.",
+      "beats": [
+        "Nvidia has invested in a network of neoclouds to ensure demand for its chips remains high.",
+        "These companies now account for a massive share of the AI compute market, yet they are increasingly tied to export control scandals.",
+        "With experts predicting capital expenditure will peak and then contract, the future of this circular financing model is in question."
+      ],
+      "close": "Read the full analysis at the link in our bio."
+    },
+    "rawImageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+    "status": "published",
+    "createdAt": "2026-12-31T00:59:06.209Z",
+    "cardImageUrl": "/news-cards/news-0jvrsvlrl-1798678746209.jpg",
+    "reelCoverUrl": "/news-cards/news-0jvrsvlrl-1798678747053-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-0jvrsvlrl-1798678747698-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/fragile-architecture-nvidia-s-neocloud-ecosystem-ls4u/",
+    "publishedAt": "2026-12-31T03:10:40.701Z"
+  },
+  {
     "id": "zui2s827z",
     "originalUrl": "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
     "originalTitle": "Snapchat owner settles child privacy lawsuit for up to $500m and agrees to add safety features",
@@ -24270,126 +24386,5 @@
     "instagramCardUrl": "/news-cards/news-2owskvaw6-1796878962285-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/drone-attack-targeting-colombian-presidential-helicopter-ljzb/",
     "publishedAt": "2026-12-10T05:06:58.617Z"
-  },
-  {
-    "id": "fek4bt2i7",
-    "originalUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5",
-    "originalTitle": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
-    "sourceName": "Mashable",
-    "category": "TECHNOLOGY & AI",
-    "urgencyScore": 74,
-    "headline": "MICROSOFT OUTLOOK SUFFERS REPEAT OUTAGE FOLLOWING CODE RED",
-    "subHeadline": "Microsoft reported service degradation across Outlook.com on Wednesday as users encountered Non-Delivery Reports, following a historic disruption earlier in the year.",
-    "blindSpotAngle": "While corporate communications framed the disruption as a localized service degradation on Outlook.com, the incident reveals the operational fragility of enterprise cloud centralism. Despite internal 'code red' protocols designed to limit telemetry failures to 60 minutes, single-vendor dependencies leave critical institutions vulnerable to recurring systemic bottlenecks.",
-    "facebookPost": "Microsoft Outlook users faced fresh disruptions on Wednesday morning as email dispatch systems returned widespread Non-Delivery Reports. User reports on DownDetector spiked at 9:00 a.m. and 10:45 a.m. ET, prompting Microsoft to review service telemetry to isolate the issue. While company status pages declared enterprise cloud tiers and Azure operational, consumer and portal-dependent business workflows ground to a sudden halt.\n\nThis latest friction comes shortly after a massive infrastructure failure that generated 7.4 million error reports, during which Microsoft declared an internal 'code red' to enforce 60-minute resolution windows. The persistence of these disruptions underscores the strategic flaw in single-vendor software ecosystems: corporate entities trade infrastructure redundancy for cloud integration, leaving critical communications vulnerable to routine maintenance failures.\n\nDoes the concentration of global communication channels within hyper-scaler cloud platforms pose an unacceptable systemic risk to modern commerce?\n\nSource: Mashable\n\n#Blindspot #Technology #CloudComputing",
-    "telegramPost": "<b>MICROSOFT OUTLOOK SUFFERS REPEAT OUTAGE FOLLOWING CODE RED</b>\n\n• <b>What happened:</b> Microsoft Outlook users encountered email dispatch failures and Non-Delivery Reports on Wednesday as DownDetector logged service spikes starting at 9:00 a.m. ET.\n• <b>Why it matters:</b> Following a historic disruption that logged 7.4 million user reports, this secondary outage demonstrates the friction inherent in enforcing 60-minute resolution targets across complex cloud telemetry.\n• <b>What is next:</b> Regulators and enterprise risk officers will face growing pressure to mandate multi-vendor redundancy protocols across critical communications infrastructure.",
-    "linkedInPost": "The latest service degradation across Microsoft Outlook highlights a growing concern for institutional risk management: the operational concentration risk of hyper-scaler cloud ecosystems.\n\nWhile Microsoft reported enterprise tiers as operational, failures in consumer and web-based email dispatches directly impact small businesses, financial intermediaries, and banking services reliant on web portals. Following a prior global outage that saw error reports peak at 19,650 per minute, Microsoft instituted a 'code red' mandate aiming for 60-minute incident resolutions. However, routine telemetry failures continue to expose single-point vulnerabilities.\n\nOrganizations must re-evaluate multi-cloud strategies and redundant fallback architecture. As core infrastructure becomes increasingly centralized, operational resilience requires moving beyond single-vendor SLAs.\n\nSource: Mashable\n\n#Blindspot #CloudStrategy #EnterpriseRisk",
-    "blueskyPost": "Microsoft pledged 60-minute resolution targets after a major crash, yet Outlook users hit email delivery failures again. Enterprise cloud consolidation turns routine bugs into operational bottlenecks. #Blindspot #Technology",
-    "copies": {
-      "facebook": "Microsoft Outlook users faced fresh disruptions on Wednesday morning as email dispatch systems returned widespread Non-Delivery Reports. User reports on DownDetector spiked at 9:00 a.m. and 10:45 a.m. ET, prompting Microsoft to review service telemetry to isolate the issue. While company status pages declared enterprise cloud tiers and Azure operational, consumer and portal-dependent business workflows ground to a sudden halt.\n\nThis latest friction comes shortly after a massive infrastructure failure that generated 7.4 million error reports, during which Microsoft declared an internal 'code red' to enforce 60-minute resolution windows. The persistence of these disruptions underscores the strategic flaw in single-vendor software ecosystems: corporate entities trade infrastructure redundancy for cloud integration, leaving critical communications vulnerable to routine maintenance failures.\n\nDoes the concentration of global communication channels within hyper-scaler cloud platforms pose an unacceptable systemic risk to modern commerce? #Blindspot #Technology #CloudComputing",
-      "telegram": "<b>MICROSOFT OUTLOOK SUFFERS REPEAT OUTAGE FOLLOWING CODE RED</b>\n\n• <b>What happened:</b> Microsoft Outlook users encountered email dispatch failures and Non-Delivery Reports on Wednesday as DownDetector logged service spikes starting at 9:00 a.m. ET.\n• <b>Why it matters:</b> Following a historic disruption that logged 7.4 million user reports, this secondary outage demonstrates the friction inherent in enforcing 60-minute resolution targets across complex cloud telemetry.\n• <b>What is next:</b> Regulators and enterprise risk officers will face growing pressure to mandate multi-vendor redundancy protocols across critical communications infrastructure.",
-      "bluesky": "Microsoft pledged 60-minute resolution targets after a major crash, yet Outlook users hit email delivery failures again. Enterprise cloud consolidation turns routine bugs into operational bottlenecks. #Blindspot #Technology",
-      "linkedIn": "The latest service degradation across Microsoft Outlook highlights a growing concern for institutional risk management: the operational concentration risk of hyper-scaler cloud ecosystems.\n\nWhile Microsoft reported enterprise tiers as operational, failures in consumer and web-based email dispatches directly impact small businesses, financial intermediaries, and banking services reliant on web portals. Following a prior global outage that saw error reports peak at 19,650 per minute, Microsoft instituted a 'code red' mandate aiming for 60-minute incident resolutions. However, routine telemetry failures continue to expose single-point vulnerabilities.\n\nOrganizations must re-evaluate multi-cloud strategies and redundant fallback architecture. As core infrastructure becomes increasingly centralized, operational resilience requires moving beyond single-vendor SLAs. #Blindspot #CloudStrategy #EnterpriseRisk"
-    },
-    "article": {
-      "slug": "microsoft-outlook-outage-exposes-operational-fragility-lpij",
-      "title": "Microsoft Outlook Outage Exposes Operational Fragility After Promising Code Red Reforms",
-      "dek": "Fresh email dispatch failures hit Microsoft Outlook users on Wednesday morning. The disruption underlines the systemic vulnerabilities of centralized enterprise infrastructure despite corporate efficiency pledges.",
-      "keyFacts": [
-        "User error reports for Microsoft Outlook rose sharply on DownDetector at 9:00 a.m. and 10:45 a.m. ET on Wednesday morning.",
-        "Microsoft confirmed ongoing service degradation for Outlook.com, noting that affected users received Non-Delivery Reports when attempting to send emails.",
-        "A previous global outage logged 7.4 million error reports with peak rates reaching 19,650 reports per minute, according to Ookla data.",
-        "Following earlier infrastructure failures, Microsoft declared an internal 'code red' establishing a target to resolve outages within 60 minutes."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "Microsoft Outlook users experienced widespread email delivery disruptions on Wednesday morning, with sent messages triggering automated Non-Delivery Reports. DownDetector, an outage tracking service owned by Ookla, logged a notable surge in error reports beginning around 9:00 a.m. ET, followed by a secondary spike at 10:45 a.m. ET.",
-            "According to updates published on Microsoft's service health dashboard, the issue primarily targeted Outlook.com email transmission. While core enterprise offerings—including Microsoft 365, Azure, and Copilot—were listed as operational, users attempting to dispatch messages via web interfaces encountered consistent failures. Microsoft stated that technical teams were actively analyzing service telemetry to isolate the root cause and execute troubleshooting procedures."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "The disruption follows a catastrophic global system outage that disrupted business operations worldwide. DownDetector recorded 7.4 million user error reports during that previous event, marking it as the largest single recorded tech outage by a wide margin, with peak volumes reaching 19,650 error reports per minute.",
-            "In the aftermath of that massive failure, Microsoft leadership instituted an internal 'code red' operational protocol. Under this mandate, engineering teams were assigned a target resolution window of 60 minutes for critical service interruptions. Wednesday's incident served as a high-visibility test of those procedural overhauls."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "Mainstream coverage often treats tech outages as isolated technical glitches or temporary inconveniences for consumers. However, the recurring nature of these incidents highlights a broader structural issue within modern corporate technology: the hidden risk of extreme infrastructure consolidation.",
-            "As enterprises and financial institutions migrate critical communications to single-vendor cloud platforms, operational risk concentrates into single points of failure. Even localized degradation on consumer-facing portals creates immediate friction across business ecosystems, exposing how dependent global commerce has become on a small handful of centralized software architectures."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "The immediate burden falls on business operations, credit unions, and mid-tier commercial entities that rely on uninterrupted email communications to execute transactions and client services. Repeated stability issues also inflict reputational damage on Microsoft's cloud reliability metrics.",
-            "Conversely, alternative cloud security and decentralized communication vendors stand to gain as corporate risk officers re-evaluate single-vendor dependencies and push for diversified IT infrastructure."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "Industry analysts will monitor whether Microsoft successfully meets its self-imposed 60-minute resolution metric as technical teams publish full root-cause post-mortems.",
-            "Additionally, regulators overseeing banking and financial services are expected to increase scrutiny on hyper-scaler platform dependencies, potentially pushing for mandatory multi-cloud redundancy standards across systemically important institutions."
-          ]
-        }
-      ],
-      "tags": [
-        "Microsoft",
-        "Cloud Infrastructure",
-        "Cybersecurity",
-        "Enterprise Tech",
-        "Operational Risk"
-      ],
-      "sources": [
-        {
-          "name": "Mashable",
-          "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wNEJfbGEwem44WkgtdC1jSU9oUmMzbjFPdWRmRkk3aFhNd3NMaXNWMFlMYjRoNF9mRm5RVGd4QlJaZEdRY09QNjNhaFB2QWUtczR6Y2pMWWRZWEUyOE43a0c0MUdvRk0?oc=5"
-        },
-        {
-          "name": "Android Authority",
-          "title": "Microsoft Outlook isn’t letting users send emails right now (Update: Fixed)",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTEozdW1FVmVrbmswRE5mY3VJQXlRS2k4REdZZzJRb1VqVXdGVkNYaHdNY0ZxYmp3Vkk5TWl3bUhyUDE3QS1BdzBuZndYNjd1NFctRzlUX2c3MXFrVUZiOU5TZDdqeEFoRFNVSUR3SmtwUHp5WXRsZUJiWWdYeUhqbA?oc=5"
-        },
-        {
-          "name": "BigGo Finance",
-          "title": "Microsoft's Outlook.com Hit by Email Sending Outage, No Recovery Timeline in Sight",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5ek1PUUJpOHM3ZE1RUjhzNTRneGM2NUVjei1GQ3lnb1pJdmp6OVJZY24yMXRVTHF1bDUzTWh4SXNyVlFBOGRLNkxlUF8yd2JyLVc3U3ppSnVheG5xakFOd0ZuS3N3cUQ3cVpOZzF5QmZKdzloQ1E?oc=5"
-        },
-        {
-          "name": "CUToday",
-          "title": "Massive Microsoft Outage Disrupts Business Communications, Raises Concerns For Credit Unions and Banks",
-          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOM1g3bG9sTWRQaTdzVnozTjhDVlFfWjdaVEpHS3BlOFpudEtjOThXMTJVWERidjdCV2dJQjFKM3BmUEQ3VkNpZDlXRkgzSFROVjh4NDBsdDNQaUlyMHFqQ2tJY2R3ODF6c19jbkJDcUFCMkYtX3ZRQWdxdm1pdHdDT3lpaVBDNk0wRmlXV0I0ZVV4eFhkUUFrVlhHZ2dHWThhM2QxTU1leTZNY0ljb0IzVVpBYVFJWnJQSDYxZFJ4cE1nUy1CSlg0TFQydGFGdldOSmlvX1A2SVN5dW8?oc=5"
-        },
-        {
-          "name": "Dark Reading",
-          "title": "Lessons From the Outlook Outage & Beyond",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOM0Ffa2tQOUVuS0JEbWhFNnU5VGs5MnZEeHNZbFBQaHd4OGg2aFFYS2ZIdm9kd0JsUTVIaUVWNTJ1VFl1ei1hM29vZHRQWmtCZVZjNHdFcnlTd0hLdE5PNS1GSWR3YWIzNjFnb2o3WU44MENFTXU4WWd6MlBDeVUtc2poVnZKbl9rWElCMkNENlkxay1M?oc=5"
-        }
-      ],
-      "wordCount": 414
-    },
-    "videoScript": {
-      "hook": "When centralized cloud services stutter, corporate communication grinds to a sudden halt.",
-      "beats": [
-        "Microsoft Outlook users hit non-delivery errors following service telemetry failures during morning operations.",
-        "Despite internal code red goals of resolving outages within 60 minutes, technical friction persists.",
-        "Here is the catch: single-vendor cloud monopolies turn minor software bugs into systemic risk."
-      ],
-      "close": "Read the full analysis at the link in our bio."
-    },
-    "rawImageUrl": "https://helios-i.mashable.com/imagery/articles/04vbGDwVaiMqjw6XGQjKStB/hero-image.fill.size_1200x675.v1796835361.jpg",
-    "status": "published",
-    "createdAt": "2026-12-10T01:18:45.931Z",
-    "cardImageUrl": "/news-cards/news-fek4bt2i7-1796865525931.jpg",
-    "reelCoverUrl": "/news-cards/news-fek4bt2i7-1796865526560-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-fek4bt2i7-1796865527147-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/microsoft-outlook-outage-exposes-operational-fragility-lpij/",
-    "publishedAt": "2026-12-10T03:22:53.084Z"
   }
 ]
