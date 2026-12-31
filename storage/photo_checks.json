@@ -1,9 +1,4 @@
 {
-  "71ea4f90ad7e15ff:j9qz4h3ga": {
-    "relevant": true,
-    "reason": "The image clearly shows multiple United Airlines aircraft grounded and parked at airport gates, directly illustrating a nationwide flight grounding and airline infrastructure disru",
-    "at": "2026-11-17T01:05:31.096Z"
-  },
   "52aebe6e5188df99:mng5edvun": {
     "relevant": false,
     "reason": "The image shows workers clearing debris in a damaged industrial facility, not the Kyiv bridges targeted in the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows emergency responders working at the site of a building collapse, which directly illustrates the aftermath of the explosion mentioned in the headline.",
     "at": "2026-12-31T06:04:32.926Z"
+  },
+  "6cef5194e32c9d78:ntt0ehut2": {
+    "relevant": true,
+    "reason": "The image displays the OpenAI logo, directly representing the company central to the service disruption headline.",
+    "at": "2026-12-31T23:05:03.148Z"
   }
 }

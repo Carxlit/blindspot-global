@@ -561,9 +561,37 @@
     "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss",
     "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMFNST2R1V25CMWdRb3c2cXpBWkNmU0JlQW0zdlNRS20tNVZKb3hUVFhsblFYZV9KUVJoamVqd1FuS1F2aXZkZWhQZWdqOFBENXFxaGljcVBjaXEwbnpPa1FtNHBxZEx0T1AyZzI4ZHR6ejk5dllzckdtYjFEMHlnamZNYTh1WEVZWDdKNDVaU3dSZjI1dlE?oc=5",
-    "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros"
+    "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros",
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0EwOFJTYjMtamNUeEFkd0V5NzJzVmZnTkdxZ1laR3hYdmFKWDh5SktlbzROenFPWEJRMkJDejM1dDUwZEZicVRqLUliMXdNTGlGeEpLa2EyUmhmVXl6VmdKVmk1cGJHTEhZX01hTy1oOWNPUjVoaU02WWo2Rmt4MHZjaFN0Q2FpSndtaVRWTlkwRmpsclN5NlpoM0FIcTQ?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "OPENAI DISRUPTION EXPOSES ENTERPRISE DEPENDENCY AND STATUS TRANSPARENCY GAP",
+      "normalizedTokens": [
+        "openai",
+        "disruption",
+        "exposes",
+        "enterprise",
+        "dependency",
+        "status",
+        "transparency",
+        "gap"
+      ],
+      "date": "2026-12-31T23:05:06.322Z"
+    },
+    {
+      "title": "Users report ChatGPT outage across OpenAI services",
+      "normalizedTokens": [
+        "users",
+        "report",
+        "chatgpt",
+        "outage",
+        "across",
+        "openai",
+        "services"
+      ],
+      "date": "2026-12-31T23:05:06.319Z"
+    },
     {
       "title": "TRUMP STRIKES CUBA AS THE DONROE DOCTRINE RESHAPES HEMISPHERE",
       "normalizedTokens": [
@@ -7408,34 +7436,6 @@
         "wounded"
       ],
       "date": "2026-12-09T11:00:20.970Z"
-    },
-    {
-      "title": "OPENAI FACES FEDERAL LAWSUIT OVER CANADIAN SCHOOL SHOOTING",
-      "normalizedTokens": [
-        "openai",
-        "faces",
-        "federal",
-        "lawsuit",
-        "canadian",
-        "school",
-        "shooting"
-      ],
-      "date": "2026-12-09T05:46:37.058Z"
-    },
-    {
-      "title": "How ChatGPT helped Canadian school shooter plan an attack and avoid detection",
-      "normalizedTokens": [
-        "chatgpt",
-        "helped",
-        "canadian",
-        "school",
-        "shooter",
-        "plan",
-        "attack",
-        "avoid",
-        "detection"
-      ],
-      "date": "2026-12-09T05:46:37.056Z"
     }
   ]
 }
