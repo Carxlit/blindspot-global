@@ -554,9 +554,38 @@
     "https://www.aljazeera.com/video/newsfeed/2026/12/30/at-least-41-killed-in-truck-crash-in-central-nigeria?traffic_source=rss",
     "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE13d1U0M0R3REFLSnpaMU5tT1M3ZE04WTdnWHNETThWWGh6WGVMcFlXTjVrTGYyNEs1OGNTVllrNGdnM2dGNXl6MHlsWGFmdloySDFqMy1HaEZidDhvLWtXMkVJcWhYcmlNM1MxTzVKYi1ob3Ji?oc=5",
-    "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement"
+    "https://www.theguardian.com/technology/2026/dec/30/snapchat-child-privacy-lawsuit-settlement",
+    "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
   ],
   "processedSignatures": [
+    {
+      "title": "NVIDIA BACKS NEOCLOUD ECOSYSTEM AMIDST GROWING STRATEGIC VULNERABILITY",
+      "normalizedTokens": [
+        "nvidia",
+        "backs",
+        "neocloud",
+        "ecosystem",
+        "amidst",
+        "growing",
+        "strategic",
+        "vulnerability"
+      ],
+      "date": "2026-12-31T00:59:08.975Z"
+    },
+    {
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "normalizedTokens": [
+        "nvidia",
+        "funded",
+        "explosion",
+        "companies",
+        "might",
+        "leave",
+        "them",
+        "hanging"
+      ],
+      "date": "2026-12-31T00:59:08.972Z"
+    },
     {
       "title": "SNAP SETTLES US CHILD PRIVACY SUIT FOR 500 MILLION DOLLARS",
       "normalizedTokens": [
@@ -7395,36 +7424,6 @@
         "control"
       ],
       "date": "2026-12-08T23:35:49.583Z"
-    },
-    {
-      "title": "TESLA AND SPACEX ABANDON RECORD BREAKING MERGER TALKS OVER VALUATION",
-      "normalizedTokens": [
-        "tesla",
-        "spacex",
-        "abandon",
-        "record",
-        "breaking",
-        "merger",
-        "talks",
-        "valuation"
-      ],
-      "date": "2026-12-08T12:11:24.748Z"
-    },
-    {
-      "title": "Tesla, SpaceX end merger talks: mapping Musk's vast business empire",
-      "normalizedTokens": [
-        "tesla",
-        "spacex",
-        "end",
-        "merger",
-        "talks",
-        "mapping",
-        "musk",
-        "vast",
-        "business",
-        "empire"
-      ],
-      "date": "2026-12-08T12:11:24.746Z"
     }
   ]
 }
