@@ -574,6 +574,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "CUBA RELEASES ACTIVIST DETAINED FOLLOWING US STRIKE",
+      "normalizedTokens": [
+        "cuba",
+        "releases",
+        "activist",
+        "detained",
+        "following",
+        "strike"
+      ],
+      "date": "2027-01-01T12:08:22.291Z"
+    },
+    {
+      "title": "Cuba releases opposition activist detained after US strike but places him under house arrest",
+      "normalizedTokens": [
+        "cuba",
+        "releases",
+        "opposition",
+        "activist",
+        "detained",
+        "strike",
+        "places",
+        "him",
+        "house",
+        "arrest"
+      ],
+      "date": "2027-01-01T12:08:22.289Z"
+    },
+    {
       "title": "OIL AND COPPER SURGE AS TARIFFS AND IRAN STOKES ANXIETY",
       "normalizedTokens": [
         "oil",
@@ -7403,35 +7431,6 @@
         "centre"
       ],
       "date": "2026-12-10T09:32:10.580Z"
-    },
-    {
-      "title": "DRONE STRIKE KILLS THREE IN NORTHEASTERN COLOMBIA",
-      "normalizedTokens": [
-        "drone",
-        "strike",
-        "kills",
-        "three",
-        "northeastern",
-        "colombia"
-      ],
-      "date": "2026-12-10T09:02:43.893Z"
-    },
-    {
-      "title": "Al menos tres muertos, incluido un menor, y doce heridos en un ataque con drones en el noreste de Colombia",
-      "normalizedTokens": [
-        "menos",
-        "tres",
-        "muertos",
-        "incluido",
-        "menor",
-        "doce",
-        "heridos",
-        "ataque",
-        "drones",
-        "noreste",
-        "colombia"
-      ],
-      "date": "2026-12-10T09:02:43.891Z"
     }
   ]
 }
