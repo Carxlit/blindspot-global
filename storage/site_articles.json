@@ -1,5 +1,82 @@
 [
   {
+    "slug": "plaud-ai-cloud-breach-exposes-unencrypted-g4tn",
+    "path": "news/plaud-ai-cloud-breach-exposes-unencrypted-g4tn/",
+    "title": "Plaud AI cloud breach exposes unencrypted voice data of thousands",
+    "headline": "PLAUD AI VOICE RECORDER BREACH EXPOSES PRIVATE CONVERSATIONS",
+    "dek": "An unauthorized breach of Plaud's AWS cloud infrastructure leaves sensitive voice recordings exposed. Non-consenting third parties caught on tape face the fallout without recourse.",
+    "category": "TECHNOLOGY & AI",
+    "sourceName": "The Verge",
+    "image": "img/plaud-ai-cloud-breach-exposes-unencrypted-g4tn.jpg",
+    "photo": "img/plaud-ai-cloud-breach-exposes-unencrypted-g4tn-foto.jpg",
+    "publishedAt": "2027-01-01T23:05:36.409Z",
+    "article": {
+      "slug": "plaud-ai-cloud-breach-exposes-unencrypted-g4tn",
+      "title": "Plaud AI cloud breach exposes unencrypted voice data of thousands",
+      "dek": "An unauthorized breach of Plaud's AWS cloud infrastructure leaves sensitive voice recordings exposed. Non-consenting third parties caught on tape face the fallout without recourse.",
+      "keyFacts": [
+        "Plaud detected a cybersecurity incident on December 15th involving unauthorized access to AWS cloud storage containing user recordings, transcriptions, and AI summaries.",
+        "Plaud claims over 3 million users worldwide and total sales approaching half a billion dollars.",
+        "Spokesperson Stella Hall declined to disclose the exact number of compromised customers or files.",
+        "Plaud is offering impacted users 90 extra days of service for free while working to notify individuals within its application."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "On December 15th, AI hardware manufacturer Plaud detected a major cybersecurity incident that compromised private customer data stored in its AWS cloud infrastructure. According to company statements and reporting by The Verge, an unauthorized actor successfully breached cloud storage repositories containing audio recordings, automated transcriptions, and AI-generated summaries belonging to a subset of customers.",
+            "Plaud spokesperson Stella Hall declined to answer inquiries regarding the total number of impacted users or the specific volume of files compromised. The company stated that independent cybersecurity experts have since remediated the vulnerability, notified law enforcement, and restored global operational security. Plaud announced plans to directly notify affected customers within its application and offer them 90 additional days of service for free."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Plaud has emerged as a dominant force in the consumer AI hardware ecosystem, boasting over 3 million users worldwide and approaching half a billion dollars in cumulative sales. The company produces credit-card-shaped recording cards, AI pins, and specialized recording earbuds designed to seamlessly record, transcribe, and summarize everyday conversations.",
+            "Unlike traditional voice recorders that rely primarily on localized offline storage, modern AI audio devices rely heavily on continuous cloud synchronization. Audio captured by hardware microphones is routinely uploaded to centralized cloud storage systems where heavy large language models process transcription and summarization tasks. This architectural reliance on cloud infrastructure turns every connected microphone into a continuous data stream, concentrating massive volumes of sensitive speech in single cloud repositories."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Mainstream coverage of the breach has focused primarily on Plaud's customer notification procedures and standard remediation timelines. However, the fundamental blind spot of ambient recording technology lies in third-party collateral damage. Voice recording devices passively capture everyone within microphone range, regardless of whether those individuals own a Plaud device or gave explicit consent to be recorded.",
+            "Unlike traditional data breaches involving passwords or financial records, compromised audio data contains unencrypted human voices, ambient background soundscapes, and intimate personal or commercial disclosures. Individuals recorded by Plaud users have no contractual relationship with Plaud, no account to check for notifications, and no technological or legal mechanism to opt out of cloud processing or request the deletion of their stolen vocal data."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The immediate losers are non-consenting individuals whose sensitive corporate discussions, personal admissions, or private medical details were ingested into Plaud's cloud and subsequently accessed by hackers. Enterprise risk departments also suffer, as employee usage of unvetted ambient AI devices breaches corporate confidentiality agreements and insider-threat protocols.",
+            "The ultimate beneficiaries are cybercriminal networks and intelligence brokers who gain access to unstructured conversational intelligence. Voice biometric samples, proprietary strategic planning sessions, and intimate interpersonal audio provide high-grade material for sophisticated social engineering, deepfake voice cloning, and corporate espionage operations."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "In the coming weeks, regulatory authorities and data protection commissions in major jurisdictions are likely to scrutinize Plaud's storage architecture and compliance under privacy frameworks such as GDPR. Watch for whether lawmakers introduce stricter mandates requiring explicit hardware indicators—such as mandatory physical recording lights—or local-only encryption standards for ambient AI devices.",
+            "Enterprise security policies will also undergo immediate revision. Expect major corporations and financial institutions to ban ambient AI hardware from boardroom environments, enforcing strict device-free protocols to mitigate third-party ambient surveillance risks."
+          ]
+        }
+      ],
+      "tags": [
+        "Plaud",
+        "Cybersecurity",
+        "Data Breach",
+        "Artificial Intelligence",
+        "Privacy",
+        "Cloud Security"
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+        }
+      ],
+      "wordCount": 548
+    },
+    "blindSpot": "While Plaud offers 90 days of free service to impacted users, third parties captured on ambient recordings have no opt-out mechanism or recourse. The incident highlights the systemic risk of aggregating unencrypted, high-value conversational intelligence in centralized cloud repositories."
+  },
+  {
     "slug": "colombia-s-hardline-security-shift-confronts-qjuf",
     "path": "news/colombia-s-hardline-security-shift-confronts-qjuf/",
     "title": "Colombia's hardline security shift confronts a swelling insurgency",

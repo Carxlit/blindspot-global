@@ -570,9 +570,35 @@
     "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/es/fuerte-explosión-de-hoguera-de-año-nuevo-en-francia-deja-20-heridos/a-80329520?maca=spa-rss-sp-all-1122-rdf",
     "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf",
-    "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army"
+    "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army",
+    "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
   ],
   "processedSignatures": [
+    {
+      "title": "PLAUD AI VOICE RECORDER BREACH EXPOSES PRIVATE CONVERSATIONS",
+      "normalizedTokens": [
+        "plaud",
+        "voice",
+        "recorder",
+        "breach",
+        "exposes",
+        "private",
+        "conversations"
+      ],
+      "date": "2027-01-01T23:05:36.577Z"
+    },
+    {
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "normalizedTokens": [
+        "plaud",
+        "hacker",
+        "accessed",
+        "private",
+        "recordings",
+        "conversations"
+      ],
+      "date": "2027-01-01T23:05:36.575Z"
+    },
     {
       "title": "CUBA RELEASES ACTIVIST DETAINED FOLLOWING US STRIKE",
       "normalizedTokens": [
@@ -7402,35 +7428,6 @@
         "shutdown"
       ],
       "date": "2026-12-10T11:06:22.854Z"
-    },
-    {
-      "title": "RUSSIAN STRIKE HITS CHERNIHIV SHOPPING CENTRE LEAVING ONE DEAD",
-      "normalizedTokens": [
-        "russian",
-        "strike",
-        "hits",
-        "chernihiv",
-        "shopping",
-        "centre",
-        "leaving",
-        "one",
-        "dead"
-      ],
-      "date": "2026-12-10T09:32:10.582Z"
-    },
-    {
-      "title": "Ukraine: Woman found dead under rubble of Chernihiv shopping centre",
-      "normalizedTokens": [
-        "ukraine",
-        "woman",
-        "found",
-        "dead",
-        "rubble",
-        "chernihiv",
-        "shopping",
-        "centre"
-      ],
-      "date": "2026-12-10T09:32:10.580Z"
     }
   ]
 }
