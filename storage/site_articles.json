@@ -1,5 +1,106 @@
 [
   {
+    "slug": "oil-copper-jump-tariffs-iran-speculation-5bfr",
+    "path": "news/oil-copper-jump-tariffs-iran-speculation-5bfr/",
+    "title": "Oil and copper jump as tariffs and Iran speculation rattle global markets",
+    "headline": "OIL AND COPPER SURGE AS TARIFFS AND IRAN STOKES ANXIETY",
+    "dek": "Global equity indices pulled back while commodities rallied sharply following new trade restrictions and escalating geopolitical tensions. The market reaction highlights growing fears over physical supply chain disruptions.",
+    "category": "GLOBAL ECONOMY",
+    "sourceName": "Reuters",
+    "image": "img/oil-copper-jump-tariffs-iran-speculation-5bfr.jpg",
+    "photo": "img/oil-copper-jump-tariffs-iran-speculation-5bfr-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "yt7mM9yOrs8",
+      "title": "Oil Jumps on Iran Strike Report, Copper Tariff Lifts Freeport | Dec 31",
+      "channel": "DayTraderDaily"
+    },
+    "publishedAt": "2027-01-01T02:16:02.657Z",
+    "article": {
+      "slug": "oil-copper-jump-tariffs-iran-speculation-5bfr",
+      "title": "Oil and copper jump as tariffs and Iran speculation rattle global markets",
+      "dek": "Global equity indices pulled back while commodities rallied sharply following new trade restrictions and escalating geopolitical tensions. The market reaction highlights growing fears over physical supply chain disruptions.",
+      "keyFacts": [
+        "Oil and copper prices jumped significantly following the implementation of new tariffs.",
+        "US stocks pulled back across major indices in response to the macroeconomic uncertainty.",
+        "Speculation regarding a potential attack on Iran added upward pressure on treasury yields and crude.",
+        "Multiple market sources including Reuters, WSJ, and BOE Report corroborated the simultaneous moves in commodities and equities."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Global financial markets experienced a notable contraction in equity valuations alongside aggressive rallies in key industrial and energy commodities. According to Reuters and corroborating reports from TradingView and Euronext Markets, US stocks pulled back as the administration enforced a new round of tariffs.",
+            "Simultaneously, energy and metal benchmarks surged. Crude oil and copper recorded substantial upward movements, driven both by trade policy shifts and mounting speculation regarding potential military escalations in the Middle East, as highlighted by Wall Street Journal and BOE Report coverage."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The simultaneous movement in seemingly disparate asset classes underscores the fragile state of current macroeconomic sentiment. Tariffs traditionally introduce localized cost pressures for specific manufacturing inputs, but when paired with threats to critical energy corridors, they act as a force multiplier for inflation.",
+            "Central banks and institutional investors have spent months attempting to balance growth trajectories against sticky price indices. The abrupt repricing of treasury yields and raw materials suggests that the cushion against external shocks is wearing thin."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Mainstream financial commentary frequently compartmentalizes market movements, attributing equity pullbacks to trade friction while treating energy spikes as isolated reactions to regional security headlines. However, the synchronized jump in copper and crude points to aggressive industrial hedging.",
+            "Corporations are not merely adjusting to higher border taxes; they are prepositioning capital and securing physical inventory ahead of potential chokepoints in global transit routes. This behavior signals a lack of confidence in diplomatic resolutions across both trade and security domains."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Commodity exporters, state-backed energy conglomerates, and industrial metal producers capture immediate financial windfalls from elevated pricing power. These entities benefit directly from the risk premium currently being injected into physical markets.",
+            "Conversely, import-reliant manufacturing economies and consumer discretionary sectors bear the brunt of the adjustment. Higher input costs compress corporate margins, while equity investors absorb valuation contractions as discount rates adjust to shifting treasury yields."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Market participants must monitor sovereign debt auctions and treasury yield curves for signs of sustained capital flight from equities into safe-haven assets. Additionally, any concrete diplomatic or military developments regarding energy transit corridors will dictate whether the current commodity rally stabilizes or accelerates into a full-scale supply shock."
+          ]
+        }
+      ],
+      "tags": [
+        "Global Economy",
+        "Commodities",
+        "Trade Tariffs",
+        "Geopolitics",
+        "Energy Markets"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5"
+        },
+        {
+          "name": "Euronext Markets: Real-time Stock Market Data | live",
+          "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONzJ3VUNlVm43ajU4eGowNGlUbzcxUlppT1N5Wnp3ekR0YkJLbEpmOFNxdm0wQXN2eDlzM2g2bUxjRW83NXpMT3NxcnR2TDkyRXVwZFUtUWVvTkJlUTBneURMbFNSY3JRY2lwQ3BIYUJaQ0VQYl9ZQWF4cjNIaTlrNlIwNzRlR2hfRENGeDh4ZUlqVkh0akNhNFVYUTVkUlZsTjdvaW1jVVk?oc=5"
+        },
+        {
+          "name": "WSJ",
+          "title": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNTC1lY1Y4c0JYcnpwYjFNWkprR1E2NS15ZUw4YndLV2Q1emFLRkpwa0drRGVmdGdob2ZfNWh5ZEtpYjZ6TXlTSlNLcWRwa2czdlAzcGJBNkpGclpYWXZGaXR3OUNoMDFfc3RBYnExWXhxR2tnRW5ubnEyM2tkYVMwSnJxaGpjU1lCRnRaR1puZTdQVVU0Z0xBZEE1bXhqTHp3eGhzWUMySmtVRk5PUWtaTkcyejlGbk5DbEcyTVJJSUJTYmhFZnJqZEhZcl9FMVU?oc=5"
+        },
+        {
+          "name": "BOE Report",
+          "title": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVjR6TXo1S0phbEdXX1AzTTF1dDUybTJyNElyUG51VGY4dlFvNTg1S2tuSEIyOVF6S0p1VjQ4NzlqT3B6TlFpZ194QVgwX2lGYUFLYzREU2lLOUlhYkxsY2g5WDhMV2l5Tmg5UzlER19lakEtajR0VnFEZkxHeUdEN1Ffbk5SbGYxSjVZd01DclpKcGVHZnpGTUhNNk5Bd0lVenEtVlBNUnVjWXZ5RktSWGlTUXfSAboBQVVfeXFMUFJMQllSbUJsWXBnWjJPSUVmUGFZaHVpaEt6MXVQS0ZvbElSckMyV1c3QkNIZ05LWWpTZXkycWRGU1NBLThKbnFKZTdaOWNOY3NuQTdIMVFVT2xOTW1PZUlPdjBBYkYteVBxY1FVdXN1OUV3ZlVIRXhXZWU2dFRjMmZOZXpKU2p1YnJvVFp0WURyWmtFZnN0MHMycmJmNkFCMzJPVjZ6MUdjMDJoak1fanNNNkdNeDNHamVn?oc=5"
+        }
+      ],
+      "wordCount": 382
+    },
+    "blindSpot": "While mainstream financial reporting isolates the market movements as standard reactions to trade friction, the simultaneous jump in industrial metals and crude reveals deep corporate hedging against imminent supply chain fractures and regional conflict."
+  },
+  {
     "slug": "anthropic-targeted-unsuccessful-hacking-attempts-amid-moky",
     "path": "news/anthropic-targeted-unsuccessful-hacking-attempts-amid-moky/",
     "title": "Anthropic targeted by unsuccessful hacking attempts amid wider AI security breaches",

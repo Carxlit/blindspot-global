@@ -564,9 +564,38 @@
     "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0EwOFJTYjMtamNUeEFkd0V5NzJzVmZnTkdxZ1laR3hYdmFKWDh5SktlbzROenFPWEJRMkJDejM1dDUwZEZicVRqLUliMXdNTGlGeEpLa2EyUmhmVXl6VmdKVmk1cGJHTEhZX01hTy1oOWNPUjVoaU02WWo2Rmt4MHZjaFN0Q2FpSndtaVRWTlkwRmpsclN5NlpoM0FIcTQ?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5"
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "OIL AND COPPER SURGE AS TARIFFS AND IRAN STOKES ANXIETY",
+      "normalizedTokens": [
+        "oil",
+        "copper",
+        "surge",
+        "tariffs",
+        "iran",
+        "stokes",
+        "anxiety"
+      ],
+      "date": "2027-01-01T02:16:02.911Z"
+    },
+    {
+      "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
+      "normalizedTokens": [
+        "oil",
+        "copper",
+        "jump",
+        "trump",
+        "imposes",
+        "tariffs",
+        "stocks",
+        "pull",
+        "back"
+      ],
+      "date": "2027-01-01T02:16:02.903Z"
+    },
     {
       "title": "ANTHROPIC TARGETED BY UNSUCCESSFUL HACKS AMID AI BREACHES",
       "normalizedTokens": [
@@ -7410,33 +7439,6 @@
         "scandal"
       ],
       "date": "2026-12-10T00:10:50.881Z"
-    },
-    {
-      "title": "US FEDERAL RESERVE RAISES INTEREST RATES IN FINAL MOVE",
-      "normalizedTokens": [
-        "federal",
-        "reserve",
-        "raises",
-        "interest",
-        "rates",
-        "final",
-        "move"
-      ],
-      "date": "2026-12-09T23:05:50.164Z"
-    },
-    {
-      "title": "US Federal Reserve raises interest rates in final meeting of the year",
-      "normalizedTokens": [
-        "federal",
-        "reserve",
-        "raises",
-        "interest",
-        "rates",
-        "final",
-        "meeting",
-        "year"
-      ],
-      "date": "2026-12-09T23:05:50.162Z"
     }
   ]
 }

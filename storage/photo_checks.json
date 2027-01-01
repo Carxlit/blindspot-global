@@ -1,9 +1,4 @@
 {
-  "6e75b4dcc4bc880c:06exajxlb": {
-    "relevant": true,
-    "reason": "The image clearly displays a Microsoft logo on a corporate building, directly representing the main subject and company involved in the global outage headline.",
-    "at": "2026-11-17T03:03:57.014Z"
-  },
   "4cfe0b23716b188c:b4dz3jym5": {
     "relevant": true,
     "reason": "The image depicts an ambulance at the scene, which is relevant to a news story about a shooting incident with casualties.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image features Anthropic branding prominently displayed on large billboards in what appears to be a major urban area, directly illustrating the company mentioned in the headlin",
     "at": "2027-01-01T01:03:53.124Z"
+  },
+  "f2d8dcc42edc697e:2tepx3458": {
+    "relevant": true,
+    "reason": "The image clearly depicts oil infrastructure model items (a barrel, tanker, and pumpjack) on a map featuring Iran and the Strait of Hormuz, directly representing the main topics of",
+    "at": "2027-01-01T02:15:58.336Z"
   }
 }
