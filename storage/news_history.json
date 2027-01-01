@@ -566,9 +566,34 @@
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
-    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbUo1cXJWb0p3V25OSWZ0b1JGZFhRUWd6X0RLZmpwM05HUHp1S3NuYnlVTmdyNS1ENXAtQUFGdDREUjlKVW9aUVJfYjgwZ012ZU9lQi1idlRKYVVwY3BYQnpobWhLV1NnOWswbUZBQmprdEY3X0wtdHBZQWpOajFKbU81ZlA2dVoxbU5JUF9GUG9MLTdCTjNSTFNIOFYxQVdaa0w1WWg5Yw?oc=5"
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbUo1cXJWb0p3V25OSWZ0b1JGZFhRUWd6X0RLZmpwM05HUHp1S3NuYnlVTmdyNS1ENXAtQUFGdDREUjlKVW9aUVJfYjgwZ012ZU9lQi1idlRKYVVwY3BYQnpobWhLV1NnOWswbUZBQmprdEY3X0wtdHBZQWpOajFKbU81ZlA2dVoxbU5JUF9GUG9MLTdCTjNSTFNIOFYxQVdaa0w1WWg5Yw?oc=5",
+    "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "AVALANCHE BURIES KASHMIR VILLAGE AMID MILITARY SENSITIVITY",
+      "normalizedTokens": [
+        "avalanche",
+        "buries",
+        "kashmir",
+        "village",
+        "military",
+        "sensitivity"
+      ],
+      "date": "2027-01-01T05:01:32.679Z"
+    },
+    {
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "normalizedTokens": [
+        "least",
+        "dead",
+        "avalanche",
+        "buries",
+        "kashmir",
+        "village"
+      ],
+      "date": "2027-01-01T05:01:32.677Z"
+    },
     {
       "title": "CUBA RELEASES ACTIVIST DETAINED FOLLOWING US STRIKE",
       "normalizedTokens": [
@@ -7407,34 +7432,6 @@
         "shutdown"
       ],
       "date": "2026-12-10T02:26:39.567Z"
-    },
-    {
-      "title": "MICROSOFT OUTLOOK SUFFERS REPEAT OUTAGE FOLLOWING CODE RED",
-      "normalizedTokens": [
-        "microsoft",
-        "outlook",
-        "suffers",
-        "repeat",
-        "outage",
-        "following",
-        "code",
-        "red"
-      ],
-      "date": "2026-12-10T01:18:48.416Z"
-    },
-    {
-      "title": "Is Outlook down? Microsoft reports Outlook outage, email errors.",
-      "normalizedTokens": [
-        "outlook",
-        "down",
-        "microsoft",
-        "reports",
-        "outlook",
-        "outage",
-        "email",
-        "errors"
-      ],
-      "date": "2026-12-10T01:18:48.413Z"
     }
   ]
 }
