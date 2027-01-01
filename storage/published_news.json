@@ -1,5 +1,125 @@
 [
   {
+    "id": "mwd3xs2in",
+    "originalUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+    "originalTitle": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+    "sourceName": "Reuters",
+    "category": "TECHNOLOGY & AI",
+    "urgencyScore": 88,
+    "headline": "ANTHROPIC TARGETED BY UNSUCCESSFUL HACKS AMID AI BREACHES",
+    "subHeadline": "AI pioneer Anthropic faced unauthorized intrusion attempts running parallel to security breaches targeting Google AI systems.",
+    "blindSpotAngle": "While public attention focuses on the immediate technical failures of these breaches, the synchronized timing points to a coordinated campaign by advanced persistent threat actors. These state-aligned groups are systematically mapping vulnerabilities across foundational AI labs to steal training pipelines and proprietary model architectures.",
+    "facebookPost": "Frontier artificial intelligence laboratories are proving to be the primary high-value targets for state-sponsored cyber espionage. Recent disclosures reveal that Anthropic experienced unsuccessful hacking attempts right around the same window that Google AI systems suffered security breaches.\n\nWhile corporate communications downplay these incidents as thwarted intrusions, the synchronization of these attacks exposes systemic vulnerabilities in how foundational AI models are secured against sophisticated state actors.\n\nHow long can commercial AI entities defend critical intelligence infrastructure without direct state intervention?\n\nSource: Reuters\n\n#Technology #CyberSecurity #Blindspot",
+    "telegramPost": "<b>ANTHROPIC TARGETED BY UNSUCCESSFUL HACKS AMID AI BREACHES</b>\n\n• <b>What happened:</b> Anthropic experienced unsuccessful hacking attempts around the same time security breaches hit Google AI systems.\n• <b>Why it matters:</b> The concurrent targeting of multiple premier AI labs indicates a coordinated, systemic reconnaissance campaign rather than isolated incidents.\n• <b>What is next:</b> Expect stricter regulatory demands for defensive architectures and heightened intelligence sharing between federal agencies and frontier AI firms.",
+    "linkedInPost": "The parallel targeting of Anthropic and Google AI highlights an escalating threat vector in the artificial intelligence sector. As foundational models become the bedrock of future economic and military power, commercial labs are facing sophisticated, state-aligned intrusion campaigns. Protecting intellectual property and training pipelines is no longer just an IT challenge; it is a core issue of national security and supply chain resilience.\n\nSource: Reuters\n\n#Technology #ArtificialIntelligence #CyberSecurity #Blindspot",
+    "blueskyPost": "Parallel hacking attempts at Anthropic and Google AI reveal a coordinated state-sponsored effort to compromise foundational AI pipelines. The commercial lab is the new front line of geopolitics. #Technology #Blindspot",
+    "copies": {
+      "facebook": "Frontier artificial intelligence laboratories are proving to be the primary high-value targets for state-sponsored cyber espionage. Recent disclosures reveal that Anthropic experienced unsuccessful hacking attempts right around the same window that Google AI systems suffered security breaches.\n\nWhile corporate communications downplay these incidents as thwarted intrusions, the synchronization of these attacks exposes systemic vulnerabilities in how foundational AI models are secured against sophisticated state actors.\n\nHow long can commercial AI entities defend critical intelligence infrastructure without direct state intervention? #Technology #CyberSecurity #Blindspot",
+      "telegram": "<b>ANTHROPIC TARGETED BY UNSUCCESSFUL HACKS AMID AI BREACHES</b>\n\n• <b>What happened:</b> Anthropic experienced unsuccessful hacking attempts around the same time security breaches hit Google AI systems.\n• <b>Why it matters:</b> The concurrent targeting of multiple premier AI labs indicates a coordinated, systemic reconnaissance campaign rather than isolated incidents.\n• <b>What is next:</b> Expect stricter regulatory demands for defensive architectures and heightened intelligence sharing between federal agencies and frontier AI firms.",
+      "bluesky": "Parallel hacking attempts at Anthropic and Google AI reveal a coordinated state-sponsored effort to compromise foundational AI pipelines. The commercial lab is the new front line of geopolitics. #Technology #Blindspot",
+      "linkedIn": "The parallel targeting of Anthropic and Google AI highlights an escalating threat vector in the artificial intelligence sector. As foundational models become the bedrock of future economic and military power, commercial labs are facing sophisticated, state-aligned intrusion campaigns. Protecting intellectual property and training pipelines is no longer just an IT challenge; it is a core issue of national security and supply chain resilience. #Technology #ArtificialIntelligence #CyberSecurity #Blindspot"
+    },
+    "article": {
+      "slug": "anthropic-targeted-unsuccessful-hacking-attempts-amid-moky",
+      "title": "Anthropic targeted by unsuccessful hacking attempts amid wider AI security breaches",
+      "dek": "AI pioneer Anthropic faced unauthorized intrusion attempts running parallel to security breaches targeting Google AI systems. This synchronization exposes a broader campaign to map vulnerabilities across the sector.",
+      "keyFacts": [
+        "Anthropic experienced unsuccessful hacking attempts around the same time as a Google AI breach.",
+        "The information was disclosed by a person familiar with the matter, as reported exclusively by Reuters.",
+        "Corroborating coverage was provided by multiple outlets including the Idaho Statesman, OODA Loop, TradingView, and AOL.co.uk."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Artificial intelligence laboratory Anthropic faced unauthorized intrusion attempts during the exact timeframe that Google AI systems experienced security breaches, according to a source cited by Reuters. The parallel nature of these events came to light through simultaneous reporting across multiple intelligence and news platforms, including OODA Loop and the Idaho Statesman.",
+            "Although the attempts against Anthropic were ultimately unsuccessful, the timing indicates a deliberate and concurrent probe of America's leading frontier AI developers. Neither incident resulted in a confirmed compromise of proprietary codebases, but the proximity of the attacks has triggered heightened alert levels across Silicon Valley's research divisions."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Frontier AI models represent the pinnacle of modern computing, requiring billions of dollars in infrastructure, massive computational clusters, and proprietary datasets. As these systems move closer to deployment in defense and critical infrastructure sectors, they have inevitably drawn the attention of advanced persistent threat groups.",
+            "Historically, cyber espionage campaigns targeted traditional defense contractors, government agencies, and financial institutions. Today, the intellectual property housed inside commercial labs like Anthropic and Google holds far greater strategic leverage, shifting the epicenter of global espionage toward private technology companies."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While mainstream discussions frame these incidents as standard corporate defense victories against opportunistic hackers, the underlying reality points to systematic intelligence gathering. State-sponsored actors are not merely looking to steal current weights or source code; they are mapping the entire defensive posture, supply chains, and operational dependencies of the western AI ecosystem.",
+            "The fact that multiple frontier labs are being probed concurrently suggests a coordinated intelligence collection effort aimed at identifying common vulnerabilities in third-party tooling, cloud infrastructure, or internal access protocols before these models are locked down for national security applications."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The clear beneficiaries of this escalating threat environment are specialized cybersecurity firms and defense-adjacent technology integrators, who stand to secure lucrative contracts to harden private AI infrastructure. Conversely, pure-play commercial AI labs face rising operational costs and the friction of complying with emerging, state-mandated security frameworks.",
+            "Furthermore, smaller open-source developers lose ground as regulatory and security burdens increase, consolidating power among the few heavily capitalized tech giants capable of absorbing these perpetual cyber defense costs."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Observers should monitor upcoming updates to federal cybersecurity mandates and whether the Department of Homeland Security or intelligence agencies formalize direct oversight of frontier AI model storage facilities.",
+            "Additionally, any shifts in how venture capital funds evaluate cybersecurity readiness in AI startups will signal whether these incidents are beginning to alter capital allocation patterns in the tech sector."
+          ]
+        }
+      ],
+      "tags": [
+        "Artificial Intelligence",
+        "Cybersecurity",
+        "Geopolitics",
+        "Technology",
+        "National Security"
+      ],
+      "sources": [
+        {
+          "name": "Reuters",
+          "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5"
+        },
+        {
+          "name": "Idaho Statesman",
+          "title": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uTnl1bnhnalRRRWVMbHpydlRCYzRvazBXd1hjaE92TWhXZi1nNDF4V196WUx4d1VlNzlwanNUNTRVb1pJdWhQTFByTzRlOG5tc1I0X05jRFZMMnE3b25IQ3RqVVdyMWRmOThRS29GZTQtaElD?oc=5"
+        },
+        {
+          "name": "OODA Loop",
+          "title": "Anthropic Saw Unsuccessful Hacking Attempts Around Same Time as Google AI Breach",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeU5obHZBMm1uMFNhb2xnRXZSV1ZlOHlKV1ZpenJ4TzhiNUEweFc1LU5FZHQyekgzWkdMemp0RTB2aXJiMHJvUlFqU3NYLWU5dU5kSVhmOWRONTNGYkN1UnNFZ3JfU0wtS3F3dW53Y3UxR1ZscS1uNmQ0MVU1d0RCTnFXbmZrUkJtclc0eERCWDdsTTJYZFF4UzctOEltbjA1VHd4WDFDY0JWLUh2eEdrVE1EV1F6QmZlX3lnTw?oc=5"
+        },
+        {
+          "name": "TradingView",
+          "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQejd0V2ZBaVZVMkxoY1hkOG9uQjFhUVZZR2YwVUlvRHc5ZDVWZ0g2UFRFTlBkUHZjVnNKY2hyTWh1aTVodzdWOHF4MTlvemFSQWFjOHlCNXBqc3g5bDVtNk5SZFJnRS1GVHFUTnVmMmp3ZjVLRVZIRHN0YmFEVEdaekFKXzY4RWpHcklSbUE3UWlycFVzMDJBVEpzV0V2a0NERnRWQzROdUdCRG1hQkVVUkJxUURMdEN1MVBsMDBPckJfYjJKOVFwamlBdFRlOG5tV19iVS1Cai1FUUJzdmVNZ0U1SVBuMDVac1dHRURBOW95VjdS?oc=5"
+        },
+        {
+          "name": "AOL.co.uk",
+          "title": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0JKRi15STBFX0plV0NtZ0JPMFZrcHg3bGNnTWkyMWE3c1JPdGRucUh0aEVhZ3VtMGg0ekRFVnYzVXpvQ1NScE9NSHN5RmVMMFlfU21GS3M3ZzhZUi10WVZCQnVMOTBvVF95NGF6R1ZCSzVwVk1MM0NFZ1BjWnF2Y2VmSVpqenRMR2FiQ1dweG9udUM0?oc=5"
+        }
+      ],
+      "wordCount": 437
+    },
+    "videoScript": {
+      "hook": "Were the recent hacking attempts against Anthropic part of a broader coordinated campaign?",
+      "beats": [
+        "Anthropic faced unsuccessful hacking attempts around the exact same time as a major Google AI security breach.",
+        "While public reports emphasize that these intrusions failed, the concurrent timing reveals systematic probing by sophisticated threat actors.",
+        "The blind spot is that attackers are mapping the vulnerabilities of foundational AI labs rather than executing random strikes."
+      ],
+      "close": "Read the full analysis at the link in our bio."
+    },
+    "rawImageUrl": "https://hermes.media.transform.aol.com/dc5cc779fdd32ccdde1c6556bfc7b511d76646d4/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/31/4abc7f8e-988b-3017-bfca-c0abf2872c5b/dd83d8d5-37ff-40bf-8626-d4952651ab59.jpg",
+    "status": "published",
+    "createdAt": "2027-01-01T01:03:54.803Z",
+    "cardImageUrl": "/news-cards/news-mwd3xs2in-1798765434803.jpg",
+    "reelCoverUrl": "/news-cards/news-mwd3xs2in-1798765435383-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-mwd3xs2in-1798765435906-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/anthropic-targeted-unsuccessful-hacking-attempts-amid-moky/",
+    "publishedAt": "2027-01-01T03:06:39.172Z"
+  },
+  {
     "id": "763oauq6d",
     "originalUrl": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
     "originalTitle": "US stocks stumble to end 2026, down for fourth straight day",
@@ -24229,126 +24349,5 @@
     "reelCoverUrl": "/news-cards/news-699xi1mx8-1796965362305-cover.jpg",
     "instagramCardUrl": "/news-cards/news-699xi1mx8-1796965362957-ig.jpg",
     "publishedAt": "2026-12-11T05:06:48.385Z"
-  },
-  {
-    "id": "8wjo80j82",
-    "originalUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdW1jWEtwRldyQ01rM1B4bmROa216SFkyZHdGMHUtbkhGZmRfQVhyWm05SWNGUU1ad2lHYWFmUlVwbFZXTXFUd3dSNnd2dGhOSnI4UmZmWnhzQ25jRkFGQlVvYkhZUV9Db0gzVEJXWm5WYVZDdnJpdTlUR1lMY3c3YTF4MXJQbmNJS0ROczZRMTJmZmZJeWdjUjdKNkhFSm1vQmF4alR3Unc1REMtWVQ0bXJ4QTRzbjE0U1Q2NFpXajdxLXNFajltbE5BTQ?oc=5",
-    "originalTitle": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
-    "sourceName": "PBS",
-    "category": "GLOBAL ECONOMY",
-    "urgencyScore": 82,
-    "headline": "US INFLATION LINGERS AT 3.7 PERCENT DESPITE FALLING GAS",
-    "subHeadline": "Consumer prices remained sticky in November as persistent service and shelter expenses offset energy price relief, keeping monetary policy constrained.",
-    "blindSpotAngle": "Mainstream coverage frame falling pump prices as widespread consumer relief, ignoring how sticky service and shelter costs lock the Federal Reserve into elevated interest rates. Prolonged monetary tightness threatens to strain corporate debt refinancing and trigger capital flight from emerging markets tied to the U.S. dollar.",
-    "facebookPost": "U.S. consumer inflation remained elevated at an annual rate of 3.7% in November, defying expectations of a rapid slowdown as cheaper fuel failed to neutralize price increases across the service sector. Official commentary emphasizes energy relief as a sign of progress, yet headline dips conceal underlying price rigidity.\n\nThe structural blind spot lies within non-energy components. Housing, healthcare, and labor-intensive services continue to experience persistent upward pressure. By focusing on pump prices, public discourse misses how deeply embedded borrowing costs have become across housing markets and corporate balance sheets.\n\nWill central banks be forced to maintain restrictive rates far longer than capital markets currently anticipate?\n\nSource: PBS\n\n#Inflation #FederalReserve #GlobalEconomy",
-    "telegramPost": "<b>US INFLATION LINGERS AT 3.7 PERCENT DESPITE FALLING GAS</b>\n\n• <b>What happened:</b> U.S. inflation held at an annual rate of 3.7% in November as dropping gas prices failed to lower broader living costs.\n• <b>Why it matters:</b> Persistent service and shelter inflation prevents the Federal Reserve from pivoting to interest rate cuts, prolonging tight financial conditions worldwide.\n• <b>What is next:</b> Central bankers will maintain a restrictive policy stance, forcing commercial real estate and corporate borrowers to adapt to high capital costs.",
-    "linkedInPost": "Sustained U.S. inflation at 3.7% in November highlights a critical divergence between volatile energy prices and sticky core expenditures. For corporate strategists and financial institutions, the implication is clear: monetary easing remains distant.\n\nWhile lower fuel costs temporarily ease top-line consumer indices, structural inflation in services and shelter keeps borrowing costs elevated. Supply chains, treasury operations, and debt-refinancing schedules must be calibrated for persistent rate pressure throughout the upcoming fiscal year.\n\nSource: PBS\n\n#FederalReserve #Macroeconomics #Blindspot",
-    "blueskyPost": "U.S. inflation held at 3.7% in November despite lower gas prices. Persistent service costs mean the Fed won't ease rates soon, keeping global debt relief out of reach. #Blindspot #GlobalEconomy",
-    "copies": {
-      "facebook": "U.S. consumer inflation remained elevated at an annual rate of 3.7% in November, defying expectations of a rapid slowdown as cheaper fuel failed to neutralize price increases across the service sector. Official commentary emphasizes energy relief as a sign of progress, yet headline dips conceal underlying price rigidity.\n\nThe structural blind spot lies within non-energy components. Housing, healthcare, and labor-intensive services continue to experience persistent upward pressure. By focusing on pump prices, public discourse misses how deeply embedded borrowing costs have become across housing markets and corporate balance sheets.\n\nWill central banks be forced to maintain restrictive rates far longer than capital markets currently anticipate? #Inflation #FederalReserve #GlobalEconomy",
-      "telegram": "<b>US INFLATION LINGERS AT 3.7 PERCENT DESPITE FALLING GAS</b>\n\n• <b>What happened:</b> U.S. inflation held at an annual rate of 3.7% in November as dropping gas prices failed to lower broader living costs.\n• <b>Why it matters:</b> Persistent service and shelter inflation prevents the Federal Reserve from pivoting to interest rate cuts, prolonging tight financial conditions worldwide.\n• <b>What is next:</b> Central bankers will maintain a restrictive policy stance, forcing commercial real estate and corporate borrowers to adapt to high capital costs.",
-      "bluesky": "U.S. inflation held at 3.7% in November despite lower gas prices. Persistent service costs mean the Fed won't ease rates soon, keeping global debt relief out of reach. #Blindspot #GlobalEconomy",
-      "linkedIn": "Sustained U.S. inflation at 3.7% in November highlights a critical divergence between volatile energy prices and sticky core expenditures. For corporate strategists and financial institutions, the implication is clear: monetary easing remains distant.\n\nWhile lower fuel costs temporarily ease top-line consumer indices, structural inflation in services and shelter keeps borrowing costs elevated. Supply chains, treasury operations, and debt-refinancing schedules must be calibrated for persistent rate pressure throughout the upcoming fiscal year. #FederalReserve #Macroeconomics #Blindspot"
-    },
-    "article": {
-      "slug": "sticky-inflation-3-7-percent-exposes-cf6j",
-      "title": "Sticky Inflation at 3.7 Percent Exposes Federal Reserve Policy Dilemma",
-      "dek": "Falling gas prices offered superficial headline relief in November, but stubborn core service costs leave monetary policymakers with little room to ease. Elevated interest rates look set to persist, reshaping borrowing conditions across global markets.",
-      "keyFacts": [
-        "U.S. consumer price inflation held at an annual rate of 3.7% in November, according to reporting by NPR.",
-        "Gasoline prices recorded notable declines, offering short-term relief to drivers while masking broader cost stickiness.",
-        "Core expenditures, particularly shelter and service sector costs, continued their upward trajectory.",
-        "Major reporting outlets including PBS, AP News, and NewsNation confirmed the Fed remains on alert due to persistent underlying inflation."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "According to data reported by PBS and NPR, U.S. consumer price inflation stood at an annual rate of 3.7% in November. Declining crude oil and gasoline prices provided temporary relief to household energy budgets, yet failed to pull overall price growth down to target levels.",
-            "The persistent inflation figure keeps the Federal Reserve on high alert. Policymakers face an environment where superficial disinflation in raw commodities masks stubborn price pressure across essential everyday consumer services."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "Over recent months, declining energy prices generated optimism that inflation would rapidly converge toward the central bank's target. AP News noted that dropping fuel costs provided immediate breathing room for retail spending.",
-            "However, energy components are historically volatile and sensitive to exogenous geopolitical shocks. Relying on fuel price drops to tame headline figures exposes the broader economy to rapid inflationary reversals if oil production shifts."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "The primary blind spot in current coverage is the structural nature of core inflation components. While falling pump prices dominate news cycles, non-energy expenses—such as rent, insurance, and service sector wages—remain difficult to bring down quickly through interest rate hikes alone.",
-            "By focusing on headline energy drops, public debate overlooks how higher federal funds rates are becoming structurally entrenched. As long as inflation stays near 3.7%, central bankers cannot pivot to rate cuts without risking renewed price acceleration. This reality locks elevated borrowing costs into housing and corporate credit markets for longer than financial markets expect."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "Cash-rich corporate balance sheets and fixed-income investors stand to profit as sustained high yields yield reliable returns without excess risk exposure. Consumers experience temporary savings at the pump.",
-            "Conversely, low-income households, real estate developers, and heavily indebted businesses face escalating refinancing costs. Internationally, developing economies face severe currency devaluation against a strong U.S. dollar, raising the cost of dollar-denominated import bills."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "Market participants should monitor upcoming Federal Reserve policy statements for adjustments to forward guidance regarding terminal interest rates. Core inflation metrics excluding shelter will serve as the primary indicator for true policy trajectory.",
-            "Furthermore, corporate bond maturity schedules over the next two quarters will reveal how effectively major industries absorb higher debt-servicing burdens under persistent 3.7% inflation levels."
-          ]
-        }
-      ],
-      "tags": [
-        "Inflation",
-        "Federal Reserve",
-        "Macroeconomics",
-        "Interest Rates",
-        "Global Economy"
-      ],
-      "sources": [
-        {
-          "name": "PBS",
-          "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOdW1jWEtwRldyQ01rM1B4bmROa216SFkyZHdGMHUtbkhGZmRfQVhyWm05SWNGUU1ad2lHYWFmUlVwbFZXTXFUd3dSNnd2dGhOSnI4UmZmWnhzQ25jRkFGQlVvYkhZUV9Db0gzVEJXWm5WYVZDdnJpdTlUR1lMY3c3YTF4MXJQbmNJS0ROczZRMTJmZmZJeWdjUjdKNkhFSm1vQmF4alR3Unc1REMtWVQ0bXJ4QTRzbjE0U1Q2NFpXajdxLXNFajltbE5BTQ?oc=5"
-        },
-        {
-          "name": "AP News",
-          "title": "Inflation lingers at uncomfortable levels, challenging consumers and the Fed",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONjhmWERzQkI3VXp0NFJCNlZxUHI0bEpEenZqYXFZTFBROUdRTW1TRmUxRnRYajVCTHJYdVVQYnhDUklEZEZnY0VKVmJEOWtnY1kzZ2RCamE3UmtEQVN6U2dqUkh4V0tXcnpRYnNfNU42LTc4bUVuUExrNGhYYjNGTnM5U29lUm1PVVNWM2ZEdWhXbnA0R0d1dXZyMlZnSS1YNWc?oc=5"
-        },
-        {
-          "name": "NPR",
-          "title": "Inflation stays high at 3.7% in November even as gas prices fall",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTDI0Q1pUMjBxWmZScWxrUTJyR25INWZsTUQ2aXE4ZHhVMTJZNWpVV24tZmZTNW1xZXNmbkFNOXVReGpvbHk2VkdWblVQVG15Qlpfa3FLTEdSZVF4UXJoTmptQ1ZPS3NQVHctbGFTMlRIVV9RLUg3Z1JpTlBNVWc5UzVTOWtocnRTX1JzSk1tMEQyeFB2SnB2WC1n?oc=5"
-        },
-        {
-          "name": "NBC4 Washington",
-          "title": "Inflation stayed high in November even as gas prices fell",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObUdiUDloMWpkc0p1OHQ2M09EeGNiS0xwRTh0eGl3MU5fS1ZvQ1JTOTg1Q2o0RjdLZnY5RVRFbExmQ243U2pjaTZJNGE5VmUwdEQxQjZLN1ZkTmNZM0tSaFZhSFhRcXgtTHVtWWdRSnFaTmdjUk9DSUxwU1dIYmhQVTVIZzlPZXQyUzc4M3JIUkxGbm1sMXdsX29nSVk2d2xfM0J0YlcwS3Q3cVREZXRTbDRxTdIBuwFBVV95cUxPeHlaV3BvWlZHRm1jSzY5U3ptVGc1MnNUUUZJczJGWTNxeGJZYzN5czZxcEo3YXZnOUNYTld2bkFkSGRDdWIwX0pSaEhNVXd2eWVRbjJRSFFHV29JaWRwRWp3TkJZRm9RZmdYVnBqLTZlemRlUDVGazN1MVNPMms5WmM3MzB5NWhEaWF5N25xY29lc2g1elROZDllUl9tcnRaTnJFWDhMd3U0TUhRQXRJdUo0U1poQUNkcHg0?oc=5"
-        },
-        {
-          "name": "NewsNation",
-          "title": "Inflation stayed high last month even as gas prices fell, presenting a challenge for Fed",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSHN3RTNYN2lyQ28yejVHdTRnRmJwekg5TWYyaXJxQWhBTC1obUptNUt1cTJwdDJBU3k1bmd6c0h6dlNzakhGeFpqWUhQMng4ejZxTUpvRnl0dDNWRk8tdko5WEJkQklSQ0IzMHI2WERjNFVKUjdnaGxjalpkeDNkM2VPc1c3V2RNYzVPeTN4YWdpa2lLb1FOeHlnTDV5dFJYVUFVeEdUSlFkY0FDVEM0ZVRJTTZiV3Nu0gG-AUFVX3lxTFBrRmdhVWlUWll4UzFUdEJqbEhCRHdwbXJualdxMUctV283UElSR1ZGOElndUhmbUlQcUFmVm12Vlk2U21yOUZFNk1Bc1J5Sl9ERU9BaGpwWVVGbENQSFpPeG1MUG5iV2s4a3RrNnRSTG1MZG5VZmVNWnNKSHAwdWdYWUwzNVFxOXZHaFdjNUExMkx4VUlnd01RQldqTE9vT0ZoUjdsSlVmMVVOdnpTOV8wV1d6c19wUk5xUlB2LWc?oc=5"
-        }
-      ],
-      "wordCount": 390
-    },
-    "videoScript": {
-      "hook": "Gas prices are dropping, but your cost of living is not.",
-      "beats": [
-        "U.S. inflation stayed stuck at 3.7% in November despite cheaper fuel.",
-        "Service and housing costs remain stubborn, keeping the Federal Reserve from lowering interest rates.",
-        "What nobody is talking about is how cheap gas masks underlying inflation that locks in high borrowing costs."
-      ],
-      "close": "Read our complete analysis at the link in our bio."
-    },
-    "rawImageUrl": "https://d3i6fh83elv35t.cloudfront.net/static/2026/12/2026-12-09T165816Z_1264385886_RC2IYJAJZEDF_RTRMADP_3_USA-OIL-REFINING-RESTARTS-1024x684.jpg",
-    "status": "published",
-    "createdAt": "2026-12-11T01:04:26.967Z",
-    "cardImageUrl": "/news-cards/news-8wjo80j82-1796951066967.jpg",
-    "reelCoverUrl": "/news-cards/news-8wjo80j82-1796951067627-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-8wjo80j82-1796951068226-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/sticky-inflation-3-7-percent-exposes-cf6j/",
-    "publishedAt": "2026-12-11T03:17:40.222Z"
   }
 ]
