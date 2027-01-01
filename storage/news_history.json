@@ -569,9 +569,36 @@
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbUo1cXJWb0p3V25OSWZ0b1JGZFhRUWd6X0RLZmpwM05HUHp1S3NuYnlVTmdyNS1ENXAtQUFGdDREUjlKVW9aUVJfYjgwZ012ZU9lQi1idlRKYVVwY3BYQnpobWhLV1NnOWswbUZBQmprdEY3X0wtdHBZQWpOajFKbU81ZlA2dVoxbU5JUF9GUG9MLTdCTjNSTFNIOFYxQVdaa0w1WWg5Yw?oc=5",
     "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
     "https://www.dw.com/es/fuerte-explosión-de-hoguera-de-año-nuevo-en-francia-deja-20-heridos/a-80329520?maca=spa-rss-sp-all-1122-rdf",
-    "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf"
+    "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf",
+    "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army"
   ],
   "processedSignatures": [
+    {
+      "title": "COLOMBIAN TROOPS KILLED AS ARMED CONFLICT INTENSIFIES",
+      "normalizedTokens": [
+        "colombian",
+        "troops",
+        "killed",
+        "armed",
+        "conflict",
+        "intensifies"
+      ],
+      "date": "2027-01-01T07:02:31.034Z"
+    },
+    {
+      "title": "Two soldiers killed as Colombia ends 2026 with attacks on army",
+      "normalizedTokens": [
+        "two",
+        "soldiers",
+        "killed",
+        "colombia",
+        "ends",
+        "2026",
+        "attacks",
+        "army"
+      ],
+      "date": "2027-01-01T07:02:31.031Z"
+    },
     {
       "title": "BALOCH REBEL OFFENSIVE KILLS EIGHTEEN PAKISTANI SOLDIERS",
       "normalizedTokens": [
@@ -7404,31 +7431,6 @@
         "capital"
       ],
       "date": "2026-12-10T08:02:04.289Z"
-    },
-    {
-      "title": "COLOMBIAN PRESIDENT CLAIMS DRONE ATTACK TARGETED HIS HELICOPTER",
-      "normalizedTokens": [
-        "colombian",
-        "president",
-        "claims",
-        "drone",
-        "attack",
-        "targeted",
-        "helicopter"
-      ],
-      "date": "2026-12-10T05:02:43.710Z"
-    },
-    {
-      "title": "Colombia president says his helicopter targeted in drone attack",
-      "normalizedTokens": [
-        "colombia",
-        "president",
-        "helicopter",
-        "targeted",
-        "drone",
-        "attack"
-      ],
-      "date": "2026-12-10T05:02:43.708Z"
     }
   ]
 }

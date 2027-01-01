@@ -1,5 +1,107 @@
 [
   {
+    "slug": "colombia-s-hardline-security-shift-confronts-qjuf",
+    "path": "news/colombia-s-hardline-security-shift-confronts-qjuf/",
+    "title": "Colombia's hardline security shift confronts a swelling insurgency",
+    "headline": "COLOMBIAN TROOPS KILLED AS ARMED CONFLICT INTENSIFIES",
+    "dek": "President Abelardo de la Espriella has launched a renewed military offensive after fatal attacks closed 2026, abandoning prior peace talks as illegal armed groups expand to 29,000 members.",
+    "category": "GEOPOLITICS",
+    "sourceName": "Euronews",
+    "image": "img/colombia-s-hardline-security-shift-confronts-qjuf.jpg",
+    "photo": "img/colombia-s-hardline-security-shift-confronts-qjuf-foto.jpg",
+    "video": {
+      "provider": "youtube",
+      "id": "CD8NU_yoSSc",
+      "title": "3 soldiers killed in Colombia! ELN drones",
+      "channel": "Mundo al Día"
+    },
+    "publishedAt": "2027-01-01T07:02:30.786Z",
+    "article": {
+      "slug": "colombia-s-hardline-security-shift-confronts-qjuf",
+      "title": "Colombia's hardline security shift confronts a swelling insurgency",
+      "dek": "President Abelardo de la Espriella has launched a renewed military offensive after fatal attacks closed 2026, abandoning prior peace talks as illegal armed groups expand to 29,000 members.",
+      "keyFacts": [
+        "Two soldiers were killed and four wounded in three separate attacks across Antioquia, Tolima, and Norte de Santander.",
+        "More than 300 drone attacks were recorded between January and September 2026, marking a 15% increase compared to the entirety of 2025.",
+        "Organised armed groups comprise roughly 29,000 members, representing a 120% increase over the past five years according to Defence Ministry data.",
+        "President Abelardo de la Espriella took office in August and officially ended government participation in talks under the 'Total Peace' policy."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "Colombia closed out 2026 with a fresh wave of armed violence that left at least two soldiers dead and four others wounded. According to official authorities, the casualties resulted from three distinct attacks occurring in the departments of Antioquia, Tolima, and Norte de Santander.",
+            "President Abelardo de la Espriella directly blamed the fatal strike in Segovia, Antioquia, on dissidents of the former Revolutionary Armed Forces of Colombia (FARC), specifically linking them to the Estado Mayor de Bloques y Frentes (EMBF) led by a commander known as Calarcá. In response to the violence, local leadership also reported infrastructural damage, including affected homes near military facilities in Tolima and damage to the Attorney General's Office premises in Villagarzón, Putumayo."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "The latest bloodshed is part of a broader, sustained escalation in the South American nation's internal conflict. FARC dissidents and the National Liberation Army (ELN) have ramped up assaults targeting security forces, critical energy and transport infrastructure, and urban centres.",
+            "Data compiled by the Ideas for Peace Foundation (FIP) and the Inter-American Commission on Human Rights (IACHR) demonstrates that over 300 drone attacks were recorded between January and September 2026. This figure represents an approximate 15% increase over the total recorded across all of 2025, signaling a technological and tactical shift by non-state combatants."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Mainstream reporting predominantly frames these events through the lens of tactical retaliation and presidential resolve. However, the structural reality beneath the headlines points to a deeper institutional failure.",
+            "According to Colombian Defence Ministry data, organised armed groups now boast approximately 29,000 members across fighters and support networks. This figure marks a 120% expansion over the past five years. Relying purely on intensified military offensives—while discarding the prior 'Total Peace' negotiating framework—risks fueling a cycle of recruitment and asymmetric retaliation that conventional troop deployments cannot permanently suppress."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The immediate beneficiaries of the hardline pivot are hardline security factions and military contractors supplying counter-insurgency equipment, such as anti-drone technology. Conversely, rural civilian populations and regional infrastructure bear the brunt of the kinetic escalation.",
+            "The Inter-American Commission on Human Rights expressed formal concern on 23 December regarding the persistent human cost of the conflict, highlighting that institutional stabilization remains elusive as state forces and fragmented insurgent fronts lock into a deeper spiral of violence."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Key indicators moving forward include the tangible efficacy and geographic reach of President de la Espriella's newly ordered military offensives against EMBF and ELN strongholds.",
+            "Observers must also monitor whether international human rights bodies escalate pressure on Bogotá as civilian infrastructure and urban centers absorb more attacks, alongside any shifts in capital flight or risk assessments surrounding regional energy corridors."
+          ]
+        }
+      ],
+      "tags": [
+        "Colombia",
+        "Geopolitics",
+        "Security",
+        "Latin America",
+        "Defense"
+      ],
+      "sources": [
+        {
+          "name": "Euronews",
+          "title": "Two soldiers killed as Colombia ends 2026 with attacks on army",
+          "url": "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army"
+        },
+        {
+          "name": "Euronews.com",
+          "title": "Two soldiers killed as Colombia ends 2026 with attacks on army",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWF9pcklQUVBlSzF1TXo1Q2FMZGRWZHM4X3RFZmMwc3JMZ2N1RnRKV2FtYmhocDAzOTByU0Q3T1U2N1VzR1RyYU95NFB3RFVHY2V5NmstRVpFeFF0X2VTWXVfYWJ4T2ZVa0wwdWlPc3RQWkFKTThTTFQtNGxmNkdCUDFsYnJRT2RFcXNqUmktbGZFUHNUWWUyckNOaUJTcGs?oc=5"
+        },
+        {
+          "name": "Al Jazeera",
+          "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONjdwQ2ZIT21xbDlJTVUzMDVVY09LOVRTeVQzYlNpVXFGb2tYVW1VM0hQT2xiam5HOUwzQ3hlbl80WmtmV1RiMTNQUklyTGc5VzVmRVRtMTlaZHB3OGdvSm42eEJrVnpSZGt0OHZNLXEyTElMd3JTNDJRQ2tuQWFnZWstdVpCdW5lNG42b3BDSENBcmY4dy0tMWZOaWVUaFgzdlNLNmJNQVAyeWxxM1RncERxSFJKd9IBuwFBVV95cUxOOTZzYWJOUzNwVk1va1h6eFVfclNRMWR3RTdNMXRZeGhubGZveVdTS1hpOVJZeC16Z0p6UnFEVmo3T2NkVTlsT0JVcVFyQVpNWUF1b0tMVzYtTzBTbkt6NDAzMUdZZGRkVFFscmxUWTV2QTY3VDQxWHB1N3JfY0o5WmxodnhleVFQalQwSVVlUTN3N2xWY0FrYkRqal9sTmUtM3RjNVZnSjgzNGFzRnlsX05XNEpnR1VqVUw4?oc=5"
+        },
+        {
+          "name": "Courthouse News",
+          "title": "Drone attack kills two Colombian troops",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wSi1vVVZjTkhxaFhEZmw5N0JFdGhCM1FrRDA0Q3BYeVlXNW41MlhjWklhQ2JyNVViekRVamJxNlh4XzhyLVl6TmRJblB2VU1hb3hiUDBPRTQxcXpSTm92ZFM5RmM2N20wN1hRVHd4LXVjTjdwV09ISFFR?oc=5"
+        },
+        {
+          "name": "NewsCord",
+          "title": "Drone Attacks Kill Three Colombian Soldiers, Authorities Blame ELN: 27 outlets compared",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNT24wX25KdFgwbzRaLWRRSy1YdktrQ2VJQ2laT3Z5TWhhQi1ESUNuOVV6dFFWbFJ0TVBlX0N4TGhXSmVXUFU5SFY4Mm5UZjAzOVh4emJjODY5SWNTdG1YWVlUbHJzbU4yUVJGLTE1NWZfSXVGQmJBZmtlenY4eEV0aF90NXNWY2N3ZHItXzk3TUhOVEpxbzFCZUhvdzRlTTVhSjRqQXFVZW5MRDFMdjROdmVvX29ZMnBfaEl3NmszVk53T1ljWmp0UTdNN1lLWXRURTc2UkZB?oc=5"
+        }
+      ],
+      "wordCount": 460
+    },
+    "blindSpot": "While mainstream coverage focuses strictly on the tactical security response and the immediate casualties, the underlying structural failure is the ballooning size of illegal armed groups—which have expanded by 120% over five years to 29,000 members—rendering traditional military offensives increasingly incapable of achieving permanent pacification."
+  },
+  {
     "slug": "escalating-baloch-insurgency-threatens-pakistan-s-ed77",
     "path": "news/escalating-baloch-insurgency-threatens-pakistan-s-ed77/",
     "title": "Escalating Baloch insurgency threatens Pakistan's mineral-backed economic strategy",
