@@ -1,5 +1,124 @@
 [
   {
+    "id": "ntt0ehut2",
+    "originalUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0EwOFJTYjMtamNUeEFkd0V5NzJzVmZnTkdxZ1laR3hYdmFKWDh5SktlbzROenFPWEJRMkJDejM1dDUwZEZicVRqLUliMXdNTGlGeEpLa2EyUmhmVXl6VmdKVmk1cGJHTEhZX01hTy1oOWNPUjVoaU02WWo2Rmt4MHZjaFN0Q2FpSndtaVRWTlkwRmpsclN5NlpoM0FIcTQ?oc=5",
+    "originalTitle": "Users report ChatGPT outage across OpenAI services",
+    "sourceName": "Anadolu Ajansı",
+    "category": "TECHNOLOGY & AI",
+    "urgencyScore": 74,
+    "headline": "OPENAI DISRUPTION EXPOSES ENTERPRISE DEPENDENCY AND STATUS TRANSPARENCY GAP",
+    "subHeadline": "A sudden service disruption at 1953GMT affected 84% of ChatGPT users while OpenAI's official status dashboard falsely maintained all systems were operational.",
+    "blindSpotAngle": "The critical exposure in enterprise AI adoption is not merely temporary service downtime, but the persistent telemetry lag in vendor status reporting. When proprietary dashboards display fully operational metrics during live system degradation, automated enterprise failovers are hindered from triggering.",
+    "facebookPost": "On Thursday at 1953GMT, user reports flooded tracking platforms as ChatGPT, mobile applications, and Codex encountered widespread system errors. Affected users across web and mobile interfaces faced message-stream failures and operational lockouts. Yet throughout the surge, OpenAI's official status dashboard reported zero active incidents.\n\nWhile access began normalizing near 2005GMT, the disruption highlights a major structural vulnerability in modern AI deployments. When enterprise workflows depend on centralized models, unacknowledged downtime prevents automated fallback protocols from engaging.\n\nShould cloud and AI model providers face regulatory standards for real-time operational transparency?\n\nSource: Anadolu Ajansı\n\n#Technology #AI #Blindspot",
+    "telegramPost": "<b>OPENAI DISRUPTION EXPOSES ENTERPRISE DEPENDENCY AND STATUS TRANSPARENCY GAP</b>\n\n• <b>What happened:</b> OpenAI services faced severe access disruptions starting at 1953GMT, with 84% of Downdetector reports citing ChatGPT.\n• <b>Why it matters:</b> OpenAI's official status dashboard listed all systems operational throughout the incident, masking live infrastructure failures.\n• <b>What is next:</b> Enterprise clients will likely demand independent third-party status verification standards in service-level contracts.",
+    "linkedInPost": "A service disruption at OpenAI on Thursday exposed a persistent vulnerability in enterprise AI infrastructure. Outage tracker Downdetector recorded user complaints starting at 1953GMT, with 84% targeting ChatGPT and 3% impacting Codex. Concurrently, OpenAI's official status dashboard showed normal operational status.\n\nWhen organizational workflows rely on centralized language models, status reporting lag disrupts automated failover mechanisms. Companies building critical processes on proprietary APIs face unquantified operational risks without third-party monitoring verification.\n\nSource: Anadolu Ajansı\n\n#AIInfrastructure #EnterpriseTech #Blindspot",
+    "blueskyPost": "OpenAI status page claimed normal operation while 84% of Downdetector reports flagged ChatGPT access failures at 1953GMT. Telemetry lag risks enterprise workflows. #Blindspot #Technology",
+    "copies": {
+      "facebook": "On Thursday at 1953GMT, user reports flooded tracking platforms as ChatGPT, mobile applications, and Codex encountered widespread system errors. Affected users across web and mobile interfaces faced message-stream failures and operational lockouts. Yet throughout the surge, OpenAI's official status dashboard reported zero active incidents.\n\nWhile access began normalizing near 2005GMT, the disruption highlights a major structural vulnerability in modern AI deployments. When enterprise workflows depend on centralized models, unacknowledged downtime prevents automated fallback protocols from engaging.\n\nShould cloud and AI model providers face regulatory standards for real-time operational transparency?\n\n#Technology #AI #Blindspot",
+      "telegram": "<b>OPENAI DISRUPTION EXPOSES ENTERPRISE DEPENDENCY AND STATUS TRANSPARENCY GAP</b>\n\n• <b>What happened:</b> OpenAI services faced severe access disruptions starting at 1953GMT, with 84% of Downdetector reports citing ChatGPT.\n• <b>Why it matters:</b> OpenAI's official status dashboard listed all systems operational throughout the incident, masking live infrastructure failures.\n• <b>What is next:</b> Enterprise clients will likely demand independent third-party status verification standards in service-level contracts.",
+      "bluesky": "OpenAI status page claimed normal operation while 84% of Downdetector reports flagged ChatGPT access failures at 1953GMT. Telemetry lag risks enterprise workflows. #Blindspot #Technology",
+      "linkedIn": "A service disruption at OpenAI on Thursday exposed a persistent vulnerability in enterprise AI infrastructure. Outage tracker Downdetector recorded user complaints starting at 1953GMT, with 84% targeting ChatGPT and 3% impacting Codex. Concurrently, OpenAI's official status dashboard showed normal operational status.\n\nWhen organizational workflows rely on centralized language models, status reporting lag disrupts automated failover mechanisms. Companies building critical processes on proprietary APIs face unquantified operational risks without third-party monitoring verification.\n\n#AIInfrastructure #EnterpriseTech #Blindspot"
+    },
+    "article": {
+      "slug": "openai-service-outage-highlights-enterprise-dependence-wjn7",
+      "title": "OpenAI Service Outage Highlights Enterprise Dependence and Infrastructure Telemetry Gaps",
+      "dek": "A service disruption affecting ChatGPT and Codex went unacknowledged by official status monitoring. The incident underscores operational risks for organizations reliant on centralized artificial intelligence models.",
+      "keyFacts": [
+        "Outage tracking platform Downdetector recorded user access problems starting at 1953GMT on Thursday.",
+        "Downdetector data showed 84% of reported issues involved ChatGPT, 11% affected the app, and 3% cited Codex.",
+        "OpenAI's official status page continued to display all systems operational during the surge in complaints.",
+        "User reports indicated service began recovering shortly after 2005GMT without an immediate statement from OpenAI."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "On Thursday at 1953GMT, widespread service disruptions impacted OpenAI platforms, leaving users unable to generate responses or open conversation threads across web and application interfaces.",
+            "According to outage tracking platform Downdetector, 84 percent of reported issues involved ChatGPT. Another 11 percent pointed to problems with the mobile application, and 3 percent cited Codex."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "User accounts indicated that service functionality began returning near 2005GMT. OpenAI did not immediately issue a statement acknowledging the cause of the disruption.",
+            "The access failure comes amid rapid enterprise integration of language model APIs, where system latency or sudden downtime directly impacts automated enterprise processes."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "While brief technical outages are common across digital services, the key operational blind spot is the divergence between client-side failure and provider status reporting. Throughout the incident, OpenAI's official dashboard listed all systems as operational.",
+            "When vendor telemetry lags behind active outages, enterprise IT infrastructure cannot automatically execute alternative routing or local fallback mechanisms, amplifying downstream operational costs."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "Independent telemetry platforms gain operational authority as enterprises seek verifiable outage detection beyond vendor dashboards.",
+            "Organizations reliant on single-provider AI integration bear the cost of unmonitored infrastructure downtime and unverified service-level metrics."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "Enterprise IT departments are expected to press for strict, third-party status verification clauses in future AI infrastructure service-level agreements."
+          ]
+        }
+      ],
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "Cloud Infrastructure",
+        "AI Governance",
+        "Enterprise Tech"
+      ],
+      "sources": [
+        {
+          "name": "Anadolu Ajansı",
+          "title": "Users report ChatGPT outage across OpenAI services",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0EwOFJTYjMtamNUeEFkd0V5NzJzVmZnTkdxZ1laR3hYdmFKWDh5SktlbzROenFPWEJRMkJDejM1dDUwZEZicVRqLUliMXdNTGlGeEpLa2EyUmhmVXl6VmdKVmk1cGJHTEhZX01hTy1oOWNPUjVoaU02WWo2Rmt4MHZjaFN0Q2FpSndtaVRWTlkwRmpsclN5NlpoM0FIcTQ?oc=5"
+        },
+        {
+          "name": "Yeni Safak English",
+          "title": "ChatGPT outage: users report errors across OpenAI | Internet News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNby1CSWVrTkdKTUFLZEFzY3RIU2ZOQ3B0REpoSjRuek9UMHNDYzIyMTFXTkV3NnI3Sk1uVGpaakNSRmJ0MGRhZE9KSjhPQnN0ZHJTejhSckxlVmV1RWt6WmR6cGxkNnRtLUdCajdhRDU1SkVBSnlUZmdlRWVmMTVVM3UteFNWSzl0RTRWRExVeUkwZmVrNlU4?oc=5"
+        },
+        {
+          "name": "UA.NEWS",
+          "title": "Users report ChatGPT outage across OpenAI services — Anadolu",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWlJJWXI2Vk50aEtrVld5WmJnVGVGZXlPMTdrWkdsNVdUVVZCdXNCZTNPVmVEbjIyVkM3dnhadlRmZDBpZjF3bk9nWThPeUhsb3JzU3RNeU1vTWdkUkdtY3BtVVJUR1lmM0RCRVBheEVmOWNyZVdHb2VyLTVFNHg4SHVGN2daT0FreXlPQWRXb3BJWFprNFc1ZTBpWXFiN1pvNkE?oc=5"
+        },
+        {
+          "name": "ClashReport",
+          "title": "ChatGPT Users Report Access Errors Despite Operational OpenAI Status",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQzQ3QzNKbFdER2NncUV5dmxweHBtcG85THFtRE5pMUJQdW1fTFJRWGJERjJaSVROV2plYTVxaDlxTDhXWDFkVFpEd1JuelM3WTh6RVU4dC11dWhUVkI2cFRCWjlJb1hTc0hIbW95UENNRG9PdzZEczJMYUtRWVFDMGFiM09ra29HMHdJRjZyMDJwckc0QXVqejNERlA4Z1JnNDBWWWF4clVqNmJYcWszXzFyN0lmSG1jcVRoa0hhMXhCd00?oc=5"
+        },
+        {
+          "name": "Windows Forum",
+          "title": "2026 AI and Azure Outages Expose Gaps in Enterprise Fallback Plans",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUJEWjRpaVNuekpvZktIdHZfX1QtY1BDX29mMXBnWU1mUWItWE1iSEdxUnh6MXNyRGVrb3NXVW1hOUgxQi0wbXFJaEhKeEtKMU0xZ3NnWHNQbFYxQjh4czFPdTdlYW5OMXV3VjFGZlQ0OUt4WmhNQ2trcU9XUmJXdjl0cWxTdnV2bGpxYndOV0xvSXdrc2JiUVpqQVJjdmpCWWRtR2NXcnpyekFGVXlZ?oc=5"
+        }
+      ],
+      "wordCount": 234
+    },
+    "videoScript": {
+      "hook": "What happens when your AI tools crash but the provider claims everything is fine?",
+      "beats": [
+        "At 1953GMT, user reports flooded trackers with 84% of errors hitting ChatGPT.",
+        "Yet OpenAI's official status page insisted all systems were operational during the disruption.",
+        "Here is the catch: telemetry lag stops enterprise failover protocols from triggering when platforms fail."
+      ],
+      "close": "Read our full analysis on central AI risk at the link in bio."
+    },
+    "rawImageUrl": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/31/thumbs_b_c_89da256dcbc6a79d4224a232d6852b13.jpg",
+    "status": "published",
+    "createdAt": "2026-12-31T23:05:04.669Z",
+    "cardImageUrl": "/news-cards/news-ntt0ehut2-1798758304670.jpg",
+    "reelCoverUrl": "/news-cards/news-ntt0ehut2-1798758305231-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-ntt0ehut2-1798758305773-ig.jpg",
+    "publishedAt": "2027-01-01T01:00:20.124Z"
+  },
+  {
     "id": "xcsickiju",
     "originalUrl": "https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-united-states/",
     "originalTitle": "Trump Can Still Strike a Deal With Cuba",
@@ -24238,135 +24357,5 @@
     "instagramCardUrl": "/news-cards/news-ntunpqnqz-1796947036886-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/fatal-russian-nuclear-plant-blast-exposed-sqo5/",
     "publishedAt": "2026-12-11T02:08:44.671Z"
-  },
-  {
-    "id": "ij9iwtdmr",
-    "originalUrl": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-    "originalTitle": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-    "sourceName": "The Verge",
-    "category": "TECHNOLOGY & AI",
-    "urgencyScore": 86,
-    "headline": "NVIDIA OVERHAULS GLOBAL CHIP DISTRIBUTION TO HALT CHINA SMUGGLING",
-    "subHeadline": "Nvidia CEO Jensen Huang informed the US House Intelligence Committee that the company will retain physical ownership of server systems supplied to regional cloud providers to stop hardware diversion to China.",
-    "blindSpotAngle": "Under the guise of sanction compliance, Nvidia is transitioning from a hardware vendor into a permanent hardware landlord over third-party data centers. By retaining ownership and conditioning access to its Vera Rubin architecture on physical inspections, Nvidia effectively integrates its commercial operations into the US security state while disintermediating regional infrastructure providers.",
-    "facebookPost": "Nvidia CEO Jensen Huang has presented a new national security compliance framework to the US House Intelligence Committee. Under the proposed model, the semiconductor manufacturer will retain ownership of high-performance compute systems supplied to regional cloud providers. The decision follows federal proceedings linking intermediary firm Megaspeed to smuggling schemes that funneled restricted Nvidia silicon into China.\n\nWhile corporate communications frame the move as an effort to curb illicit hardware diversion, the second-order effect alters global infrastructure power dynamics. By maintaining physical ownership and imposing continuous inspections, Nvidia ceases to operate purely as an equipment vendor. Instead, it assumes the role of a centralized compute sovereign with direct oversight of global compute access, working in tandem with US intelligence requirements.\n\nWill foreign data centers accept operating as mere custodial tenants under American surveillance, or will these ownership controls accelerate non-aligned efforts to build independent chip supply chains?\n\nSource: The Verge\n\n#TechnologyAI #Semiconductors #Blindspot",
-    "telegramPost": "<b>NVIDIA OVERHAULS GLOBAL CHIP DISTRIBUTION TO HALT CHINA SMUGGLING</b>\n\n• <b>What happened:</b> Nvidia CEO Jensen Huang told the US House Intelligence Committee that Nvidia will retain ownership of hardware deployed to regional cloud providers following reports that hoster Megaspeed diverted AI chips to China.\n• <b>Why it matters:</b> The policy shift transforms Nvidia from a chip vendor into a global hardware landlord, establishing central control and audit powers over foreign compute infrastructure to satisfy US national security demands.\n• <b>What is next:</b> Nvidia will deploy physical equipment inspections and restrict access to its upcoming Vera Rubin architecture under the new compliance model.",
-    "linkedInPost": "Nvidia CEO Jensen Huang’s testimony before the US House Intelligence Committee marks a fundamental structural shift in semiconductor supply chain governance. To prevent high-performance silicon from entering China through intermediary entities like Megaspeed, Nvidia will retain ownership of hardware supplied to regional cloud providers rather than executing outright equipment sales.\n\nThis structural change alters risk assessments for global data center operators and institutional investors. By retaining title to server systems, Nvidia shifts from a traditional hardware supplier to an active infrastructure gatekeeper. Access to next-generation processors, including the Vera Rubin architecture, will be contingent upon vendor physical inspections and transparent end-user tracking.\n\nFor enterprise operators, capital expenditure models will pivot toward long-term operational tenancy under US regulatory jurisdiction. Foreign cloud hosters must now weigh the counterparty risk of complete disintermediation if their client base triggers regulatory flags in Washington.\n\nSource: The Verge\n\n#TechnologyAI #Semiconductors #Blindspot",
-    "blueskyPost": "Nvidia will retain ownership of chips sent to regional cloud hosts following smuggling cases involving Megaspeed. The vendor becomes a central surveillance gatekeeper. #TechnologyAI #Blindspot",
-    "copies": {
-      "facebook": "Nvidia CEO Jensen Huang has presented a new national security compliance framework to the US House Intelligence Committee. Under the proposed model, the semiconductor manufacturer will retain ownership of high-performance compute systems supplied to regional cloud providers. The decision follows federal proceedings linking intermediary firm Megaspeed to smuggling schemes that funneled restricted Nvidia silicon into China.\n\nWhile corporate communications frame the move as an effort to curb illicit hardware diversion, the second-order effect alters global infrastructure power dynamics. By maintaining physical ownership and imposing continuous inspections, Nvidia ceases to operate purely as an equipment vendor. Instead, it assumes the role of a centralized compute sovereign with direct oversight of global compute access, working in tandem with US intelligence requirements.\n\nWill foreign data centers accept operating as mere custodial tenants under American surveillance, or will these ownership controls accelerate non-aligned efforts to build independent chip supply chains? #TechnologyAI #Semiconductors #Blindspot",
-      "telegram": "<b>NVIDIA OVERHAULS GLOBAL CHIP DISTRIBUTION TO HALT CHINA SMUGGLING</b>\n\n• <b>What happened:</b> Nvidia CEO Jensen Huang told the US House Intelligence Committee that Nvidia will retain ownership of hardware deployed to regional cloud providers following reports that hoster Megaspeed diverted AI chips to China.\n• <b>Why it matters:</b> The policy shift transforms Nvidia from a chip vendor into a global hardware landlord, establishing central control and audit powers over foreign compute infrastructure to satisfy US national security demands.\n• <b>What is next:</b> Nvidia will deploy physical equipment inspections and restrict access to its upcoming Vera Rubin architecture under the new compliance model.",
-      "bluesky": "Nvidia will retain ownership of chips sent to regional cloud hosts following smuggling cases involving Megaspeed. The vendor becomes a central surveillance gatekeeper. #TechnologyAI #Blindspot",
-      "linkedIn": "Nvidia CEO Jensen Huang’s testimony before the US House Intelligence Committee marks a fundamental structural shift in semiconductor supply chain governance. To prevent high-performance silicon from entering China through intermediary entities like Megaspeed, Nvidia will retain ownership of hardware supplied to regional cloud providers rather than executing outright equipment sales.\n\nThis structural change alters risk assessments for global data center operators and institutional investors. By retaining title to server systems, Nvidia shifts from a traditional hardware supplier to an active infrastructure gatekeeper. Access to next-generation processors, including the Vera Rubin architecture, will be contingent upon vendor physical inspections and transparent end-user tracking.\n\nFor enterprise operators, capital expenditure models will pivot toward long-term operational tenancy under US regulatory jurisdiction. Foreign cloud hosters must now weigh the counterparty risk of complete disintermediation if their client base triggers regulatory flags in Washington. #TechnologyAI #Semiconductors #Blindspot"
-    },
-    "article": {
-      "slug": "nvidia-retains-hardware-ownership-plug-advanced-fmtl",
-      "title": "Nvidia Retains Hardware Ownership to Plug Advanced AI Chip Smuggling to China",
-      "dek": "Following congressional scrutiny over illicit chip diversions, Nvidia CEO Jensen Huang revealed plans to retain ownership of server systems deployed to regional cloud providers. The move shifts the semiconductor giant from an equipment vendor into an active manager of global compute infrastructure.",
-      "keyFacts": [
-        "Nvidia CEO Jensen Huang submitted prepared remarks for a closed-door hearing before the US House Intelligence Committee.",
-        "Nvidia will retain ownership of computer systems supplied to regional cloud providers to prevent unauthorized reselling.",
-        "Federal prosecutors linked regional cloud firm Megaspeed to an alleged scheme funneling Nvidia AI chips into China.",
-        "Nvidia will restrict access to its upcoming Vera Rubin chip under the new compliance policy.",
-        "The corporate overhaul includes physical equipment inspections and elevating the Chief Security Officer to an executive role."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "Nvidia CEO Jensen Huang presented a new compliance strategy during a closed-door hearing before the US House Intelligence Committee, chaired by Representative Crawford alongside Vice Chairman Kelly and Ranking Member Himes. The strategy directly addresses federal investigations into illegal chip diversion to China.",
-            "Under the plan, Nvidia will retain physical ownership of hardware systems supplied to regional cloud providers. According to Huang's prepared remarks, the ownership retention model prevents third-party providers from reselling hardware, directly addressing diversion mechanisms identified in recent federal actions involving intermediary company Megaspeed."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "The policy rollout comes after federal prosecutors tied regional provider Megaspeed to an alleged illicit network that funneled high-performance Nvidia AI chips into Chinese entities. The hearing marked Huang's third appearance before lawmakers facing scrutiny over supply chain vulnerabilities and executive oversight.",
-            "In his testimony, Huang acknowledged that Nvidia chips had been diverted to China through complex international distribution channels. To mitigate these vulnerabilities, Nvidia is elevating its Chief Security Officer to an executive position and launching a Global Intelligence and National Security Team staffed by former members of the intelligence community."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "Mainstream coverage has focused primarily on the corporate compliance aspect of Huang's testimony. However, the structural implication of Nvidia retaining ownership of hardware in foreign data centers shifts the company's core business model. Nvidia is transitioning from a component vendor into an active hardware sovereign.",
-            "By remaining the legal owner of server systems and conditioning access to its next-generation Vera Rubin chips on physical audits, Nvidia embeds itself directly into the operational fabric of international cloud hosts. This framework grants Washington expanded visibility into global compute distribution without relying solely on traditional export license enforcement."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "The primary beneficiary of this policy shift is the US national security establishment, which gains operational visibility over secondary market compute allocation. Nvidia also preserves its ability to export high-margin technology globally without exposing itself to direct corporate criminal liability for third-party smuggling.",
-            "The principal losers are regional cloud service providers. Deprived of asset ownership, these foreign operators are reduced to mere facility managers vulnerable to sudden access revocation by a single corporate entity acting under US regulatory pressure."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "Attention now turns to how non-US data center hosters respond to Nvidia's non-negotiable ownership framework. The industry will monitor whether regional providers comply with physical inspection protocols or accelerate efforts to procure alternative, non-US silicon architectures.",
-            "Furthermore, market watchers will track the commercial rollout of the Vera Rubin chip architecture to evaluate whether Nvidia's restrictive cloud tenancy model impacts overall international sales volume."
-          ]
-        }
-      ],
-      "tags": [
-        "Nvidia",
-        "Jensen Huang",
-        "Semiconductors",
-        "China",
-        "Artificial Intelligence",
-        "Supply Chain"
-      ],
-      "sources": [
-        {
-          "name": "The Verge",
-          "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-          "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
-        },
-        {
-          "name": "Axios",
-          "title": "Jensen Huang unveils sweeping plan to combat Nvidia chip diversion",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPaHEtUm95bzl1dDVzaTd1eEVsYjctdF9hcGo5bTdrLWlnWWt1VEwwOFNrWS1WR2lzdlUtM0Q3Q2JkLTk3MWdSWkFqUGFGXzIwekFMY2t2NFdPSTFyUzlDMHlFTS1aVlJzNHhaMXdLcFQ0SnR2T1FtUEdKNmpWNUcxWHVB?oc=5"
-        },
-        {
-          "name": "Reuters",
-          "title": "Nvidia CEO unveils plans to keep ownership of some chips in smuggling crackdown",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdkYyQkthYzV0bDdsZFROMzdEQU0xbTlCZWRCWnhwc2NDSDVMaVozMXppZm1YYXlNNEtkWFpTMkpVTi1XRlRSdTA0ZVVHcGFnY0I0ZlBSU18wRXRoV3A4VkxKNjlnNHJrOV85dTlQRGF0R0EyRE1teDNSNVdnTy1XUy1TNkh2ZDNEZjExWXZ2QVJ3MDBaTVgzWVhUOU9lV2JkT3RXalpEck9UUE0?oc=5"
-        },
-        {
-          "name": "NPR",
-          "title": "Jensen Huang tells lawmakers Nvidia will overhaul chip sales outside the U.S.",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNWU1WYVZOaENsbTJEN1FkMy1fbjNXVk9JY2hnUmkyaGc4UTB4OWF3MnVMeXI0RnBEU0JET0w5dExOM2QzNHo0UWoyRlV2UXFxdUlrSFhkVFpFRU9iS3JTTmcwSDFOOGkxNVMzbHZNREtaRTA1NnNvZE1hcWVpYVlVQWJQc2hoQXliX1ZRSjRPbUN0RHFUTnc?oc=5"
-        },
-        {
-          "name": "Bloomberg",
-          "title": "Nvidia Says It Will Control Where Chips Are Used, Keep Ownership",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUUVfS2p5a2gxS3BfNjFlUFlNVVY0RUdfVEZqR1dFT1lSWS1YNDdPMXNNazJ6MkpHeHdwd0VLYlV1T2NVQzluLTRWUlQzdGQtcGl2OWJuQzlsMU5pLU1SWV9UOHh5WlFFdDg3XzlGNGlCek5zM3JjYnVQVGoybFhWVGRWTXIxcVJjQnVrUDdpMU5pbmJIaHhGbmJ3RDM5dEN2a3dWYmRjVXlFRUR1R2lYQ1NNa00?oc=5"
-        }
-      ],
-      "wordCount": 458
-    },
-    "videoScript": {
-      "hook": "Why is Nvidia refusing to sell its newest AI hardware to cloud providers?",
-      "beats": [
-        "Facing his 3 congressional hearings Jensen Huang declared Nvidia will retain legal ownership of regional server systems.",
-        "The strategy follows federal cases showing hoster Megaspeed illegally diverted high performance chips into China.",
-        "By keeping hardware ownership Nvidia turns foreign data centers into tenants while granting Washington direct audit controls."
-      ],
-      "close": "Read the full intelligence breakdown on our website via the link in bio."
-    },
-    "rawImageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0%2C10.738933841028%2C100%2C78.522132317944&w=1200",
-    "sourceVideo": {
-      "provider": "youtube",
-      "id": "tvuTjLRulUc",
-      "title": "'It's Not My Fault\": Jensen Huang's Senate Defense #nvidia #senate #jensenhuang",
-      "channel": "OCmodshop",
-      "license": "cc-by"
-    },
-    "status": "published",
-    "createdAt": "2026-12-10T23:05:25.903Z",
-    "cardImageUrl": "/news-cards/news-ij9iwtdmr-1796943925904.jpg",
-    "reelCoverUrl": "/news-cards/news-ij9iwtdmr-1796943927963-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-ij9iwtdmr-1796943928427-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/nvidia-retains-hardware-ownership-plug-advanced-fmtl/",
-    "publishedAt": "2026-12-11T01:01:45.234Z"
   }
 ]
