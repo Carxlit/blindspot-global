@@ -565,9 +565,38 @@
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0EwOFJTYjMtamNUeEFkd0V5NzJzVmZnTkdxZ1laR3hYdmFKWDh5SktlbzROenFPWEJRMkJDejM1dDUwZEZicVRqLUliMXdNTGlGeEpLa2EyUmhmVXl6VmdKVmk1cGJHTEhZX01hTy1oOWNPUjVoaU02WWo2Rmt4MHZjaFN0Q2FpSndtaVRWTlkwRmpsclN5NlpoM0FIcTQ?oc=5",
     "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
-    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5"
+    "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+    "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbUo1cXJWb0p3V25OSWZ0b1JGZFhRUWd6X0RLZmpwM05HUHp1S3NuYnlVTmdyNS1ENXAtQUFGdDREUjlKVW9aUVJfYjgwZ012ZU9lQi1idlRKYVVwY3BYQnpobWhLV1NnOWswbUZBQmprdEY3X0wtdHBZQWpOajFKbU81ZlA2dVoxbU5JUF9GUG9MLTdCTjNSTFNIOFYxQVdaa0w1WWg5Yw?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "CUBA RELEASES ACTIVIST DETAINED FOLLOWING US STRIKE",
+      "normalizedTokens": [
+        "cuba",
+        "releases",
+        "activist",
+        "detained",
+        "following",
+        "strike"
+      ],
+      "date": "2027-01-01T03:14:18.681Z"
+    },
+    {
+      "title": "Cuba releases opposition activist detained after US strike but places him under house arrest",
+      "normalizedTokens": [
+        "cuba",
+        "releases",
+        "opposition",
+        "activist",
+        "detained",
+        "strike",
+        "places",
+        "him",
+        "house",
+        "arrest"
+      ],
+      "date": "2027-01-01T03:14:18.680Z"
+    },
     {
       "title": "OIL AND COPPER SURGE AS TARIFFS AND IRAN STOKES ANXIETY",
       "normalizedTokens": [
@@ -7406,39 +7435,6 @@
         "errors"
       ],
       "date": "2026-12-10T01:18:48.413Z"
-    },
-    {
-      "title": "NVIDIA CUTS HUANG SALARY TO ONE DOLLAR AMID CHINA SPY PROBE",
-      "normalizedTokens": [
-        "nvidia",
-        "cuts",
-        "huang",
-        "salary",
-        "one",
-        "dollar",
-        "china",
-        "spy",
-        "probe"
-      ],
-      "date": "2026-12-10T00:10:50.892Z"
-    },
-    {
-      "title": "Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal",
-      "normalizedTokens": [
-        "nvidia",
-        "cuts",
-        "jensen",
-        "huang",
-        "salary",
-        "warns",
-        "potential",
-        "fines",
-        "alleged",
-        "china",
-        "spy",
-        "scandal"
-      ],
-      "date": "2026-12-10T00:10:50.881Z"
     }
   ]
 }
