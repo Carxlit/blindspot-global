@@ -24808,11 +24808,33 @@
       "threads": false,
       "youtube": true
     },
-    "scheduledFor": "2027-01-01T05:01:32.667Z",
+    "scheduledFor": "2027-01-01T05:11:04.037Z",
     "status": "queued",
-    "attempts": 0,
+    "attempts": 1,
     "maxAttempts": 3,
     "createdAt": "2027-01-01T05:01:32.667Z",
-    "isBreaking": true
+    "isBreaking": true,
+    "lastAttemptAt": "2027-01-01T05:02:35.398Z",
+    "results": {
+      "facebook": {
+        "success": true,
+        "postId": "122128731345539825",
+        "simulated": false
+      },
+      "instagram": {
+        "success": false,
+        "error": "Reel de Instagram: subida: Request processing failed (se reintenta como Reel)"
+      },
+      "facebookReel": {
+        "success": false,
+        "skipped": true,
+        "error": "Reel no generado: no se pudo descargar el video libre: from-browser or --cookies for the authentication. See  https://github.com/yt-dlp/yt-dlp/wiki/FAQ#how-do-i-pass-cookies-to-yt-dlp  for how to manually pass cookies. Also see  https://github.com/yt-dlp/yt-dlp/wiki/Extractors#exporting-youtube-cookies  for tips on effectively exporting YouTube cookies\n"
+      },
+      "youtube": {
+        "success": true,
+        "url": "https://youtube.com/shorts/04hvbaXmbXY"
+      }
+    },
+    "error": "Reintento 1/3: instagram: Reel de Instagram: subida: Request processing failed (se reintenta como Reel)"
   }
 ]
