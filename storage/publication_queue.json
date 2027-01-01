@@ -24485,5 +24485,143 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2027-01-01T00:10:38.202Z"
+  },
+  {
+    "id": "queue-1798765437019-2svdi",
+    "news": {
+      "id": "mwd3xs2in",
+      "originalUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+      "originalTitle": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+      "sourceName": "Reuters",
+      "category": "TECHNOLOGY & AI",
+      "urgencyScore": 88,
+      "headline": "ANTHROPIC TARGETED BY UNSUCCESSFUL HACKS AMID AI BREACHES",
+      "subHeadline": "AI pioneer Anthropic faced unauthorized intrusion attempts running parallel to security breaches targeting Google AI systems.",
+      "blindSpotAngle": "While public attention focuses on the immediate technical failures of these breaches, the synchronized timing points to a coordinated campaign by advanced persistent threat actors. These state-aligned groups are systematically mapping vulnerabilities across foundational AI labs to steal training pipelines and proprietary model architectures.",
+      "facebookPost": "Frontier artificial intelligence laboratories are proving to be the primary high-value targets for state-sponsored cyber espionage. Recent disclosures reveal that Anthropic experienced unsuccessful hacking attempts right around the same window that Google AI systems suffered security breaches.\n\nWhile corporate communications downplay these incidents as thwarted intrusions, the synchronization of these attacks exposes systemic vulnerabilities in how foundational AI models are secured against sophisticated state actors.\n\nHow long can commercial AI entities defend critical intelligence infrastructure without direct state intervention?\n\nSource: Reuters\n\n#Technology #CyberSecurity #Blindspot",
+      "telegramPost": "<b>ANTHROPIC TARGETED BY UNSUCCESSFUL HACKS AMID AI BREACHES</b>\n\n• <b>What happened:</b> Anthropic experienced unsuccessful hacking attempts around the same time security breaches hit Google AI systems.\n• <b>Why it matters:</b> The concurrent targeting of multiple premier AI labs indicates a coordinated, systemic reconnaissance campaign rather than isolated incidents.\n• <b>What is next:</b> Expect stricter regulatory demands for defensive architectures and heightened intelligence sharing between federal agencies and frontier AI firms.",
+      "linkedInPost": "The parallel targeting of Anthropic and Google AI highlights an escalating threat vector in the artificial intelligence sector. As foundational models become the bedrock of future economic and military power, commercial labs are facing sophisticated, state-aligned intrusion campaigns. Protecting intellectual property and training pipelines is no longer just an IT challenge; it is a core issue of national security and supply chain resilience.\n\nSource: Reuters\n\n#Technology #ArtificialIntelligence #CyberSecurity #Blindspot",
+      "blueskyPost": "Parallel hacking attempts at Anthropic and Google AI reveal a coordinated state-sponsored effort to compromise foundational AI pipelines. The commercial lab is the new front line of geopolitics. #Technology #Blindspot",
+      "copies": {
+        "facebook": "Frontier artificial intelligence laboratories are proving to be the primary high-value targets for state-sponsored cyber espionage. Recent disclosures reveal that Anthropic experienced unsuccessful hacking attempts right around the same window that Google AI systems suffered security breaches.\n\nWhile corporate communications downplay these incidents as thwarted intrusions, the synchronization of these attacks exposes systemic vulnerabilities in how foundational AI models are secured against sophisticated state actors.\n\nHow long can commercial AI entities defend critical intelligence infrastructure without direct state intervention? #Technology #CyberSecurity #Blindspot",
+        "telegram": "<b>ANTHROPIC TARGETED BY UNSUCCESSFUL HACKS AMID AI BREACHES</b>\n\n• <b>What happened:</b> Anthropic experienced unsuccessful hacking attempts around the same time security breaches hit Google AI systems.\n• <b>Why it matters:</b> The concurrent targeting of multiple premier AI labs indicates a coordinated, systemic reconnaissance campaign rather than isolated incidents.\n• <b>What is next:</b> Expect stricter regulatory demands for defensive architectures and heightened intelligence sharing between federal agencies and frontier AI firms.",
+        "bluesky": "Parallel hacking attempts at Anthropic and Google AI reveal a coordinated state-sponsored effort to compromise foundational AI pipelines. The commercial lab is the new front line of geopolitics. #Technology #Blindspot",
+        "linkedIn": "The parallel targeting of Anthropic and Google AI highlights an escalating threat vector in the artificial intelligence sector. As foundational models become the bedrock of future economic and military power, commercial labs are facing sophisticated, state-aligned intrusion campaigns. Protecting intellectual property and training pipelines is no longer just an IT challenge; it is a core issue of national security and supply chain resilience. #Technology #ArtificialIntelligence #CyberSecurity #Blindspot"
+      },
+      "article": {
+        "slug": "anthropic-targeted-unsuccessful-hacking-attempts-amid-moky",
+        "title": "Anthropic targeted by unsuccessful hacking attempts amid wider AI security breaches",
+        "dek": "AI pioneer Anthropic faced unauthorized intrusion attempts running parallel to security breaches targeting Google AI systems. This synchronization exposes a broader campaign to map vulnerabilities across the sector.",
+        "keyFacts": [
+          "Anthropic experienced unsuccessful hacking attempts around the same time as a Google AI breach.",
+          "The information was disclosed by a person familiar with the matter, as reported exclusively by Reuters.",
+          "Corroborating coverage was provided by multiple outlets including the Idaho Statesman, OODA Loop, TradingView, and AOL.co.uk."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "Artificial intelligence laboratory Anthropic faced unauthorized intrusion attempts during the exact timeframe that Google AI systems experienced security breaches, according to a source cited by Reuters. The parallel nature of these events came to light through simultaneous reporting across multiple intelligence and news platforms, including OODA Loop and the Idaho Statesman.",
+              "Although the attempts against Anthropic were ultimately unsuccessful, the timing indicates a deliberate and concurrent probe of America's leading frontier AI developers. Neither incident resulted in a confirmed compromise of proprietary codebases, but the proximity of the attacks has triggered heightened alert levels across Silicon Valley's research divisions."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "Frontier AI models represent the pinnacle of modern computing, requiring billions of dollars in infrastructure, massive computational clusters, and proprietary datasets. As these systems move closer to deployment in defense and critical infrastructure sectors, they have inevitably drawn the attention of advanced persistent threat groups.",
+              "Historically, cyber espionage campaigns targeted traditional defense contractors, government agencies, and financial institutions. Today, the intellectual property housed inside commercial labs like Anthropic and Google holds far greater strategic leverage, shifting the epicenter of global espionage toward private technology companies."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "While mainstream discussions frame these incidents as standard corporate defense victories against opportunistic hackers, the underlying reality points to systematic intelligence gathering. State-sponsored actors are not merely looking to steal current weights or source code; they are mapping the entire defensive posture, supply chains, and operational dependencies of the western AI ecosystem.",
+              "The fact that multiple frontier labs are being probed concurrently suggests a coordinated intelligence collection effort aimed at identifying common vulnerabilities in third-party tooling, cloud infrastructure, or internal access protocols before these models are locked down for national security applications."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "The clear beneficiaries of this escalating threat environment are specialized cybersecurity firms and defense-adjacent technology integrators, who stand to secure lucrative contracts to harden private AI infrastructure. Conversely, pure-play commercial AI labs face rising operational costs and the friction of complying with emerging, state-mandated security frameworks.",
+              "Furthermore, smaller open-source developers lose ground as regulatory and security burdens increase, consolidating power among the few heavily capitalized tech giants capable of absorbing these perpetual cyber defense costs."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Observers should monitor upcoming updates to federal cybersecurity mandates and whether the Department of Homeland Security or intelligence agencies formalize direct oversight of frontier AI model storage facilities.",
+              "Additionally, any shifts in how venture capital funds evaluate cybersecurity readiness in AI startups will signal whether these incidents are beginning to alter capital allocation patterns in the tech sector."
+            ]
+          }
+        ],
+        "tags": [
+          "Artificial Intelligence",
+          "Cybersecurity",
+          "Geopolitics",
+          "Technology",
+          "National Security"
+        ],
+        "sources": [
+          {
+            "name": "Reuters",
+            "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5"
+          },
+          {
+            "name": "Idaho Statesman",
+            "title": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uTnl1bnhnalRRRWVMbHpydlRCYzRvazBXd1hjaE92TWhXZi1nNDF4V196WUx4d1VlNzlwanNUNTRVb1pJdWhQTFByTzRlOG5tc1I0X05jRFZMMnE3b25IQ3RqVVdyMWRmOThRS29GZTQtaElD?oc=5"
+          },
+          {
+            "name": "OODA Loop",
+            "title": "Anthropic Saw Unsuccessful Hacking Attempts Around Same Time as Google AI Breach",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeU5obHZBMm1uMFNhb2xnRXZSV1ZlOHlKV1ZpenJ4TzhiNUEweFc1LU5FZHQyekgzWkdMemp0RTB2aXJiMHJvUlFqU3NYLWU5dU5kSVhmOWRONTNGYkN1UnNFZ3JfU0wtS3F3dW53Y3UxR1ZscS1uNmQ0MVU1d0RCTnFXbmZrUkJtclc0eERCWDdsTTJYZFF4UzctOEltbjA1VHd4WDFDY0JWLUh2eEdrVE1EV1F6QmZlX3lnTw?oc=5"
+          },
+          {
+            "name": "TradingView",
+            "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+            "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQejd0V2ZBaVZVMkxoY1hkOG9uQjFhUVZZR2YwVUlvRHc5ZDVWZ0g2UFRFTlBkUHZjVnNKY2hyTWh1aTVodzdWOHF4MTlvemFSQWFjOHlCNXBqc3g5bDVtNk5SZFJnRS1GVHFUTnVmMmp3ZjVLRVZIRHN0YmFEVEdaekFKXzY4RWpHcklSbUE3UWlycFVzMDJBVEpzV0V2a0NERnRWQzROdUdCRG1hQkVVUkJxUURMdEN1MVBsMDBPckJfYjJKOVFwamlBdFRlOG5tV19iVS1Cai1FUUJzdmVNZ0U1SVBuMDVac1dHRURBOW95VjdS?oc=5"
+          },
+          {
+            "name": "AOL.co.uk",
+            "title": "Exclusive-Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOV0JKRi15STBFX0plV0NtZ0JPMFZrcHg3bGNnTWkyMWE3c1JPdGRucUh0aEVhZ3VtMGg0ekRFVnYzVXpvQ1NScE9NSHN5RmVMMFlfU21GS3M3ZzhZUi10WVZCQnVMOTBvVF95NGF6R1ZCSzVwVk1MM0NFZ1BjWnF2Y2VmSVpqenRMR2FiQ1dweG9udUM0?oc=5"
+          }
+        ],
+        "wordCount": 437
+      },
+      "videoScript": {
+        "hook": "Were the recent hacking attempts against Anthropic part of a broader coordinated campaign?",
+        "beats": [
+          "Anthropic faced unsuccessful hacking attempts around the exact same time as a major Google AI security breach.",
+          "While public reports emphasize that these intrusions failed, the concurrent timing reveals systematic probing by sophisticated threat actors.",
+          "The blind spot is that attackers are mapping the vulnerabilities of foundational AI labs rather than executing random strikes."
+        ],
+        "close": "Read the full analysis at the link in our bio."
+      },
+      "rawImageUrl": "https://hermes.media.transform.aol.com/dc5cc779fdd32ccdde1c6556bfc7b511d76646d4/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/12/31/4abc7f8e-988b-3017-bfca-c0abf2872c5b/dd83d8d5-37ff-40bf-8626-d4952651ab59.jpg",
+      "status": "pending",
+      "createdAt": "2027-01-01T01:03:54.803Z",
+      "cardImageUrl": "/news-cards/news-mwd3xs2in-1798765434803.jpg",
+      "reelCoverUrl": "/news-cards/news-mwd3xs2in-1798765435383-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-mwd3xs2in-1798765435906-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/anthropic-targeted-unsuccessful-hacking-attempts-amid-moky/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2027-01-01T03:06:15.124Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2027-01-01T01:03:57.019Z"
   }
 ]

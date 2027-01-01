@@ -563,9 +563,39 @@
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMFNST2R1V25CMWdRb3c2cXpBWkNmU0JlQW0zdlNRS20tNVZKb3hUVFhsblFYZV9KUVJoamVqd1FuS1F2aXZkZWhQZWdqOFBENXFxaGljcVBjaXEwbnpPa1FtNHBxZEx0T1AyZzI4ZHR6ejk5dllzckdtYjFEMHlnamZNYTh1WEVZWDdKNDVaU3dSZjI1dlE?oc=5",
     "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros",
     "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0EwOFJTYjMtamNUeEFkd0V5NzJzVmZnTkdxZ1laR3hYdmFKWDh5SktlbzROenFPWEJRMkJDejM1dDUwZEZicVRqLUliMXdNTGlGeEpLa2EyUmhmVXl6VmdKVmk1cGJHTEhZX01hTy1oOWNPUjVoaU02WWo2Rmt4MHZjaFN0Q2FpSndtaVRWTlkwRmpsclN5NlpoM0FIcTQ?oc=5",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5"
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+    "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "ANTHROPIC TARGETED BY UNSUCCESSFUL HACKS AMID AI BREACHES",
+      "normalizedTokens": [
+        "anthropic",
+        "targeted",
+        "unsuccessful",
+        "hacks",
+        "breaches"
+      ],
+      "date": "2027-01-01T01:03:57.030Z"
+    },
+    {
+      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+      "normalizedTokens": [
+        "exclusive",
+        "anthropic",
+        "saw",
+        "unsuccessful",
+        "hacking",
+        "attempts",
+        "around",
+        "same",
+        "time",
+        "google",
+        "breach",
+        "person"
+      ],
+      "date": "2027-01-01T01:03:57.028Z"
+    },
     {
       "title": "US STOCKS STUMBLE TO END 2026 WITH FOURTH STRAIGHT LOSS",
       "normalizedTokens": [
@@ -7407,36 +7437,6 @@
         "year"
       ],
       "date": "2026-12-09T23:05:50.162Z"
-    },
-    {
-      "title": "MICROSOFT DEMANDS CONGRESS BAN HAZARDOUS ARTIFICIAL INTELLIGENCE CAPABILITIES",
-      "normalizedTokens": [
-        "microsoft",
-        "demands",
-        "congress",
-        "ban",
-        "hazardous",
-        "artificial",
-        "intelligence",
-        "capabilities"
-      ],
-      "date": "2026-12-09T12:16:25.063Z"
-    },
-    {
-      "title": "Microsoft pide prohibir por ley los usos más peligrosos de la IA y alerta del riesgo de esperar a una crisis",
-      "normalizedTokens": [
-        "microsoft",
-        "pide",
-        "prohibir",
-        "ley",
-        "usos",
-        "peligrosos",
-        "alerta",
-        "riesgo",
-        "esperar",
-        "crisis"
-      ],
-      "date": "2026-12-09T12:16:25.060Z"
     }
   ]
 }
