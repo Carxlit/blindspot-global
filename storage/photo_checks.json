@@ -1,14 +1,4 @@
 {
-  "3aad31135a2e10b6:hwaklalut": {
-    "relevant": false,
-    "reason": "The image shows a cow, which has no direct connection to Google, AI innovation, or the business and financial topics in the news story.",
-    "at": "2026-11-17T23:59:03.899Z"
-  },
-  "0c8926dcfb63986b:hwaklalut": {
-    "relevant": false,
-    "reason": "The image depicts an unrelated individual and does not represent Google, Alphabet, or AI innovation.",
-    "at": "2026-11-17T23:59:19.622Z"
-  },
   "5493989e6367ddb2:hwaklalut": {
     "relevant": false,
     "reason": "The image depicts a courtroom scene with individuals who have no relation to Google or AI innovation.",
@@ -2498,5 +2488,15 @@
     "relevant": true,
     "reason": "The image depicts a violent fire and explosion involving a vehicle at night, visually representing the New Year bonfire explosion.",
     "at": "2027-01-01T05:32:53.262Z"
+  },
+  "2399ff067821cf53:81kmicii4": {
+    "relevant": false,
+    "reason": "The image shows Indian rupee banknotes, which are unrelated to a news story about a Baloch rebel offensive against Pakistani soldiers.",
+    "at": "2027-01-01T06:46:25.264Z"
+  },
+  "d848e25c36c7f5c4:81kmicii4": {
+    "relevant": true,
+    "reason": "The map visualizes militant attacks and security vulnerabilities in Balochistan, directly supporting a story about a separatist offensive against the military in the region.",
+    "at": "2027-01-01T06:46:28.870Z"
   }
 }

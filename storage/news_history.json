@@ -568,9 +568,37 @@
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbUo1cXJWb0p3V25OSWZ0b1JGZFhRUWd6X0RLZmpwM05HUHp1S3NuYnlVTmdyNS1ENXAtQUFGdDREUjlKVW9aUVJfYjgwZ012ZU9lQi1idlRKYVVwY3BYQnpobWhLV1NnOWswbUZBQmprdEY3X0wtdHBZQWpOajFKbU81ZlA2dVoxbU5JUF9GUG9MLTdCTjNSTFNIOFYxQVdaa0w1WWg5Yw?oc=5",
     "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-    "https://www.dw.com/es/fuerte-explosión-de-hoguera-de-año-nuevo-en-francia-deja-20-heridos/a-80329520?maca=spa-rss-sp-all-1122-rdf"
+    "https://www.dw.com/es/fuerte-explosión-de-hoguera-de-año-nuevo-en-francia-deja-20-heridos/a-80329520?maca=spa-rss-sp-all-1122-rdf",
+    "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "BALOCH REBEL OFFENSIVE KILLS EIGHTEEN PAKISTANI SOLDIERS",
+      "normalizedTokens": [
+        "baloch",
+        "rebel",
+        "offensive",
+        "kills",
+        "eighteen",
+        "pakistani",
+        "soldiers"
+      ],
+      "date": "2027-01-01T06:46:32.810Z"
+    },
+    {
+      "title": "Pakistan: Dozens killed as Baloch rebels target army post",
+      "normalizedTokens": [
+        "pakistan",
+        "dozens",
+        "killed",
+        "baloch",
+        "rebels",
+        "target",
+        "army",
+        "post"
+      ],
+      "date": "2027-01-01T06:46:32.809Z"
+    },
     {
       "title": "NEW YEAR BONFIRE EXPLOSION IN FRANCE INJURES 20 PEOPLE",
       "normalizedTokens": [
@@ -7401,35 +7429,6 @@
         "attack"
       ],
       "date": "2026-12-10T05:02:43.708Z"
-    },
-    {
-      "title": "FEDERAL RESERVE RAISES RATES DESPITE TRUMP PRESSURE",
-      "normalizedTokens": [
-        "federal",
-        "reserve",
-        "raises",
-        "rates",
-        "despite",
-        "trump",
-        "pressure"
-      ],
-      "date": "2026-12-10T03:25:17.546Z"
-    },
-    {
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "normalizedTokens": [
-        "federal",
-        "reserve",
-        "hikes",
-        "interest",
-        "rate",
-        "signals",
-        "further",
-        "rises",
-        "likely",
-        "2027"
-      ],
-      "date": "2026-12-10T03:25:17.544Z"
     }
   ]
 }
