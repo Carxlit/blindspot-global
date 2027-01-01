@@ -562,9 +562,37 @@
     "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMFNST2R1V25CMWdRb3c2cXpBWkNmU0JlQW0zdlNRS20tNVZKb3hUVFhsblFYZV9KUVJoamVqd1FuS1F2aXZkZWhQZWdqOFBENXFxaGljcVBjaXEwbnpPa1FtNHBxZEx0T1AyZzI4ZHR6ejk5dllzckdtYjFEMHlnamZNYTh1WEVZWDdKNDVaU3dSZjI1dlE?oc=5",
     "https://es.euronews.com/video/2026/12/31/derrumbe-de-edificio-en-leverkusen-deja-8-muertos-mientras-retiran-los-escombros",
-    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0EwOFJTYjMtamNUeEFkd0V5NzJzVmZnTkdxZ1laR3hYdmFKWDh5SktlbzROenFPWEJRMkJDejM1dDUwZEZicVRqLUliMXdNTGlGeEpLa2EyUmhmVXl6VmdKVmk1cGJHTEhZX01hTy1oOWNPUjVoaU02WWo2Rmt4MHZjaFN0Q2FpSndtaVRWTlkwRmpsclN5NlpoM0FIcTQ?oc=5"
+    "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb0EwOFJTYjMtamNUeEFkd0V5NzJzVmZnTkdxZ1laR3hYdmFKWDh5SktlbzROenFPWEJRMkJDejM1dDUwZEZicVRqLUliMXdNTGlGeEpLa2EyUmhmVXl6VmdKVmk1cGJHTEhZX01hTy1oOWNPUjVoaU02WWo2Rmt4MHZjaFN0Q2FpSndtaVRWTlkwRmpsclN5NlpoM0FIcTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "US STOCKS STUMBLE TO END 2026 WITH FOURTH STRAIGHT LOSS",
+      "normalizedTokens": [
+        "stocks",
+        "stumble",
+        "end",
+        "2026",
+        "fourth",
+        "straight",
+        "loss"
+      ],
+      "date": "2027-01-01T00:10:38.218Z"
+    },
+    {
+      "title": "US stocks stumble to end 2026, down for fourth straight day",
+      "normalizedTokens": [
+        "stocks",
+        "stumble",
+        "end",
+        "2026",
+        "down",
+        "fourth",
+        "straight",
+        "day"
+      ],
+      "date": "2027-01-01T00:10:38.216Z"
+    },
     {
       "title": "OPENAI DISRUPTION EXPOSES ENTERPRISE DEPENDENCY AND STATUS TRANSPARENCY GAP",
       "normalizedTokens": [
@@ -7409,33 +7437,6 @@
         "crisis"
       ],
       "date": "2026-12-09T12:16:25.060Z"
-    },
-    {
-      "title": "UPDATE: AFGHAN RETALIATORY STRIKES HIT PAKISTAN INTELLIGENCE",
-      "normalizedTokens": [
-        "update",
-        "afghan",
-        "retaliatory",
-        "strikes",
-        "hit",
-        "pakistan",
-        "intelligence"
-      ],
-      "date": "2026-12-09T11:00:20.972Z"
-    },
-    {
-      "title": "Afghanistan says retaliatory strikes on Pakistan intelligence site killed or wounded 24",
-      "normalizedTokens": [
-        "afghanistan",
-        "retaliatory",
-        "strikes",
-        "pakistan",
-        "intelligence",
-        "site",
-        "killed",
-        "wounded"
-      ],
-      "date": "2026-12-09T11:00:20.970Z"
     }
   ]
 }
