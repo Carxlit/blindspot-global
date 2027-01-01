@@ -574,6 +574,34 @@
   ],
   "processedSignatures": [
     {
+      "title": "OIL AND COPPER SURGE AS TARIFFS AND IRAN STOKES ANXIETY",
+      "normalizedTokens": [
+        "oil",
+        "copper",
+        "surge",
+        "tariffs",
+        "iran",
+        "stokes",
+        "anxiety"
+      ],
+      "date": "2027-01-01T11:15:25.377Z"
+    },
+    {
+      "title": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
+      "normalizedTokens": [
+        "oil",
+        "copper",
+        "jump",
+        "trump",
+        "imposes",
+        "tariffs",
+        "stocks",
+        "pull",
+        "back"
+      ],
+      "date": "2027-01-01T11:15:25.375Z"
+    },
+    {
       "title": "COLOMBIAN TROOPS KILLED AS ARMED CONFLICT INTENSIFIES",
       "normalizedTokens": [
         "colombian",
@@ -7404,33 +7432,6 @@
         "colombia"
       ],
       "date": "2026-12-10T09:02:43.891Z"
-    },
-    {
-      "title": "PARAGUAY STORM KILLS TWELVE AND SEVERS CAPITAL POWER GRID",
-      "normalizedTokens": [
-        "paraguay",
-        "storm",
-        "kills",
-        "twelve",
-        "severs",
-        "capital",
-        "power",
-        "grid"
-      ],
-      "date": "2026-12-10T08:02:04.291Z"
-    },
-    {
-      "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
-      "normalizedTokens": [
-        "least",
-        "dead",
-        "powerful",
-        "storm",
-        "hits",
-        "paraguay",
-        "capital"
-      ],
-      "date": "2026-12-10T08:02:04.289Z"
     }
   ]
 }
