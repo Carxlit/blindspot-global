@@ -567,9 +567,36 @@
     "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
     "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
     "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbUo1cXJWb0p3V25OSWZ0b1JGZFhRUWd6X0RLZmpwM05HUHp1S3NuYnlVTmdyNS1ENXAtQUFGdDREUjlKVW9aUVJfYjgwZ012ZU9lQi1idlRKYVVwY3BYQnpobWhLV1NnOWswbUZBQmprdEY3X0wtdHBZQWpOajFKbU81ZlA2dVoxbU5JUF9GUG9MLTdCTjNSTFNIOFYxQVdaa0w1WWg5Yw?oc=5",
-    "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    "https://www.dw.com/es/fuerte-explosión-de-hoguera-de-año-nuevo-en-francia-deja-20-heridos/a-80329520?maca=spa-rss-sp-all-1122-rdf"
   ],
   "processedSignatures": [
+    {
+      "title": "NEW YEAR BONFIRE EXPLOSION IN FRANCE INJURES 20 PEOPLE",
+      "normalizedTokens": [
+        "year",
+        "bonfire",
+        "explosion",
+        "france",
+        "injures",
+        "people"
+      ],
+      "date": "2027-01-01T05:32:58.209Z"
+    },
+    {
+      "title": "Fuerte explosión de hoguera de Año Nuevo en Francia deja 20 heridos",
+      "normalizedTokens": [
+        "fuerte",
+        "explosion",
+        "hoguera",
+        "ano",
+        "nuevo",
+        "francia",
+        "deja",
+        "heridos"
+      ],
+      "date": "2027-01-01T05:32:58.207Z"
+    },
     {
       "title": "AVALANCHE BURIES KASHMIR VILLAGE AMID MILITARY SENSITIVITY",
       "normalizedTokens": [
@@ -7403,35 +7430,6 @@
         "2027"
       ],
       "date": "2026-12-10T03:25:17.544Z"
-    },
-    {
-      "title": "US HOUSE PASSES SHORT TERM BILL TO AVERT SHUTDOWN",
-      "normalizedTokens": [
-        "house",
-        "passes",
-        "short",
-        "term",
-        "bill",
-        "avert",
-        "shutdown"
-      ],
-      "date": "2026-12-10T02:26:39.569Z"
-    },
-    {
-      "title": "The House passes a short-term government funding bill to avoid a looming shutdown",
-      "normalizedTokens": [
-        "house",
-        "passes",
-        "short",
-        "term",
-        "government",
-        "funding",
-        "bill",
-        "avoid",
-        "looming",
-        "shutdown"
-      ],
-      "date": "2026-12-10T02:26:39.567Z"
     }
   ]
 }

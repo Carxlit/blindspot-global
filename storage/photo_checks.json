@@ -1,19 +1,4 @@
 {
-  "d8d34a761323514c:tmnendxox": {
-    "relevant": true,
-    "reason": "The image depicts Sam Altman, the CEO of OpenAI, who is the central figure associated with the company mentioned in the headline and lawsuit.",
-    "at": "2026-11-17T06:18:53.900Z"
-  },
-  "23ce1ca39a5bb645:1iiolr4jb": {
-    "relevant": true,
-    "reason": "The image depicts an Iranian Shahed drone, which is directly relevant to the news story about an Iranian drone attack targeting US radar systems.",
-    "at": "2026-11-17T08:02:00.566Z"
-  },
-  "9328402972ace652:uv4epu1g1": {
-    "relevant": true,
-    "reason": "The image is a map showing the location of the plane crash in Siberia, Russia, which directly illustrates the news story.",
-    "at": "2026-11-17T23:03:39.560Z"
-  },
   "3aad31135a2e10b6:hwaklalut": {
     "relevant": false,
     "reason": "The image shows a cow, which has no direct connection to Google, AI innovation, or the business and financial topics in the news story.",
@@ -2498,5 +2483,20 @@
     "relevant": true,
     "reason": "The image shows a military helicopter evacuating people from a snow-covered mountainous region, which directly corresponds to the rescue efforts and severe winter conditions mentio",
     "at": "2027-01-01T05:01:30.300Z"
+  },
+  "9ce9df52e7858a9f:50nv7b9f4": {
+    "relevant": false,
+    "reason": "The image shows emergency vehicles outside a retirement home (La Maison de Saint Aubin), which does not represent the New Year bonfire explosion in Montataire mentioned in the head",
+    "at": "2027-01-01T05:32:21.239Z"
+  },
+  "6e1bbf9916a27296:50nv7b9f4": {
+    "relevant": false,
+    "reason": "The image shows emergency vehicles at a retirement home (La Maison de Saint Aubin), not the New Year bonfire explosion in Montataire.",
+    "at": "2027-01-01T05:32:35.489Z"
+  },
+  "1d8bb74929f29d60:50nv7b9f4": {
+    "relevant": true,
+    "reason": "The image depicts a violent fire and explosion involving a vehicle at night, visually representing the New Year bonfire explosion.",
+    "at": "2027-01-01T05:32:53.262Z"
   }
 }
