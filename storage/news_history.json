@@ -573,9 +573,37 @@
     "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army",
     "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVlBaZjEyZWs2djNuOEdMOEIxRHlYWmg2b1BXSWdVQ1ZNMFF2MExSUnlZdUs1RWY0SXBfdXhpQzJ0Y1FJZU5CVVVYSDMybUlLS014bk1MZHkyenZwbmFCYzRNZUV1TWhqN0ZPM0ttbnoxOWZiWkdlYmdUYnZNS1c0UXFYRzRvdlNTX3lfVUxveDBMODg4cWs3c2NOeVdMZ3Jm0gGjAUFVX3lxTE9sQ29vT2p5U2ZlNjFJUUhKY0hiZmZod2E3SDF2eXJxMUxHYTZDRkRxZVZiWWFaZHhYblI5UXN1WTNxZHlfZmVtaHRjWDJaOWpkalg5Z2pQT0VQb0kzak9zLTZ5NlRjbWs1YkVhRWpibmJ5QjFkamFNbFpkQzBUM0VmMVM2eWY3RHk0RTB3LW03SzJucTZ6UHRzbDl6ZlY5RUlmZ1E?oc=5",
-    "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "CUBA CLAIMS BOMBED DRONE FACILITY WAS FOR DEFENSIVE PURPOSES",
+      "normalizedTokens": [
+        "cuba",
+        "claims",
+        "bombed",
+        "drone",
+        "facility",
+        "defensive",
+        "purposes"
+      ],
+      "date": "2027-01-02T02:14:09.586Z"
+    },
+    {
+      "title": "Cuba says drones built at bombed military site were strictly for defense",
+      "normalizedTokens": [
+        "cuba",
+        "drones",
+        "built",
+        "bombed",
+        "military",
+        "site",
+        "strictly",
+        "defense"
+      ],
+      "date": "2027-01-02T02:14:09.583Z"
+    },
     {
       "title": "TRUMP RAISES CANADIAN AUTO TARIFFS TO 35 PERCENT",
       "normalizedTokens": [
@@ -7394,36 +7422,6 @@
         "show"
       ],
       "date": "2026-12-10T23:57:18.240Z"
-    },
-    {
-      "title": "NVIDIA OVERHAULS GLOBAL CHIP DISTRIBUTION TO HALT CHINA SMUGGLING",
-      "normalizedTokens": [
-        "nvidia",
-        "overhauls",
-        "global",
-        "chip",
-        "distribution",
-        "halt",
-        "china",
-        "smuggling"
-      ],
-      "date": "2026-12-10T23:05:29.468Z"
-    },
-    {
-      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
-      "normalizedTokens": [
-        "jensen",
-        "huang",
-        "nvidia",
-        "retain",
-        "ownership",
-        "cloud",
-        "systems",
-        "combat",
-        "chip",
-        "smuggling"
-      ],
-      "date": "2026-12-10T23:05:29.466Z"
     }
   ]
 }
