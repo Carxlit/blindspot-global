@@ -1,9 +1,4 @@
 {
-  "8f41a2f88e075d6c:wyqlra4r5": {
-    "relevant": true,
-    "reason": "The image depicts Jensen Huang, the central subject of the headline about Nvidia.",
-    "at": "2026-11-18T02:12:03.046Z"
-  },
   "bdc438a956e03105:z8eip6l40": {
     "relevant": true,
     "reason": "The image clearly depicts CoreWeave executives and supporters celebrating during a Nasdaq event, directly matching the company central to the headline.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image displays the exact PLAUD AI voice recorders mentioned in the news story.",
     "at": "2027-01-01T23:05:29.993Z"
+  },
+  "885128de5ebce1ac:bw01cbbc6": {
+    "relevant": true,
+    "reason": "The image depicts Taiwanese military personnel, directly relating to Taiwan's defense and preparation regarding the 2027 threat.",
+    "at": "2027-01-02T00:04:09.804Z"
   }
 }

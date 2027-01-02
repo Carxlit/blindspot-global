@@ -571,9 +571,36 @@
     "https://www.dw.com/es/fuerte-explosión-de-hoguera-de-año-nuevo-en-francia-deja-20-heridos/a-80329520?maca=spa-rss-sp-all-1122-rdf",
     "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf",
     "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army",
-    "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVlBaZjEyZWs2djNuOEdMOEIxRHlYWmg2b1BXSWdVQ1ZNMFF2MExSUnlZdUs1RWY0SXBfdXhpQzJ0Y1FJZU5CVVVYSDMybUlLS014bk1MZHkyenZwbmFCYzRNZUV1TWhqN0ZPM0ttbnoxOWZiWkdlYmdUYnZNS1c0UXFYRzRvdlNTX3lfVUxveDBMODg4cWs3c2NOeVdMZ3Jm0gGjAUFVX3lxTE9sQ29vT2p5U2ZlNjFJUUhKY0hiZmZod2E3SDF2eXJxMUxHYTZDRkRxZVZiWWFaZHhYblI5UXN1WTNxZHlfZmVtaHRjWDJaOWpkalg5Z2pQT0VQb0kzak9zLTZ5NlRjbWs1YkVhRWpibmJ5QjFkamFNbFpkQzBUM0VmMVM2eWY3RHk0RTB3LW03SzJucTZ6UHRzbDl6ZlY5RUlmZ1E?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "PENTAGON REPORT WARNS CHINA TARGETS 2027 FOR TAIWAN TAKEOVER",
+      "normalizedTokens": [
+        "pentagon",
+        "report",
+        "warns",
+        "china",
+        "targets",
+        "2027",
+        "taiwan",
+        "takeover"
+      ],
+      "date": "2027-01-02T00:04:12.495Z"
+    },
+    {
+      "title": "China preparing for Taiwan invasion, warns US report",
+      "normalizedTokens": [
+        "china",
+        "preparing",
+        "taiwan",
+        "invasion",
+        "warns",
+        "report"
+      ],
+      "date": "2027-01-02T00:04:12.492Z"
+    },
     {
       "title": "PLAUD AI VOICE RECORDER BREACH EXPOSES PRIVATE CONVERSATIONS",
       "normalizedTokens": [
@@ -7399,35 +7426,6 @@
         "2027"
       ],
       "date": "2026-12-10T12:14:25.267Z"
-    },
-    {
-      "title": "US HOUSE PASSES SHORT TERM BILL TO AVERT SHUTDOWN",
-      "normalizedTokens": [
-        "house",
-        "passes",
-        "short",
-        "term",
-        "bill",
-        "avert",
-        "shutdown"
-      ],
-      "date": "2026-12-10T11:06:22.856Z"
-    },
-    {
-      "title": "The House passes a short-term government funding bill to avoid a looming shutdown",
-      "normalizedTokens": [
-        "house",
-        "passes",
-        "short",
-        "term",
-        "government",
-        "funding",
-        "bill",
-        "avoid",
-        "looming",
-        "shutdown"
-      ],
-      "date": "2026-12-10T11:06:22.854Z"
     }
   ]
 }
