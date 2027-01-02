@@ -572,9 +572,36 @@
     "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-all-1573-rdf",
     "https://www.euronews.com/2027/01/01/two-soldiers-killed-as-colombia-ends-2026-with-attacks-on-army",
     "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
-    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVlBaZjEyZWs2djNuOEdMOEIxRHlYWmg2b1BXSWdVQ1ZNMFF2MExSUnlZdUs1RWY0SXBfdXhpQzJ0Y1FJZU5CVVVYSDMybUlLS014bk1MZHkyenZwbmFCYzRNZUV1TWhqN0ZPM0ttbnoxOWZiWkdlYmdUYnZNS1c0UXFYRzRvdlNTX3lfVUxveDBMODg4cWs3c2NOeVdMZ3Jm0gGjAUFVX3lxTE9sQ29vT2p5U2ZlNjFJUUhKY0hiZmZod2E3SDF2eXJxMUxHYTZDRkRxZVZiWWFaZHhYblI5UXN1WTNxZHlfZmVtaHRjWDJaOWpkalg5Z2pQT0VQb0kzak9zLTZ5NlRjbWs1YkVhRWpibmJ5QjFkamFNbFpkQzBUM0VmMVM2eWY3RHk0RTB3LW03SzJucTZ6UHRzbDl6ZlY5RUlmZ1E?oc=5"
+    "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVlBaZjEyZWs2djNuOEdMOEIxRHlYWmg2b1BXSWdVQ1ZNMFF2MExSUnlZdUs1RWY0SXBfdXhpQzJ0Y1FJZU5CVVVYSDMybUlLS014bk1MZHkyenZwbmFCYzRNZUV1TWhqN0ZPM0ttbnoxOWZiWkdlYmdUYnZNS1c0UXFYRzRvdlNTX3lfVUxveDBMODg4cWs3c2NOeVdMZ3Jm0gGjAUFVX3lxTE9sQ29vT2p5U2ZlNjFJUUhKY0hiZmZod2E3SDF2eXJxMUxHYTZDRkRxZVZiWWFaZHhYblI5UXN1WTNxZHlfZmVtaHRjWDJaOWpkalg5Z2pQT0VQb0kzak9zLTZ5NlRjbWs1YkVhRWpibmJ5QjFkamFNbFpkQzBUM0VmMVM2eWY3RHk0RTB3LW03SzJucTZ6UHRzbDl6ZlY5RUlmZ1E?oc=5",
+    "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "TRUMP RAISES CANADIAN AUTO TARIFFS TO 35 PERCENT",
+      "normalizedTokens": [
+        "trump",
+        "raises",
+        "canadian",
+        "auto",
+        "tariffs",
+        "percent"
+      ],
+      "date": "2027-01-02T01:08:20.527Z"
+    },
+    {
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "normalizedTokens": [
+        "trump",
+        "raises",
+        "auto",
+        "tariffs",
+        "canada",
+        "trade",
+        "war",
+        "escalation"
+      ],
+      "date": "2027-01-02T01:08:20.525Z"
+    },
     {
       "title": "PENTAGON REPORT WARNS CHINA TARGETS 2027 FOR TAIWAN TAKEOVER",
       "normalizedTokens": [
@@ -7397,35 +7424,6 @@
         "smuggling"
       ],
       "date": "2026-12-10T23:05:29.466Z"
-    },
-    {
-      "title": "FEDERAL RESERVE RAISES RATES DESPITE TRUMP PRESSURE",
-      "normalizedTokens": [
-        "federal",
-        "reserve",
-        "raises",
-        "rates",
-        "despite",
-        "trump",
-        "pressure"
-      ],
-      "date": "2026-12-10T12:14:25.269Z"
-    },
-    {
-      "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
-      "normalizedTokens": [
-        "federal",
-        "reserve",
-        "hikes",
-        "interest",
-        "rate",
-        "signals",
-        "further",
-        "rises",
-        "likely",
-        "2027"
-      ],
-      "date": "2026-12-10T12:14:25.267Z"
     }
   ]
 }
