@@ -578,9 +578,37 @@
     "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
     "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
-    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlZ0ckxlN2dweHRMV0cyZE9iTmI5Y2pkQTF4MXMzcmN4cmhqNFNrMUlkaEVucFZxMFhOcnlZOXVQbjU3WHhjaHNSdUJVTk9NSlJKWnpQaGhoWDM4c1E3WFFHbTh2VDBkeW5JWm9MMGljMWdWSDBjOGhDaEJxcjJxak5MNXRfRmJhM0RPbGhQVk9ObjZyMzBMMnlTd19nRmRORDBoWDFCQ2QzR01yU2twbFdhc1dOdVU?oc=5"
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlZ0ckxlN2dweHRMV0cyZE9iTmI5Y2pkQTF4MXMzcmN4cmhqNFNrMUlkaEVucFZxMFhOcnlZOXVQbjU3WHhjaHNSdUJVTk9NSlJKWnpQaGhoWDM4c1E3WFFHbTh2VDBkeW5JWm9MMGljMWdWSDBjOGhDaEJxcjJxak5MNXRfRmJhM0RPbGhQVk9ObjZyMzBMMnlTd19nRmRORDBoWDFCQ2QzR01yU2twbFdhc1dOdVU?oc=5",
+    "https://www.bbc.com/mundo/articles/c6z770l11yexo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "UPDATE: DE LA ESPRIELLA OFFENSIVE KILLS 31 IN LA GUAJIRA",
+      "normalizedTokens": [
+        "update",
+        "espriella",
+        "offensive",
+        "kills",
+        "guajira"
+      ],
+      "date": "2027-01-02T05:46:35.368Z"
+    },
+    {
+      "title": "De la Espriella redobla su ofensiva contra los grupos armados en Colombia con un operativo que deja al menos 31 muertos",
+      "normalizedTokens": [
+        "espriella",
+        "redobla",
+        "ofensiva",
+        "grupos",
+        "armados",
+        "colombia",
+        "operativo",
+        "deja",
+        "menos",
+        "muertos"
+      ],
+      "date": "2027-01-02T05:46:35.366Z"
+    },
     {
       "title": "MAMELODI SUNDOWNS FORWARD ARTHUR SALES DIES AFTER TRAINING INJURY",
       "normalizedTokens": [
@@ -7384,35 +7412,6 @@
         "offline"
       ],
       "date": "2026-12-11T05:16:48.101Z"
-    },
-    {
-      "title": "MODERATE EARTHQUAKE STRIKES VENEZUELA SPARKING FRESH PUBLIC PANIC",
-      "normalizedTokens": [
-        "moderate",
-        "earthquake",
-        "strikes",
-        "venezuela",
-        "sparking",
-        "fresh",
-        "public",
-        "panic"
-      ],
-      "date": "2026-12-11T05:02:43.494Z"
-    },
-    {
-      "title": "Moderate earthquake in Venezuela sends residents reeling from June quakes into the streets",
-      "normalizedTokens": [
-        "moderate",
-        "earthquake",
-        "venezuela",
-        "sends",
-        "residents",
-        "reeling",
-        "june",
-        "quakes",
-        "streets"
-      ],
-      "date": "2026-12-11T05:02:43.492Z"
     }
   ]
 }

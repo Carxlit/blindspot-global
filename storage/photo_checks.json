@@ -1,9 +1,4 @@
 {
-  "792dbc4a93c60210:5pzdgqa2b": {
-    "relevant": false,
-    "reason": "The image is a generic travel graphic depicting world landmarks and a globe, which does not represent the specific border tensions between Ethiopia and Eritrea.",
-    "at": "2026-11-18T23:04:38.706Z"
-  },
   "b4bddae81efc18d8:5pzdgqa2b": {
     "relevant": false,
     "reason": "The image shows Bassirou Diomaye Faye, the president of Senegal, which is unrelated to the headline about Ethiopia and Eritrea.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image depicts Arthur Sales wearing the Mamelodi Sundowns kit, directly illustrating the subject of the news story.",
     "at": "2027-01-02T05:32:05.744Z"
+  },
+  "2802f6875bfba18e:qmuotcnyp": {
+    "relevant": true,
+    "reason": "The image shows President Abelardo de la Espriella, who is the central subject of the headline regarding the military offensive by his administration.",
+    "at": "2027-01-02T05:46:29.785Z"
   }
 }
