@@ -576,9 +576,36 @@
     "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
     "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5"
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "UNITED STATES AND ISRAEL LAUNCH JOINT STRIKES AGAINST IRAN",
+      "normalizedTokens": [
+        "united",
+        "states",
+        "israel",
+        "launch",
+        "joint",
+        "strikes",
+        "iran"
+      ],
+      "date": "2027-01-02T05:17:36.019Z"
+    },
+    {
+      "title": "Trump says US struck Iran in missile, aerial and drone attack",
+      "normalizedTokens": [
+        "trump",
+        "struck",
+        "iran",
+        "missile",
+        "aerial",
+        "drone",
+        "attack"
+      ],
+      "date": "2027-01-02T05:17:36.017Z"
+    },
     {
       "title": "STRIKES ON IRAQ PARAMILITARY BASE KILL AT LEAST FIVE",
       "normalizedTokens": [
@@ -7384,34 +7411,6 @@
         "deadline"
       ],
       "date": "2026-12-11T03:19:59.116Z"
-    },
-    {
-      "title": "MICROSOFT ISSUES EMERGENCY PATCH FOR CRITICAL ZERO DAY VULNERABILITY",
-      "normalizedTokens": [
-        "microsoft",
-        "issues",
-        "emergency",
-        "patch",
-        "critical",
-        "zero",
-        "day",
-        "vulnerability"
-      ],
-      "date": "2026-12-11T02:10:57.947Z"
-    },
-    {
-      "title": "Microsoft issues emergency fix for critical flaw under active attack",
-      "normalizedTokens": [
-        "microsoft",
-        "issues",
-        "emergency",
-        "fix",
-        "critical",
-        "flaw",
-        "active",
-        "attack"
-      ],
-      "date": "2026-12-11T02:10:57.936Z"
     }
   ]
 }
