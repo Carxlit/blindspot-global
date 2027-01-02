@@ -574,9 +574,35 @@
     "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVlBaZjEyZWs2djNuOEdMOEIxRHlYWmg2b1BXSWdVQ1ZNMFF2MExSUnlZdUs1RWY0SXBfdXhpQzJ0Y1FJZU5CVVVYSDMybUlLS014bk1MZHkyenZwbmFCYzRNZUV1TWhqN0ZPM0ttbnoxOWZiWkdlYmdUYnZNS1c0UXFYRzRvdlNTX3lfVUxveDBMODg4cWs3c2NOeVdMZ3Jm0gGjAUFVX3lxTE9sQ29vT2p5U2ZlNjFJUUhKY0hiZmZod2E3SDF2eXJxMUxHYTZDRkRxZVZiWWFaZHhYblI5UXN1WTNxZHlfZmVtaHRjWDJaOWpkalg5Z2pQT0VQb0kzak9zLTZ5NlRjbWs1YkVhRWpibmJ5QjFkamFNbFpkQzBUM0VmMVM2eWY3RHk0RTB3LW03SzJucTZ6UHRzbDl6ZlY5RUlmZ1E?oc=5",
     "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5"
+    "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
+    "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
   ],
   "processedSignatures": [
+    {
+      "title": "STORM ERIC TRIGGERS TRAVEL CHAOS AND UK ICE WARNINGS",
+      "normalizedTokens": [
+        "storm",
+        "eric",
+        "triggers",
+        "travel",
+        "chaos",
+        "ice",
+        "warnings"
+      ],
+      "date": "2027-01-02T03:23:05.448Z"
+    },
+    {
+      "title": "Storm Eric brings snow and ice for parts of the UK",
+      "normalizedTokens": [
+        "storm",
+        "eric",
+        "brings",
+        "snow",
+        "ice",
+        "parts"
+      ],
+      "date": "2027-01-02T03:23:05.445Z"
+    },
     {
       "title": "CUBA CLAIMS BOMBED DRONE FACILITY WAS FOR DEFENSIVE PURPOSES",
       "normalizedTokens": [
@@ -7389,39 +7415,6 @@
         "alert"
       ],
       "date": "2026-12-11T01:04:29.613Z"
-    },
-    {
-      "title": "RUSSIAN NUCLEAR PLANT BLAST KILLED EXPERIMENTAL MILITARY SCIENTISTS",
-      "normalizedTokens": [
-        "russian",
-        "nuclear",
-        "plant",
-        "blast",
-        "killed",
-        "experimental",
-        "military",
-        "scientists"
-      ],
-      "date": "2026-12-10T23:57:18.241Z"
-    },
-    {
-      "title": "EXCLUSIVE: Russian nuclear plant blast killed scientists behind experimental military project, documents show",
-      "normalizedTokens": [
-        "exclusive",
-        "russian",
-        "nuclear",
-        "plant",
-        "blast",
-        "killed",
-        "scientists",
-        "behind",
-        "experimental",
-        "military",
-        "project",
-        "documents",
-        "show"
-      ],
-      "date": "2026-12-10T23:57:18.240Z"
     }
   ]
 }

@@ -24505,5 +24505,150 @@
     "attempts": 0,
     "maxAttempts": 3,
     "createdAt": "2027-01-02T02:14:09.568Z"
+  },
+  {
+    "id": "queue-1798860185432-c9nc3",
+    "news": {
+      "id": "8q23ol85x",
+      "originalUrl": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+      "originalTitle": "Storm Eric brings snow and ice for parts of the UK",
+      "sourceName": "BBC Science",
+      "category": "POWER & SOCIETY",
+      "urgencyScore": 68,
+      "headline": "STORM ERIC TRIGGERS TRAVEL CHAOS AND UK ICE WARNINGS",
+      "subHeadline": "The Met Office issued yellow ice warnings across Wales, Scotland, and England after Little Rissington recorded 16cm of snow. The UK Health Security Agency maintained cold health alerts through Monday amid widespread transit disruptions.",
+      "blindSpotAngle": "Beyond routine weather warnings lies structural underinvestment in civil infrastructure resilience. Regional transit authorities operate on lean contingency budgets, shifting systemic risk and economic friction directly onto citizens and local businesses.",
+      "facebookPost": "The Met Office has issued widespread yellow ice warnings across the United Kingdom as Storm Eric delivers freezing temperatures and heavy snow. Official reporting focuses on travel disruption and canceled events, including the abandonment of the Cheltenham New Year's Day horse racing meet and cold health alerts issued by the UK Health Security Agency through Monday.\n\nBehind the headlines of severe weather lies a structural deficit in civil contingency planning. With locations like Little Rissington in the Cotswolds recording 16cm of snow, Britain's transport and energy networks once again face cascading delays due to reactive maintenance strategies rather than long-term infrastructure hardening. The financial burden of these routine winter disruptions falls heavily on regional small businesses, logistics drivers, and local councils already operating under strict fiscal constraints.\n\nAre current public investment models treating predictable winter weather as an unexpected crisis rather than an operational reality?\n\nSource: BBC Science\n\n#Infrastructure #PowerAndSociety #Blindspot",
+      "telegramPost": "<b>STORM ERIC TRIGGERS TRAVEL CHAOS AND UK ICE WARNINGS</b>\n\n• <b>What happened:</b> Storm Eric brought widespread snow, ice, and high winds across the UK, with Little Rissington recording 16cm of snow and the Met Office maintaining ice warnings across Scotland, England, and Wales.\n• <b>Why it matters:</b> Severe weather forced event cancellations and prompted health alerts through Monday, exposing how structural underfunding makes transport networks fragile during routine seasonal shocks.\n• <b>What is next:</b> Regional transit operators face mounting backlogs as local councils manage road hazards within severely constrained emergency budgets.",
+      "linkedInPost": "The disruption caused by Storm Eric across the United Kingdom—marked by 16cm of snow in the Cotswolds, canceled events, and nationwide Met Office warnings—underscores a recurring vulnerability in critical civil infrastructure.\n\nWhile public coverage emphasizes localized travel friction and weather alerts, the macro impact centers on logistics efficiency and supply chain resilience. Repeated delays across road, rail, and regional transport hubs reveal how deferred maintenance and lean municipal budgeting convert manageable weather events into productivity losses.\n\nAs extreme weather events increase in frequency, corporate risk assessments must account for persistent public infrastructure bottlenecks. Ensuring supply chain continuity requires evaluating regional transport vulnerabilities beyond standard meteorological forecasts.\n\nSource: BBC Science\n\n#Infrastructure #SupplyChain #Blindspot",
+      "blueskyPost": "Storm Eric brought 16cm of snow to parts of the UK, exposing structural fragilities in transport networks that turn routine weather into systemic economic slowdowns. #Blindspot #PowerAndSociety",
+      "copies": {
+        "facebook": "The Met Office has issued widespread yellow ice warnings across the United Kingdom as Storm Eric delivers freezing temperatures and heavy snow. Official reporting focuses on travel disruption and canceled events, including the abandonment of the Cheltenham New Year's Day horse racing meet and cold health alerts issued by the UK Health Security Agency through Monday.\n\nBehind the headlines of severe weather lies a structural deficit in civil contingency planning. With locations like Little Rissington in the Cotswolds recording 16cm of snow, Britain's transport and energy networks once again face cascading delays due to reactive maintenance strategies rather than long-term infrastructure hardening. The financial burden of these routine winter disruptions falls heavily on regional small businesses, logistics drivers, and local councils already operating under strict fiscal constraints.\n\nAre current public investment models treating predictable winter weather as an unexpected crisis rather than an operational reality?\n\n#Infrastructure #PowerAndSociety #Blindspot",
+        "telegram": "<b>STORM ERIC TRIGGERS TRAVEL CHAOS AND UK ICE WARNINGS</b>\n\n• <b>What happened:</b> Storm Eric brought widespread snow, ice, and high winds across the UK, with Little Rissington recording 16cm of snow and the Met Office maintaining ice warnings across Scotland, England, and Wales.\n• <b>Why it matters:</b> Severe weather forced event cancellations and prompted health alerts through Monday, exposing how structural underfunding makes transport networks fragile during routine seasonal shocks.\n• <b>What is next:</b> Regional transit operators face mounting backlogs as local councils manage road hazards within severely constrained emergency budgets.",
+        "bluesky": "Storm Eric brought 16cm of snow to parts of the UK, exposing structural fragilities in transport networks that turn routine weather into systemic economic slowdowns. #Blindspot #PowerAndSociety",
+        "linkedIn": "The disruption caused by Storm Eric across the United Kingdom—marked by 16cm of snow in the Cotswolds, canceled events, and nationwide Met Office warnings—underscores a recurring vulnerability in critical civil infrastructure.\n\nWhile public coverage emphasizes localized travel friction and weather alerts, the macro impact centers on logistics efficiency and supply chain resilience. Repeated delays across road, rail, and regional transport hubs reveal how deferred maintenance and lean municipal budgeting convert manageable weather events into productivity losses.\n\nAs extreme weather events increase in frequency, corporate risk assessments must account for persistent public infrastructure bottlenecks. Ensuring supply chain continuity requires evaluating regional transport vulnerabilities beyond standard meteorological forecasts.\n\n#Infrastructure #SupplyChain #Blindspot"
+      },
+      "article": {
+        "slug": "storm-eric-exposes-infrastructure-vulnerabilities-across-2l9s",
+        "title": "Storm Eric Exposes Infrastructure Vulnerabilities Across United Kingdom Transport Networks",
+        "dek": "Winter weather brought snow and ice warnings across Britain, disrupting transport and public events. The widespread friction reveals how structural underinvestment leaves national networks ill-prepared for routine winter extremes.",
+        "keyFacts": [
+          "Little Rissington in the Cotswolds recorded 16cm of snowfall during Storm Eric.",
+          "The Met Office issued yellow ice warnings across Scotland, England, and Wales ending Saturday morning.",
+          "The UK Health Security Agency issued amber and yellow cold health alerts valid until Monday.",
+          "Horse racing at the Cheltenham New Year's Day meet was abandoned due to heavy rain."
+        ],
+        "sections": [
+          {
+            "heading": "What Happened",
+            "paragraphs": [
+              "According to the BBC, Storm Eric brought snow, ice, and strong winds to large parts of the United Kingdom, triggering multiple weather warnings and health alerts. The Met Office established yellow warnings for ice across northern and central Scotland, eastern England, Wales, and the West Midlands.",
+              "In the Cotswolds, Little Rissington recorded 16cm of snowfall, while significant accumulation affected Herefordshire, Oxfordshire, and south Wales. The severe weather forced the cancellation of major events, including the Cheltenham New Year's Day horse racing meet, which was abandoned due to heavy rain. The RAC advised motorists to restrict travel to essential journeys only."
+            ]
+          },
+          {
+            "heading": "The Context",
+            "paragraphs": [
+              "The UK Health Security Agency issued amber and yellow cold health alerts extending through Monday, warning of heightened risks to vulnerable populations. Local authorities across England and Wales deployed gritting crews as icy conditions created hazardous driving environments.",
+              "Public weather reporting focused primarily on immediate travel delays and municipal warnings. However, the recurring nature of these operational slowdowns highlights systemic issues within Britain's civil transit networks during predictable winter weather events."
+            ]
+          },
+          {
+            "heading": "The Blind Spot",
+            "paragraphs": [
+              "The critical oversight in official coverage is the operational fragility of national infrastructure under predictable weather stress. While winter cold spells are anticipated annually, municipal transport departments and highway authorities operate on hyper-lean budgets that lack buffer capacity.",
+              "Rather than investing in proactive resilience measures, public authorities rely on emergency warnings to shift risk and responsibility onto individual citizens and commercial operators. This strategy masks institutional underfunding while imposing direct economic costs on supply chains and local business operations."
+            ]
+          },
+          {
+            "heading": "Winners and Losers",
+            "paragraphs": [
+              "Emergency response contractors and road maintenance vendors see temporary demand surges during severe weather alerts. Meanwhile, vulnerable populations, commuter transit systems, and regional logistics providers bear the immediate cost of transport delays and increased operational risk.",
+              "Regional economies face cumulative productivity losses, as small enterprises absorb employee absenteeism and delayed shipments without state compensation mechanisms."
+            ]
+          },
+          {
+            "heading": "What to Watch",
+            "paragraphs": [
+              "Observers should monitor whether upcoming parliamentary budget reviews allocate dedicated funding toward climate adaptation and transport grid hardening.",
+              "Key indicators include municipal expenditure reports on winter maintenance and potential regulatory shifts demanding higher resilience standards from private transport operators."
+            ]
+          }
+        ],
+        "tags": [
+          "Infrastructure",
+          "United Kingdom",
+          "Transport",
+          "Severe Weather",
+          "Economic Resilience"
+        ],
+        "sources": [
+          {
+            "name": "BBC Science",
+            "title": "Storm Eric brings snow and ice for parts of the UK",
+            "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "name": "BBC",
+            "title": "Storm Eric brings snow and ice for parts of the UK",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XVDVxSkxJVVVNWVF5bTMwbkVUdFdXZmFYRC1Takk3cmNiQW03ejUyNHdwcm1qcDJqVUUxYTVCdkFOVHJ0ZS1pRE5pVkdUdjFQQVczaEtkckhPLVU?oc=5"
+          },
+          {
+            "name": "Yahoo News New Zealand",
+            "title": "Storm Eric brings snow and ice for parts of the UK",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9rUjdLaDNPM3paSEpid21KOFhzTGVrbjlhYlFHMVdIMHpzaXRqQTA0dEowRWtGbGtQSF90VkNDQmRyZHd6N1NhZEUyQ1pvcTVrclBuRGNtdzBzbmxJaHV1UUNYOE9MT2Q1UFhZYVRVZWdMRElnNU16REhB?oc=5"
+          },
+          {
+            "name": "NewsCord",
+            "title": "Storm Eric Brings Snow, Ice And Strong Winds To Parts Of UK: 45 outlets compared",
+            "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNUXdUNFFqTlhVN3htYWtGX01aQlA0RkdYWFBoZHhuNXh6bkUwR2xFdVUwVEE2NXE1S280NllXTlRYNWgybk9mQkVrTG01aE8zeTFEY19pU2JTemJ5ZjVjTU1pdU1UZkF4c1dPNVBLNllNWU9fNktGcDhTVGMycnU2Nmo2TmFVTUtuRDhWcTNqQTl3eVA4UDlKSWhmN2FZU3ZmcWIwRGpuODdVUUZ0bUNaS1ZjY0JIZy01NnU3RkdBVVFnMGFablpNLXAzdHg?oc=5"
+          },
+          {
+            "name": "The Independent",
+            "title": "Storm Eric brings travel chaos to Britain with heavy winds and snow",
+            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORG5GOWtOTTVEVUQzaXFjalQ3STNiNWw4bjEwUzdyZFBTY1NEbl9wLWZuV0IzSkZWYWlSUW16MW93d2dfWkpIQ3RLU0ZKd0JyZHpiX2lJUkdIRjRWZnNXVHpQM3dSV0g1c2tlVFpWLVk2ajZjN1ozR3VSdTR3SkJISEpwTDltWms3bHJCMHY0WEN5VEZrRE9SSjg3M1plTkxVYm9r?oc=5"
+          }
+        ],
+        "wordCount": 373
+      },
+      "videoScript": {
+        "hook": "Storm Eric just shut down transport across the UK with heavy snow and ice.",
+        "beats": [
+          "Little Rissington recorded 16cm of snow as ice warnings covered wide areas.",
+          "Events were canceled and cold health alerts were extended through Monday.",
+          "The real story is how chronic underinvestment turns routine weather into systemic transport failure."
+        ],
+        "close": "Read our full analysis of UK infrastructure resilience at the link in bio."
+      },
+      "rawImageUrl": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/160e/live/2adea0d0-0645-11f2-ab40-6b219c82c6e6.jpg",
+      "sourceVideo": {
+        "provider": "youtube",
+        "id": "aX6MCcu-WoE",
+        "title": "Storm Eric brings snow and strong wind warnings to parts of UK | BBC News",
+        "channel": "BBC News"
+      },
+      "status": "pending",
+      "createdAt": "2027-01-02T03:23:02.861Z",
+      "cardImageUrl": "/news-cards/news-8q23ol85x-1798860182861.jpg",
+      "reelCoverUrl": "/news-cards/news-8q23ol85x-1798860183462-cover.jpg",
+      "instagramCardUrl": "/news-cards/news-8q23ol85x-1798860184216-ig.jpg",
+      "articleUrl": "https://blindspotglobal.pages.dev/news/storm-eric-exposes-infrastructure-vulnerabilities-across-2l9s/"
+    },
+    "channels": {
+      "facebook": true,
+      "telegram": false,
+      "bluesky": false,
+      "linkedIn": false,
+      "instagram": true,
+      "facebookReel": true,
+      "mastodon": false,
+      "threads": false,
+      "youtube": true
+    },
+    "scheduledFor": "2027-01-02T12:24:00.000Z",
+    "status": "queued",
+    "attempts": 0,
+    "maxAttempts": 3,
+    "createdAt": "2027-01-02T03:23:05.432Z"
   }
 ]

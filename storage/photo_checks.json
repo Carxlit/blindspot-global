@@ -1,9 +1,4 @@
 {
-  "d7d4d863a04e2273:iewzbvcet": {
-    "relevant": false,
-    "reason": "The image only shows a generic cloudy sky and a roof, with no visual connection to oil refineries or drone strikes.",
-    "at": "2026-11-18T06:49:53.911Z"
-  },
   "39deb0666d426d77:iewzbvcet": {
     "relevant": false,
     "reason": "The image shows a gas station in Russia (Gazprom Neft) with civilian cars, which is unrelated to the drone strikes on Krasnodar oil refineries.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image shows the interior of a damaged facility in Cuba, fitting the news story about a bombed drone factory.",
     "at": "2027-01-02T02:14:06.419Z"
+  },
+  "273fd1d21ace4cd8:8q23ol85x": {
+    "relevant": true,
+    "reason": "The image depicts children sledding in the snow, directly illustrating the snow and winter weather conditions described in the news story.",
+    "at": "2027-01-02T03:23:02.858Z"
   }
 }
