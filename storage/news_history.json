@@ -577,9 +577,38 @@
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
     "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
-    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5"
+    "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
+    "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRlZ0ckxlN2dweHRMV0cyZE9iTmI5Y2pkQTF4MXMzcmN4cmhqNFNrMUlkaEVucFZxMFhOcnlZOXVQbjU3WHhjaHNSdUJVTk9NSlJKWnpQaGhoWDM4c1E3WFFHbTh2VDBkeW5JWm9MMGljMWdWSDBjOGhDaEJxcjJxak5MNXRfRmJhM0RPbGhQVk9ObjZyMzBMMnlTd19nRmRORDBoWDFCQ2QzR01yU2twbFdhc1dOdVU?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "MAMELODI SUNDOWNS FORWARD ARTHUR SALES DIES AFTER TRAINING INJURY",
+      "normalizedTokens": [
+        "mamelodi",
+        "sundowns",
+        "forward",
+        "arthur",
+        "sales",
+        "dies",
+        "training",
+        "injury"
+      ],
+      "date": "2027-01-02T05:32:08.359Z"
+    },
+    {
+      "title": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
+      "normalizedTokens": [
+        "sundowns",
+        "brazilian",
+        "forward",
+        "sales",
+        "dies",
+        "training",
+        "ground",
+        "injury"
+      ],
+      "date": "2027-01-02T05:32:08.356Z"
+    },
     {
       "title": "UNITED STATES AND ISRAEL LAUNCH JOINT STRIKES AGAINST IRAN",
       "normalizedTokens": [
@@ -7384,33 +7413,6 @@
         "streets"
       ],
       "date": "2026-12-11T05:02:43.492Z"
-    },
-    {
-      "title": "SENATE POISED TO PASS BILL TO AVOID SHUTDOWN",
-      "normalizedTokens": [
-        "senate",
-        "poised",
-        "pass",
-        "bill",
-        "avoid",
-        "shutdown"
-      ],
-      "date": "2026-12-11T03:19:59.121Z"
-    },
-    {
-      "title": "Senate poised to pass bill to avoid shutdown before midnight Friday deadline",
-      "normalizedTokens": [
-        "senate",
-        "poised",
-        "pass",
-        "bill",
-        "avoid",
-        "shutdown",
-        "midnight",
-        "friday",
-        "deadline"
-      ],
-      "date": "2026-12-11T03:19:59.116Z"
     }
   ]
 }
