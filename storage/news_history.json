@@ -583,6 +583,33 @@
   ],
   "processedSignatures": [
     {
+      "title": "CUBA CLAIMS BOMBED DRONE FACILITY WAS FOR DEFENSIVE PURPOSES",
+      "normalizedTokens": [
+        "cuba",
+        "claims",
+        "bombed",
+        "drone",
+        "facility",
+        "defensive",
+        "purposes"
+      ],
+      "date": "2027-01-02T11:03:19.026Z"
+    },
+    {
+      "title": "Cuba says drones built at bombed military site were strictly for defense",
+      "normalizedTokens": [
+        "cuba",
+        "drones",
+        "built",
+        "bombed",
+        "military",
+        "site",
+        "strictly",
+        "defense"
+      ],
+      "date": "2027-01-02T11:03:19.023Z"
+    },
+    {
       "title": "UPDATE: DE LA ESPRIELLA OFFENSIVE KILLS 31 IN LA GUAJIRA",
       "normalizedTokens": [
         "update",
@@ -7383,35 +7410,6 @@
         "colombia"
       ],
       "date": "2026-12-11T06:32:25.828Z"
-    },
-    {
-      "title": "AUSTRALIAN CYBER VULNERABILITY EXPOSED AS RETAIL INFRASTRUCTURE COLLAPSES",
-      "normalizedTokens": [
-        "australian",
-        "cyber",
-        "vulnerability",
-        "exposed",
-        "retail",
-        "infrastructure",
-        "collapses"
-      ],
-      "date": "2026-12-11T05:16:48.103Z"
-    },
-    {
-      "title": "PM reassures Australians as cyber-attack targets government and retail giant stays offline",
-      "normalizedTokens": [
-        "reassures",
-        "australians",
-        "cyber",
-        "attack",
-        "targets",
-        "government",
-        "retail",
-        "giant",
-        "stays",
-        "offline"
-      ],
-      "date": "2026-12-11T05:16:48.101Z"
     }
   ]
 }
