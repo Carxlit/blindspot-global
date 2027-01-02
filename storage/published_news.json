@@ -1,5 +1,107 @@
 [
   {
+    "id": "g20cftplh",
+    "originalUrl": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "originalTitle": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "sourceName": "The Verge",
+    "category": "TECHNOLOGY & AI",
+    "urgencyScore": 84,
+    "headline": "PLAUD AI VOICE RECORDER BREACH EXPOSES PRIVATE CONVERSATIONS",
+    "subHeadline": "AI hardware maker Plaud confirmed an unauthorized actor accessed customer recordings, transcriptions, and summaries hosted on its cloud storage following a December 15 incident.",
+    "blindSpotAngle": "While Plaud offers 90 days of free service to impacted users, third parties captured on ambient recordings have no opt-out mechanism or recourse. The incident highlights the systemic risk of aggregating unencrypted, high-value conversational intelligence in centralized cloud repositories.",
+    "facebookPost": "AI voice-recorder startup Plaud has confirmed a cybersecurity breach where an unauthorized actor accessed customer audio recordings, transcripts, and AI-generated summaries stored on AWS cloud infrastructure. With over 3 million users and half a billion dollars in cumulative sales, the company detected the breach on December 15th but has refused to state how many files or users were impacted.\n\nWhile Plaud promises to notify affected account holders and offer 90 days of complimentary service, the broader risk falls on unsuspecting third parties. Thousands of confidential business meetings, medical discussions, and private conversations were recorded without explicit consent, leaving non-users completely exposed without any legal mechanism to verify or purge their stolen audio data.\n\nAs ambient AI hardware proliferation outpaces enterprise security protocols, should corporate and regulatory standards ban raw audio cloud ingestion altogether?\n\nSource: The Verge\n\n#Cybersecurity #ArtificialIntelligence #Blindspot",
+    "telegramPost": "<b>PLAUD AI VOICE RECORDER BREACH EXPOSES PRIVATE CONVERSATIONS</b>\n\n• <b>What happened:</b> Plaud announced an unauthorized actor breached its AWS cloud storage, accessing audio recordings, transcriptions, and AI summaries from a subset of its 3 million users.\n• <b>Why it matters:</b> The breach highlights the silent risk of ambient AI hardware, where sensitive audio from non-consenting third parties is permanently stored and analyzed on centralized cloud servers.\n• <b>What is next:</b> Plaud has shut down the breach and notified law enforcement, but continues to withhold details on the exact number of compromised files and impacted users.",
+    "linkedInPost": "The security breach at Plaud—a prominent AI voice recorder maker with 3 million users—exposes a critical structural vulnerability in ambient computing hardware. An unauthorized actor gained access to AWS cloud storage containing raw voice recordings, AI transcriptions, and automated summaries.\n\nWhile Plaud has notified law enforcement and patched the breach, the corporate risk vector extends beyond traditional customer data leaks. Ambient recording hardware passively ingests proprietary corporate discussions, trade secrets, and non-disclosure-bound negotiations. Because third parties cannot opt out of being recorded, enterprise security teams face an asymmetric threat: unmonitored employee hardware silently transferring unencrypted audio to third-party clouds.\n\nOrganizations must immediately audit hardware compliance and reevaluate third-party cloud audio processing risk models.\n\nSource: The Verge\n\n#Cybersecurity #DataPrivacy #Blindspot",
+    "blueskyPost": "Plaud AI's AWS breach leaked private recordings and summaries of over 3M users. The real danger? Non-users recorded without consent have zero way to delete stolen voice data. #Technology #Blindspot",
+    "copies": {
+      "facebook": "AI voice-recorder startup Plaud has confirmed a cybersecurity breach where an unauthorized actor accessed customer audio recordings, transcripts, and AI-generated summaries stored on AWS cloud infrastructure. With over 3 million users and half a billion dollars in cumulative sales, the company detected the breach on December 15th but has refused to state how many files or users were impacted.\n\nWhile Plaud promises to notify affected account holders and offer 90 days of complimentary service, the broader risk falls on unsuspecting third parties. Thousands of confidential business meetings, medical discussions, and private conversations were recorded without explicit consent, leaving non-users completely exposed without any legal mechanism to verify or purge their stolen audio data.\n\nAs ambient AI hardware proliferation outpaces enterprise security protocols, should corporate and regulatory standards ban raw audio cloud ingestion altogether?\n\n#Cybersecurity #ArtificialIntelligence #Blindspot",
+      "telegram": "<b>PLAUD AI VOICE RECORDER BREACH EXPOSES PRIVATE CONVERSATIONS</b>\n\n• <b>What happened:</b> Plaud announced an unauthorized actor breached its AWS cloud storage, accessing audio recordings, transcriptions, and AI summaries from a subset of its 3 million users.\n• <b>Why it matters:</b> The breach highlights the silent risk of ambient AI hardware, where sensitive audio from non-consenting third parties is permanently stored and analyzed on centralized cloud servers.\n• <b>What is next:</b> Plaud has shut down the breach and notified law enforcement, but continues to withhold details on the exact number of compromised files and impacted users.",
+      "bluesky": "Plaud AI's AWS breach leaked private recordings and summaries of over 3M users. The real danger? Non-users recorded without consent have zero way to delete stolen voice data. #Technology #Blindspot",
+      "linkedIn": "The security breach at Plaud—a prominent AI voice recorder maker with 3 million users—exposes a critical structural vulnerability in ambient computing hardware. An unauthorized actor gained access to AWS cloud storage containing raw voice recordings, AI transcriptions, and automated summaries.\n\nWhile Plaud has notified law enforcement and patched the breach, the corporate risk vector extends beyond traditional customer data leaks. Ambient recording hardware passively ingests proprietary corporate discussions, trade secrets, and non-disclosure-bound negotiations. Because third parties cannot opt out of being recorded, enterprise security teams face an asymmetric threat: unmonitored employee hardware silently transferring unencrypted audio to third-party clouds.\n\nOrganizations must immediately audit hardware compliance and reevaluate third-party cloud audio processing risk models.\n\n#Cybersecurity #DataPrivacy #Blindspot"
+    },
+    "article": {
+      "slug": "plaud-ai-cloud-breach-exposes-unencrypted-g4tn",
+      "title": "Plaud AI cloud breach exposes unencrypted voice data of thousands",
+      "dek": "An unauthorized breach of Plaud's AWS cloud infrastructure leaves sensitive voice recordings exposed. Non-consenting third parties caught on tape face the fallout without recourse.",
+      "keyFacts": [
+        "Plaud detected a cybersecurity incident on December 15th involving unauthorized access to AWS cloud storage containing user recordings, transcriptions, and AI summaries.",
+        "Plaud claims over 3 million users worldwide and total sales approaching half a billion dollars.",
+        "Spokesperson Stella Hall declined to disclose the exact number of compromised customers or files.",
+        "Plaud is offering impacted users 90 extra days of service for free while working to notify individuals within its application."
+      ],
+      "sections": [
+        {
+          "heading": "What Happened",
+          "paragraphs": [
+            "On December 15th, AI hardware manufacturer Plaud detected a major cybersecurity incident that compromised private customer data stored in its AWS cloud infrastructure. According to company statements and reporting by The Verge, an unauthorized actor successfully breached cloud storage repositories containing audio recordings, automated transcriptions, and AI-generated summaries belonging to a subset of customers.",
+            "Plaud spokesperson Stella Hall declined to answer inquiries regarding the total number of impacted users or the specific volume of files compromised. The company stated that independent cybersecurity experts have since remediated the vulnerability, notified law enforcement, and restored global operational security. Plaud announced plans to directly notify affected customers within its application and offer them 90 additional days of service for free."
+          ]
+        },
+        {
+          "heading": "The Context",
+          "paragraphs": [
+            "Plaud has emerged as a dominant force in the consumer AI hardware ecosystem, boasting over 3 million users worldwide and approaching half a billion dollars in cumulative sales. The company produces credit-card-shaped recording cards, AI pins, and specialized recording earbuds designed to seamlessly record, transcribe, and summarize everyday conversations.",
+            "Unlike traditional voice recorders that rely primarily on localized offline storage, modern AI audio devices rely heavily on continuous cloud synchronization. Audio captured by hardware microphones is routinely uploaded to centralized cloud storage systems where heavy large language models process transcription and summarization tasks. This architectural reliance on cloud infrastructure turns every connected microphone into a continuous data stream, concentrating massive volumes of sensitive speech in single cloud repositories."
+          ]
+        },
+        {
+          "heading": "The Blind Spot",
+          "paragraphs": [
+            "Mainstream coverage of the breach has focused primarily on Plaud's customer notification procedures and standard remediation timelines. However, the fundamental blind spot of ambient recording technology lies in third-party collateral damage. Voice recording devices passively capture everyone within microphone range, regardless of whether those individuals own a Plaud device or gave explicit consent to be recorded.",
+            "Unlike traditional data breaches involving passwords or financial records, compromised audio data contains unencrypted human voices, ambient background soundscapes, and intimate personal or commercial disclosures. Individuals recorded by Plaud users have no contractual relationship with Plaud, no account to check for notifications, and no technological or legal mechanism to opt out of cloud processing or request the deletion of their stolen vocal data."
+          ]
+        },
+        {
+          "heading": "Winners and Losers",
+          "paragraphs": [
+            "The immediate losers are non-consenting individuals whose sensitive corporate discussions, personal admissions, or private medical details were ingested into Plaud's cloud and subsequently accessed by hackers. Enterprise risk departments also suffer, as employee usage of unvetted ambient AI devices breaches corporate confidentiality agreements and insider-threat protocols.",
+            "The ultimate beneficiaries are cybercriminal networks and intelligence brokers who gain access to unstructured conversational intelligence. Voice biometric samples, proprietary strategic planning sessions, and intimate interpersonal audio provide high-grade material for sophisticated social engineering, deepfake voice cloning, and corporate espionage operations."
+          ]
+        },
+        {
+          "heading": "What to Watch",
+          "paragraphs": [
+            "In the coming weeks, regulatory authorities and data protection commissions in major jurisdictions are likely to scrutinize Plaud's storage architecture and compliance under privacy frameworks such as GDPR. Watch for whether lawmakers introduce stricter mandates requiring explicit hardware indicators—such as mandatory physical recording lights—or local-only encryption standards for ambient AI devices.",
+            "Enterprise security policies will also undergo immediate revision. Expect major corporations and financial institutions to ban ambient AI hardware from boardroom environments, enforcing strict device-free protocols to mitigate third-party ambient surveillance risks."
+          ]
+        }
+      ],
+      "tags": [
+        "Plaud",
+        "Cybersecurity",
+        "Data Breach",
+        "Artificial Intelligence",
+        "Privacy",
+        "Cloud Security"
+      ],
+      "sources": [
+        {
+          "name": "The Verge",
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+        }
+      ],
+      "wordCount": 548
+    },
+    "videoScript": {
+      "hook": "A major AI voice recorder just got hacked exposing thousands of private recordings.",
+      "beats": [
+        "Plaud confirmed hackers breached its cloud storage holding audio files from a subset of its 3 million users.",
+        "The company offers customers free service extensions but refuses to disclose how many transcriptions were stolen.",
+        "Here is the catch: third parties recorded without consent have zero power to verify or delete their data."
+      ],
+      "close": "Read the full analysis of ambient hardware risk at the link in our bio."
+    },
+    "rawImageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0%2C3.4707365942178%2C100%2C93.058526811564&w=1200",
+    "status": "published",
+    "createdAt": "2027-01-01T23:05:31.407Z",
+    "cardImageUrl": "/news-cards/news-g20cftplh-1798844731407.jpg",
+    "reelCoverUrl": "/news-cards/news-g20cftplh-1798844734940-cover.jpg",
+    "instagramCardUrl": "/news-cards/news-g20cftplh-1798844735459-ig.jpg",
+    "articleUrl": "https://blindspotglobal.pages.dev/news/plaud-ai-cloud-breach-exposes-unencrypted-g4tn/",
+    "publishedAt": "2027-01-02T01:05:22.388Z"
+  },
+  {
     "id": "gcidbsi70",
     "originalUrl": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbUo1cXJWb0p3V25OSWZ0b1JGZFhRUWd6X0RLZmpwM05HUHp1S3NuYnlVTmdyNS1ENXAtQUFGdDREUjlKVW9aUVJfYjgwZ012ZU9lQi1idlRKYVVwY3BYQnpobWhLV1NnOWswbUZBQmprdEY3X0wtdHBZQWpOajFKbU81ZlA2dVoxbU5JUF9GUG9MLTdCTjNSTFNIOFYxQVdaa0w1WWg5Yw?oc=5",
     "originalTitle": "Cuba releases opposition activist detained after US strike but places him under house arrest",
@@ -24238,126 +24340,5 @@
     "instagramCardUrl": "/news-cards/news-yp0zvioq2-1797030297532-ig.jpg",
     "articleUrl": "https://blindspotglobal.pages.dev/news/two-dead-following-fatal-shooting-milwaukee-y91h/",
     "publishedAt": "2026-12-12T00:53:24.366Z"
-  },
-  {
-    "id": "0y9gqke2a",
-    "originalUrl": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates",
-    "originalTitle": "UK economy stagnated in October despite AI growth boost; oil price hits lowest since August – business live",
-    "sourceName": "The Guardian Business",
-    "category": "GLOBAL ECONOMY",
-    "urgencyScore": 78,
-    "headline": "UK ECONOMY STALLS IN OCTOBER AMID FALLING OIL PRICES",
-    "subHeadline": "Gross domestic product showed zero growth in October as UK consumers absorbed higher energy bills. Meanwhile, Brent crude fell to $87 a barrel following political shifts in Israel and peace initiatives in Washington.",
-    "blindSpotAngle": "While official commentary attributes the pause to temporary consumer caution, the deeper friction lies in capital misallocation: heavy expenditure in artificial intelligence has failed to generate immediate broader productivity gains, while falling crude prices reflect geopolitical realignments in the Middle East rather than organic demand strength.",
-    "facebookPost": "The UK economy recorded zero growth in October as households struggled against persistent energy costs. Concurrently, global oil benchmarks retreated, with Brent crude reaching $87 a barrel following leadership changes in Israel and renewed diplomatic pushes from Washington.\n\nBehind the headlines of temporary stagnation sits a wider structural problem. Despite strong performance earlier in 2026 driven by technology investments, real-economy consumption is faltering under elevated interest rates. Softening crude prices offer short-term relief, but they signal shifts in Middle Eastern power dynamics rather than robust macroeconomic health.\n\nCan Western markets sustain momentum through speculative technology spending while household purchasing power shrinks?\n\nSource: The Guardian Business\n\n#GlobalEconomy #UKEconomy #Blindspot",
-    "telegramPost": "<b>UK ECONOMY STALLS IN OCTOBER AMID FALLING OIL PRICES</b>\n\n• <b>What happened:</b> UK gross domestic product registered zero growth in October as consumer spending slowed, while Brent crude dropped to $87 a barrel.\n• <b>Why it matters:</b> The growth freeze exposes the limit of tech-driven expansion when core household demand remains suppressed by interest rates and utility costs.\n• <b>What is next:</b> Central bankers must evaluate whether disinflation from cheaper oil will offset broader structural inertia across European markets.",
-    "linkedInPost": "Data for October indicates a complete pause in UK economic expansion, contrasting with earlier performance in 2026. While energy market tensions eased—bringing Brent crude down to $87 per barrel following political changes in Tel Aviv—domestic consumption across Britain remains heavily constrained.\n\nFrom a strategic perspective, this divergence highlights two critical vulnerabilities. First, high corporate capital expenditure in advanced technologies has yet to yield measurable total factor productivity growth in the broader economy. Second, sovereign vulnerability to persistent living costs continues to suppress retail and service sector demand regardless of global headline inflation drops.\n\nFor enterprise risk planners and institutional investors, the primary threat is not acute shock but prolonged low-growth friction within major European economies.\n\nSource: The Guardian Business\n\n#GlobalEconomy #Macroeconomics #Blindspot",
-    "blueskyPost": "UK GDP flatlined in October despite earlier tech gains, while Brent crude dropped to $87. Stagnation exposes the gap between AI capital spending and real household demand. #GlobalEconomy #Blindspot",
-    "copies": {
-      "facebook": "The UK economy recorded zero growth in October as households struggled against persistent energy costs. Concurrently, global oil benchmarks retreated, with Brent crude reaching $87 a barrel following leadership changes in Israel and renewed diplomatic pushes from Washington.\n\nBehind the headlines of temporary stagnation sits a wider structural problem. Despite strong performance earlier in 2026 driven by technology investments, real-economy consumption is faltering under elevated interest rates. Softening crude prices offer short-term relief, but they signal shifts in Middle Eastern power dynamics rather than robust macroeconomic health.\n\nCan Western markets sustain momentum through speculative technology spending while household purchasing power shrinks? #GlobalEconomy #UKEconomy #Blindspot",
-      "telegram": "<b>UK ECONOMY STALLS IN OCTOBER AMID FALLING OIL PRICES</b>\n\n• <b>What happened:</b> UK gross domestic product registered zero growth in October as consumer spending slowed, while Brent crude dropped to $87 a barrel.\n• <b>Why it matters:</b> The growth freeze exposes the limit of tech-driven expansion when core household demand remains suppressed by interest rates and utility costs.\n• <b>What is next:</b> Central bankers must evaluate whether disinflation from cheaper oil will offset broader structural inertia across European markets.",
-      "bluesky": "UK GDP flatlined in October despite earlier tech gains, while Brent crude dropped to $87. Stagnation exposes the gap between AI capital spending and real household demand. #GlobalEconomy #Blindspot",
-      "linkedIn": "Data for October indicates a complete pause in UK economic expansion, contrasting with earlier performance in 2026. While energy market tensions eased—bringing Brent crude down to $87 per barrel following political changes in Tel Aviv—domestic consumption across Britain remains heavily constrained.\n\nFrom a strategic perspective, this divergence highlights two critical vulnerabilities. First, high corporate capital expenditure in advanced technologies has yet to yield measurable total factor productivity growth in the broader economy. Second, sovereign vulnerability to persistent living costs continues to suppress retail and service sector demand regardless of global headline inflation drops.\n\nFor enterprise risk planners and institutional investors, the primary threat is not acute shock but prolonged low-growth friction within major European economies.\n\n#GlobalEconomy #Macroeconomics #Blindspot"
-    },
-    "article": {
-      "slug": "uk-gdp-stagnates-october-brent-crude-3dev",
-      "title": "UK GDP Stagnates in October as Brent Crude Slips to 87 Dollars",
-      "dek": "Britain’s economic growth halted in October under the weight of sustained living costs. Meanwhile, global energy markets adjusted to major political changes in the Middle East.",
-      "keyFacts": [
-        "UK gross domestic product recorded zero growth in October 2026 according to official economic reporting.",
-        "Brent crude oil declined to $87 per barrel, reaching its lowest price level since late August.",
-        "The oil price drop coincided with the ousting of Israeli Prime Minister Benjamin Netanyahu and new peace initiatives in Washington.",
-        "US equity markets declined over investor concerns regarding AI sector overspending and persistent interest rates."
-      ],
-      "sections": [
-        {
-          "heading": "What Happened",
-          "paragraphs": [
-            "The UK economy stalled in October, recording zero gross domestic product expansion as high energy bills weighed heavily on household budgets. The pause interrupted a period of solid growth registered earlier in 2026, according to reporting by Reuters and The Guardian Business.",
-            "Simultaneously, international energy markets experienced a notable drop in crude pricing. Brent crude fell to $87 per barrel, marking its lowest valuation since late August. Market analysts linked the decline directly to changing diplomatic dynamics surrounding the Iran conflict and internal political shifts in Israel."
-          ]
-        },
-        {
-          "heading": "The Context",
-          "paragraphs": [
-            "The October slowdown follows months of mixed signals across major Western economies. While capital allocation into technology and artificial intelligence infrastructure fueled optimism on Wall Street and in European financial centers, broader domestic activity remained subdued under tight monetary conditions.",
-            "In the Middle East, two key developments shifted energy projections: the removal of Benjamin Netanyahu as prime minister of Israel and a renewed push by American lawmakers to negotiate an end to regional warfare. These factors rapidly diminished the geopolitical risk premium previously embedded in global oil prices."
-          ]
-        },
-        {
-          "heading": "The Blind Spot",
-          "paragraphs": [
-            "Mainstream economic coverage treats the UK's flat growth rate as a routine bump in consumer sentiment. However, the blind spot lies in the underlying structural disconnect between financialized tech investment and consumer reality. Capital spending on artificial intelligence has concentrated equity market gains without delivering measurable output improvements to standard economic sectors.",
-            "Furthermore, while falling oil prices typically act as an economic stimulus for import-dependent nations like the UK, the current decline is driven by geopolitical realignments rather than expanding production efficiency. Reduced energy costs may lower headline disinflation rates, but they do not immediately repair damaged household balance sheets."
-          ]
-        },
-        {
-          "heading": "Winners and Losers",
-          "paragraphs": [
-            "Net energy importers across Europe gain marginal relief from Brent crude settling at $87 a barrel, easing immediate baseline input costs for transportation and manufacturing sectors.",
-            "Conversely, technology firms and capital markets face growing pressure. US stocks pulled back sharply as institutional investors questioned the timeline for returns on massive AI infrastructure outlays amid sustained high borrowing rates."
-          ]
-        },
-        {
-          "heading": "What to Watch",
-          "paragraphs": [
-            "Key indicators over the next quarter include whether lower oil prices translate into restored UK consumer spending or if high interest rates continue to suppress service-sector expansion.",
-            "Observers must also track whether diplomatic progress in Washington and post-Netanyahu leadership in Israel yields lasting stability in energy supply chains or temporary price fluctuations."
-          ]
-        }
-      ],
-      "tags": [
-        "UK Economy",
-        "Global Markets",
-        "Energy Prices",
-        "Oil",
-        "Geopolitics"
-      ],
-      "sources": [
-        {
-          "name": "The Guardian Business",
-          "title": "UK economy stagnated in October despite AI growth boost; oil price hits lowest since August – business live",
-          "url": "https://www.theguardian.com/business/live/2026/dec/11/uk-gdp-economy-october-stock-markets-ai-latest-news-updates"
-        },
-        {
-          "name": "BBC",
-          "title": "UK economy stalls in October but overall growth robust",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuWmpxeW9fR0pBem9SM0dFdndQYlVfZ0hPb1ZXTmdFUGppQVlpMnFydU45NkhGM1UwbF9fM1R3VWhaZ0VjeWRDRGVTYjhMUFNIejRTdDZKVnJFcnM?oc=5"
-        },
-        {
-          "name": "WSJ",
-          "title": "U.K. Economy Stalled in October",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HdkFLV2NSUFpNeV9USjNPYmRwSENyaTVzN1UzczF3akw3TlZzZ1dEWlhCam0ydXRRbk5tX3ZzUzQwMExOc3ZReHdyRXk2Zmk5cUpoaktlRjVaQmYzZ0RqenZSaWRqRHU2SWF6ZE5DNEpzbXo5dkE?oc=5"
-        },
-        {
-          "name": "Morningstar",
-          "title": "UK Economy Unexpectedly Stalls in October",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNDhBRDZ6eE1rb0N4SlFWMFVManRjRUJ2N2xJcTExYkd0RUhIT3B4b1l1V3BzMGlvdlVkYlB3RkZ0TmJvMEhIbTdtSW5yRm5qamJPYnNFYXd2dmJUeVZZdWt5QkNDRWpXSy1iRWdsaEhoMWNhUzg4ZTY3MWJ4V1VWSnNmM2czRlMwWmdJ?oc=5"
-        },
-        {
-          "name": "Seeking Alpha",
-          "title": "U.K. Economy Stagnates In October After Remarkable Growth In 2026",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRkt2ZnhIb1YzOFdsb09Mdl80YmVwZVU2UEJ5ZkppTmRCSEoxcFlONUVvNWFpSVNKcmdYVktneWMzZkJ1WTVMVl9ra0xlbXR6LXJCdW45SGhabmh2NkxuX1dPRmlPUWNIeEZuVVEzWFc0NnRKWHptVXM2WEZsbkt4d29MRHhMbUZJNnZYUXM3WHlMSGFoeDVpNlNQMUhiSFA5cGhfN0poaw?oc=5"
-        }
-      ],
-      "wordCount": 411
-    },
-    "videoScript": {
-      "hook": "Why did the UK economy just stall despite massive investments in technology?",
-      "beats": [
-        "UK GDP registered zero growth in October as consumers absorbed persistent household costs.",
-        "At the same time, Brent crude dropped to $87 a barrel following political shifts in Israel.",
-        "What nobody is talking about is how tech investments are failing to offset real economic friction."
-      ],
-      "close": "Read our full geopolitical analysis at the link in bio."
-    },
-    "rawImageUrl": "https://ichef.bbci.co.uk/news/1024/branded_news/56f5/live/e70b9530-f554-11f1-a177-cdd300155b36.jpg",
-    "status": "published",
-    "createdAt": "2026-12-11T12:16:02.126Z",
-    "cardImageUrl": "/news-cards/news-0y9gqke2a-1796991362127.jpg",
-    "reelCoverUrl": "/news-cards/news-0y9gqke2a-1796991363076-cover.jpg",
-    "instagramCardUrl": "/news-cards/news-0y9gqke2a-1796991363798-ig.jpg",
-    "articleUrl": "https://blindspotglobal.pages.dev/news/uk-gdp-stagnates-october-brent-crude-3dev/",
-    "publishedAt": "2026-12-12T00:01:58.535Z"
   }
 ]
