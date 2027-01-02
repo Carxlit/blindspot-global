@@ -575,9 +575,37 @@
     "https://news.google.com/rss/articles/CBMioAFBVV95cUxPVlBaZjEyZWs2djNuOEdMOEIxRHlYWmg2b1BXSWdVQ1ZNMFF2MExSUnlZdUs1RWY0SXBfdXhpQzJ0Y1FJZU5CVVVYSDMybUlLS014bk1MZHkyenZwbmFCYzRNZUV1TWhqN0ZPM0ttbnoxOWZiWkdlYmdUYnZNS1c0UXFYRzRvdlNTX3lfVUxveDBMODg4cWs3c2NOeVdMZ3Jm0gGjAUFVX3lxTE9sQ29vT2p5U2ZlNjFJUUhKY0hiZmZod2E3SDF2eXJxMUxHYTZDRkRxZVZiWWFaZHhYblI5UXN1WTNxZHlfZmVtaHRjWDJaOWpkalg5Z2pQT0VQb0kzak9zLTZ5NlRjbWs1YkVhRWpibmJ5QjFkamFNbFpkQzBUM0VmMVM2eWY3RHk0RTB3LW03SzJucTZ6UHRzbDl6ZlY5RUlmZ1E?oc=5",
     "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
     "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5",
-    "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+    "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5"
   ],
   "processedSignatures": [
+    {
+      "title": "STRIKES ON IRAQ PARAMILITARY BASE KILL AT LEAST FIVE",
+      "normalizedTokens": [
+        "strikes",
+        "iraq",
+        "paramilitary",
+        "base",
+        "kill",
+        "least",
+        "five"
+      ],
+      "date": "2027-01-02T05:02:24.279Z"
+    },
+    {
+      "title": "At least five killed in strikes on Iraq's Popular Mobilisation Forces",
+      "normalizedTokens": [
+        "least",
+        "five",
+        "killed",
+        "strikes",
+        "iraq",
+        "popular",
+        "mobilisation",
+        "forces"
+      ],
+      "date": "2027-01-02T05:02:24.277Z"
+    },
     {
       "title": "STORM ERIC TRIGGERS TRAVEL CHAOS AND UK ICE WARNINGS",
       "normalizedTokens": [
@@ -7384,37 +7412,6 @@
         "attack"
       ],
       "date": "2026-12-11T02:10:57.936Z"
-    },
-    {
-      "title": "US INFLATION LINGERS AT 3.7 PERCENT DESPITE FALLING GAS",
-      "normalizedTokens": [
-        "inflation",
-        "lingers",
-        "percent",
-        "despite",
-        "falling",
-        "gas"
-      ],
-      "date": "2026-12-11T01:04:29.615Z"
-    },
-    {
-      "title": "Inflation stayed high last month even as gas prices eased, keeping the Federal Reserve on alert",
-      "normalizedTokens": [
-        "inflation",
-        "stayed",
-        "high",
-        "last",
-        "month",
-        "even",
-        "gas",
-        "prices",
-        "eased",
-        "keeping",
-        "federal",
-        "reserve",
-        "alert"
-      ],
-      "date": "2026-12-11T01:04:29.613Z"
     }
   ]
 }

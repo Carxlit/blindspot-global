@@ -1,9 +1,4 @@
 {
-  "39deb0666d426d77:iewzbvcet": {
-    "relevant": false,
-    "reason": "The image shows a gas station in Russia (Gazprom Neft) with civilian cars, which is unrelated to the drone strikes on Krasnodar oil refineries.",
-    "at": "2026-11-18T06:50:32.321Z"
-  },
   "07ec40ba4e1c188c:8x9f98mn0": {
     "relevant": true,
     "reason": "The image clearly depicts Marco Rubio, the central figure mentioned in the headline, speaking in an official setting.",
@@ -2498,5 +2493,10 @@
     "relevant": true,
     "reason": "The image depicts children sledding in the snow, directly illustrating the snow and winter weather conditions described in the news story.",
     "at": "2027-01-02T03:23:02.858Z"
+  },
+  "397a898073c48a08:9iha3ro57": {
+    "relevant": true,
+    "reason": "The image shows armed members of the Popular Mobilisation Forces in Iraq, directly representing the subject of the news story.",
+    "at": "2027-01-02T05:02:22.236Z"
   }
 }
